@@ -93,13 +93,12 @@ rm.recipeDB[333] = {
 	},
 	[7418] = {
 		difficulty = {
-			0,
+			1,
 			20,
 			22,
 			25,
 		},
 		isSpell = true,
-		requiredSkill = 20,
 	},
 	[7420] = {
 		difficulty = {
@@ -133,13 +132,12 @@ rm.recipeDB[333] = {
 	},
 	[7428] = {
 		difficulty = {
-			0,
+			1,
 			80,
 			100,
 			120,
 		},
 		isSpell = true,
-		requiredSkill = 80,
 	},
 	[7454] = {
 		difficulty = {
@@ -1528,8 +1526,8 @@ rm.recipeDB[333] = {
 	},
 	[20758] = {
 		difficulty = {
-			0,
-			45,
+			5,
+			30,
 			47,
 			65,
 		},
@@ -2091,6 +2089,16 @@ rm.recipeDB[333] = {
 		},
 		requiredSkill = 300,
 		teaches = 1248665,
+	},
+	[266134] = {
+		difficulty = {
+			300,
+			315,
+			315,
+			315,
+		},
+		requiredSkill = 300,
+		teaches = 1277781,
 	},
 	[273103] = {
 		requiredSkill = 140,

@@ -1032,34 +1032,34 @@ rm.recipeDB[165] = {
 	},
 	[8346] = {
 		difficulty = {
-			0,
-			230,
+			205,
+			225,
 			235,
 			245,
 		},
-		requiredSkill = 230,
+		requiredSkill = 205,
 		specialization = 10658,
 		teaches = 10630,
 	},
 	[8347] = {
 		difficulty = {
-			0,
-			225,
+			200,
+			220,
 			230,
 			240,
 		},
-		requiredSkill = 225,
+		requiredSkill = 200,
 		specialization = 10656,
 		teaches = 10619,
 	},
 	[8348] = {
 		difficulty = {
-			0,
-			250,
+			225,
+			245,
 			255,
 			265,
 		},
-		requiredSkill = 250,
+		requiredSkill = 225,
 		specialization = 10658,
 		teaches = 10632,
 	},
@@ -1076,12 +1076,12 @@ rm.recipeDB[165] = {
 	},
 	[8367] = {
 		difficulty = {
-			0,
-			255,
+			230,
+			250,
 			260,
 			270,
 		},
-		requiredSkill = 255,
+		requiredSkill = 230,
 		specialization = 10656,
 		teaches = 10650,
 	},
@@ -1311,8 +1311,8 @@ rm.recipeDB[165] = {
 	},
 	[12691] = {
 		difficulty = {
-			0,
-			270,
+			245,
+			265,
 			275,
 			285,
 		},
@@ -1322,8 +1322,8 @@ rm.recipeDB[165] = {
 	},
 	[12703] = {
 		difficulty = {
-			0,
-			295,
+			270,
+			290,
 			300,
 			310,
 		},
@@ -1333,8 +1333,8 @@ rm.recipeDB[165] = {
 	},
 	[12716] = {
 		difficulty = {
-			0,
-			300,
+			290,
+			290,
 			300,
 			310,
 		},
@@ -1344,8 +1344,8 @@ rm.recipeDB[165] = {
 	},
 	[12728] = {
 		difficulty = {
-			0,
-			300,
+			295,
+			295,
 			302,
 			310,
 		},
@@ -2089,10 +2089,10 @@ rm.recipeDB[165] = {
 	},
 	[18731] = {
 		difficulty = {
-			0,
-			0,
-			0,
-			150,
+			125,
+			125,
+			130,
+			135,
 		},
 		requiredSkill = 125,
 		teaches = 23190,
@@ -2109,8 +2109,8 @@ rm.recipeDB[165] = {
 	},
 	[19202] = {
 		difficulty = {
-			0,
-			290,
+			265,
+			285,
 			295,
 			305,
 		},
@@ -2121,7 +2121,7 @@ rm.recipeDB[165] = {
 	},
 	[19204] = {
 		difficulty = {
-			300,
+			295,
 			300,
 			310,
 			320,
@@ -2169,7 +2169,7 @@ rm.recipeDB[165] = {
 	},
 	[19329] = {
 		difficulty = {
-			300,
+			295,
 			315,
 			325,
 			335,
@@ -2318,23 +2318,23 @@ rm.recipeDB[165] = {
 	},
 	[20295] = {
 		difficulty = {
-			300,
+			290,
 			310,
 			320,
 			330,
 		},
-		requiredSkill = 300,
+		requiredSkill = 290,
 		specialization = 10656,
 		teaches = 24654,
 	},
 	[20296] = {
 		difficulty = {
-			0,
-			280,
+			255,
+			275,
 			285,
 			295,
 		},
-		requiredSkill = 280,
+		requiredSkill = 255,
 		specialization = 10656,
 		teaches = 24655,
 	},
@@ -4313,6 +4313,16 @@ rm.recipeDB[165] = {
 		requiredSkill = 235,
 		teaches = 1254965,
 	},
+	[266136] = {
+		difficulty = {
+			300,
+			315,
+			315,
+			315,
+		},
+		requiredSkill = 300,
+		teaches = 1277783,
+	},
 	[273096] = {
 		requiredSkill = 125,
 		teaches = 1263031,
@@ -4642,6 +4652,12 @@ rm.recipeDB[165] = {
 		teaches = 1292976,
 	},
 	[274491] = {
+		difficulty = {
+			165,
+			170,
+			175,
+			180,
+		},
 		requiredSkill = 165,
 		teaches = 1294289,
 	},

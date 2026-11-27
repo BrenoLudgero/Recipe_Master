@@ -137,11 +137,6 @@ rm.questDB = {
 		startedByNPC = 2817,
 	},
 	[1578] = {
-		classes = {
-			1,
-			2,
-			7,
-		},
 		faction = "Alliance",
 		level = 12,
 		startedByNPC = 6031,
@@ -153,11 +148,6 @@ rm.questDB = {
 		startedByNPC = 6034,
 	},
 	[1618] = {
-		classes = {
-			1,
-			2,
-			4,
-		},
 		faction = "Alliance",
 		level = 16,
 		startedByNPC = 6031,
@@ -205,6 +195,11 @@ rm.questDB = {
 		classification = "Elite",
 		faction = "Horde",
 		level = 24,
+		races = {
+			2,
+			5,
+			8,
+		},
 		requiredLevel = 20,
 		startedByNPC = 7233,
 	},
@@ -242,8 +237,8 @@ rm.questDB = {
 	[2754] = {
 		classes = {
 			1,
+			2,
 			3,
-			11,
 		},
 		faction = "Horde",
 		level = 36,
@@ -257,11 +252,6 @@ rm.questDB = {
 		startedByNPC = 7790,
 	},
 	[2756] = {
-		classes = {
-			1,
-			7,
-			11,
-		},
 		faction = "Horde",
 		level = 40,
 		requiredLevel = 40,
@@ -274,15 +264,14 @@ rm.questDB = {
 		},
 		faction = "Alliance",
 		level = 40,
-		races = {
-			1,
-			3,
-			4,
-		},
 		requiredLevel = 40,
 		startedByNPC = 7798,
 	},
 	[2761] = {
+		classes = {
+			1,
+			2,
+		},
 		level = 45,
 		requiredLevel = 40,
 		startedByNPC = 7802,
@@ -315,11 +304,21 @@ rm.questDB = {
 		startedByNPC = 7804,
 	},
 	[2772] = {
+		classes = {
+			1,
+			2,
+			3,
+		},
 		level = 45,
 		requiredLevel = 40,
 		startedByNPC = 7804,
 	},
 	[2773] = {
+		classes = {
+			1,
+			2,
+			3,
+		},
 		level = 45,
 		requiredLevel = 40,
 		startedByNPC = 7804,
@@ -421,6 +420,7 @@ rm.questDB = {
 		classes = {
 			1,
 			2,
+			11,
 		},
 		classification = "Dungeon",
 		level = 60,
@@ -470,11 +470,6 @@ rm.questDB = {
 		},
 		faction = "Alliance",
 		level = 40,
-		races = {
-			1,
-			3,
-			4,
-		},
 		requiredLevel = 40,
 		startedByNPC = 5164,
 	},
@@ -487,6 +482,8 @@ rm.questDB = {
 	[5301] = {
 		classes = {
 			1,
+			2,
+			7,
 		},
 		faction = "Horde",
 		level = 40,
@@ -517,11 +514,6 @@ rm.questDB = {
 		requiredLevel = 50,
 		startedByNPC = 11193,
 	},
-	[6032] = {
-		level = 55,
-		requiredLevel = 50,
-		startedByNPC = 11557,
-	},
 	[6607] = {
 		level = 45,
 		requiredLevel = 35,
@@ -549,6 +541,18 @@ rm.questDB = {
 		level = 31,
 		requiredLevel = 28,
 		startedByNPC = 2393,
+	},
+	[7493] = {
+		faction = "Horde",
+		level = 60,
+		requiredLevel = 60,
+		startedByNPC = 14392,
+	},
+	[7497] = {
+		faction = "Alliance",
+		level = 60,
+		requiredLevel = 60,
+		startedByNPC = 14394,
 	},
 	[7604] = {
 		classification = "Dungeon",
@@ -621,11 +625,6 @@ rm.questDB = {
 		requiredLevel = 55,
 		startedByNPC = 10305,
 	},
-	[8869] = {
-		classification = "Dungeon",
-		level = 60,
-		requiredLevel = 50,
-	},
 	[8877] = {
 		level = 60,
 		requiredLevel = 45,
@@ -645,6 +644,32 @@ rm.questDB = {
 		level = 60,
 		requiredLevel = 45,
 	},
+	[82656] = {
+		faction = "Horde",
+		level = 45,
+		requiredLevel = 30,
+		startedByNPC = 7854,
+	},
+	[82657] = {
+		classes = {
+			3,
+			4,
+			11,
+		},
+		faction = "Alliance",
+		level = 45,
+		requiredLevel = 30,
+		startedByNPC = 7852,
+	},
+	[86812] = {
+		level = 53,
+		requiredLevel = 47,
+		startedByNPC = 235906,
+	},
+	[86927] = {
+		level = 53,
+		requiredLevel = 47,
+	},
 	[89013] = {
 		faction = "Alliance",
 		level = 48,
@@ -661,6 +686,7 @@ rm.questDB = {
 		faction = "Alliance",
 		level = 57,
 		requiredLevel = 54,
+		startedByNPC = 249968,
 	},
 	[91608] = {
 		faction = "Horde",
@@ -684,6 +710,7 @@ rm.questDB = {
 		faction = "Alliance",
 		level = 57,
 		requiredLevel = 54,
+		startedByNPC = 265866,
 	},
 	[92433] = {
 		faction = "Alliance",
@@ -693,9 +720,6 @@ rm.questDB = {
 	},
 	[92553] = {
 		level = 6,
-		races = {
-			95,
-		},
 		requiredLevel = 4,
 		startedByNPC = 251905,
 	},
@@ -714,12 +738,6 @@ rm.questDB = {
 		requiredLevel = 30,
 		startedByNPC = 253166,
 	},
-	[92818] = {
-		faction = "Alliance",
-		level = 35,
-		requiredLevel = 30,
-		startedByNPC = 253163,
-	},
 	[92911] = {
 		faction = "Alliance",
 		level = 15,
@@ -728,9 +746,6 @@ rm.questDB = {
 	},
 	[93317] = {
 		level = 9,
-		races = {
-			95,
-		},
 		requiredLevel = 4,
 		startedByNPC = 257006,
 	},
@@ -748,6 +763,11 @@ rm.questDB = {
 	[95217] = {
 		faction = "Alliance",
 		level = 10,
+		races = {
+			3,
+			4,
+			7,
+		},
 		requiredLevel = 7,
 		startedByNPC = 1698,
 	},
@@ -762,6 +782,7 @@ rm.questDB = {
 		faction = "Horde",
 		level = 57,
 		requiredLevel = 54,
+		startedByNPC = 265788,
 	},
 	[96026] = {
 		faction = "Horde",
@@ -770,15 +791,11 @@ rm.questDB = {
 		startedByNPC = 263440,
 	},
 	[96031] = {
-		classes = {
-			3,
-			4,
-			7,
-		},
 		faction = "Alliance",
 		level = 6,
 		races = {
 			3,
+			4,
 			7,
 		},
 		requiredLevel = 4,
@@ -830,6 +847,11 @@ rm.questDB = {
 	[96055] = {
 		faction = "Alliance",
 		level = 6,
+		races = {
+			3,
+			4,
+			7,
+		},
 		requiredLevel = 4,
 		startedByNPC = 265813,
 	},
@@ -838,6 +860,7 @@ rm.questDB = {
 		level = 6,
 		races = {
 			3,
+			4,
 			7,
 		},
 		requiredLevel = 4,
@@ -859,6 +882,7 @@ rm.questDB = {
 		level = 6,
 		races = {
 			3,
+			4,
 			7,
 		},
 		requiredLevel = 4,
@@ -867,6 +891,11 @@ rm.questDB = {
 	[96059] = {
 		faction = "Alliance",
 		level = 6,
+		races = {
+			3,
+			4,
+			7,
+		},
 		requiredLevel = 4,
 		startedByNPC = 11065,
 	},
@@ -881,6 +910,22 @@ rm.questDB = {
 		requiredLevel = 4,
 		startedByNPC = 265809,
 	},
+	[96404] = {
+		faction = "Horde",
+		level = 60,
+		requiredLevel = 60,
+		startedByNPC = 264797,
+	},
+	[96414] = {
+		level = 60,
+		requiredLevel = 60,
+		startedByNPC = 264797,
+	},
+	[96422] = {
+		level = 60,
+		requiredLevel = 60,
+		startedByNPC = 264797,
+	},
 	[96622] = {
 		faction = "Horde",
 		level = 57,
@@ -888,11 +933,6 @@ rm.questDB = {
 		startedByNPC = 244512,
 	},
 	[96874] = {
-		classes = {
-			1,
-			2,
-			7,
-		},
 		faction = "Horde",
 		level = 10,
 		requiredLevel = 6,
@@ -967,6 +1007,11 @@ rm.questDB = {
 	[97915] = {
 		faction = "Alliance",
 		level = 6,
+		races = {
+			3,
+			4,
+			7,
+		},
 		requiredLevel = 4,
 		startedByNPC = 263399,
 	},
@@ -974,8 +1019,9 @@ rm.questDB = {
 		faction = "Alliance",
 		level = 6,
 		races = {
+			3,
+			4,
 			7,
-			95,
 		},
 		requiredLevel = 4,
 		startedByNPC = 263399,
@@ -994,6 +1040,11 @@ rm.questDB = {
 	[97919] = {
 		faction = "Alliance",
 		level = 6,
+		races = {
+			3,
+			4,
+			7,
+		},
 		requiredLevel = 4,
 		startedByNPC = 263399,
 	},
@@ -1011,12 +1062,22 @@ rm.questDB = {
 	[97921] = {
 		faction = "Alliance",
 		level = 6,
+		races = {
+			3,
+			4,
+			7,
+		},
 		requiredLevel = 4,
 		startedByNPC = 263399,
 	},
 	[97922] = {
 		faction = "Alliance",
 		level = 6,
+		races = {
+			3,
+			4,
+			7,
+		},
 		requiredLevel = 4,
 		startedByNPC = 263399,
 	},
@@ -1024,6 +1085,7 @@ rm.questDB = {
 		faction = "Alliance",
 		level = 6,
 		races = {
+			3,
 			4,
 			7,
 		},
@@ -1034,9 +1096,9 @@ rm.questDB = {
 		faction = "Alliance",
 		level = 6,
 		races = {
+			3,
 			4,
 			7,
-			95,
 		},
 		requiredLevel = 4,
 		startedByNPC = 263399,
@@ -1045,6 +1107,7 @@ rm.questDB = {
 		faction = "Alliance",
 		level = 6,
 		races = {
+			3,
 			4,
 			7,
 		},
@@ -1057,6 +1120,7 @@ rm.questDB = {
 		races = {
 			5,
 			6,
+			8,
 		},
 		requiredLevel = 4,
 		startedByNPC = 265810,
@@ -1105,6 +1169,8 @@ rm.questDB = {
 		faction = "Horde",
 		level = 6,
 		races = {
+			2,
+			5,
 			6,
 		},
 		requiredLevel = 4,
@@ -1114,6 +1180,7 @@ rm.questDB = {
 		faction = "Horde",
 		level = 6,
 		races = {
+			5,
 			6,
 		},
 		requiredLevel = 4,
@@ -1140,7 +1207,6 @@ rm.questDB = {
 		level = 6,
 		races = {
 			4,
-			7,
 		},
 		requiredLevel = 4,
 		startedByNPC = 265811,
@@ -1174,6 +1240,7 @@ rm.questDB = {
 		faction = "Alliance",
 		level = 6,
 		races = {
+			3,
 			4,
 		},
 		requiredLevel = 4,
@@ -1206,6 +1273,7 @@ rm.questDB = {
 		faction = "Alliance",
 		level = 6,
 		races = {
+			3,
 			4,
 		},
 		requiredLevel = 4,
@@ -1235,6 +1303,8 @@ rm.questDB = {
 		level = 6,
 		races = {
 			5,
+			6,
+			8,
 		},
 		requiredLevel = 4,
 		startedByNPC = 265812,
@@ -1243,6 +1313,7 @@ rm.questDB = {
 		faction = "Horde",
 		level = 6,
 		races = {
+			2,
 			5,
 		},
 		requiredLevel = 4,
@@ -1251,6 +1322,11 @@ rm.questDB = {
 	[97954] = {
 		faction = "Horde",
 		level = 6,
+		races = {
+			5,
+			6,
+			8,
+		},
 		requiredLevel = 4,
 		startedByNPC = 265812,
 	},
@@ -1258,7 +1334,9 @@ rm.questDB = {
 		faction = "Horde",
 		level = 6,
 		races = {
+			2,
 			5,
+			6,
 		},
 		requiredLevel = 4,
 		startedByNPC = 265812,
@@ -1267,7 +1345,9 @@ rm.questDB = {
 		faction = "Horde",
 		level = 6,
 		races = {
+			2,
 			5,
+			6,
 		},
 		requiredLevel = 4,
 		startedByNPC = 265812,
@@ -1285,10 +1365,6 @@ rm.questDB = {
 	[97958] = {
 		faction = "Horde",
 		level = 6,
-		races = {
-			2,
-			5,
-		},
 		requiredLevel = 4,
 		startedByNPC = 265812,
 	},
@@ -1306,6 +1382,7 @@ rm.questDB = {
 		level = 6,
 		races = {
 			5,
+			6,
 		},
 		requiredLevel = 4,
 		startedByNPC = 265812,
@@ -1314,6 +1391,7 @@ rm.questDB = {
 		faction = "Horde",
 		level = 6,
 		races = {
+			2,
 			5,
 			8,
 		},
@@ -1322,79 +1400,53 @@ rm.questDB = {
 	},
 	[97963] = {
 		level = 6,
-		races = {
-			95,
-		},
 		requiredLevel = 4,
 		startedByNPC = 263664,
 	},
 	[97965] = {
 		level = 6,
-		races = {
-			95,
-		},
 		requiredLevel = 4,
 		startedByNPC = 263664,
 	},
 	[97967] = {
 		level = 6,
-		races = {
-			95,
-		},
 		requiredLevel = 4,
 		startedByNPC = 263664,
 	},
 	[97968] = {
 		level = 6,
-		races = {
-			95,
-		},
 		requiredLevel = 4,
 		startedByNPC = 263664,
 	},
 	[97969] = {
 		level = 6,
-		races = {
-			95,
-		},
 		requiredLevel = 4,
 		startedByNPC = 263664,
 	},
 	[97970] = {
 		level = 6,
-		races = {
-			95,
-		},
 		requiredLevel = 4,
 		startedByNPC = 263664,
 	},
 	[97971] = {
 		level = 6,
-		races = {
-			95,
-		},
 		requiredLevel = 4,
 		startedByNPC = 263664,
 	},
 	[97972] = {
 		faction = "Horde",
 		level = 6,
-		races = {
-			8,
-		},
 		requiredLevel = 4,
 		startedByNPC = 263664,
 	},
 	[97973] = {
 		classes = {
+			3,
 			8,
 			11,
 		},
 		faction = "Alliance",
 		level = 6,
-		races = {
-			95,
-		},
 		requiredLevel = 4,
 		startedByNPC = 263664,
 	},
@@ -1406,24 +1458,12 @@ rm.questDB = {
 	},
 	[98285] = {
 		level = 6,
-		races = {
-			6,
-			95,
-		},
 		requiredLevel = 4,
 		startedByNPC = 251684,
 	},
 	[98286] = {
-		classes = {
-			4,
-			8,
-			11,
-		},
 		faction = "Alliance",
 		level = 6,
-		races = {
-			95,
-		},
 		requiredLevel = 4,
 		startedByNPC = 263664,
 	},

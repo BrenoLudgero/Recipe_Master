@@ -3,7 +3,7 @@ local _, rm = ...
 rm.npcDB = {
 	[3] = {
 		level = "24 - 25",
-		names = {enUS = "Flesh Eater", deDE = "Fleischfresser", esES = "Comecarnes", frFR = "Dévoreur", ptBR = "Comedor de Carne", ruRU = "Плотояд", koKR = "굶주린 시체", zhCN = "食腐者", zhTW = "食腐者"},
+		names = {enUS = "Flesh Eater", deDE = "Fleischfresser", esES = "Comecarnes", esMX = "Comecarnes", frFR = "Dévoreur", ptBR = "Comedor de Carne", ruRU = "Плотояд", koKR = "굶주린 시체", zhCN = "食腐者", zhTW = "食腐者"},
 		zones = {10},
 	},
 	[30] = {
@@ -15,11 +15,6 @@ rm.npcDB = {
 		level = "11 - 12",
 		names = {enUS = "Harvest Golem", deDE = "Erntegolem", esES = "Gólem de la cosecha", esMX = "Gólem de la cosecha", frFR = "Golem des moissons", ptBR = "Golem Colheiteiro", ruRU = "Уборочный голем", koKR = "허수아비골렘", zhCN = "麦田傀儡", zhTW = "麥田傀儡"},
 		zones = {40},
-	},
-	[38] = {
-		level = "3 - 4",
-		names = {enUS = "Defias Thug", deDE = "Rohling der Defias", esES = "Matón Defias", esMX = "Matón Defias", frFR = "Nervi défias", ptBR = "Capanga Défias", ruRU = "Лиходей из Братства Справедливости", koKR = "데피아즈단원", zhCN = "迪菲亚暴徒", zhTW = "迪菲亞暴徒"},
-		zones = {12},
 	},
 	[40] = {
 		level = "6 - 7",
@@ -42,10 +37,27 @@ rm.npcDB = {
 		names = {enUS = "Skeletal Warrior", deDE = "Skelettkrieger", esES = "Guerrero esquelético", frFR = "Guerrier squelette", ptBR = "Guerreiro Descarnado", ruRU = "Скелет-воин", koKR = "해골 전사", zhCN = "骷髅战士", zhTW = "骷髏戰士"},
 		zones = {10},
 	},
+	[60] = {
+		level = "8",
+		names = {enUS = "Ruklar the Trapper", deDE = "Ruklar der Fallensteller", esES = "Ruklar el Trampero", esMX = "Ruklar el Trampero", frFR = "Ruklar le trappeur", ptBR = "Ruklar, o Coureador", ruRU = "Руклар Зверолов", koKR = "덫사냥꾼 루클라", zhCN = "矿工鲁克拉尔", zhTW = "礦工魯克拉爾"},
+		zones = {12},
+	},
+	[61] = {
+		classification = "Rare",
+		level = "11",
+		names = {enUS = "Thuros Lightfingers", esES = "Thuros Dedoluz", esMX = "Thuros Dedos Ligeros", frFR = "Thuros Doigts-agiles", ptBR = "Turos Mão-leve", ruRU = "Турос Ловкорук", koKR = "투로스 라이트핑거", zhCN = "索罗斯·莱特芬格", zhTW = "索羅斯·萊特芬格"},
+		zones = {12},
+	},
 	[66] = {
 		faction = "Alliance",
 		level = "10",
 		names = {enUS = "Tharynn Bouden", ptBR = "Tirso Boal", ruRU = "Таринн Боуден", koKR = "타린 바우던", zhCN = "萨瑞恩·博丁", zhTW = "薩瑞恩·博丁"},
+		zones = {12},
+	},
+	[79] = {
+		classification = "Rare",
+		level = "10",
+		names = {enUS = "Narg the Taskmaster", deDE = "Narg der Zuchtmeister", esES = "Narg el Capataz", esMX = "Narg el Capataz", frFR = "Narg le Sous-chef", ptBR = "Narg, o Capataz", ruRU = "Нарг Надсмотрщик", koKR = "현장감독 나르그", zhCN = "监工纳尔格", zhTW = "監工納爾格"},
 		zones = {12},
 	},
 	[80] = {
@@ -117,7 +129,7 @@ rm.npcDB = {
 	[119] = {
 		level = "10 - 11",
 		names = {enUS = "Longsnout", deDE = "Langschnauze", esES = "Morrolargo", esMX = "Morrolargo", frFR = "Longroin", ptBR = "Fuçalonga", ruRU = "Длиннорыл", koKR = "긴주둥이멧돼지", zhCN = "长鼻野猪", zhTW = "長鼻野豬"},
-		zones = {12},
+		zones = {12, 40},
 	},
 	[121] = {
 		level = "15 - 16",
@@ -164,10 +176,16 @@ rm.npcDB = {
 		names = {enUS = "Murloc Warrior", deDE = "Murlockrieger", esES = "Guerrero múrloc", esMX = "Guerrero múrloc", frFR = "Guerrier murloc", ptBR = "Murloc Guerreiro", ruRU = "Мурлок-воин", koKR = "멀록 전사", zhCN = "鱼人战士", zhTW = "魚人戰士"},
 		zones = {40},
 	},
+	[193] = {
+		classification = "Elite",
+		level = "50 - 51",
+		names = {enUS = "Blue Dragonspawn", deDE = "Blaudrachenbrut", esES = "Dragauro azul", esMX = "Dragauro azul", frFR = "Draconide bleu", ptBR = "Dragomorfo Azul", ruRU = "Синий драконид", koKR = "푸른용혈족", zhCN = "蓝色龙人", zhTW = "藍色龍人"},
+		zones = {16},
+	},
 	[199] = {
 		level = "10 - 11",
 		names = {enUS = "Young Fleshripper", deDE = "Junger Fleischreißer", esES = "Desgarrador joven", esMX = "Desgarrador joven", frFR = "Jeune déchireur", ptBR = "Ripa-carne Jovem", ruRU = "Молодой шкуродер", koKR = "새끼 식인독수리", zhCN = "小碎尸鸟", zhTW = "小碎屍鳥"},
-		zones = {40},
+		zones = {40, 12},
 	},
 	[202] = {
 		level = "23 - 24",
@@ -192,11 +210,11 @@ rm.npcDB = {
 	[210] = {
 		level = "26 - 27",
 		names = {enUS = "Bone Chewer", deDE = "Knochenkauer", esES = "Masticahuesos Oseral", esMX = "Mascahuesos", frFR = "Mâcheur d'os", ptBR = "Mastigosso", ruRU = "Костеглод", koKR = "뼈만남은 시체", zhCN = "噬骨者", zhTW = "噬骨者"},
-		zones = {10, 12},
+		zones = {10},
 	},
 	[212] = {
 		level = "29 - 30",
-		names = {enUS = "Splinter Fist Warrior", deDE = "Krieger der Splitterfäuste", esES = "Guerrero Puñastilla", frFR = "Guerrier Brisepoing", ptBR = "Guerreiro Punhalasca", ruRU = "Воин из клана Дробящего Кулака", koKR = "망치주먹일족 전사", zhCN = "裂拳战士", zhTW = "裂拳戰士"},
+		names = {enUS = "Splinter Fist Warrior", deDE = "Krieger der Splitterfäuste", esES = "Guerrero Puñastilla", esMX = "Guerrero Puñastilla", frFR = "Guerrier Brisepoing", ptBR = "Guerreiro Punhalasca", ruRU = "Воин из клана Дробящего Кулака", koKR = "망치주먹일족 전사", zhCN = "裂拳战士", zhTW = "裂拳戰士"},
 		zones = {10},
 	},
 	[213] = {
@@ -206,7 +224,7 @@ rm.npcDB = {
 	},
 	[215] = {
 		level = "24 - 25",
-		names = {enUS = "Defias Night Runner", deDE = "Nachtläufer der Defias", esES = "Noctámbulo Defias", frFR = "Cours-la-nuit défias", ptBR = "Noctívago Défias", ruRU = "Ночной гонец из Братства Справедливости", koKR = "데피아즈단 어둠의 추적자", zhCN = "迪菲亚夜行者", zhTW = "迪菲亞夜行者"},
+		names = {enUS = "Defias Night Runner", deDE = "Nachtläufer der Defias", esES = "Noctámbulo Defias", esMX = "Rondanoches Defias", frFR = "Cours-la-nuit défias", ptBR = "Noctívago Défias", ruRU = "Ночной гонец из Братства Справедливости", koKR = "데피아즈단 어둠의 추적자", zhCN = "迪菲亚夜行者", zhTW = "迪菲亞夜行者"},
 		zones = {10},
 	},
 	[217] = {
@@ -216,7 +234,7 @@ rm.npcDB = {
 	},
 	[218] = {
 		level = "24 - 25",
-		names = {enUS = "Grave Robber", deDE = "Grabräuber", esES = "Asaltatumbas", frFR = "Pilleur de tombes", ptBR = "Ladrão de Sepulturas", ruRU = "Расхититель могил", koKR = "도굴꾼", zhCN = "盗墓者", zhTW = "盜墓者"},
+		names = {enUS = "Grave Robber", deDE = "Grabräuber", esES = "Asaltatumbas", esMX = "Asaltatumbas", frFR = "Pilleur de tombes", ptBR = "Ladrão de Sepulturas", ruRU = "Расхититель могил", koKR = "도굴꾼", zhCN = "盗墓者", zhTW = "盜墓者"},
 		zones = {10},
 	},
 	[223] = {
@@ -288,7 +306,7 @@ rm.npcDB = {
 	[335] = {
 		classification = "Elite",
 		level = "24",
-		names = {enUS = "Singe", esES = "Brasillas", frFR = "Roussi", ptBR = "Chamusco", ruRU = "Обжигайка", koKR = "싱게", zhCN = "森格", zhTW = "森格"},
+		names = {enUS = "Singe", esES = "Brasillas", esMX = "Chamusquina", frFR = "Roussi", ptBR = "Chamusco", ruRU = "Обжигайка", koKR = "싱게", zhCN = "森格", zhTW = "森格"},
 		zones = {44},
 	},
 	[340] = {
@@ -357,7 +375,7 @@ rm.npcDB = {
 	},
 	[429] = {
 		level = "25 - 26",
-		names = {enUS = "Shadowhide Darkweaver", deDE = "Dunkelwirker der Schattenfelle", esES = "Tejeoscuro Pielsombra", frFR = "Tisseur d'ombre Sombrepoil", ptBR = "Tecetrevas de Umbrapele", ruRU = "Темноплет из стаи Темношкуров", koKR = "잿빛가죽일족 흑마술사", zhCN = "暗皮巫师", zhTW = "暗皮巫師"},
+		names = {enUS = "Shadowhide Darkweaver", deDE = "Dunkelwirker der Schattenfelle", esES = "Tejeoscuro Pielsombra", esMX = "Tejeoscuro Pielsombra", frFR = "Tisseur d'ombre Sombrepoil", ptBR = "Tecetrevas de Umbrapele", ruRU = "Темноплет из стаи Темношкуров", koKR = "잿빛가죽일족 흑마술사", zhCN = "暗皮巫师", zhTW = "暗皮巫師"},
 		zones = {44},
 	},
 	[430] = {
@@ -367,17 +385,17 @@ rm.npcDB = {
 	},
 	[431] = {
 		level = "25 - 26",
-		names = {enUS = "Shadowhide Slayer", deDE = "Töter der Schattenfelle", esES = "Destripador Pielsombra", frFR = "Pourfendeur Sombrepoil", ptBR = "Matador Umbrapele", ruRU = "Душегуб из стаи Темношкуров", koKR = "잿빛가죽일족 척살자", zhCN = "暗皮杀手", zhTW = "暗皮殺手"},
+		names = {enUS = "Shadowhide Slayer", deDE = "Töter der Schattenfelle", esES = "Destripador Pielsombra", esMX = "Destripador Pielsombra", frFR = "Pourfendeur Sombrepoil", ptBR = "Matador Umbrapele", ruRU = "Душегуб из стаи Темношкуров", koKR = "잿빛가죽일족 척살자", zhCN = "暗皮杀手", zhTW = "暗皮殺手"},
 		zones = {44},
 	},
 	[432] = {
 		level = "23 - 24",
-		names = {enUS = "Shadowhide Brute", deDE = "Schläger der Schattenfelle", esES = "Tosco Pielsombra", frFR = "Brute Sombrepoil", ptBR = "Brutamontes Umbrapele", ruRU = "Громила из стаи Темношкуров", koKR = "잿빛가죽일족 투사", zhCN = "暗皮蛮兵", zhTW = "暗皮蠻兵"},
+		names = {enUS = "Shadowhide Brute", deDE = "Schläger der Schattenfelle", esES = "Tosco Pielsombra", esMX = "Tosco Pielsombra", frFR = "Brute Sombrepoil", ptBR = "Brutamontes Umbrapele", ruRU = "Громила из стаи Темношкуров", koKR = "잿빛가죽일족 투사", zhCN = "暗皮蛮兵", zhTW = "暗皮蠻兵"},
 		zones = {44},
 	},
 	[433] = {
 		level = "22 - 23",
-		names = {enUS = "Shadowhide Gnoll", deDE = "Gnoll der Schattenfelle", esES = "Gnol Pielsombra", frFR = "Gnoll Sombrepoil", ptBR = "Gnoll Umbrapele", ruRU = "Гнолл из стаи Темношкуров", koKR = "잿빛가죽놀", zhCN = "暗皮豺狼人", zhTW = "暗皮豺狼人"},
+		names = {enUS = "Shadowhide Gnoll", deDE = "Gnoll der Schattenfelle", esES = "Gnol Pielsombra", esMX = "Gnoll Pielsombra", frFR = "Gnoll Sombrepoil", ptBR = "Gnoll Umbrapele", ruRU = "Гнолл из стаи Темношкуров", koKR = "잿빛가죽놀", zhCN = "暗皮豺狼人", zhTW = "暗皮豺狼人"},
 		zones = {44},
 	},
 	[434] = {
@@ -393,7 +411,7 @@ rm.npcDB = {
 	[436] = {
 		classification = "Elite",
 		level = "22 - 23",
-		names = {enUS = "Blackrock Shadowcaster", deDE = "Schattenzauberer der Blackrock", esES = "Nigromante Roca Negra", frFR = "Exhalombre rochenoire", ptBR = "Lança-sombras Rocha Negra", ruRU = "Темный чародей из клана Черной Горы", koKR = "검은바위부족 흑마술사", zhCN = "黑石暗影法师", zhTW = "黑石暗影法師"},
+		names = {enUS = "Blackrock Shadowcaster", deDE = "Schattenzauberer der Blackrock", esES = "Nigromante Roca Negra", esMX = "Taumaturgo umbrío Roca Negra", frFR = "Exhalombre rochenoire", ptBR = "Lança-sombras Rocha Negra", ruRU = "Темный чародей из клана Черной Горы", koKR = "검은바위부족 흑마술사", zhCN = "黑石暗影法师", zhTW = "黑石暗影法師"},
 		zones = {44},
 	},
 	[437] = {
@@ -596,7 +614,7 @@ rm.npcDB = {
 	[524] = {
 		level = "7 - 8",
 		names = {enUS = "Rockhide Boar", deDE = "Steinhauteber", esES = "Jabalí Ocultorroca", esMX = "Jabalí Pielroca", frFR = "Sanglier Rochecuir", ptBR = "Javali Couropedra", ruRU = "Твердошкурый вепрь", koKR = "돌가죽멧돼지", zhCN = "石皮野猪", zhTW = "石皮野豬"},
-		zones = {12},
+		zones = {12, 1519},
 	},
 	[525] = {
 		level = "5 - 6",
@@ -605,7 +623,7 @@ rm.npcDB = {
 	},
 	[531] = {
 		level = "24 - 25",
-		names = {enUS = "Skeletal Fiend", deDE = "Skelettsatanskreatur", esES = "Mefisto esquelético", frFR = "Démon squelette", ptBR = "Malévolo Descarnado", ruRU = "Скелет-губитель", koKR = "해골 악령", zhCN = "骸骨魔", zhTW = "骸骨魔"},
+		names = {enUS = "Skeletal Fiend", deDE = "Skelettsatanskreatur", esES = "Mefisto esquelético", esMX = "Maligno esquelético", frFR = "Démon squelette", ptBR = "Malévolo Descarnado", ruRU = "Скелет-губитель", koKR = "해골 악령", zhCN = "骸骨魔", zhTW = "骸骨魔"},
 		zones = {10},
 	},
 	[533] = {
@@ -620,12 +638,12 @@ rm.npcDB = {
 	},
 	[544] = {
 		level = "21 - 22",
-		names = {enUS = "Murloc Nightcrawler", deDE = "Murlocnachtkriecher", esES = "Reptanoches múrloc", frFR = "Marcheur de l'ombre murloc", ptBR = "Reptante Murloc", ruRU = "Мурлок-следопыт", koKR = "멀록 기습꾼", zhCN = "鱼人夜行者", zhTW = "魚人夜行者"},
+		names = {enUS = "Murloc Nightcrawler", deDE = "Murlocnachtkriecher", esES = "Reptanoches múrloc", esMX = "Reptanoches múrloc", frFR = "Marcheur de l'ombre murloc", ptBR = "Reptante Murloc", ruRU = "Мурлок-следопыт", koKR = "멀록 기습꾼", zhCN = "鱼人夜行者", zhTW = "魚人夜行者"},
 		zones = {44},
 	},
 	[545] = {
 		level = "19 - 20",
-		names = {enUS = "Murloc Tidecaller", deDE = "Murlocgezeitenrufer", esES = "Llamamareas múrloc", frFR = "Maître des flots murloc", ptBR = "Chamaré Murloc", ruRU = "Мурлок-волномут", koKR = "멀록 파도술사", zhCN = "鱼人招潮者", zhTW = "魚人招潮者"},
+		names = {enUS = "Murloc Tidecaller", deDE = "Murlocgezeitenrufer", esES = "Llamamareas múrloc", esMX = "Clamamareas múrloc", frFR = "Maître des flots murloc", ptBR = "Chamaré Murloc", ruRU = "Мурлок-волномут", koKR = "멀록 파도술사", zhCN = "鱼人招潮者", zhTW = "魚人招潮者"},
 		zones = {44},
 	},
 	[547] = {
@@ -650,7 +668,7 @@ rm.npcDB = {
 	},
 	[568] = {
 		level = "24 - 25",
-		names = {enUS = "Shadowhide Warrior", deDE = "Krieger der Schattenfelle", esES = "Guerrero Pielsombra", frFR = "Guerrier Sombrepoil", ptBR = "Guerreiro Umbrapele", ruRU = "Воин из стаи Темношкуров", koKR = "잿빛가죽일족 전사", zhCN = "暗皮战士", zhTW = "暗皮戰士"},
+		names = {enUS = "Shadowhide Warrior", deDE = "Krieger der Schattenfelle", esES = "Guerrero Pielsombra", esMX = "Guerrero Pielsombra", frFR = "Guerrier Sombrepoil", ptBR = "Guerreiro Umbrapele", ruRU = "Воин из стаи Темношкуров", koKR = "잿빛가죽일족 전사", zhCN = "暗皮战士", zhTW = "暗皮戰士"},
 		zones = {44},
 	},
 	[569] = {
@@ -676,7 +694,7 @@ rm.npcDB = {
 	},
 	[579] = {
 		level = "23 - 24",
-		names = {enUS = "Shadowhide Assassin", deDE = "Auftragsmörder der Schattenfelle", esES = "Asesino Pielsombra", frFR = "Assassin Sombrepoil", ptBR = "Assassino Umbrapele", ruRU = "Убийца из стаи Темношкуров", koKR = "잿빛가죽일족 암살자", zhCN = "暗皮刺客", zhTW = "暗皮刺客"},
+		names = {enUS = "Shadowhide Assassin", deDE = "Auftragsmörder der Schattenfelle", esES = "Asesino Pielsombra", esMX = "Asesino Pielsombra", frFR = "Assassin Sombrepoil", ptBR = "Assassino Umbrapele", ruRU = "Убийца из стаи Темношкуров", koKR = "잿빛가죽일족 암살자", zhCN = "暗皮刺客", zhTW = "暗皮刺客"},
 		zones = {44},
 	},
 	[580] = {
@@ -691,7 +709,7 @@ rm.npcDB = {
 	},
 	[588] = {
 		level = "34 - 35",
-		names = {enUS = "Bloodscalp Scout", deDE = "Späher der Bloodscalp", esES = "Explorador Cabellesangre", frFR = "Eclaireur Bloodscalp", ptBR = "Batedor Sanguescalpo", ruRU = "Разведчик из племени Кровавого Скальпа", koKR = "붉은머리부족 정찰병", zhCN = "血顶斥候", zhTW = "血頂斥候"},
+		names = {enUS = "Bloodscalp Scout", deDE = "Späher der Bloodscalp", esES = "Explorador Cabellesangre", esMX = "Explorador Sangrapellejo", frFR = "Eclaireur Bloodscalp", ptBR = "Batedor Sanguescalpo", ruRU = "Разведчик из племени Кровавого Скальпа", koKR = "붉은머리부족 정찰병", zhCN = "血顶斥候", zhTW = "血頂斥候"},
 		zones = {33},
 	},
 	[589] = {
@@ -712,7 +730,7 @@ rm.npcDB = {
 	},
 	[595] = {
 		level = "34 - 35",
-		names = {enUS = "Bloodscalp Hunter", deDE = "Jäger der Bloodscalp", esES = "Cazador Cabellesangre", frFR = "Chasseur Bloodscalp", ptBR = "Caçador Sanguescalpo", ruRU = "Охотник из племени Кровавого Скальпа", koKR = "붉은머리부족 사냥꾼", zhCN = "血顶猎人", zhTW = "血頂獵人"},
+		names = {enUS = "Bloodscalp Hunter", deDE = "Jäger der Bloodscalp", esES = "Cazador Cabellesangre", esMX = "Cazador Sangrapellejo", frFR = "Chasseur Bloodscalp", ptBR = "Caçador Sanguescalpo", ruRU = "Охотник из племени Кровавого Скальпа", koKR = "붉은머리부족 사냥꾼", zhCN = "血顶猎人", zhTW = "血頂獵人"},
 		zones = {33},
 	},
 	[596] = {
@@ -723,7 +741,7 @@ rm.npcDB = {
 	},
 	[597] = {
 		level = "36 - 37",
-		names = {enUS = "Bloodscalp Berserker", deDE = "Berserker der Bloodscalp", esES = "Rabioso Cabellesangre", frFR = "Berserker Bloodscalp", ptBR = "Berserker Sanguescalpo", ruRU = "Берсерк из племени Кровавого Скальпа", koKR = "붉은머리부족 광전사", zhCN = "血顶狂战士", zhTW = "血頂狂戰士"},
+		names = {enUS = "Bloodscalp Berserker", deDE = "Berserker der Bloodscalp", esES = "Rabioso Cabellesangre", esMX = "Rabioso Sangrapellejo", frFR = "Berserker Bloodscalp", ptBR = "Berserker Sanguescalpo", ruRU = "Берсерк из племени Кровавого Скальпа", koKR = "붉은머리부족 광전사", zhCN = "血顶狂战士", zhTW = "血頂狂戰士"},
 		zones = {33},
 	},
 	[598] = {
@@ -744,7 +762,7 @@ rm.npcDB = {
 	},
 	[615] = {
 		level = "23 - 24",
-		names = {enUS = "Blackrock Tracker", deDE = "Fährtenleser der Blackrock", esES = "Rastreador Roca Negra", frFR = "Pisteur rochenoire", ptBR = "Rastreador Rocha Negra", ruRU = "Следопыт из клана Черной Горы", koKR = "검은바위부족 추적자", zhCN = "黑石追踪者", zhTW = "黑石追蹤者"},
+		names = {enUS = "Blackrock Tracker", deDE = "Fährtenleser der Blackrock", esES = "Rastreador Roca Negra", esMX = "Rastreador Roca Negra", frFR = "Pisteur rochenoire", ptBR = "Rastreador Rocha Negra", ruRU = "Следопыт из клана Черной Горы", koKR = "검은바위부족 추적자", zhCN = "黑石追踪者", zhTW = "黑石追蹤者"},
 		zones = {44},
 	},
 	[619] = {
@@ -845,7 +863,7 @@ rm.npcDB = {
 	[647] = {
 		classification = "Elite",
 		level = "20",
-		names = {enUS = "Captain Greenskin", esES = "Capitán Verdepel", esMX = "Capitán Verdetez", frFR = "Capitaine Vertepeau", ptBR = "Capitão Peleverde", ruRU = "Капитан Зеленямс", koKR = "선장 그린스킨", zhCN = "绿皮队长", zhTW = "綠皮隊長"},
+		names = {enUS = "Captain Greenskin", esES = "Capitán Verdepel", esMX = "Capitán Verdetez", frFR = "Capitaine Vertepeau", ptBR = "Capitão Peleverde", ruRU = "Капитан Зеленямс", koKR = "선장 그린스킨", zhCN = "绿皮船长", zhTW = "綠皮隊長"},
 		zones = {1581},
 	},
 	[657] = {
@@ -856,64 +874,64 @@ rm.npcDB = {
 	},
 	[660] = {
 		level = "37",
-		names = {enUS = "Bloodscalp Witch Doctor", deDE = "Hexendoktor der Bloodscalp", esES = "Médico brujo Cabellesangre", frFR = "Sorcier-docteur Bloodscalp", ptBR = "Mandingueiro Sanguescalpo", ruRU = "Знахарь племени Кровавого Скальпа", koKR = "붉은머리부족 의술사", zhCN = "血顶巫医", zhTW = "血頂巫醫"},
+		names = {enUS = "Bloodscalp Witch Doctor", deDE = "Hexendoktor der Bloodscalp", esES = "Médico brujo Cabellesangre", esMX = "Médico brujo Sangrapellejo", frFR = "Sorcier-docteur Bloodscalp", ptBR = "Mandingueiro Sanguescalpo", ruRU = "Знахарь племени Кровавого Скальпа", koKR = "붉은머리부족 의술사", zhCN = "血顶巫医", zhTW = "血頂巫醫"},
 		zones = {33},
 	},
 	[667] = {
 		level = "39 - 40",
-		names = {enUS = "Skullsplitter Warrior", deDE = "Krieger der Skullsplitter", esES = "Guerrero Machacacráneos", frFR = "Guerrier Skullsplitter", ptBR = "Guerreiro Rachacrânio", ruRU = "Воин из племени Дробителей Черепов", koKR = "백골가루부족 전사", zhCN = "劈颅战士", zhTW = "劈顱戰士"},
+		names = {enUS = "Skullsplitter Warrior", deDE = "Krieger der Skullsplitter", esES = "Guerrero Machacacráneos", esMX = "Guerrero Machacacráneos", frFR = "Guerrier Skullsplitter", ptBR = "Guerreiro Rachacrânio", ruRU = "Воин из племени Дробителей Черепов", koKR = "백골가루부족 전사", zhCN = "劈颅战士", zhTW = "劈顱戰士"},
 		zones = {33},
 	},
 	[669] = {
 		level = "41 - 42",
-		names = {enUS = "Skullsplitter Hunter", deDE = "Jäger der Skullsplitter", esES = "Cazador Machacacráneos", frFR = "Chasseur Skullsplitter", ptBR = "Caçador Rachacrânio", ruRU = "Охотник из племени Дробителей Черепов", koKR = "백골가루부족 사냥꾼", zhCN = "劈颅猎人", zhTW = "劈顱獵人"},
+		names = {enUS = "Skullsplitter Hunter", deDE = "Jäger der Skullsplitter", esES = "Cazador Machacacráneos", esMX = "Cazador Machacacráneos", frFR = "Chasseur Skullsplitter", ptBR = "Caçador Rachacrânio", ruRU = "Охотник из племени Дробителей Черепов", koKR = "백골가루부족 사냥꾼", zhCN = "劈颅猎人", zhTW = "劈顱獵人"},
 		zones = {33},
 	},
 	[670] = {
 		level = "41 - 42",
-		names = {enUS = "Skullsplitter Witch Doctor", deDE = "Hexendoktor der Skullsplitter", esES = "Médico Brujo Machacacráneos", frFR = "Sorcier-docteur Skullsplitter", ptBR = "Mandingueiro Rachacrânio", ruRU = "Знахарь из племени Дробителей Черепов", koKR = "백골가루부족 의술사", zhCN = "劈颅巫医", zhTW = "劈顱巫醫"},
+		names = {enUS = "Skullsplitter Witch Doctor", deDE = "Hexendoktor der Skullsplitter", esES = "Médico Brujo Machacacráneos", esMX = "Médico brujo Machacacráneos", frFR = "Sorcier-docteur Skullsplitter", ptBR = "Mandingueiro Rachacrânio", ruRU = "Знахарь из племени Дробителей Черепов", koKR = "백골가루부족 의술사", zhCN = "劈颅巫医", zhTW = "劈顱巫醫"},
 		zones = {33},
 	},
 	[671] = {
 		level = "36 - 37",
-		names = {enUS = "Bloodscalp Headhunter", deDE = "Kopfjäger der Bloodscalp", esES = "Rebanacabezas Cabellesangre", frFR = "Chasseur de tête Bloodscalp", ptBR = "Caçador de Cabeças Sanguescalpo", ruRU = "Охотник за головами из племени Кровавого Скальпа", koKR = "붉은머리부족 인간사냥꾼", zhCN = "血顶猎头者", zhTW = "血頂獵頭者"},
+		names = {enUS = "Bloodscalp Headhunter", deDE = "Kopfjäger der Bloodscalp", esES = "Rebanacabezas Cabellesangre", esMX = "Rebanacabezas Sangrapellejo", frFR = "Chasseur de tête Bloodscalp", ptBR = "Caçador de Cabeças Sanguescalpo", ruRU = "Охотник за головами из племени Кровавого Скальпа", koKR = "붉은머리부족 인간사냥꾼", zhCN = "血顶猎头者", zhTW = "血頂獵頭者"},
 		zones = {33},
 	},
 	[672] = {
 		level = "44",
-		names = {enUS = "Skullsplitter Spiritchaser", deDE = "Geisterjäger der Skullsplitter", esES = "Cazaespíritus Machacacráneos", frFR = "Chasseur d’esprit Skullsplitter", ptBR = "Persegue-Espíritos Rachacrânio", ruRU = "Духолов из племени Дробителей Черепов", koKR = "백골가루부족 유령사냥꾼", zhCN = "劈颅逐灵者", zhTW = "劈顱逐靈者"},
+		names = {enUS = "Skullsplitter Spiritchaser", deDE = "Geisterjäger der Skullsplitter", esES = "Cazaespíritus Machacacráneos", esMX = "Cazaespíritus Machacacráneos", frFR = "Chasseur d’esprit Skullsplitter", ptBR = "Persegue-Espíritos Rachacrânio", ruRU = "Духолов из племени Дробителей Черепов", koKR = "백골가루부족 유령사냥꾼", zhCN = "劈颅逐灵者", zhTW = "劈顱逐靈者"},
 		zones = {33},
 	},
 	[674] = {
 		level = "40 - 41",
-		names = {enUS = "Venture Co. Strip Miner", deDE = "Akkordminenarbeiter der Venture Co.", esES = "Minero exterior de Ventura y Cía.", frFR = "Carrier de la KapitalRisk", ptBR = "Pedreiro da Empreendimentos S.A.", ruRU = "Горнорабочий Торговой компании", koKR = "투자개발회사 갱부", zhCN = "风险投资公司露天矿工", zhTW = "風險投資公司露天礦工"},
+		names = {enUS = "Venture Co. Strip Miner", deDE = "Akkordminenarbeiter der Venture Co.", esES = "Minero exterior de Ventura y Cía.", esMX = "Cantero de Ventura y Cía.", frFR = "Carrier de la KapitalRisk", ptBR = "Pedreiro da Empreendimentos S.A.", ruRU = "Горнорабочий Торговой компании", koKR = "투자개발회사 갱부", zhCN = "风险投资公司露天矿工", zhTW = "風險投資公司露天礦工"},
 		zones = {33},
 	},
 	[675] = {
 		level = "42",
-		names = {enUS = "Venture Co. Foreman", deDE = "Großknecht der Venture Co.", esES = "Supervisor de Ventura y Cía.", frFR = "Contremaître de la KapitalRisk", ptBR = "Encarregado da Empreendimentos S.A.", ruRU = "Штейгер Торговой компании", koKR = "투자개발회사 현장감독", zhCN = "风险投资公司工头", zhTW = "風險投資公司工頭"},
+		names = {enUS = "Venture Co. Foreman", deDE = "Großknecht der Venture Co.", esES = "Supervisor de Ventura y Cía.", esMX = "Supervisor de Ventura y Cía.", frFR = "Contremaître de la KapitalRisk", ptBR = "Encarregado da Empreendimentos S.A.", ruRU = "Штейгер Торговой компании", koKR = "투자개발회사 현장감독", zhCN = "风险投资公司工头", zhTW = "風險投資公司工頭"},
 		zones = {33},
 	},
 	[676] = {
 		level = "41 - 42",
-		names = {enUS = "Venture Co. Surveyor", deDE = "Feldmesser der Venture Co.", esES = "Perito de Ventura y Cía.", frFR = "Géomètre de la KapitalRisk", ptBR = "Topógrafo da Empreendimentos S.A.", ruRU = "Геодезист Торговой компании", koKR = "투자개발회사 감시관", zhCN = "风险投资公司勘探员", zhTW = "風險投資公司勘探員"},
+		names = {enUS = "Venture Co. Surveyor", deDE = "Feldmesser der Venture Co.", esES = "Perito de Ventura y Cía.", esMX = "Perito de Ventura y Cía.", frFR = "Géomètre de la KapitalRisk", ptBR = "Topógrafo da Empreendimentos S.A.", ruRU = "Геодезист Торговой компании", koKR = "투자개발회사 감시관", zhCN = "风险投资公司勘探员", zhTW = "風險投資公司勘探員"},
 		zones = {33},
 	},
 	[677] = {
 		level = "40 - 41",
-		names = {enUS = "Venture Co. Tinkerer", deDE = "Tüftler der Venture Co.", esES = "Manitas de Ventura y Cía.", frFR = "Bricoleur de la KapitalRisk", ptBR = "Engenhoqueiro da Empreendimentos S.A.", ruRU = "Ремонтник Торговой компании", koKR = "투자개발회사 땜장이", zhCN = "风险投资公司修理工", zhTW = "風險投資公司修理工"},
+		names = {enUS = "Venture Co. Tinkerer", deDE = "Tüftler der Venture Co.", esES = "Manitas de Ventura y Cía.", esMX = "Manitas de Ventura y Cía.", frFR = "Bricoleur de la KapitalRisk", ptBR = "Engenhoqueiro da Empreendimentos S.A.", ruRU = "Ремонтник Торговой компании", koKR = "투자개발회사 땜장이", zhCN = "风险投资公司修理工", zhTW = "風險投資公司修理工"},
 		zones = {33},
 	},
 	[678] = {
 		classification = "Elite",
 		level = "43 - 44",
-		names = {enUS = "Mosh'Ogg Mauler", deDE = "Raufer der Mosh'Ogg", esES = "Destructor Mosh'Ogg", frFR = "Mutileur Mosh'Ogg", ptBR = "Espancador Mosh'Ogg", ruRU = "Изверг из клана Мош'Огг", koKR = "모쉬오그일족 싸움꾼", zhCN = "莫什奥格虐待者", zhTW = "莫什奧格虐待者"},
+		names = {enUS = "Mosh'Ogg Mauler", deDE = "Raufer der Mosh'Ogg", esES = "Destructor Mosh'Ogg", esMX = "Aplastador Mosh'Ogg", frFR = "Mutileur Mosh'Ogg", ptBR = "Espancador Mosh'Ogg", ruRU = "Изверг из клана Мош'Огг", koKR = "모쉬오그일족 싸움꾼", zhCN = "莫什奥格虐待者", zhTW = "莫什奧格虐待者"},
 		zones = {33},
 	},
 	[679] = {
 		classification = "Elite",
 		level = "43 - 44",
-		names = {enUS = "Mosh'Ogg Shaman", deDE = "Schamane der Mosh'Ogg", esES = "Chamán Mosh'Ogg", frFR = "Chaman Mosh'Ogg", ptBR = "Xamã Mosh'Ogg", ruRU = "Шаман из клана Мош'Огг", koKR = "모쉬오그일족 주술사", zhCN = "莫什奥格萨满祭司", zhTW = "莫什奧格薩滿"},
+		names = {enUS = "Mosh'Ogg Shaman", deDE = "Schamane der Mosh'Ogg", esES = "Chamán Mosh'Ogg", esMX = "Chamán Mosh'Ogg", frFR = "Chaman Mosh'Ogg", ptBR = "Xamã Mosh'Ogg", ruRU = "Шаман из клана Мош'Огг", koKR = "모쉬오그일족 주술사", zhCN = "莫什奥格萨满祭司", zhTW = "莫什奧格薩滿"},
 		zones = {33},
 	},
 	[680] = {
@@ -944,7 +962,7 @@ rm.npcDB = {
 	},
 	[685] = {
 		level = "33 - 34",
-		names = {enUS = "Stranglethorn Raptor", deDE = "Schlingendornraptor", esES = "Raptor de Tuercespina", frFR = "Raptor de Strangleronce", ptBR = "Raptor-do-espinhaço", ruRU = "Ящер Тернистой долины", koKR = "가시덤불랩터", zhCN = "荆棘谷迅猛龙", zhTW = "荊棘谷迅猛龍"},
+		names = {enUS = "Stranglethorn Raptor", deDE = "Schlingendornraptor", esES = "Raptor de Tuercespina", esMX = "Raptor de Tuercespina", frFR = "Raptor de Strangleronce", ptBR = "Raptor-do-espinhaço", ruRU = "Ящер Тернистой долины", koKR = "가시덤불랩터", zhCN = "荆棘谷迅猛龙", zhTW = "荊棘谷迅猛龍"},
 		zones = {33},
 	},
 	[686] = {
@@ -964,7 +982,7 @@ rm.npcDB = {
 	},
 	[689] = {
 		level = "34 - 35",
-		names = {enUS = "Crystal Spine Basilisk", deDE = "Kristallrückenbasilisk", esES = "Basilisco Espina de Cristal", frFR = "Basilic de cristal", ptBR = "Basilisco da Serra dos Cristais", ruRU = "Хрустальный василиск", koKR = "수정가시 바실리스크", zhCN = "晶背蜥蜴", zhTW = "晶背蜥蜴"},
+		names = {enUS = "Crystal Spine Basilisk", deDE = "Kristallrückenbasilisk", esES = "Basilisco Espina de Cristal", esMX = "Basilisco Espina de Cristal", frFR = "Basilic de cristal", ptBR = "Basilisco da Serra dos Cristais", ruRU = "Хрустальный василиск", koKR = "수정가시 바실리스크", zhCN = "晶背蜥蜴", zhTW = "晶背蜥蜴"},
 		zones = {33},
 	},
 	[690] = {
@@ -974,7 +992,7 @@ rm.npcDB = {
 	},
 	[691] = {
 		level = "36 - 37",
-		names = {enUS = "Lesser Water Elemental", deDE = "Geringer Wasserelementar", esES = "Elemental de agua inferior", frFR = "Elémentaire d'eau mineur", ptBR = "Elemental Inferior da Água", ruRU = "Младший элементаль воды", koKR = "하급 물의 정령", zhCN = "次级水元素", zhTW = "次級水元素"},
+		names = {enUS = "Lesser Water Elemental", deDE = "Geringer Wasserelementar", esES = "Elemental de agua inferior", esMX = "Elemental de agua inferior", frFR = "Elémentaire d'eau mineur", ptBR = "Elemental Inferior da Água", ruRU = "Младший элементаль воды", koKR = "하급 물의 정령", zhCN = "次级水元素", zhTW = "次級水元素"},
 		zones = {33},
 	},
 	[694] = {
@@ -984,7 +1002,7 @@ rm.npcDB = {
 	},
 	[696] = {
 		level = "39 - 40",
-		names = {enUS = "Skullsplitter Axe Thrower", deDE = "Axtwerfer der Skullsplitter", esES = "Lanzahachas Machacacráneos", frFR = "Lanceur de haches Skullsplitter", ptBR = "Atirador de Machados Rachacrânio", ruRU = "Метатель топоров из племени Дробителей Черепов", koKR = "백골가루부족 도끼투척병", zhCN = "劈颅掷斧者", zhTW = "劈顱擲斧者"},
+		names = {enUS = "Skullsplitter Axe Thrower", deDE = "Axtwerfer der Skullsplitter", esES = "Lanzahachas Machacacráneos", esMX = "Lanzahachas Machacacráneos", frFR = "Lanceur de haches Skullsplitter", ptBR = "Atirador de Machados Rachacrânio", ruRU = "Метатель топоров из племени Дробителей Черепов", koKR = "백골가루부족 도끼투척병", zhCN = "劈颅掷斧者", zhTW = "劈顱擲斧者"},
 		zones = {33},
 	},
 	[697] = {
@@ -994,39 +1012,34 @@ rm.npcDB = {
 	},
 	[699] = {
 		level = "34 - 35",
-		names = {enUS = "Bloodscalp Beastmaster", deDE = "Bestienmeister der Bloodscalp", esES = "Maestro de bestias Cabellesangre", frFR = "Belluaire Bloodscalp", ptBR = "Senhor das Feras Sanguescalpo", ruRU = "Повелитель зверей из племени Кровавого Скальпа", koKR = "붉은머리부족 야수조련사", zhCN = "血顶兽王", zhTW = "血頂獸王"},
+		names = {enUS = "Bloodscalp Beastmaster", deDE = "Bestienmeister der Bloodscalp", esES = "Maestro de bestias Cabellesangre", esMX = "Maestro de bestias Sangrapellejo", frFR = "Belluaire Bloodscalp", ptBR = "Senhor das Feras Sanguescalpo", ruRU = "Повелитель зверей из племени Кровавого Скальпа", koKR = "붉은머리부족 야수조련사", zhCN = "血顶兽王", zhTW = "血頂獸王"},
 		zones = {33},
 	},
 	[701] = {
 		level = "34 - 35",
-		names = {enUS = "Bloodscalp Mystic", deDE = "Mystiker der Bloodscalp", esES = "Místico Cabellesangre", frFR = "Mystique Bloodscalp", ptBR = "Místico Sanguescalpo", ruRU = "Мистик из племени Кровавого Скальпа", koKR = "붉은머리부족 비술사", zhCN = "血顶秘法师", zhTW = "血頂秘法師"},
+		names = {enUS = "Bloodscalp Mystic", deDE = "Mystiker der Bloodscalp", esES = "Místico Cabellesangre", esMX = "Místico Sangrapellejo", frFR = "Mystique Bloodscalp", ptBR = "Místico Sanguescalpo", ruRU = "Мистик из племени Кровавого Скальпа", koKR = "붉은머리부족 비술사", zhCN = "血顶秘法师", zhTW = "血頂秘法師"},
 		zones = {33},
 	},
 	[702] = {
 		level = "33 - 34",
-		names = {enUS = "Bloodscalp Scavenger", deDE = "Aasfresser der Bloodscalp", esES = "Carroñero Cabellesangre", frFR = "Charognard Bloodscalp", ptBR = "Catador Sanguescalpo", ruRU = "Падальщик из племени Кровавого Скальпа", koKR = "붉은머리부족 청소부", zhCN = "血顶食腐者", zhTW = "血頂食腐者"},
+		names = {enUS = "Bloodscalp Scavenger", deDE = "Aasfresser der Bloodscalp", esES = "Carroñero Cabellesangre", esMX = "Carroñero Sangrapellejo", frFR = "Charognard Bloodscalp", ptBR = "Catador Sanguescalpo", ruRU = "Падальщик из племени Кровавого Скальпа", koKR = "붉은머리부족 청소부", zhCN = "血顶食腐者", zhTW = "血頂食腐者"},
 		zones = {33},
 	},
 	[703] = {
 		level = "26",
-		names = {enUS = "Lieutenant Fangore", deDE = "Lieutenant Fangor", esES = "Teniente Fangore", ptBR = "Tenente Mordente", ruRU = "Лейтенант Фангор", koKR = "부대장 붉은송곳니", zhCN = "范高雷中尉", zhTW = "范高雷中尉"},
+		names = {enUS = "Lieutenant Fangore", deDE = "Lieutenant Fangor", esES = "Teniente Fangore", esMX = "Teniente Fangore", ptBR = "Tenente Mordente", ruRU = "Лейтенант Фангор", koKR = "부대장 붉은송곳니", zhCN = "范高雷中尉", zhTW = "范高雷中尉"},
 		zones = {44},
-	},
-	[706] = {
-		level = "3 - 4",
-		names = {enUS = "Frostmane Troll Whelp", deDE = "Trollwelpe der Frostmane", esES = "Cría de trol Peloescarcha", esMX = "Cría de trol Peloescarcha", frFR = "Jeune troll Frostmane", ptBR = "Jovem Troll Jubafria", ruRU = "Тролль-подросток из племени Мерзлогривов", koKR = "어린 서리갈기트롤", zhCN = "霜鬃巨魔幼崽", zhTW = "小霜鬃食人妖"},
-		zones = {1},
 	},
 	[709] = {
 		classification = "Elite",
 		level = "41 - 42",
-		names = {enUS = "Mosh'Ogg Warmonger", deDE = "Kriegstreiber der Mosh'Ogg", esES = "Belicista Mosh'Ogg", frFR = "Combattant Mosh'Ogg", ptBR = "Fomentador de Guerra Mosh'Ogg", ruRU = "Солдат-наемник из клана Мош'Огг", koKR = "모쉬오그일족 전사", zhCN = "莫什奥格好战者", zhTW = "莫什奧格好戰者"},
+		names = {enUS = "Mosh'Ogg Warmonger", deDE = "Kriegstreiber der Mosh'Ogg", esES = "Belicista Mosh'Ogg", esMX = "Belicista Mosh'Ogg", frFR = "Combattant Mosh'Ogg", ptBR = "Fomentador de Guerra Mosh'Ogg", ruRU = "Солдат-наемник из клана Мош'Огг", koKR = "모쉬오그일족 전사", zhCN = "莫什奥格好战者", zhTW = "莫什奧格好戰者"},
 		zones = {33},
 	},
 	[710] = {
 		classification = "Elite",
 		level = "43 - 44",
-		names = {enUS = "Mosh'Ogg Spellcrafter", deDE = "Zauberkundiger der Mosh'Ogg", esES = "Creaconjuros Mosh'Ogg", frFR = "Magicien Mosh'Ogg", ptBR = "Feitífice Mosh'Ogg", ruRU = "Чаротвор Мош'Огг", koKR = "모쉬오그일족 마법사", zhCN = "莫什奥格法师", zhTW = "莫什奧格法師"},
+		names = {enUS = "Mosh'Ogg Spellcrafter", deDE = "Zauberkundiger der Mosh'Ogg", esES = "Creaconjuros Mosh'Ogg", esMX = "Creaconjuros Mosh'Ogg", frFR = "Magicien Mosh'Ogg", ptBR = "Feitífice Mosh'Ogg", ruRU = "Чаротвор Мош'Огг", koKR = "모쉬오그일족 마법사", zhCN = "莫什奥格法师", zhTW = "莫什奧格法師"},
 		zones = {33},
 	},
 	[712] = {
@@ -1073,8 +1086,8 @@ rm.npcDB = {
 		zones = {12},
 	},
 	[736] = {
-		level = "32 - 43",
-		names = {enUS = "Panther", esES = "Pantera", frFR = "Panthère", ptBR = "Pantera", ruRU = "Пантера", koKR = "퓨마", zhCN = "黑豹", zhTW = "黑豹"},
+		level = "32 - 33",
+		names = {enUS = "Panther", esES = "Pantera", esMX = "Pantera", frFR = "Panthère", ptBR = "Pantera", ruRU = "Пантера", koKR = "퓨마", zhCN = "黑豹", zhTW = "黑豹"},
 		zones = {33},
 	},
 	[740] = {
@@ -1089,27 +1102,27 @@ rm.npcDB = {
 	},
 	[742] = {
 		level = "41 - 42",
-		names = {enUS = "Green Wyrmkin", deDE = "Grüner Wyrmkin", esES = "Vermis verde", frFR = "Wyrmide vert", ptBR = "Draconoide Verde", ruRU = "Зеленая драконида", koKR = "녹색고룡족", zhCN = "绿色龙族", zhTW = "綠色龍族"},
+		names = {enUS = "Green Wyrmkin", deDE = "Grüner Wyrmkin", esES = "Vermis verde", esMX = "Verminte verde", frFR = "Wyrmide vert", ptBR = "Draconoide Verde", ruRU = "Зеленая драконида", koKR = "녹색고룡족", zhCN = "绿色龙族", zhTW = "綠色龍族"},
 		zones = {8},
 	},
 	[743] = {
 		level = "42 - 43",
-		names = {enUS = "Wyrmkin Dreamwalker", deDE = "Traumwandlerwyrmkin", esES = "Vermis Caminasueños", frFR = "Marcherêve wyrmide", ptBR = "Draconoide Andassonho", ruRU = "Драконида-сновидец", koKR = "고룡족 몽술사", zhCN = "龙族巡梦者", zhTW = "龍族夢行者"},
+		names = {enUS = "Wyrmkin Dreamwalker", deDE = "Traumwandlerwyrmkin", esES = "Vermis Caminasueños", esMX = "Verminte Caminasueños", frFR = "Marcherêve wyrmide", ptBR = "Draconoide Andassonho", ruRU = "Драконида-сновидец", koKR = "고룡족 몽술사", zhCN = "龙族巡梦者", zhTW = "龍族夢行者"},
 		zones = {8},
 	},
 	[744] = {
 		level = "42 - 43",
-		names = {enUS = "Green Scalebane", deDE = "Grüne Bannschuppe", esES = "Horrocrusto verde", frFR = "Plaiedécaille vert", ptBR = "Escamorte Verde", ruRU = "Зеленый чешуйчатый губитель", koKR = "녹색용혈족 맹독전사", zhCN = "绿色刃鳞龙人", zhTW = "綠色刃鱗龍人"},
+		names = {enUS = "Green Scalebane", deDE = "Grüne Bannschuppe", esES = "Horrocrusto verde", esMX = "Horrocrusto verde", frFR = "Plaiedécaille vert", ptBR = "Escamorte Verde", ruRU = "Зеленый чешуйчатый губитель", koKR = "녹색용혈족 맹독전사", zhCN = "绿色刃鳞龙人", zhTW = "綠色逆鱗龍人"},
 		zones = {8},
 	},
 	[745] = {
 		level = "43 - 44",
-		names = {enUS = "Scalebane Captain", deDE = "Bannschuppencaptain", esES = "Capitán Horrocrusto", frFR = "Capitaine Plaiedécaille", ptBR = "Capitão Escamorte", ruRU = "Капитан чешуйчатых губителей", koKR = "비늘맹독혈족 우두머리", zhCN = "刃鳞龙人队长", zhTW = "刃鱗龍人隊長"},
+		names = {enUS = "Scalebane Captain", deDE = "Bannschuppencaptain", esES = "Capitán Horrocrusto", esMX = "Capitán Horrocrusto", frFR = "Capitaine Plaiedécaille", ptBR = "Capitão Escamorte", ruRU = "Капитан чешуйчатых губителей", koKR = "비늘맹독혈족 우두머리", zhCN = "刃鳞龙人队长", zhTW = "逆鱗龍人隊長"},
 		zones = {8},
 	},
 	[746] = {
 		level = "45",
-		names = {enUS = "Elder Dragonkin", deDE = "Alter Drachkin", esES = "Ancestro dragonante", frFR = "Ancien draconien", ptBR = "Draconiano Ancião", ruRU = "Старый драконор", koKR = "덩치큰 녹색용혈족", zhCN = "刃鳞龙人长者", zhTW = "刃鱗龍人長者"},
+		names = {enUS = "Elder Dragonkin", deDE = "Alter Drachkin", esES = "Ancestro dragonante", esMX = "Ancestro dragonante", frFR = "Ancien draconien", ptBR = "Draconiano Ancião", ruRU = "Старый драконор", koKR = "덩치큰 녹색용혈족", zhCN = "刃鳞龙人长者", zhTW = "刃鱗龍人長者"},
 		zones = {8},
 	},
 	[747] = {
@@ -1134,32 +1147,32 @@ rm.npcDB = {
 	},
 	[755] = {
 		level = "34 - 35",
-		names = {enUS = "Lost One Mudlurker", deDE = "Matschlauerer der Verirrten", esES = "Rondafango Perdido", esMX = "Rondafango Perdido", frFR = "Rôdeboue Perdu", ptBR = "Moralama dos Perdidos", ruRU = "Грязелюб из племени Заблудших", koKR = "드레노어 난민 청소부", zhCN = "泥泞失落者", zhTW = "泥濘失落者"},
+		names = {enUS = "Lost One Mudlurker", deDE = "Matschlauerer der Verirrten", esES = "Rondafango perdido", esMX = "Rondafango Perdido", frFR = "Rôdeboue Perdu", ptBR = "Moralama dos Perdidos", ruRU = "Грязелюб из племени Заблудших", koKR = "드레노어 난민 청소부", zhCN = "泥泞失落者", zhTW = "泥濘失落者"},
 		zones = {8},
 	},
 	[757] = {
 		level = "35 - 36",
-		names = {enUS = "Lost One Fisherman", deDE = "Angler der Verirrten", esES = "Pescador Perdido", esMX = "Pescador Perdido", frFR = "Pêcheur Perdu", ptBR = "Pescador dos Perdidos", ruRU = "Рыбак из племени Заблудших", koKR = "드레노어 난민 낚시꾼", zhCN = "失落者渔夫", zhTW = "失落者漁夫"},
+		names = {enUS = "Lost One Fisherman", deDE = "Angler der Verirrten", esES = "Pescador perdido", esMX = "Pescador Perdido", frFR = "Pêcheur Perdu", ptBR = "Pescador dos Perdidos", ruRU = "Рыбак из племени Заблудших", koKR = "드레노어 난민 낚시꾼", zhCN = "失落者渔夫", zhTW = "失落者漁夫"},
 		zones = {8},
 	},
 	[759] = {
 		level = "36 - 37",
-		names = {enUS = "Lost One Hunter", deDE = "Jäger der Verirrten", esES = "Cazador Perdido", frFR = "Chasseur Perdu", ptBR = "Caçador dos Perdidos", ruRU = "Охотник из племени Заблудших", koKR = "드레노어 난민 사냥꾼", zhCN = "失落者猎人", zhTW = "失落者獵人"},
+		names = {enUS = "Lost One Hunter", deDE = "Jäger der Verirrten", esES = "Cazador perdido", esMX = "Cazador Perdido", frFR = "Chasseur Perdu", ptBR = "Caçador dos Perdidos", ruRU = "Охотник из племени Заблудших", koKR = "드레노어 난민 사냥꾼", zhCN = "失落者猎人", zhTW = "失落者獵人"},
 		zones = {8},
 	},
 	[760] = {
 		level = "36 - 37",
-		names = {enUS = "Lost One Muckdweller", deDE = "Matschkrabbler der Verirrten", esES = "Habitabosta Perdido", esMX = "Habitabosta Perdido", frFR = "Marche-boue Perdu", ptBR = "Moralodo dos Perdidos", ruRU = "Грязекоп из племени Заблудших", koKR = "드레노어 난민 땅꾼", zhCN = "失落定居者", zhTW = "失落定居者"},
+		names = {enUS = "Lost One Muckdweller", deDE = "Matschkrabbler der Verirrten", esES = "Habitabosta perdido", esMX = "Habitabosta Perdido", frFR = "Marche-boue Perdu", ptBR = "Moralodo dos Perdidos", ruRU = "Грязекоп из племени Заблудших", koKR = "드레노어 난민 땅꾼", zhCN = "失落定居者", zhTW = "失落定居者"},
 		zones = {8},
 	},
 	[761] = {
 		level = "37 - 38",
-		names = {enUS = "Lost One Seer", deDE = "Seher der Verirrten", esES = "Vidente Perdido", frFR = "Prophète Perdu", ptBR = "Vidente dos Perdidos", ruRU = "Ясновидец из племени Заблудших", koKR = "드레노어 난민 점쟁이", zhCN = "失落者先知", zhTW = "失落者先知"},
+		names = {enUS = "Lost One Seer", deDE = "Seher der Verirrten", esES = "Profeta de Los Perdidos", esMX = "Vidente Perdido", frFR = "Prophète Perdu", ptBR = "Vidente dos Perdidos", ruRU = "Ясновидец из племени Заблудших", koKR = "드레노어 난민 점쟁이", zhCN = "失落者先知", zhTW = "失落者先知"},
 		zones = {8},
 	},
 	[762] = {
 		level = "37 - 38",
-		names = {enUS = "Lost One Riftseeker", deDE = "Risssucher der Verirrten", esES = "Buscafallas Perdido", frFR = "Fouille-rivage Perdu", ptBR = "Seguefenda dos Perdidos", ruRU = "Заблудший искатель разрыва", koKR = "드레노어 난민 길잡이", zhCN = "失落寻隙者", zhTW = "失落尋隙者"},
+		names = {enUS = "Lost One Riftseeker", deDE = "Risssucher der Verirrten", esES = "Buscagujeros de Los Perdidos", esMX = "Buscafallas Perdido", frFR = "Fouille-rivage Perdu", ptBR = "Seguefenda dos Perdidos", ruRU = "Заблудший искатель разрыва", koKR = "드레노어 난민 길잡이", zhCN = "失落寻隙者", zhTW = "失落尋隙者"},
 		zones = {8},
 	},
 	[764] = {
@@ -1169,7 +1182,7 @@ rm.npcDB = {
 	},
 	[765] = {
 		level = "39 - 40",
-		names = {enUS = "Swampwalker Elder", deDE = "Sumpfwandlerältester", esES = "Viejo caminalodo", frFR = "Ancien Maraistreur", ptBR = "Errante do Pântano Ancião", ruRU = "Старый тиноброд", koKR = "덩치큰 늪괴물", zhCN = "沼泽漫步者长老", zhTW = "沼澤漫步者長老"},
+		names = {enUS = "Swampwalker Elder", deDE = "Sumpfwandlerältester", esES = "Viejo caminalodo", esMX = "Viejo caminalodo", frFR = "Ancien Maraistreur", ptBR = "Errante do Pântano Ancião", ruRU = "Старый тиноброд", koKR = "덩치큰 늪괴물", zhCN = "沼泽漫步者长老", zhTW = "沼澤漫步者長老"},
 		zones = {8},
 	},
 	[766] = {
@@ -1205,44 +1218,55 @@ rm.npcDB = {
 	},
 	[780] = {
 		level = "39 - 40",
-		names = {enUS = "Skullsplitter Mystic", deDE = "Mystiker der Skullsplitter", esES = "Místico Machacacráneos", frFR = "Mystique Skullsplitter", ptBR = "Místico Rachacrânio", ruRU = "Мистик из племени Дробителей Черепов", koKR = "백골가루부족 비술사", zhCN = "劈颅秘法师", zhTW = "劈顱秘法師"},
+		names = {enUS = "Skullsplitter Mystic", deDE = "Mystiker der Skullsplitter", esES = "Místico Machacacráneos", esMX = "Místico Machacacráneos", frFR = "Mystique Skullsplitter", ptBR = "Místico Rachacrânio", ruRU = "Мистик из племени Дробителей Черепов", koKR = "백골가루부족 비술사", zhCN = "劈颅秘法师", zhTW = "劈顱秘法師"},
 		zones = {33},
 	},
 	[781] = {
 		level = "43 - 44",
-		names = {enUS = "Skullsplitter Headhunter", deDE = "Kopfjäger der Skullsplitter", esES = "Rebanacabezas Machacacráneos", frFR = "Chasseur de têtes Skullsplitter", ptBR = "Caçador de Cabeças Rachacrânio", ruRU = "Охотник за головами из племени Дробителей Черепов", koKR = "백골가루부족 인간사냥꾼", zhCN = "劈颅猎头者", zhTW = "劈顱獵頭者"},
+		names = {enUS = "Skullsplitter Headhunter", deDE = "Kopfjäger der Skullsplitter", esES = "Rebanacabezas Machacacráneos", esMX = "Rebanacabezas Machacacráneos", frFR = "Chasseur de têtes Skullsplitter", ptBR = "Caçador de Cabeças Rachacrânio", ruRU = "Охотник за головами из племени Дробителей Черепов", koKR = "백골가루부족 인간사냥꾼", zhCN = "劈颅猎头者", zhTW = "劈顱獵頭者"},
 		zones = {33},
 	},
 	[782] = {
 		level = "41 - 42",
-		names = {enUS = "Skullsplitter Scout", deDE = "Späher der Skullsplitter", esES = "Explorador Machacacráneos", frFR = "Eclaireur Skullsplitter", ptBR = "Batedor Rachacrânio", ruRU = "Разведчик из племени Дробителей Черепов", koKR = "백골가루부족 정찰병", zhCN = "劈颅斥候", zhTW = "劈顱斥候"},
+		names = {enUS = "Skullsplitter Scout", deDE = "Späher der Skullsplitter", esES = "Explorador Machacacráneos", esMX = "Explorador Machacacráneos", frFR = "Eclaireur Skullsplitter", ptBR = "Batedor Rachacrânio", ruRU = "Разведчик из племени Дробителей Черепов", koKR = "백골가루부족 정찰병", zhCN = "劈颅斥候", zhTW = "劈顱斥候"},
 		zones = {33},
 	},
 	[783] = {
 		level = "43 - 44",
-		names = {enUS = "Skullsplitter Berserker", deDE = "Berserker der Skullsplitter", esES = "Rabioso Machacacráneos", frFR = "Berserker Skullsplitter", ptBR = "Berserker Rachacrânio", ruRU = "Берсерк из племени Дробителей Черепов", koKR = "백골가루부족 광전사", zhCN = "劈颅狂战士", zhTW = "劈顱狂戰士"},
+		names = {enUS = "Skullsplitter Berserker", deDE = "Berserker der Skullsplitter", esES = "Rabioso Machacacráneos", esMX = "Rabioso Machacacráneos", frFR = "Berserker Skullsplitter", ptBR = "Berserker Rachacrânio", ruRU = "Берсерк из племени Дробителей Черепов", koKR = "백골가루부족 광전사", zhCN = "劈颅狂战士", zhTW = "劈顱狂戰士"},
 		zones = {33},
 	},
 	[784] = {
 		level = "41 - 42",
-		names = {enUS = "Skullsplitter Beastmaster", deDE = "Bestienmeister der Skullsplitter", esES = "Maestro de bestias Machacacráneos", frFR = "Belluaire Skullsplitter", ptBR = "Senhor das Feras Rachacrânio", ruRU = "Повелитель зверей из племени Дробителей Черепов", koKR = "백골가루부족 야수조련사", zhCN = "劈颅兽王", zhTW = "劈顱獸王"},
+		names = {enUS = "Skullsplitter Beastmaster", deDE = "Bestienmeister der Skullsplitter", esES = "Maestro de bestias Machacacráneos", esMX = "Maestro de bestias Machacacráneos", frFR = "Belluaire Skullsplitter", ptBR = "Senhor das Feras Rachacrânio", ruRU = "Повелитель зверей из племени Дробителей Черепов", koKR = "백골가루부족 야수조련사", zhCN = "劈颅兽王", zhTW = "劈顱獸王"},
 		zones = {33},
 	},
 	[785] = {
 		level = "28 - 29",
-		names = {enUS = "Skeletal Warder", deDE = "Skelettwärter", esES = "Guarda esquelético", frFR = "Gardien squelette", ptBR = "Guardador Descarnado", ruRU = "Скелет-хранитель", koKR = "해골 문지기", zhCN = "骷髅看守", zhTW = "骷髏看守"},
+		names = {enUS = "Skeletal Warder", deDE = "Skelettwärter", esES = "Guarda esquelético", esMX = "Depositario esquelético", frFR = "Gardien squelette", ptBR = "Guardador Descarnado", ruRU = "Скелет-хранитель", koKR = "해골 문지기", zhCN = "骷髅看守", zhTW = "骷髏看守"},
 		zones = {10},
 	},
 	[787] = {
 		level = "26 - 27",
-		names = {enUS = "Skeletal Healer", deDE = "Skelettheiler", esES = "Sanador esquelético", frFR = "Soigneur squelette", ptBR = "Curandeiro Descarnado", ruRU = "Скелет-лекарь", koKR = "해골 치료사", zhCN = "骷髅医师", zhTW = "骷髏醫師"},
+		names = {enUS = "Skeletal Healer", deDE = "Skelettheiler", esES = "Sanador esquelético", esMX = "Sanador esquelético", frFR = "Soigneur squelette", ptBR = "Curandeiro Descarnado", ruRU = "Скелет-лекарь", koKR = "해골 치료사", zhCN = "骷髅医师", zhTW = "骷髏醫師"},
 		zones = {10},
+	},
+	[808] = {
+		level = "5",
+		names = {enUS = "Grik'nir the Cold", deDE = "Grik'nir der Kalte", esES = "Grik'nir el Frío", esMX = "Grik'nir el Frío", frFR = "Grik'nir le Froid", ptBR = "Grik'nir, o Frio", ruRU = "Грик'нир Холодный", koKR = "냉혈한 그리크니르", zhCN = "冷酷的格瑞克尼尔", zhTW = "冷酷的格瑞克尼爾"},
+		zones = {1},
 	},
 	[812] = {
 		faction = "Alliance",
 		level = "20",
 		names = {enUS = "Alma Jainrose", ruRU = "Альма Жанруза", koKR = "알마 제인로즈", zhCN = "奥玛·詹洛斯", zhTW = "奧瑪·詹洛斯"},
 		zones = {44},
+	},
+	[813] = {
+		classification = "Elite",
+		level = "40",
+		names = {enUS = "Colonel Kurzen", esES = "Coronel Kurzen", ptBR = "Coronel Kurzen", ruRU = "Полковник Курцен", koKR = "대령 쿠르젠", zhCN = "库尔森上校", zhTW = "庫爾森上校"},
+		zones = {33},
 	},
 	[818] = {
 		classification = "Elite",
@@ -1252,7 +1276,7 @@ rm.npcDB = {
 	},
 	[819] = {
 		level = "24 - 25",
-		names = {enUS = "Servant of Ilgalar", deDE = "Diener von Ilgalar", esES = "Vasallo de Ilgalar", frFR = "Serviteur d’Ilgalar", ptBR = "Serviçal de Ilgalar", ruRU = "Слуга Илгалара", koKR = "일갈라의 종복", zhCN = "伊尔加拉的仆从", zhTW = "伊爾加拉的僕從"},
+		names = {enUS = "Servant of Ilgalar", deDE = "Diener von Ilgalar", esES = "Vasallo de Ilgalar", esMX = "Sirviente de Ilgalar", frFR = "Serviteur d’Ilgalar", ptBR = "Serviçal de Ilgalar", ruRU = "Слуга Илгалара", koKR = "일갈라의 종복", zhCN = "伊尔加拉的仆从", zhTW = "伊爾加拉的僕從"},
 		zones = {44},
 	},
 	[822] = {
@@ -1298,12 +1322,12 @@ rm.npcDB = {
 	},
 	[854] = {
 		level = "36 - 37",
-		names = {enUS = "Young Jungle Stalker", deDE = "Junger Dschungelpirscher", esES = "Acechador joven de la selva", frFR = "Jeune Traqueur de la jungle", ptBR = "Espreitador da Selva Jovem", ruRU = "Молодой тропический ловец", koKR = "새끼 줄무늬정글랩터", zhCN = "幼年丛林捕猎者", zhTW = "幼年叢林捕獵者"},
+		names = {enUS = "Young Jungle Stalker", deDE = "Junger Dschungelpirscher", esES = "Acechador joven de la selva", esMX = "Acechador joven de la selva", frFR = "Jeune Traqueur de la jungle", ptBR = "Espreitador da Selva Jovem", ruRU = "Молодой тропический ловец", koKR = "새끼 줄무늬정글랩터", zhCN = "幼年丛林捕猎者", zhTW = "幼年叢林捕獵者"},
 		zones = {33},
 	},
 	[855] = {
 		level = "30 - 31",
-		names = {enUS = "Young Stranglethorn Raptor", deDE = "Junger Schlingendornraptor", esES = "Raptor joven de Tuercespina", frFR = "Jeune raptor de Strangleronce", ptBR = "Raptor-do-espinhaço Jovem", ruRU = "Молодой ящер Тернистой долины", koKR = "새끼 가시덤불랩터", zhCN = "幼年荆棘谷迅猛龙", zhTW = "幼年荊棘谷迅猛龍"},
+		names = {enUS = "Young Stranglethorn Raptor", deDE = "Junger Schlingendornraptor", esES = "Raptor joven de Tuercespina", esMX = "Raptor joven de Tuercespina", frFR = "Jeune raptor de Strangleronce", ptBR = "Raptor-do-espinhaço Jovem", ruRU = "Молодой ящер Тернистой долины", koKR = "새끼 가시덤불랩터", zhCN = "幼年荆棘谷迅猛龙", zhTW = "幼年荊棘谷迅猛龍"},
 		zones = {33},
 	},
 	[856] = {
@@ -1325,7 +1349,13 @@ rm.npcDB = {
 	[873] = {
 		classification = "Elite",
 		level = "36 - 37",
-		names = {enUS = "Saltscale Oracle", deDE = "Orakel der Salzschuppen", esES = "Oráculo Escama de Sal", frFR = "Oracle Selécaille", ptBR = "Oráculo Escama Salgada", ruRU = "Оракул племени Соленой Чешуи", koKR = "소금비늘멀록 점쟁이", zhCN = "盐鳞智者", zhTW = "鹽鱗智者"},
+		names = {enUS = "Saltscale Oracle", deDE = "Orakel der Salzschuppen", esES = "Oráculo Escama de Sal", esMX = "Oráculo Escama de Sal", frFR = "Oracle Selécaille", ptBR = "Oráculo Escama Salgada", ruRU = "Оракул племени Соленой Чешуи", koKR = "소금비늘멀록 점쟁이", zhCN = "盐鳞智者", zhTW = "鹽鱗智者"},
+		zones = {33},
+	},
+	[875] = {
+		classification = "Elite",
+		level = "37",
+		names = {enUS = "Saltscale Tide Lord", deDE = "Gezeitenlord der Salzschuppen", esES = "Señor de las Mareas Escama de Sal", esMX = "Señor de las Mareas Escama de Sal", frFR = "Seigneur des marées Selécaille", ptBR = "Senhor das Marés Escama Salgada", ruRU = "Повелитель приливов из племени Соленой Чешуи", koKR = "소금비늘멀록 우두머리", zhCN = "盐鳞首领", zhTW = "鹽鱗首領"},
 		zones = {33},
 	},
 	[877] = {
@@ -1357,12 +1387,12 @@ rm.npcDB = {
 	},
 	[891] = {
 		level = "26 - 27",
-		names = {enUS = "Splinter Fist Fire Weaver", deDE = "Feuerwirker der Splitterfäuste", esES = "Tejefuego Puñastilla", frFR = "Tisseur de flamme Brisepoing", ptBR = "Tece-chamas Punhalasca", ruRU = "Огнепряд из клана Дробящего Кулака", koKR = "망치주먹일족 불마술사", zhCN = "裂拳控火者", zhTW = "裂拳控火者"},
+		names = {enUS = "Splinter Fist Fire Weaver", deDE = "Feuerwirker der Splitterfäuste", esES = "Tejefuego Puñastilla", esMX = "Tejefuego Puñastilla", frFR = "Tisseur de flamme Brisepoing", ptBR = "Tece-chamas Punhalasca", ruRU = "Огнепряд из клана Дробящего Кулака", koKR = "망치주먹일족 불마술사", zhCN = "裂拳控火者", zhTW = "裂拳控火者"},
 		zones = {10},
 	},
 	[892] = {
 		level = "27 - 28",
-		names = {enUS = "Splinter Fist Taskmaster", deDE = "Zuchtmeister der Splitterfäuste", esES = "Capataz Puñastilla", frFR = "Sous-chef Brisepoing", ptBR = "Capataz Punhalasca", ruRU = "Надсмотрщик из клана Дробящего Кулака", koKR = "망치주먹일족 싸움꾼", zhCN = "裂拳工头", zhTW = "裂拳工頭"},
+		names = {enUS = "Splinter Fist Taskmaster", deDE = "Zuchtmeister der Splitterfäuste", esES = "Capataz Puñastilla", esMX = "Capataz Puñastilla", frFR = "Sous-chef Brisepoing", ptBR = "Capataz Punhalasca", ruRU = "Надсмотрщик из клана Дробящего Кулака", koKR = "망치주먹일족 싸움꾼", zhCN = "裂拳工头", zhTW = "裂拳工頭"},
 		zones = {10},
 	},
 	[898] = {
@@ -1376,6 +1406,7 @@ rm.npcDB = {
 		zones = {33},
 	},
 	[908] = {
+		faction = "Alliance",
 		level = "44",
 		names = {enUS = "Flora Silverwind", esES = "Flora Ventargento", esMX = "Flora Ventargento", ptBR = "Flora Brisaprata", ruRU = "Флора Среброветрая", koKR = "플로라 실버윈드", zhCN = "弗洛拉·希沃温德", zhTW = "芙羅拉·希沃溫德"},
 		zones = {33},
@@ -1404,7 +1435,7 @@ rm.npcDB = {
 	},
 	[920] = {
 		level = "30 - 31",
-		names = {enUS = "Nightbane Tainted One", deDE = "Besudelter Nachtheuler", esES = "Corrupto Nocturno", frFR = "Contaminé Plaie-de-nuit", ptBR = "Maculado Nocturno", ruRU = "Нечистый ворген из стаи Ночной Погибели", koKR = "파멸의어둠일족 타락전사", zhCN = "夜行堕落狼人", zhTW = "夜行墮落狼人"},
+		names = {enUS = "Nightbane Tainted One", deDE = "Besudelter Nachtheuler", esES = "Corrupto Nocturno", esMX = "Corrupto Penumbría", frFR = "Contaminé Plaie-de-nuit", ptBR = "Maculado Nocturno", ruRU = "Нечистый ворген из стаи Ночной Погибели", koKR = "파멸의어둠일족 타락전사", zhCN = "夜行堕落狼人", zhTW = "夜行墮落狼人"},
 		zones = {10},
 	},
 	[921] = {
@@ -1423,33 +1454,33 @@ rm.npcDB = {
 		zones = {10},
 	},
 	[930] = {
-		level = "20 - 25",
+		level = "24 - 25",
 		names = {enUS = "Black Widow Hatchling", deDE = "Junges einer Schwarzen Witwe", esES = "Viuda negra reproductora", esMX = "Prole de viuda negra", frFR = "Jeune veuve noire", ptBR = "Filhote de Viúva Negra", ruRU = "Детеныш черной вдовы", koKR = "새끼 검은과부거미", zhCN = "小型黑寡妇蜘蛛", zhTW = "小型黑寡婦蜘蛛"},
 		zones = {10},
 	},
 	[937] = {
 		level = "32 - 33",
-		names = {enUS = "Kurzen Jungle Fighter", deDE = "Kurzens Dschungelkämpfer", esES = "Jíbaro Kurzen", frFR = "Guerrier de la jungle de Kurzen", ptBR = "Guerrilheiro da Selva de Kurzen", ruRU = "Партизан Курцена", koKR = "쿠르젠 밀림전사", zhCN = "库尔森丛林战士", zhTW = "庫爾森叢林戰士"},
+		names = {enUS = "Kurzen Jungle Fighter", deDE = "Kurzens Dschungelkämpfer", esES = "Jíbaro Kurzen", esMX = "Jíbaro de Kurzen", frFR = "Guerrier de la jungle de Kurzen", ptBR = "Guerrilheiro da Selva de Kurzen", ruRU = "Партизан Курцена", koKR = "쿠르젠 밀림전사", zhCN = "库尔森丛林战士", zhTW = "庫爾森叢林戰士"},
 		zones = {33},
 	},
 	[938] = {
 		level = "34 - 35",
-		names = {enUS = "Kurzen Commando", deDE = "Kurzens Kommandosoldat", esES = "Comando Kurzen", frFR = "Commando de Kurzen", ptBR = "Tropa de Choque de Kurzen", ruRU = "Коммандо Курцена", koKR = "쿠르젠 특전사", zhCN = "库尔森特种兵", zhTW = "庫爾森特種兵"},
+		names = {enUS = "Kurzen Commando", deDE = "Kurzens Kommandosoldat", esES = "Comando Kurzen", esMX = "Comando Kurzen", frFR = "Commando de Kurzen", ptBR = "Tropa de Choque de Kurzen", ruRU = "Коммандо Курцена", koKR = "쿠르젠 특전사", zhCN = "库尔森特种兵", zhTW = "庫爾森特種兵"},
 		zones = {33},
 	},
 	[939] = {
 		level = "36 - 37",
-		names = {enUS = "Kurzen Elite", deDE = "Kurzens Elitesoldat", esES = "Élite Kurzen", frFR = "Troupe d'élite de Kurzen", ptBR = "Elite de Kurzen", ruRU = "Гвардеец Курцена", koKR = "쿠르젠 정예병", zhCN = "库尔森精英", zhTW = "庫爾森精英"},
+		names = {enUS = "Kurzen Elite", deDE = "Kurzens Elitesoldat", esES = "Élite Kurzen", esMX = "Élite de Kurzen", frFR = "Troupe d'élite de Kurzen", ptBR = "Elite de Kurzen", ruRU = "Гвардеец Курцена", koKR = "쿠르젠 정예병", zhCN = "库尔森精英", zhTW = "庫爾森精英"},
 		zones = {33},
 	},
 	[940] = {
 		level = "32 - 33",
-		names = {enUS = "Kurzen Medicine Man", deDE = "Kurzens Medizinmann", esES = "Auxiliador Kurzen", frFR = "Guérisseur de Kurzen", ptBR = "Curandeiro de Kurzen", ruRU = "Целитель Курцена", koKR = "쿠르젠 약사", zhCN = "库尔森药草师", zhTW = "庫爾森藥草師"},
+		names = {enUS = "Kurzen Medicine Man", deDE = "Kurzens Medizinmann", esES = "Auxiliador Kurzen", esMX = "Auxiliador de Kurzen", frFR = "Guérisseur de Kurzen", ptBR = "Curandeiro de Kurzen", ruRU = "Целитель Курцена", koKR = "쿠르젠 약사", zhCN = "库尔森药草师", zhTW = "庫爾森藥草師"},
 		zones = {33},
 	},
 	[941] = {
 		level = "34 - 35",
-		names = {enUS = "Kurzen Headshrinker", deDE = "Kurzens Kopfschrumpfer", esES = "Reductor de cabezas Kurzen", frFR = "Réducteur de tête de Kurzen", ptBR = "Encolhedor de Cabeças de Kurzen", ruRU = "Охотник за головами Курцена", koKR = "쿠르젠 심리학자", zhCN = "库尔森精神医师", zhTW = "庫爾森精神醫師"},
+		names = {enUS = "Kurzen Headshrinker", deDE = "Kurzens Kopfschrumpfer", esES = "Reductor de cabezas Kurzen", esMX = "Reductor de cabezas de Kurzen", frFR = "Réducteur de tête de Kurzen", ptBR = "Encolhedor de Cabeças de Kurzen", ruRU = "Охотник за головами Курцена", koKR = "쿠르젠 심리학자", zhCN = "库尔森精神医师", zhTW = "庫爾森精神醫師"},
 		zones = {33},
 	},
 	[942] = {
@@ -1457,20 +1488,25 @@ rm.npcDB = {
 		names = {enUS = "Kurzen Witch Doctor", deDE = "Kurzens Hexendoktor", esES = "Médico brujo Kurzen", frFR = "Sorcier-docteur de Kurzen", ptBR = "Mandingueiro de Kurzen", ruRU = "Знахарь Курцена", koKR = "쿠르젠 의술사", zhCN = "库尔森巫医", zhTW = "庫爾森巫醫"},
 		zones = {33},
 	},
-	[946] = {
-		level = "3 - 4",
-		names = {enUS = "Frostmane Novice", deDE = "Novize der Frostmane", esES = "Novicio Peloescarcha", esMX = "Novicio Peloescarcha", frFR = "Novice Frostmane", ptBR = "Noviço Jubafria", ruRU = "Новобранец племени Мерзлогривов", koKR = "서리갈기부족 견습마법사", zhCN = "霜鬃巨魔新兵", zhTW = "霜鬃食人妖新兵"},
-		zones = {1},
+	[943] = {
+		level = "34",
+		names = {enUS = "Kurzen Wrangler", deDE = "Kurzens Zänker", esES = "Vaquero Kurzen", esMX = "Retador de Kurzen", frFR = "Fracasseur de Kurzen", ptBR = "Cavalgante de Kurzen", ruRU = "Пастух Курцена", koKR = "쿠르젠 사냥꾼", zhCN = "库尔森驯兽师", zhTW = "庫爾森馴獸師"},
+		zones = {33},
 	},
 	[948] = {
 		level = "25 - 26",
-		names = {enUS = "Rotted One", deDE = "Verfaulter", esES = "Podrido", frFR = "Pourri", ptBR = "Apodrecido", ruRU = "Гнилая нежить", koKR = "썩어버린 시체", zhCN = "腐烂者", zhTW = "腐爛者"},
+		names = {enUS = "Rotted One", deDE = "Verfaulter", esES = "Podrido", esMX = "Podrido", frFR = "Pourri", ptBR = "Apodrecido", ruRU = "Гнилая нежить", koKR = "썩어버린 시체", zhCN = "腐烂者", zhTW = "腐爛者"},
 		zones = {10},
 	},
 	[949] = {
 		level = "25 - 26",
-		names = {enUS = "Carrion Recluse", deDE = "Aaskrabbler", esES = "Ermitaño carroñero", frFR = "Solitaire putride", ptBR = "Reclusa Carniceira", ruRU = "Падальщик-отшельник", koKR = "청소부그늘거미", zhCN = "食腐独行蛛", zhTW = "食腐獨行蛛"},
+		names = {enUS = "Carrion Recluse", deDE = "Aaskrabbler", esES = "Ermitaño carroñero", esMX = "Ermitaña carroñera", frFR = "Solitaire putride", ptBR = "Reclusa Carniceira", ruRU = "Падальщик-отшельник", koKR = "청소부그늘거미", zhCN = "食腐独行蛛", zhTW = "食腐獨行蛛"},
 		zones = {10},
+	},
+	[950] = {
+		level = "50",
+		names = {enUS = "Swamp Talker", deDE = "Sumpfredner", esES = "Hablador del pantano", frFR = "Parleur des marécages", ptBR = "Falastrão do Pantanal", ruRU = "Болотный говорун", koKR = "수다쟁이 늪지멀록", zhCN = "沼泽空谈者", zhTW = "沼澤空談者"},
+		zones = {8},
 	},
 	[957] = {
 		faction = "Alliance",
@@ -1480,12 +1516,12 @@ rm.npcDB = {
 	},
 	[976] = {
 		level = "32 - 33",
-		names = {enUS = "Kurzen War Tiger", deDE = "Kurzens Kriegstiger", esES = "Tigre de guerra Kurzen", frFR = "Tigre de guerre de Kurzen", ptBR = "Tigre de Guerra de Kurzen", ruRU = "Боевой тигр Курцена", koKR = "쿠르젠 전투호랑이", zhCN = "库尔森战虎", zhTW = "庫爾森戰虎"},
+		names = {enUS = "Kurzen War Tiger", deDE = "Kurzens Kriegstiger", esES = "Tigre de guerra Kurzen", esMX = "Tigre de guerra de Kurzen", frFR = "Tigre de guerre de Kurzen", ptBR = "Tigre de Guerra de Kurzen", ruRU = "Боевой тигр Курцена", koKR = "쿠르젠 전투호랑이", zhCN = "库尔森战虎", zhTW = "庫爾森戰虎"},
 		zones = {33},
 	},
 	[978] = {
 		level = "38",
-		names = {enUS = "Kurzen Subchief", deDE = "Kurzens Stabschef", esES = "Subjefe Kurzen", frFR = "Lieutenant de Kurzen", ptBR = "Subchefe de Kurzen", ruRU = "Помощник Курцена", koKR = "쿠르젠 부대장", zhCN = "库尔森副首领", zhTW = "庫爾森副首領"},
+		names = {enUS = "Kurzen Subchief", deDE = "Kurzens Stabschef", esES = "Subjefe Kurzen", esMX = "Subjefe de Kurzen", frFR = "Lieutenant de Kurzen", ptBR = "Subchefe de Kurzen", ruRU = "Помощник Курцена", koKR = "쿠르젠 부대장", zhCN = "库尔森副首领", zhTW = "庫爾森副首領"},
 		zones = {33},
 	},
 	[979] = {
@@ -1521,22 +1557,22 @@ rm.npcDB = {
 	},
 	[1011] = {
 		level = "23 - 24",
-		names = {enUS = "Mosshide Trapper", deDE = "Fallensteller der Moosfelle", esES = "Trampero Pellejomusgo", frFR = "Trappeur Poil-moussu", ptBR = "Coureador Pelemusgo", ruRU = "Зверолов из стаи Мохошкуров", koKR = "이끼가죽일족 덫사냥꾼", zhCN = "藓皮捕兽者", zhTW = "蘚皮捕獸者"},
+		names = {enUS = "Mosshide Trapper", deDE = "Fallensteller der Moosfelle", esES = "Trampero Pellejomusgo", esMX = "Trampero Pellejomusgo", frFR = "Trappeur Poil-moussu", ptBR = "Coureador Pelemusgo", ruRU = "Зверолов из стаи Мохошкуров", koKR = "이끼가죽일족 덫사냥꾼", zhCN = "藓皮捕兽者", zhTW = "蘚皮捕獸者"},
 		zones = {11},
 	},
 	[1012] = {
 		level = "24 - 25",
-		names = {enUS = "Mosshide Brute", deDE = "Schläger der Moosfelle", esES = "Tosco Pellejomusgo", frFR = "Brute Poil-moussu", ptBR = "Brutamontes Pelemusgo", ruRU = "Громила из стаи Мохошкуров", koKR = "이끼가죽일족 투사", zhCN = "藓皮蛮兵", zhTW = "蘚皮蠻兵"},
+		names = {enUS = "Mosshide Brute", deDE = "Schläger der Moosfelle", esES = "Tosco Pellejomusgo", esMX = "Tosco Pellejomusgo", frFR = "Brute Poil-moussu", ptBR = "Brutamontes Pelemusgo", ruRU = "Громила из стаи Мохошкуров", koKR = "이끼가죽일족 투사", zhCN = "藓皮蛮兵", zhTW = "蘚皮蠻兵"},
 		zones = {11},
 	},
 	[1013] = {
 		level = "25 - 26",
-		names = {enUS = "Mosshide Mystic", deDE = "Mystiker der Moosfelle", esES = "Místico Pellejomusgo", frFR = "Mystique Poil-moussu", ptBR = "Místico Pelemusgo", ruRU = "Мистик из стаи Мохошкуров", koKR = "이끼가죽일족 비술사", zhCN = "藓皮秘法师", zhTW = "蘚皮秘法師"},
+		names = {enUS = "Mosshide Mystic", deDE = "Mystiker der Moosfelle", esES = "Místico Pellejomusgo", esMX = "Místico Pellejomusgo", frFR = "Mystique Poil-moussu", ptBR = "Místico Pelemusgo", ruRU = "Мистик из стаи Мохошкуров", koKR = "이끼가죽일족 비술사", zhCN = "藓皮秘法师", zhTW = "蘚皮秘法師"},
 		zones = {11},
 	},
 	[1014] = {
 		level = "27",
-		names = {enUS = "Mosshide Alpha", deDE = "Alpha der Moosfelle", esES = "Alfa Pellejomusgo", frFR = "Alpha Poil-moussu", ptBR = "Pelemusgo-alfa", ruRU = "Вожак стаи Мохошкуров", koKR = "이끼가죽일족 우두머리", zhCN = "藓皮突击队员", zhTW = "蘚皮突擊隊員"},
+		names = {enUS = "Mosshide Alpha", deDE = "Alpha der Moosfelle", esES = "Alfa Pellejomusgo", esMX = "Alfa Pellejomusgo", frFR = "Alpha Poil-moussu", ptBR = "Pelemusgo-alfa", ruRU = "Вожак стаи Мохошкуров", koKR = "이끼가죽일족 우두머리", zhCN = "藓皮突击队员", zhTW = "蘚皮突擊隊員"},
 		zones = {11},
 	},
 	[1015] = {
@@ -1546,62 +1582,67 @@ rm.npcDB = {
 	},
 	[1016] = {
 		level = "24 - 25",
-		names = {enUS = "Highland Lashtail", deDE = "Hochlandschmetterschwanz", esES = "Colazote de las Tierras Altas", frFR = "Flagellant des hautes-terres", ptBR = "Batecauda Montanhês", ruRU = "Кнутохвост нагорья", koKR = "채찍꼬리 고원랩터", zhCN = "高地鞭尾龙", zhTW = "高地鞭尾龍"},
+		names = {enUS = "Highland Lashtail", deDE = "Hochlandschmetterschwanz", esES = "Colazote de las Tierras Altas", esMX = "Colazote de las Tierras Altas", frFR = "Flagellant des hautes-terres", ptBR = "Batecauda Montanhês", ruRU = "Кнутохвост нагорья", koKR = "채찍꼬리 고원랩터", zhCN = "高地鞭尾龙", zhTW = "高地鞭尾龍"},
+		zones = {11},
+	},
+	[1017] = {
+		level = "25 - 26",
+		names = {enUS = "Highland Scytheclaw", deDE = "Hochlandsensenklaue", esES = "Segador de la Tierras Altas", esMX = "Segador de la Tierras Altas", frFR = "Faucheur des hautes-terres", ptBR = "Garrafoice Montanhês", ruRU = "Смертехват нагорья", koKR = "갈퀴발톱 고원랩터", zhCN = "高地镰爪龙", zhTW = "高地鐮爪龍"},
 		zones = {11},
 	},
 	[1018] = {
 		level = "27 - 28",
-		names = {enUS = "Highland Razormaw", deDE = "Hochlandscharfzahn", esES = "Tajobuche de las Tierras Altas", frFR = "Tranchegueule des hautes-terres", ptBR = "Rasgaqueixo Montanhês", ruRU = "Острозуб Нагорья", koKR = "무쇠턱 고원랩터", zhCN = "高地刺喉龙", zhTW = "高地刺喉龍"},
+		names = {enUS = "Highland Razormaw", deDE = "Hochlandscharfzahn", esES = "Tajobuche de las Tierras Altas", esMX = "Tajobuche de las Tierras Altas", frFR = "Tranchegueule des hautes-terres", ptBR = "Rasgaqueixo Montanhês", ruRU = "Острозуб Нагорья", koKR = "무쇠턱 고원랩터", zhCN = "高地刺喉龙", zhTW = "高地刺喉龍"},
 		zones = {11},
 	},
 	[1019] = {
 		level = "29",
-		names = {enUS = "Elder Razormaw", deDE = "Alter Scharfzahn", esES = "Ancestro Tajobuche", frFR = "Ancien tranchegueule", ptBR = "Rasgaqueixo Ancião", ruRU = "Старый острозуб", koKR = "덩치큰 무쇠턱 고원랩터", zhCN = "老刺喉龙", zhTW = "老刺喉龍"},
+		names = {enUS = "Elder Razormaw", deDE = "Alter Scharfzahn", esES = "Ancestro Tajobuche", esMX = "Tajobuche anciano", frFR = "Ancien tranchegueule", ptBR = "Rasgaqueixo Ancião", ruRU = "Старый острозуб", koKR = "덩치큰 무쇠턱 고원랩터", zhCN = "老刺喉龙", zhTW = "老刺喉龍"},
 		zones = {11},
 	},
 	[1020] = {
 		level = "22 - 23",
-		names = {enUS = "Mottled Raptor", deDE = "Scheckiger Raptor", esES = "Raptor jaspeado", frFR = "Raptor tacheté", ptBR = "Raptor Mosqueado", ruRU = "Крапчатый ящер", koKR = "줄무늬랩터", zhCN = "杂斑迅猛龙", zhTW = "雜斑迅猛龍"},
+		names = {enUS = "Mottled Raptor", deDE = "Scheckiger Raptor", esES = "Raptor jaspeado", esMX = "Raptor jaspeado", frFR = "Raptor tacheté", ptBR = "Raptor Mosqueado", ruRU = "Крапчатый ящер", koKR = "줄무늬랩터", zhCN = "杂斑迅猛龙", zhTW = "雜斑迅猛龍"},
 		zones = {11},
 	},
 	[1021] = {
 		level = "24 - 25",
-		names = {enUS = "Mottled Screecher", deDE = "Scheckiger Kreischer", esES = "Estridador jaspeado", frFR = "Hurleur tacheté", ptBR = "Guinchador Mosqueado", ruRU = "Крапчатый крикун", koKR = "긴송곳니 줄무늬랩터", zhCN = "杂斑尖啸龙", zhTW = "雜斑尖嘯龍"},
+		names = {enUS = "Mottled Screecher", deDE = "Scheckiger Kreischer", esES = "Estridador jaspeado", esMX = "Estridador jaspeado", frFR = "Hurleur tacheté", ptBR = "Guinchador Mosqueado", ruRU = "Крапчатый крикун", koKR = "긴송곳니 줄무늬랩터", zhCN = "杂斑尖啸龙", zhTW = "雜斑尖嘯龍"},
 		zones = {11},
 	},
 	[1022] = {
 		level = "25 - 26",
-		names = {enUS = "Mottled Scytheclaw", deDE = "Scheckige Sensenklaue", esES = "Segador jaspeado", frFR = "Faucheur tacheté", ptBR = "Garrafoice Mosqueado", ruRU = "Крапчатый смертехват", koKR = "갈퀴발톱 줄무늬랩터", zhCN = "杂斑镰爪龙", zhTW = "雜斑鐮爪龍"},
+		names = {enUS = "Mottled Scytheclaw", deDE = "Scheckige Sensenklaue", esES = "Segador jaspeado", esMX = "Segador jaspeado", frFR = "Faucheur tacheté", ptBR = "Garrafoice Mosqueado", ruRU = "Крапчатый смертехват", koKR = "갈퀴발톱 줄무늬랩터", zhCN = "杂斑镰爪龙", zhTW = "雜斑鐮爪龍"},
 		zones = {11},
 	},
 	[1023] = {
 		level = "26 - 27",
-		names = {enUS = "Mottled Razormaw", deDE = "Scheckiger Scharfzahn", esES = "Tajobuche jaspeado", frFR = "Tranchegueule tacheté", ptBR = "Rasgaqueixo Mosqueado", ruRU = "Крапчатый острозуб", koKR = "무쇠턱 줄무늬랩터", zhCN = "杂斑刺喉龙", zhTW = "雜斑刺喉龍"},
+		names = {enUS = "Mottled Razormaw", deDE = "Scheckiger Scharfzahn", esES = "Tajobuche jaspeado", esMX = "Tajobuche jaspeado", frFR = "Tranchegueule tacheté", ptBR = "Rasgaqueixo Mosqueado", ruRU = "Крапчатый острозуб", koKR = "무쇠턱 줄무늬랩터", zhCN = "杂斑刺喉龙", zhTW = "雜斑刺喉龍"},
 		zones = {11},
 	},
 	[1024] = {
 		level = "20 - 21",
-		names = {enUS = "Bluegill Murloc", deDE = "Murloc der Blaukiemen", esES = "Múrloc Branquiazul", frFR = "Murloc Branchie-bleue", ptBR = "Murloc Guelrazul", ruRU = "Мурлок из племени Синежабрых", koKR = "푸른아가미멀록", zhCN = "蓝腮鱼人", zhTW = "藍腮魚人"},
+		names = {enUS = "Bluegill Murloc", deDE = "Murloc der Blaukiemen", esES = "Múrloc Branquiazul", esMX = "Múrloc Branquiazul", frFR = "Murloc Branchie-bleue", ptBR = "Murloc Guelrazul", ruRU = "Мурлок из племени Синежабрых", koKR = "푸른아가미멀록", zhCN = "蓝腮鱼人", zhTW = "藍腮魚人"},
 		zones = {11},
 	},
 	[1025] = {
 		level = "21 - 22",
-		names = {enUS = "Bluegill Puddlejumper", deDE = "Pfützenspringer der Blaukiemen", esES = "Saltacharco Branquiazul", frFR = "Bondisseur Branchie-bleue", ptBR = "Saltapoças Guelrazul", ruRU = "Пачкун из племени Синежабрых", koKR = "푸른아가미멀록 보초", zhCN = "蓝腮污水鱼人", zhTW = "藍腮污水魚人"},
+		names = {enUS = "Bluegill Puddlejumper", deDE = "Pfützenspringer der Blaukiemen", esES = "Saltacharco Branquiazul", esMX = "Saltacharco Branquiazul", frFR = "Bondisseur Branchie-bleue", ptBR = "Saltapoças Guelrazul", ruRU = "Пачкун из племени Синежабрых", koKR = "푸른아가미멀록 보초", zhCN = "蓝腮污水鱼人", zhTW = "藍腮污水魚人"},
 		zones = {11},
 	},
 	[1026] = {
 		level = "22 - 23",
-		names = {enUS = "Bluegill Forager", deDE = "Futterwühler der Blaukiemen", esES = "Batidor Branquiazul", frFR = "Fourrageur Branchie-bleue", ptBR = "Colhedor Guelrazul", ruRU = "Добытчик из племени Синежабрых", koKR = "푸른아가미멀록 채집꾼", zhCN = "蓝腮强盗", zhTW = "藍腮強盜"},
+		names = {enUS = "Bluegill Forager", deDE = "Futterwühler der Blaukiemen", esES = "Batidor Branquiazul", esMX = "Batidor Branquiazul", frFR = "Fourrageur Branchie-bleue", ptBR = "Colhedor Guelrazul", ruRU = "Добытчик из племени Синежабрых", koKR = "푸른아가미멀록 채집꾼", zhCN = "蓝腮强盗", zhTW = "藍腮強盜"},
 		zones = {11},
 	},
 	[1027] = {
 		level = "24 - 25",
-		names = {enUS = "Bluegill Warrior", deDE = "Krieger der Blaukiemen", esES = "Guerrero Branquiazul", frFR = "Guerrier Branchie-bleue", ptBR = "Guerreiro Guelrazul", ruRU = "Воин из племени Синежабрых", koKR = "푸른아가미멀록 전사", zhCN = "蓝腮战士", zhTW = "藍腮戰士"},
+		names = {enUS = "Bluegill Warrior", deDE = "Krieger der Blaukiemen", esES = "Guerrero Branquiazul", esMX = "Guerrero Branquiazul", frFR = "Guerrier Branchie-bleue", ptBR = "Guerreiro Guelrazul", ruRU = "Воин из племени Синежабрых", koKR = "푸른아가미멀록 전사", zhCN = "蓝腮战士", zhTW = "藍腮戰士"},
 		zones = {11},
 	},
 	[1028] = {
 		level = "23 - 24",
-		names = {enUS = "Bluegill Muckdweller", deDE = "Matschkrabbler der Blaukiemen", esES = "Habitabosta Branquiazul", frFR = "Marche-boue Branchie-bleue", ptBR = "Moralodo Guelrazul", ruRU = "Грязекоп из племени Синежабрых", koKR = "푸른아가미멀록 땅꾼", zhCN = "蓝腮泥浆鱼人", zhTW = "藍腮泥漿魚人"},
+		names = {enUS = "Bluegill Muckdweller", deDE = "Matschkrabbler der Blaukiemen", esES = "Habitabosta Branquiazul", esMX = "Habitabosta Branquiazul", frFR = "Marche-boue Branchie-bleue", ptBR = "Moralodo Guelrazul", ruRU = "Грязекоп из племени Синежабрых", koKR = "푸른아가미멀록 땅꾼", zhCN = "蓝腮泥浆鱼人", zhTW = "藍腮泥漿魚人"},
 		zones = {11},
 	},
 	[1030] = {
@@ -1611,7 +1652,7 @@ rm.npcDB = {
 	},
 	[1031] = {
 		level = "24 - 25",
-		names = {enUS = "Crimson Ooze", deDE = "Purpurroter Brühschlammer", esES = "Moco Carmesí", frFR = "Limon cramoisi", ptBR = "Gosma Carmesim", ruRU = "Слизнюк из Багрового Легиона", koKR = "붉은 수액괴물", zhCN = "红色软泥怪", zhTW = "紅色軟泥怪"},
+		names = {enUS = "Crimson Ooze", deDE = "Purpurroter Brühschlammer", esES = "Moco Carmesí", esMX = "Moco carmesí", frFR = "Limon cramoisi", ptBR = "Gosma Carmesim", ruRU = "Слизнюк из Багрового Легиона", koKR = "붉은 수액괴물", zhCN = "红色软泥怪", zhTW = "紅色軟泥怪"},
 		zones = {11},
 	},
 	[1032] = {
@@ -1621,7 +1662,7 @@ rm.npcDB = {
 	},
 	[1033] = {
 		level = "25 - 26",
-		names = {enUS = "Monstrous Ooze", deDE = "Monströser Brühschlammer", esES = "Moco monstruoso", frFR = "Limon monstrueux", ptBR = "Gosma Monstruosa", ruRU = "Чудовищный слизнюк", koKR = "돌연변이 수액괴물", zhCN = "残忍的软泥怪", zhTW = "殘忍的軟泥怪"},
+		names = {enUS = "Monstrous Ooze", deDE = "Monströser Brühschlammer", esES = "Moco monstruoso", esMX = "Moco monstruoso", frFR = "Limon monstrueux", ptBR = "Gosma Monstruosa", ruRU = "Чудовищный слизнюк", koKR = "돌연변이 수액괴물", zhCN = "残忍的软泥怪", zhTW = "殘忍的軟泥怪"},
 		zones = {11},
 	},
 	[1034] = {
@@ -1637,6 +1678,12 @@ rm.npcDB = {
 	[1036] = {
 		level = "28 - 29",
 		names = {enUS = "Dragonmaw Centurion", deDE = "Zenturio der Dragonmaw", esES = "Centurión Faucedraco", esMX = "Centurión Faucedraco", frFR = "Centurion Dragonmaw", ptBR = "Centurião Presa do Dragão", ruRU = "Центурион из клана Драконьей Пасти", koKR = "용아귀부족 백인대장", zhCN = "龙喉百夫长", zhTW = "龍喉百夫長"},
+		zones = {11},
+	},
+	[1037] = {
+		classification = "Rare",
+		level = "30",
+		names = {enUS = "Dragonmaw Battlemaster", deDE = "Kampfmeister der Dragonmaw", esES = "Maestro de batalla Faucedraco", esMX = "Maestro de batalla Faucedraco", frFR = "Maître de guerre Dragonmaw", ptBR = "Mestre de Batalha Presa do Dragão", ruRU = "Военачальник из клана Драконьей Пасти", koKR = "용아귀부족 지휘관", zhCN = "龙喉军官", zhTW = "龍喉軍官"},
 		zones = {11},
 	},
 	[1038] = {
@@ -1656,23 +1703,47 @@ rm.npcDB = {
 	},
 	[1042] = {
 		level = "23 - 24",
-		names = {enUS = "Red Whelp", deDE = "Roter Welpe", esES = "Cría roja", frFR = "Dragonnet rouge", ptBR = "Dragonete Vermelho", ruRU = "Красный дракончик", koKR = "새끼 붉은용", zhCN = "红色雏龙", zhTW = "紅色雛龍"},
+		names = {enUS = "Red Whelp", deDE = "Roter Welpe", esES = "Cría roja", esMX = "Cría roja", frFR = "Dragonnet rouge", ptBR = "Dragonete Vermelho", ruRU = "Красный дракончик", koKR = "새끼 붉은용", zhCN = "红色雏龙", zhTW = "紅色雛龍"},
 		zones = {11},
 	},
 	[1043] = {
 		level = "24 - 25",
-		names = {enUS = "Lost Whelp", deDE = "Verirrter Welpe", esES = "Cría perdida", frFR = "Dragonnet égaré", ptBR = "Dragonete Perdido", ruRU = "Потерянный дракончик", koKR = "길잃은 새끼용", zhCN = "迷路的雏龙", zhTW = "迷路的雛龍"},
+		names = {enUS = "Lost Whelp", deDE = "Verirrter Welpe", esES = "Cría perdida", esMX = "Cría perdida", frFR = "Dragonnet égaré", ptBR = "Dragonete Perdido", ruRU = "Потерянный дракончик", koKR = "길잃은 새끼용", zhCN = "迷路的雏龙", zhTW = "迷路的雛龍"},
 		zones = {11},
 	},
 	[1044] = {
 		level = "26 - 27",
-		names = {enUS = "Flamesnorting Whelp", deDE = "Flammenschnaubender Welpe", esES = "Cría de Escupefuego", frFR = "Dragonnet crache-flammes", ptBR = "Dragonete Espirrafogo", ruRU = "Огнедышащий дракончик", koKR = "불뿜는 새끼용", zhCN = "喷火雏龙", zhTW = "噴火雛龍"},
+		names = {enUS = "Flamesnorting Whelp", deDE = "Flammenschnaubender Welpe", esES = "Cría de Escupefuego", esMX = "Cría escupefuego", frFR = "Dragonnet crache-flammes", ptBR = "Dragonete Espirrafogo", ruRU = "Огнедышащий дракончик", koKR = "불뿜는 새끼용", zhCN = "喷火雏龙", zhTW = "噴火雛龍"},
+		zones = {11},
+	},
+	[1046] = {
+		classification = "Elite",
+		level = "58 - 59",
+		names = {enUS = "Red Wyrmkin", deDE = "Roter Wyrmkin", esES = "Vermis rojo", esMX = "Verminte rojo", frFR = "Wyrmide rouge", ptBR = "Draconoide Vermelho", ruRU = "Красная драконида", koKR = "붉은고룡족", zhCN = "红色龙族", zhTW = "紅色龍族"},
+		zones = {11},
+	},
+	[1047] = {
+		classification = "Elite",
+		level = "59 - 60",
+		names = {enUS = "Red Scalebane", deDE = "Rote Bannschuppe", esES = "Horrocrusto rojo", esMX = "Horrocrusto rojo", frFR = "Plaiedécaille rouge", ptBR = "Escamorte Vermelha", ruRU = "Красный чешуйчатый губитель", koKR = "붉은용혈족 맹독전사", zhCN = "红色刃鳞龙人", zhTW = "紅色刃鱗龍人"},
+		zones = {11},
+	},
+	[1048] = {
+		classification = "Elite",
+		level = "60 - 61",
+		names = {enUS = "Scalebane Lieutenant", deDE = "Bannschuppenlieutenant", esES = "Teniente Horrocrusto", frFR = "Lieutenant Plaiedécaille", ptBR = "Tenente Escamorte", ruRU = "Лейтенант чешуйчатых губителей", koKR = "비늘맹독혈족 부관", zhCN = "刃鳞龙人副官", zhTW = "刃鱗龍人副官"},
+		zones = {11},
+	},
+	[1049] = {
+		classification = "Elite",
+		level = "61 - 62",
+		names = {enUS = "Wyrmkin Firebrand", deDE = "Feuerbrandwyrmkin", esES = "Verminte Pirotigma", frFR = "Wyrmide de braise", ptBR = "Draconoide Temerário", ruRU = "Драконида Огненного Клейма", koKR = "고룡족 선봉대원", zhCN = "烈焰龙族", zhTW = "烈焰龍族"},
 		zones = {11},
 	},
 	[1050] = {
 		classification = "Elite",
 		level = "61 - 62",
-		names = {enUS = "Scalebane Royal Guard", deDE = "Bannschuppenkönigswache", esES = "Guardia Real Horrocrusto", frFR = "Garde royal Plaiedécaille", ptBR = "Guarda Real Escamorte", ruRU = "Чешуйчатый королевский стражник", koKR = "비늘맹독혈족 근위병", zhCN = "刃鳞皇家卫士", zhTW = "逆鱗龍人皇家衛士"},
+		names = {enUS = "Scalebane Royal Guard", deDE = "Bannschuppenkönigswache", esES = "Guardia Real Horrocrusto", esMX = "Guardia Real Horrocrusto", frFR = "Garde royal Plaiedécaille", ptBR = "Guarda Real Escamorte", ruRU = "Чешуйчатый королевский стражник", koKR = "비늘맹독혈족 근위병", zhCN = "刃鳞皇家卫士", zhTW = "逆鱗龍人皇家衛士"},
 		zones = {11},
 	},
 	[1051] = {
@@ -1690,13 +1761,13 @@ rm.npcDB = {
 	[1053] = {
 		classification = "Elite",
 		level = "29 - 30",
-		names = {enUS = "Dark Iron Tunneler", deDE = "Tunnelgräber der Dunkeleisenzwerge", esES = "Tunelador Hierro Negro", frFR = "Tunnelier Sombrefer", ptBR = "Escavador Ferro Negro", ruRU = "Проходчик из клана Черного Железа", koKR = "검은무쇠 채굴꾼", zhCN = "黑铁隧道工", zhTW = "黑鐵隧道工"},
+		names = {enUS = "Dark Iron Tunneler", deDE = "Tunnelgräber der Dunkeleisenzwerge", esES = "Tunelador Hierro Negro", esMX = "Tunelador Hierro Negro", frFR = "Tunnelier Sombrefer", ptBR = "Escavador Ferro Negro", ruRU = "Проходчик из клана Черного Железа", koKR = "검은무쇠 채굴꾼", zhCN = "黑铁隧道工", zhTW = "黑鐵隧道工"},
 		zones = {11},
 	},
 	[1054] = {
 		classification = "Elite",
 		level = "30 - 31",
-		names = {enUS = "Dark Iron Demolitionist", deDE = "Demolierer der Dunkeleisenzwerge", esES = "Demoledor Hierro Negro", frFR = "Démolisseur Sombrefer", ptBR = "Demolidor Ferro Negro", ruRU = "Подрывник из клана Черного Железа", koKR = "검은무쇠 폭파병", zhCN = "黑铁爆破手", zhTW = "黑鐵爆破手"},
+		names = {enUS = "Dark Iron Demolitionist", deDE = "Demolierer der Dunkeleisenzwerge", esES = "Demoledor Hierro Negro", esMX = "Demoledor Hierro Negro", frFR = "Démolisseur Sombrefer", ptBR = "Demolidor Ferro Negro", ruRU = "Подрывник из клана Черного Железа", koKR = "검은무쇠 폭파병", zhCN = "黑铁爆破手", zhTW = "黑鐵爆破手"},
 		zones = {11},
 	},
 	[1057] = {
@@ -1706,7 +1777,7 @@ rm.npcDB = {
 	},
 	[1059] = {
 		level = "45",
-		names = {enUS = "Ana'thek the Cruel", deDE = "Ana'thek der Grausame", esES = "Ana'thek el Cruel", frFR = "Ana'thek le Cruel", ptBR = "Ana'thek, o Cruel", ruRU = "Анатек Жестокий", koKR = "학살자 아나텍", zhCN = "残忍的安纳希克", zhTW = "殘忍的安納希克"},
+		names = {enUS = "Ana'thek the Cruel", deDE = "Ana'thek der Grausame", esES = "Ana'thek el cruel", esMX = "Ana'thek el Cruel", frFR = "Ana'thek le Cruel", ptBR = "Ana'thek, o Cruel", ruRU = "Анатек Жестокий", koKR = "학살자 아나텍", zhCN = "残忍的安纳希克", zhTW = "殘忍的安納希克"},
 		zones = {33},
 	},
 	[1060] = {
@@ -1722,18 +1793,23 @@ rm.npcDB = {
 	},
 	[1062] = {
 		level = "40",
-		names = {enUS = "Nezzliok the Dire", deDE = "Nezzliok der Düstere", esES = "Nezzliok el Feroz", frFR = "Nezzliok le Redoutable", ptBR = "Nezzliok, o Ríspido", ruRU = "Неззилок Зловещий", koKR = "공포의 네즐뤼크", zhCN = "可怕的奈兹里奥克", zhTW = "可怕的奈茲里奧克"},
+		names = {enUS = "Nezzliok the Dire", deDE = "Nezzliok der Düstere", esES = "Nezzliok el Feroz", esMX = "Nezzliok el Temible", frFR = "Nezzliok le Redoutable", ptBR = "Nezzliok, o Ríspido", ruRU = "Неззилок Зловещий", koKR = "공포의 네즐뤼크", zhCN = "可怕的奈兹里奥克", zhTW = "可怕的奈茲里奧克"},
 		zones = {33},
+	},
+	[1065] = {
+		level = "12 - 13",
+		names = {enUS = "Riverpaw Shaman", deDE = "Schamane der Flusspfoten", esES = "Chamán Zarparrío", esMX = "Chamán Zarparrío", frFR = "Chaman Rivepatte", ptBR = "Xamã Pata Molhada", ruRU = "Шаман стаи Речной Лапы", koKR = "갈퀴발일족 주술사", zhCN = "河爪萨满祭司", zhTW = "河爪薩滿"},
+		zones = {40},
 	},
 	[1069] = {
 		level = "25 - 26",
-		names = {enUS = "Crimson Whelp", deDE = "Purpurroter Welpe", esES = "Cría Carmesí", frFR = "Dragonnet cramoisi", ptBR = "Dragonete Carmesim", ruRU = "Багровый дракончик", koKR = "심홍색 새끼용", zhCN = "深红雏龙", zhTW = "深紅雛龍"},
+		names = {enUS = "Crimson Whelp", deDE = "Purpurroter Welpe", esES = "Cría Carmesí", esMX = "Cría carmesí", frFR = "Dragonnet cramoisi", ptBR = "Dragonete Carmesim", ruRU = "Багровый дракончик", koKR = "심홍색 새끼용", zhCN = "深红雏龙", zhTW = "深紅雛龍"},
 		zones = {11},
 	},
 	[1078] = {
 		faction = "Alliance",
 		level = "25",
-		names = {enUS = "Ormer Ironbraid", esES = "Ormer Trenzaferro", ptBR = "Ormer Trançaferro", ruRU = "Ормер Сталеплет", koKR = "오머 아이언브레이드", zhCN = "奥莫尔·铁衣", zhTW = "奧莫爾·鐵衣"},
+		names = {enUS = "Ormer Ironbraid", esES = "Ormer Trenzaferro", esMX = "Ormer Trenzaferro", ptBR = "Ormer Trançaferro", ruRU = "Ормер Сталеплет", koKR = "오머 아이언브레이드", zhCN = "奥莫尔·铁衣", zhTW = "奧莫爾·鐵衣"},
 		zones = {11},
 	},
 	[1081] = {
@@ -1763,17 +1839,22 @@ rm.npcDB = {
 	},
 	[1087] = {
 		level = "41 - 42",
-		names = {enUS = "Sawtooth Snapper", deDE = "Sägezahnschnapper", esES = "Sacudidor Denteserra", frFR = "Mordeur Dents-de-scie", ptBR = "Tartalisca Dentesserra", ruRU = "Острозубый крепкохват", koKR = "무쇠턱 톱니악어", zhCN = "盐齿钳嘴鳄", zhTW = "鹽齒鉗嘴鱷"},
+		names = {enUS = "Sawtooth Snapper", deDE = "Sägezahnschnapper", esES = "Sacudidor Denteserra", esMX = "Sacudidor Denteserra", frFR = "Mordeur Dents-de-scie", ptBR = "Tartalisca Dentesserra", ruRU = "Острозубый крепкохват", koKR = "무쇠턱 톱니악어", zhCN = "盐齿钳嘴鳄", zhTW = "鹽齒鉗嘴鱷"},
 		zones = {8},
 	},
 	[1088] = {
 		level = "43 - 44",
 		names = {enUS = "Monstrous Crawler", deDE = "Monströser Kriecher", esES = "Reptador monstruoso", frFR = "Clampant monstrueux", ptBR = "Rastejante Monstruoso", ruRU = "Чудовищный краб", koKR = "괴물게", zhCN = "巨型淤泥蟹", zhTW = "巨型淤泥蟹"},
-		zones = {8},
+		zones = {8, 16591},
 	},
 	[1094] = {
 		level = "34 - 35",
-		names = {enUS = "Venture Co. Miner", deDE = "Minenarbeiter der Venture Co.", esES = "Minero de Ventura y Cía.", frFR = "Mineur de la KapitalRisk", ptBR = "Minerador da Empreendimentos S.A.", ruRU = "Шахтер Торговой компании", koKR = "투자개발회사 광부", zhCN = "风险投资公司矿工", zhTW = "風險投資公司礦工"},
+		names = {enUS = "Venture Co. Miner", deDE = "Minenarbeiter der Venture Co.", esES = "Minero de Ventura y Cía.", esMX = "Minero de Ventura y Cía.", frFR = "Mineur de la KapitalRisk", ptBR = "Minerador da Empreendimentos S.A.", ruRU = "Шахтер Торговой компании", koKR = "투자개발회사 광부", zhCN = "风险投资公司矿工", zhTW = "風險投資公司礦工"},
+		zones = {33},
+	},
+	[1095] = {
+		level = "36",
+		names = {enUS = "Venture Co. Workboss", deDE = "Arbeitsleiter der Venture Co.", esES = "Jefe de sector de Ventura y Cía.", esMX = "Jefe de sector de Ventura y Cía.", frFR = "Régisseur de la KapitalRisk", ptBR = "Mestre de Obra da Empreendimentos S.A.", ruRU = "Начальник работ Торговой компании", koKR = "투자개발회사 작업반장", zhCN = "风险投资公司经理", zhTW = "風險投資公司經理"},
 		zones = {33},
 	},
 	[1096] = {
@@ -1810,7 +1891,7 @@ rm.npcDB = {
 	},
 	[1110] = {
 		level = "27 - 28",
-		names = {enUS = "Skeletal Raider", deDE = "Skeletträuber", esES = "Asaltante esquelético", frFR = "Ecumeur squelette", ptBR = "Saqueador Descarnado", ruRU = "Скелет-налетчик", koKR = "해골 약탈자", zhCN = "骷髅袭击者", zhTW = "骷髏襲擊者"},
+		names = {enUS = "Skeletal Raider", deDE = "Skeletträuber", esES = "Asaltante esquelético", esMX = "Asaltante esquelético", frFR = "Ecumeur squelette", ptBR = "Saqueador Descarnado", ruRU = "Скелет-налетчик", koKR = "해골 약탈자", zhCN = "骷髅袭击者", zhTW = "骷髏襲擊者"},
 		zones = {10},
 	},
 	[1111] = {
@@ -1872,7 +1953,7 @@ rm.npcDB = {
 	},
 	[1123] = {
 		level = "8 - 9",
-		names = {enUS = "Frostmane Headhunter", deDE = "Kopfjäger der Frostmane", esES = "Rebanacabezas Peloescarcha", frFR = "Chasseur de têtes Frostmane", ptBR = "Caçador de Cabeças Jubafria", ruRU = "Охотник за головами из племени Мерзлогривов", koKR = "서리갈기부족 인간사냥꾼", zhCN = "霜鬃猎头者", zhTW = "霜鬃獵頭者"},
+		names = {enUS = "Frostmane Headhunter", deDE = "Kopfjäger der Frostmane", esES = "Rebanacabezas Peloescarcha", esMX = "Rebanacabezas Peloescarcha", frFR = "Chasseur de têtes Frostmane", ptBR = "Caçador de Cabeças Jubafria", ruRU = "Охотник за головами из племени Мерзлогривов", koKR = "서리갈기부족 인간사냥꾼", zhCN = "霜鬃猎头者", zhTW = "霜鬃獵頭者"},
 		zones = {1},
 	},
 	[1124] = {
@@ -1913,7 +1994,7 @@ rm.npcDB = {
 	},
 	[1133] = {
 		level = "8 - 9",
-		names = {enUS = "Starving Winter Wolf", deDE = "Verhungernder Winterwolf", esES = "Lobo invernal hambriento", frFR = "Loup blanc affamé", ptBR = "Lobo Invernal Faminto", ruRU = "Голодный снежный волк", koKR = "굶주린 겨울 늑대", zhCN = "饥饿的冬狼", zhTW = "饑餓的冬狼"},
+		names = {enUS = "Starving Winter Wolf", deDE = "Verhungernder Winterwolf", esES = "Lobo invernal hambriento", esMX = "Lobo invernal famélico", frFR = "Loup blanc affamé", ptBR = "Lobo Invernal Faminto", ruRU = "Голодный снежный волк", koKR = "굶주린 겨울 늑대", zhCN = "饥饿的冬狼", zhTW = "饑餓的冬狼"},
 		zones = {1},
 	},
 	[1134] = {
@@ -1977,27 +2058,27 @@ rm.npcDB = {
 	[1154] = {
 		faction = "Alliance",
 		level = "15",
-		names = {enUS = "Marek Ironheart", esES = "Marek Coracero", ptBR = "Marek Ferrocordis", ruRU = "Марек Железносерд", koKR = "마렉 아이언하트", zhCN = "马雷克·铁心", zhTW = "馬雷克·鐵心"},
+		names = {enUS = "Marek Ironheart", esES = "Marek Coracero", esMX = "Marek Coracero", ptBR = "Marek Ferrocordis", ruRU = "Марек Железносерд", koKR = "마렉 아이언하트", zhCN = "马雷克·铁心", zhTW = "馬雷克·鐵心"},
 		zones = {38},
 	},
 	[1157] = {
 		level = "26 - 27",
-		names = {enUS = "Cursed Sailor", deDE = "Verfluchter Seemann", esES = "Marinero maldito", frFR = "Marin maudit", ptBR = "Marinheiro Amaldiçoado", ruRU = "Проклятый матрос", koKR = "저주받은 선원", zhCN = "被诅咒的水手", zhTW = "被詛咒的水手"},
+		names = {enUS = "Cursed Sailor", deDE = "Verfluchter Seemann", esES = "Marinero maldito", esMX = "Marinero maldito", frFR = "Marin maudit", ptBR = "Marinheiro Amaldiçoado", ruRU = "Проклятый матрос", koKR = "저주받은 선원", zhCN = "被诅咒的水手", zhTW = "被詛咒的水手"},
 		zones = {11},
 	},
 	[1158] = {
 		level = "27 - 28",
-		names = {enUS = "Cursed Marine", deDE = "Verfluchter Marinesoldat", esES = "Marino maldito", frFR = "Soldat de marine maudit", ptBR = "Fuzileiro Amaldiçoado", ruRU = "Проклятый страж бухты", koKR = "저주받은 해병", zhCN = "被诅咒的水兵", zhTW = "被詛咒的水兵"},
+		names = {enUS = "Cursed Marine", deDE = "Verfluchter Marinesoldat", esES = "Marino maldito", esMX = "Marino maldito", frFR = "Soldat de marine maudit", ptBR = "Fuzileiro Amaldiçoado", ruRU = "Проклятый страж бухты", koKR = "저주받은 해병", zhCN = "被诅咒的水兵", zhTW = "被詛咒的水兵"},
 		zones = {11},
 	},
 	[1159] = {
 		level = "29",
-		names = {enUS = "First Mate Snellig", deDE = "Erster Maat Snellig", esES = "Primer oficial Esnelim", frFR = "Premier officier Snellig", ptBR = "Primeiro Oficial Expedito", ruRU = "Первый помощник Снеллиг", koKR = "일등항해사 스넬리그", zhCN = "大副斯涅利格", zhTW = "大副斯涅利格"},
+		names = {enUS = "First Mate Snellig", deDE = "Erster Maat Snellig", esES = "Primer oficial Esnelim", esMX = "Contramaestre Snellig", frFR = "Premier officier Snellig", ptBR = "Primeiro Oficial Expedito", ruRU = "Первый помощник Снеллиг", koKR = "일등항해사 스넬리그", zhCN = "大副斯涅利格", zhTW = "大副斯涅利格"},
 		zones = {11},
 	},
 	[1160] = {
 		level = "30",
-		names = {enUS = "Captain Halyndor", deDE = "Kapitän Halyndor", esES = "Capitán Halyndor", frFR = "Capitaine Halyndor", ptBR = "Capitão Halyndor", ruRU = "Капитан Халиндор", koKR = "선장 할린도르", zhCN = "哈林多尔船长", zhTW = "哈林多爾船長"},
+		names = {enUS = "Captain Halyndor", deDE = "Kapitän Halyndor", esES = "Capitán Halyndor", esMX = "Capitán Halyndor", frFR = "Capitaine Halyndor", ptBR = "Capitão Halyndor", ruRU = "Капитан Халиндор", koKR = "선장 할린도르", zhCN = "哈林多尔船长", zhTW = "哈林多爾船長"},
 		zones = {11},
 	},
 	[1161] = {
@@ -2022,7 +2103,7 @@ rm.npcDB = {
 	},
 	[1165] = {
 		level = "17 - 18",
-		names = {enUS = "Stonesplinter Geomancer", deDE = "Geomant der Splittersteintroggs", esES = "Geomántico Rompecantos", frFR = "Géomancien Brisepierre", ptBR = "Geomante Lascapedra", ruRU = "Геомант из племени Камнедробов", koKR = "가루바위일족 흙점쟁이", zhCN = "碎石怪地卜师", zhTW = "碎石怪地卜師"},
+		names = {enUS = "Stonesplinter Geomancer", deDE = "Geomant der Splittersteintroggs", esES = "Geomántico Rompecantos", esMX = "Geomántico Rompecantos", frFR = "Géomancien Brisepierre", ptBR = "Geomante Lascapedra", ruRU = "Геомант из племени Камнедробов", koKR = "가루바위일족 흙점쟁이", zhCN = "碎石怪地卜师", zhTW = "碎石怪地卜師"},
 		zones = {38},
 	},
 	[1166] = {
@@ -2032,12 +2113,12 @@ rm.npcDB = {
 	},
 	[1167] = {
 		level = "18 - 19",
-		names = {enUS = "Stonesplinter Digger", deDE = "Buddler der Splittersteintroggs", esES = "Cavador Rompecantos", frFR = "Terrassier Brisepierre", ptBR = "Escavador Lascapedra", ruRU = "Землекоп из племени Камнедробов", koKR = "가루바위일족 채굴꾼", zhCN = "碎石怪掘地工", zhTW = "碎石怪掘地工"},
+		names = {enUS = "Stonesplinter Digger", deDE = "Buddler der Splittersteintroggs", esES = "Cavador Rompecantos", esMX = "Cavador Rompecantos", frFR = "Terrassier Brisepierre", ptBR = "Escavador Lascapedra", ruRU = "Землекоп из племени Камнедробов", koKR = "가루바위일족 채굴꾼", zhCN = "碎石怪掘地工", zhTW = "碎石怪掘地工"},
 		zones = {38},
 	},
 	[1169] = {
 		level = "18 - 19",
-		names = {enUS = "Dark Iron Insurgent", deDE = "Aufrührer der Dunkeleisenzwerge", esES = "Insurgente Hierro Negro", frFR = "Insurgé Sombrefer", ptBR = "Insurgente Ferro Negro", ruRU = "Мятежник из клана Черного Железа", koKR = "검은무쇠 폭도", zhCN = "黑铁叛军", zhTW = "黑鐵叛軍"},
+		names = {enUS = "Dark Iron Insurgent", deDE = "Aufrührer der Dunkeleisenzwerge", esES = "Insurgente Hierro Negro", esMX = "Insurgente Hierro Negro", frFR = "Insurgé Sombrefer", ptBR = "Insurgente Ferro Negro", ruRU = "Мятежник из клана Черного Железа", koKR = "검은무쇠 폭도", zhCN = "黑铁叛军", zhTW = "黑鐵叛軍"},
 		zones = {38, 11},
 	},
 	[1172] = {
@@ -2073,31 +2154,31 @@ rm.npcDB = {
 	[1178] = {
 		classification = "Elite",
 		level = "18 - 19",
-		names = {enUS = "Mo'grosh Ogre", deDE = "Oger der Mo'grosh", esES = "Ogro Mo'grosh", frFR = "Ogre Mo'grosh", ptBR = "Ogro Mo'grosh", ruRU = "Огр из клана Мо'Грош", koKR = "모그로쉬 오우거", zhCN = "莫格罗什食人魔", zhTW = "莫格羅什巨魔"},
+		names = {enUS = "Mo'grosh Ogre", deDE = "Oger der Mo'grosh", esES = "Ogro Mo'grosh", esMX = "Ogro Mo'grosh", frFR = "Ogre Mo'grosh", ptBR = "Ogro Mo'grosh", ruRU = "Огр из клана Мо'Грош", koKR = "모그로쉬 오우거", zhCN = "莫格罗什食人魔", zhTW = "莫格羅什巨魔"},
 		zones = {38},
 	},
 	[1179] = {
 		classification = "Elite",
 		level = "18 - 19",
-		names = {enUS = "Mo'grosh Enforcer", deDE = "Vollstrecker der Mo'grosh", esES = "Déspota Mo'grosh", frFR = "Massacreur Mo'grosh", ptBR = "Impositor Mo'grosh", ruRU = "Головорез из клана Мо'Грош", koKR = "모그로쉬일족 집행자", zhCN = "莫格罗什执行者", zhTW = "莫格羅什執行者"},
+		names = {enUS = "Mo'grosh Enforcer", deDE = "Vollstrecker der Mo'grosh", esES = "Déspota Mo'grosh", esMX = "Déspota Mo'grosh", frFR = "Massacreur Mo'grosh", ptBR = "Impositor Mo'grosh", ruRU = "Головорез из клана Мо'Грош", koKR = "모그로쉬일족 집행자", zhCN = "莫格罗什执行者", zhTW = "莫格羅什執行者"},
 		zones = {38},
 	},
 	[1180] = {
 		classification = "Elite",
 		level = "19 - 20",
-		names = {enUS = "Mo'grosh Brute", deDE = "Schläger der Mo'grosh", esES = "Tosco Mo'grosh", frFR = "Brute Mo'grosh", ptBR = "Brutamontes Mo'grosh", ruRU = "Громила из клана Мо'Грош", koKR = "모그로쉬일족 투사", zhCN = "莫格罗什蛮兵", zhTW = "莫格羅什蠻兵"},
+		names = {enUS = "Mo'grosh Brute", deDE = "Schläger der Mo'grosh", esES = "Tosco Mo'grosh", esMX = "Tosco Mo'grosh", frFR = "Brute Mo'grosh", ptBR = "Brutamontes Mo'grosh", ruRU = "Громила из клана Мо'Грош", koKR = "모그로쉬일족 투사", zhCN = "莫格罗什蛮兵", zhTW = "莫格羅什蠻兵"},
 		zones = {38},
 	},
 	[1181] = {
 		classification = "Elite",
 		level = "18 - 19",
-		names = {enUS = "Mo'grosh Shaman", deDE = "Schamane der Mo'grosh", esES = "Chamán Mo'grosh", frFR = "Chaman Mo'grosh", ptBR = "Xamã Mo'grosh", ruRU = "Шаман из клана Мо'Грош", koKR = "모그로쉬일족 주술사", zhCN = "莫格罗什萨满祭司", zhTW = "莫格羅什薩滿"},
+		names = {enUS = "Mo'grosh Shaman", deDE = "Schamane der Mo'grosh", esES = "Chamán Mo'grosh", esMX = "Chamán Mo'grosh", frFR = "Chaman Mo'grosh", ptBR = "Xamã Mo'grosh", ruRU = "Шаман из клана Мо'Грош", koKR = "모그로쉬일족 주술사", zhCN = "莫格罗什萨满祭司", zhTW = "莫格羅什薩滿"},
 		zones = {38},
 	},
 	[1183] = {
 		classification = "Elite",
 		level = "19 - 20",
-		names = {enUS = "Mo'grosh Mystic", deDE = "Mystiker der Mo'grosh", esES = "Místico Mo'grosh", frFR = "Mystique Mo'grosh", ptBR = "Místico Mo'grosh", ruRU = "Мистик из клана Мо'Грош", koKR = "모그로쉬일족 비술사", zhCN = "莫格罗什秘法师", zhTW = "莫格羅什秘法師"},
+		names = {enUS = "Mo'grosh Mystic", deDE = "Mystiker der Mo'grosh", esES = "Místico Mo'grosh", esMX = "Místico Mo'grosh", frFR = "Mystique Mo'grosh", ptBR = "Místico Mo'grosh", ruRU = "Мистик из клана Мо'Грош", koKR = "모그로쉬일족 비술사", zhCN = "莫格罗什秘法师", zhTW = "莫格羅什秘法師"},
 		zones = {38},
 	},
 	[1184] = {
@@ -2107,7 +2188,7 @@ rm.npcDB = {
 	},
 	[1185] = {
 		level = "17 - 18",
-		names = {enUS = "Wood Lurker", deDE = "Holzlauerer", esES = "Rondadora maderera", frFR = "Rôdeuse des bois", ptBR = "Tocaieira da Mata", ruRU = "Древесный воронковый паук", koKR = "나무늑대거미", zhCN = "林木潜伏者", zhTW = "林木潛伏者"},
+		names = {enUS = "Wood Lurker", deDE = "Holzlauerer", esES = "Rondadora maderera", esMX = "Rondadora de bosque", frFR = "Rôdeuse des bois", ptBR = "Tocaieira da Mata", ruRU = "Древесный воронковый паук", koKR = "나무늑대거미", zhCN = "林木潜伏者", zhTW = "林木潛伏者"},
 		zones = {38},
 	},
 	[1186] = {
@@ -2122,7 +2203,7 @@ rm.npcDB = {
 	},
 	[1189] = {
 		level = "16 - 17",
-		names = {enUS = "Black Bear Patriarch", deDE = "Schwarzbärenpatriarch", esES = "Patriarca oso negro", frFR = "Patriarche ours noir", ptBR = "Urso Preto Patriarca", ruRU = "Черный медведь-патриарх", koKR = "우두머리 흑곰", zhCN = "黑熊首领", zhTW = "黑熊首領"},
+		names = {enUS = "Black Bear Patriarch", deDE = "Schwarzbärenpatriarch", esES = "Patriarca oso negro", esMX = "Patriarca oso negro", frFR = "Patriarche ours noir", ptBR = "Urso Preto Patriarca", ruRU = "Черный медведь-патриарх", koKR = "우두머리 흑곰", zhCN = "黑熊首领", zhTW = "黑熊首領"},
 		zones = {38},
 	},
 	[1190] = {
@@ -2137,7 +2218,7 @@ rm.npcDB = {
 	},
 	[1192] = {
 		level = "16 - 17",
-		names = {enUS = "Elder Mountain Boar", deDE = "Alter Bergeber", esES = "Jabalí montés mayor", frFR = "Ancien sanglier des montagnes", ptBR = "Javali Montanhês Ancião", ruRU = "Старый горный вепрь", koKR = "덩치큰 산돼지", zhCN = "老山猪", zhTW = "老山豬"},
+		names = {enUS = "Elder Mountain Boar", deDE = "Alter Bergeber", esES = "Jabalí montés mayor", esMX = "Jabalí montés mayor", frFR = "Ancien sanglier des montagnes", ptBR = "Javali Montanhês Ancião", ruRU = "Старый горный вепрь", koKR = "덩치큰 산돼지", zhCN = "老山猪", zhTW = "老山豬"},
 		zones = {38},
 	},
 	[1193] = {
@@ -2173,7 +2254,7 @@ rm.npcDB = {
 	[1200] = {
 		classification = "Elite",
 		level = "32",
-		names = {enUS = "Morbent Fel", esES = "Morbent Vil", ptBR = "Morbídio Vil", ruRU = "Морбент Скверн", koKR = "모벤트 펠", zhCN = "摩本特·费尔", zhTW = "摩本特·費爾"},
+		names = {enUS = "Morbent Fel", esES = "Morbent Vil", esMX = "Morbent Vil", ptBR = "Morbídio Vil", ruRU = "Морбент Скверн", koKR = "모벤트 펠", zhCN = "摩本特·费尔", zhTW = "摩本特·費爾"},
 		zones = {10},
 	},
 	[1201] = {
@@ -2188,17 +2269,17 @@ rm.npcDB = {
 	},
 	[1205] = {
 		level = "17",
-		names = {enUS = "Grawmug", esES = "Gromug", ptBR = "Gromug", ruRU = "Громаг", koKR = "그로우머그", zhCN = "格劳姆格", zhTW = "格勞姆格"},
+		names = {enUS = "Grawmug", esES = "Gromug", esMX = "Gromug", ptBR = "Gromug", ruRU = "Громаг", koKR = "그로우머그", zhCN = "格劳姆格", zhTW = "格勞姆格"},
 		zones = {38},
 	},
 	[1206] = {
 		level = "16",
-		names = {enUS = "Gnasher", deDE = "Knirscher", esES = "Rechín", frFR = "Grinceur", ptBR = "Triscadente", ruRU = "Скрежетун", koKR = "내셔", zhCN = "纳什尔", zhTW = "納什爾"},
+		names = {enUS = "Gnasher", deDE = "Knirscher", esES = "Rechín", esMX = "Rechín", frFR = "Grinceur", ptBR = "Triscadente", ruRU = "Скрежетун", koKR = "내셔", zhCN = "纳什尔", zhTW = "納什爾"},
 		zones = {38},
 	},
 	[1207] = {
 		level = "16",
-		names = {enUS = "Brawler", deDE = "Muskelprotz", esES = "Camorrista", frFR = "Bagarreur", ptBR = "Brigão", ruRU = "Буян", koKR = "브롤러", zhCN = "布劳勒尔", zhTW = "布勞勒爾"},
+		names = {enUS = "Brawler", deDE = "Muskelprotz", esES = "Camorrista", esMX = "Camorrista", frFR = "Bagarreur", ptBR = "Brigão", ruRU = "Буян", koKR = "브롤러", zhCN = "布劳勒尔", zhTW = "布勞勒爾"},
 		zones = {38},
 	},
 	[1210] = {
@@ -2209,7 +2290,7 @@ rm.npcDB = {
 	},
 	[1211] = {
 		level = "8 - 10",
-		names = {enUS = "Leper Gnome", deDE = "Lepragnom", esES = "Gnomo paria", esMX = "Gnomo paria", frFR = "Gnome lépreux", ptBR = "Gnomo Leproso", ruRU = "Лепрогном", koKR = "오염된 노움", zhCN = "麻疯侏儒", zhTW = "麻瘋地精"},
+		names = {enUS = "Leper Gnome", deDE = "Lepragnom", esES = "Gnomo paria", esMX = "Gnomo paria", frFR = "Gnome lépreux", ptBR = "Gnomo Leproso", ruRU = "Лепрогном", koKR = "오염된 노움", zhCN = "麻风侏儒", zhTW = "麻瘋地精"},
 		zones = {1},
 	},
 	[1215] = {
@@ -2231,13 +2312,18 @@ rm.npcDB = {
 	},
 	[1222] = {
 		level = "17",
-		names = {enUS = "Dark Iron Sapper", deDE = "Pionier der Dunkeleisenzwerge", esES = "Zapador Hierro Negro", frFR = "Sapeur Sombrefer", ptBR = "Sapador Ferro Negro", ruRU = "Сапер из клана Черного Железа", koKR = "검은무쇠 공병", zhCN = "黑铁工兵", zhTW = "黑鐵工兵"},
+		names = {enUS = "Dark Iron Sapper", deDE = "Pionier der Dunkeleisenzwerge", esES = "Zapador Hierro Negro", esMX = "Zapador Hierro Negro", frFR = "Sapeur Sombrefer", ptBR = "Sapador Ferro Negro", ruRU = "Сапер из клана Черного Железа", koKR = "검은무쇠 공병", zhCN = "黑铁工兵", zhTW = "黑鐵工兵"},
+		zones = {38},
+	},
+	[1224] = {
+		level = "19 - 20",
+		names = {enUS = "Young Threshadon", deDE = "Junger Dreschadon", esES = "Joven trillanodonte", esMX = "Joven trillanodonte", frFR = "Jeune Battrodon", ptBR = "Manguadonte Jovem", ruRU = "Молодой жесткозуб", koKR = "새끼 트레샤돈", zhCN = "幼年蛇颈龙", zhTW = "幼年蛇頸龍"},
 		zones = {38},
 	},
 	[1225] = {
 		classification = "Elite",
 		level = "20",
-		names = {enUS = "Ol' Sooty", deDE = "Old Sooty", esES = "Viejo Sooty", frFR = "Vieux Noiraud", ptBR = "Velho Fumaça", ruRU = "Старина Черношкур", koKR = "늙은곰 수티", zhCN = "奥尔苏迪", zhTW = "奧爾蘇迪"},
+		names = {enUS = "Ol' Sooty", deDE = "Old Sooty", esES = "Viejo Sooty", esMX = "Viejo Tiznado", frFR = "Vieux Noiraud", ptBR = "Velho Fumaça", ruRU = "Старина Черношкур", koKR = "늙은곰 수티", zhCN = "奥尔苏迪", zhTW = "奧爾蘇迪"},
 		zones = {38},
 	},
 	[1234] = {
@@ -2271,7 +2357,7 @@ rm.npcDB = {
 	},
 	[1251] = {
 		level = "28 - 29",
-		names = {enUS = "Splinter Fist Firemonger", deDE = "Feuertreiber der Splitterfäuste", esES = "Temófogo Puñastilla", frFR = "Incendiaire Brisepoing", ptBR = "Foguilhão Punhalasca", ruRU = "Огнетворец из клана Дробящего Кулака", koKR = "망치주먹일족 화염마법사", zhCN = "裂拳好战者", zhTW = "裂拳好戰者"},
+		names = {enUS = "Splinter Fist Firemonger", deDE = "Feuertreiber der Splitterfäuste", esES = "Temófogo Puñastilla", esMX = "Pirófilo Puñastilla", frFR = "Incendiaire Brisepoing", ptBR = "Foguilhão Punhalasca", ruRU = "Огнетворец из клана Дробящего Кулака", koKR = "망치주먹일족 화염마법사", zhCN = "裂拳好战者", zhTW = "裂拳好戰者"},
 		zones = {10},
 	},
 	[1258] = {
@@ -2281,8 +2367,14 @@ rm.npcDB = {
 	},
 	[1259] = {
 		level = "22",
-		names = {enUS = "Gobbler", esES = "Engullidor", frFR = "Enfourneur", ptBR = "Comilão", ruRU = "Жрун", koKR = "고블러", zhCN = "高布勒尔", zhTW = "高布勒爾"},
+		names = {enUS = "Gobbler", esES = "Engullidor", esMX = "Engullidor", frFR = "Enfourneur", ptBR = "Comilão", ruRU = "Жрун", koKR = "고블러", zhCN = "高布勒尔", zhTW = "高布勒爾"},
 		zones = {11},
+	},
+	[1260] = {
+		classification = "Rare",
+		level = "11",
+		names = {enUS = "Great Father Arctikus", deDE = "Altvater Arctikus", esES = "Gran patriarca Arctikus", esMX = "Gran patriarca Arctikus", frFR = "Grand-père Arctikus", ptBR = "Grande Pai Articos", ruRU = "Великий Отец Арктикус", koKR = "대부 아크티쿠스", zhCN = "霜鬃长老", zhTW = "霜鬃長老阿克提卡斯"},
+		zones = {1},
 	},
 	[1267] = {
 		faction = "Alliance",
@@ -2298,7 +2390,7 @@ rm.npcDB = {
 	[1271] = {
 		classification = "Elite",
 		level = "11",
-		names = {enUS = "Old Icebeard", deDE = "Eisbart der Alte", esES = "Viejo Barbahielo", frFR = "Vieux Barbeglace", ptBR = "Velho Barbafria", ruRU = "Старый Ледобород", koKR = "늙은 얼음수염", zhCN = "冰须", zhTW = "冰鬚"},
+		names = {enUS = "Old Icebeard", deDE = "Eisbart der Alte", esES = "Viejo Barbahielo", esMX = "Viejo Barbahielo", frFR = "Vieux Barbeglace", ptBR = "Velho Barbafria", ruRU = "Старый Ледобород", koKR = "늙은 얼음수염", zhCN = "冰须", zhTW = "冰鬚"},
 		zones = {1},
 	},
 	[1292] = {
@@ -2349,6 +2441,11 @@ rm.npcDB = {
 		names = {enUS = "Alexandra Bolero", ruRU = "Александра Болеро", koKR = "알렉산드라 볼레로", zhCN = "亚历山德拉·波利罗", zhTW = "亞歷山卓·波利羅"},
 		zones = {1519},
 	},
+	[1353] = {
+		level = "29",
+		names = {enUS = "Sarltooth", deDE = "Sarlatan", esES = "Sarldente", esMX = "Sarldente", frFR = "Grondecroc", ptBR = "Sarilodonte", ruRU = "Зарлозуб", koKR = "살투스", zhCN = "萨尔图斯", zhTW = "薩爾圖斯"},
+		zones = {11},
+	},
 	[1355] = {
 		faction = "Alliance",
 		level = "8 - 11",
@@ -2358,7 +2455,7 @@ rm.npcDB = {
 	[1364] = {
 		classification = "Elite",
 		level = "34",
-		names = {enUS = "Balgaras the Foul", deDE = "Balgaras der Niederträchtige", esES = "Balgaras el Hediondo", frFR = "Balgaras le Crasseux", ptBR = "Balgaras, o Asqueroso", ruRU = "Балгорас Нечистый", koKR = "불한당 발가라스", zhCN = "邪恶的巴尔加拉斯", zhTW = "邪惡的巴爾加拉斯"},
+		names = {enUS = "Balgaras the Foul", deDE = "Balgaras der Niederträchtige", esES = "Balgaras el Hediondo", esMX = "Balgaras el Hediondo", frFR = "Balgaras le Crasseux", ptBR = "Balgaras, o Asqueroso", ruRU = "Балгорас Нечистый", koKR = "불한당 발가라스", zhCN = "邪恶的巴尔加拉斯", zhTW = "邪惡的巴爾加拉斯"},
 		zones = {11},
 	},
 	[1380] = {
@@ -2398,7 +2495,7 @@ rm.npcDB = {
 	},
 	[1393] = {
 		level = "19 - 20",
-		names = {enUS = "Berserk Trogg", deDE = "Berserkertrogg", esES = "Trogg rabioso", frFR = "Trogg berserk", ptBR = "Trogg Berserk", ruRU = "Трогг-берсерк", koKR = "광포한 트로그", zhCN = "狂暴穴居人", zhTW = "狂暴穴居怪"},
+		names = {enUS = "Berserk Trogg", deDE = "Berserkertrogg", esES = "Trogg rabioso", esMX = "Trogg rabioso", frFR = "Trogg berserk", ptBR = "Trogg Berserk", ruRU = "Трогг-берсерк", koKR = "광포한 트로그", zhCN = "狂暴穴居人", zhTW = "狂暴穴居怪"},
 		zones = {38},
 	},
 	[1397] = {
@@ -2406,13 +2503,18 @@ rm.npcDB = {
 		names = {enUS = "Frostmane Seer", deDE = "Seher der Frostmane", esES = "Profeta Peloescarcha", esMX = "Vidente Peloescarcha", frFR = "Prophète Frostmane", ptBR = "Vidente Jubafria", ruRU = "Ясновидец племени Мерзлогривов", koKR = "서리갈기부족 예언자", zhCN = "霜鬃先知", zhTW = "霜鬃先知"},
 		zones = {1},
 	},
+	[1399] = {
+		classification = "Rare",
+		level = "21",
+		names = {enUS = "Magosh", ruRU = "Магош", koKR = "마고쉬", zhCN = "玛高什", zhTW = "瑪高什"},
+		zones = {38},
+	},
 	[1400] = {
 		level = "23 - 24",
 		names = {enUS = "Wetlands Crocolisk", deDE = "Sumpflandkrokilisk", esES = "Crocolisco de Los Humedales", esMX = "Crocolisco de Los Humedales", frFR = "Crocilisque des Paluns", ptBR = "Crocolisco do Pantanal", ruRU = "Болотный кроколиск", koKR = "습지악어", zhCN = "湿地鳄鱼", zhTW = "濕地鱷魚"},
 		zones = {11},
 	},
 	[1411] = {
-		faction = "Horde",
 		level = "47",
 		names = {enUS = "Ian Strom", ruRU = "Ян Шторм", koKR = "이안 스트롬", zhCN = "伊安·斯托姆", zhTW = "伊安·斯托姆"},
 		zones = {33},
@@ -2426,6 +2528,18 @@ rm.npcDB = {
 		level = "28 - 29",
 		names = {enUS = "Bluegill Raider", deDE = "Räuber der Blaukiemen", esES = "Asaltante Branquiazul", esMX = "Asaltante Branquiazul", frFR = "Ecumeur Branchie-bleue", ptBR = "Saqueador Guelrazul", ruRU = "Налетчик из племени Синежабрых", koKR = "푸른아가미멀록 약탈꾼", zhCN = "蓝腮袭击者", zhTW = "藍腮襲擊者"},
 		zones = {11, 45},
+	},
+	[1421] = {
+		faction = "Alliance",
+		level = "31",
+		names = {enUS = "Private Merle", deDE = "Gefreiter Merle", esES = "Soldado Merle", esMX = "Soldado Merle", frFR = "Soldat Merle", ptBR = "Recruta Melro", ruRU = "Рядовой Мерль", koKR = "병사 메를", zhCN = "默尔下士", zhTW = "默爾下士"},
+		zones = {10, 33},
+	},
+	[1424] = {
+		classification = "Rare",
+		level = "15",
+		names = {enUS = "Master Digger", deDE = "Meisterbuddler", esES = "Maestro excavador", esMX = "Maestro excavador", frFR = "Maître Terrassier", ptBR = "Mestre Escavador", ruRU = "Старший землекоп", koKR = "우두머리 채굴꾼", zhCN = "掘地工头目", zhTW = "掘地工頭目"},
+		zones = {40},
 	},
 	[1425] = {
 		classification = "Rare",
@@ -2477,7 +2591,7 @@ rm.npcDB = {
 	[1471] = {
 		faction = "Alliance",
 		level = "46",
-		names = {enUS = "Jannos Ironwill", esES = "Jannos Dolocerado", ptBR = "Jannos Menteférrea", ruRU = "Джаннос Неуступ", koKR = "야노스 아이언윌", zhCN = "加诺斯·铁心", zhTW = "加諾斯·鐵心"},
+		names = {enUS = "Jannos Ironwill", esES = "Jannos Dolocerado", esMX = "Jannos Dolocerado", ptBR = "Jannos Menteférrea", ruRU = "Джаннос Неуступ", koKR = "야노스 아이언윌", zhCN = "加诺斯·铁心", zhTW = "加諾斯·鐵心"},
 		zones = {45},
 	},
 	[1473] = {
@@ -2492,30 +2606,41 @@ rm.npcDB = {
 		names = {enUS = "Rann Flamespinner", esES = "Rann Flamejes", esMX = "Rann Flamejes", ptBR = "Rann Rodachama", ruRU = "Ранн Пламепряд", koKR = "랜 플레임스피너", zhCN = "拉恩·火翼", zhTW = "拉恩·火翼"},
 		zones = {38},
 	},
+	[1487] = {
+		level = "30 - 31",
+		names = {enUS = "Splinter Fist Enslaver", deDE = "Versklaver der Splitterfäuste", esES = "Esclavista Puñastilla", frFR = "Esclavagiste Brisepoing", ptBR = "Escravizador Punhalasca", ruRU = "Поработитель из клана Дробящего Кулака", koKR = "망치주먹일족 노예사냥꾼", zhCN = "裂拳奴役者", zhTW = "裂拳奴役者"},
+		zones = {10},
+	},
 	[1488] = {
 		level = "43 - 44",
-		names = {enUS = "Zanzil Zombie", deDE = "Zombie von Zanzil", esES = "Zombi Zanzil", frFR = "Zombie Zanzil", ptBR = "Zumbi Zanzil", ruRU = "Зомби Занзила", koKR = "잔질 좀비", zhCN = "赞吉尔僵尸", zhTW = "贊吉爾殭屍"},
+		names = {enUS = "Zanzil Zombie", deDE = "Zombie von Zanzil", esES = "Zombi Zanzil", esMX = "Zombi Zanzil", frFR = "Zombie Zanzil", ptBR = "Zumbi Zanzil", ruRU = "Зомби Занзила", koKR = "잔질 좀비", zhCN = "赞吉尔僵尸", zhTW = "贊吉爾殭屍"},
 		zones = {33},
 	},
 	[1489] = {
 		level = "43 - 44",
-		names = {enUS = "Zanzil Hunter", deDE = "Jäger von Zanzil", esES = "Cazador Zanzil", frFR = "Chasseur Zanzil", ptBR = "Caçador Zanzil", ruRU = "Охотник Занзила", koKR = "잔질 사냥꾼", zhCN = "赞吉尔猎人", zhTW = "贊吉爾獵人"},
+		names = {enUS = "Zanzil Hunter", deDE = "Jäger von Zanzil", esES = "Cazador Zanzil", esMX = "Cazador Zanzil", frFR = "Chasseur Zanzil", ptBR = "Caçador Zanzil", ruRU = "Охотник Занзила", koKR = "잔질 사냥꾼", zhCN = "赞吉尔猎人", zhTW = "贊吉爾獵人"},
 		zones = {33},
 	},
 	[1490] = {
 		level = "44",
-		names = {enUS = "Zanzil Witch Doctor", deDE = "Hexendoktor von Zanzil", esES = "Médico brujo Zanzil", frFR = "Sorcier-docteur Zanzil", ptBR = "Mandingueiro Zanzil", ruRU = "Знахарь Занзила", koKR = "잔질 의술사", zhCN = "赞吉尔巫医", zhTW = "贊吉爾巫醫"},
+		names = {enUS = "Zanzil Witch Doctor", deDE = "Hexendoktor von Zanzil", esES = "Médico brujo Zanzil", esMX = "Médico brujo Zanzil", frFR = "Sorcier-docteur Zanzil", ptBR = "Mandingueiro Zanzil", ruRU = "Знахарь Занзила", koKR = "잔질 의술사", zhCN = "赞吉尔巫医", zhTW = "贊吉爾巫醫"},
 		zones = {33},
 	},
 	[1491] = {
 		level = "44",
-		names = {enUS = "Zanzil Naga", deDE = "Naga von Zanzil", esES = "Naga Zanzil", frFR = "Naga Zanzil", ptBR = "Naga Zanzil", ruRU = "Нага Занзила", koKR = "잔질 나가", zhCN = "赞吉尔纳迦", zhTW = "贊吉爾納迦"},
+		names = {enUS = "Zanzil Naga", deDE = "Naga von Zanzil", esES = "Naga Zanzil", esMX = "Naga Zanzil", frFR = "Naga Zanzil", ptBR = "Naga Zanzil", ruRU = "Нага Занзила", koKR = "잔질 나가", zhCN = "赞吉尔纳迦", zhTW = "贊吉爾納迦"},
 		zones = {33},
 	},
 	[1492] = {
 		classification = "Elite",
-		level = "46 - 47",
+		level = "47",
 		names = {enUS = "Gorlash", ruRU = "Горлаш", koKR = "고를라쉬", zhCN = "高拉什", zhTW = "高拉什"},
+		zones = {33},
+	},
+	[1493] = {
+		classification = "Elite",
+		level = "50",
+		names = {enUS = "Mok'rash", ruRU = "Мок'раш", koKR = "모크라쉬", zhCN = "摩卡什", zhTW = "摩卡什"},
 		zones = {33},
 	},
 	[1502] = {
@@ -2662,12 +2787,12 @@ rm.npcDB = {
 	},
 	[1550] = {
 		level = "41 - 42",
-		names = {enUS = "Thrashtail Basilisk", deDE = "Donnerschwanzbasilisk", esES = "Basilisco Colastador", frFR = "Basilic flagelleur", ptBR = "Basilisco Batecauda", ruRU = "Василиск-хвостохлест", koKR = "무쇠꼬리 바실리스크", zhCN = "钢尾蜥蜴", zhTW = "鋼尾蜥蜴"},
+		names = {enUS = "Thrashtail Basilisk", deDE = "Donnerschwanzbasilisk", esES = "Basilisco Colastador", esMX = "Basilisco Colastador", frFR = "Basilic flagelleur", ptBR = "Basilisco Batecauda", ruRU = "Василиск-хвостохлест", koKR = "무쇠꼬리 바실리스크", zhCN = "钢尾蜥蜴", zhTW = "鋼尾蜥蜴"},
 		zones = {33},
 	},
 	[1551] = {
 		level = "43 - 44",
-		names = {enUS = "Ironjaw Basilisk", deDE = "Eisenkieferbasilisk", esES = "Basilisco Quijahierro", frFR = "Basilic gueule de fer", ptBR = "Basilisco Ferroqueixo", ruRU = "Железозубый василиск", koKR = "무쇠턱 바실리스크", zhCN = "铁腭蜥蜴", zhTW = "鐵齶蜥蜴"},
+		names = {enUS = "Ironjaw Basilisk", deDE = "Eisenkieferbasilisk", esES = "Basilisco Quijahierro", esMX = "Basilisco Quijahierro", frFR = "Basilic gueule de fer", ptBR = "Basilisco Ferroqueixo", ruRU = "Железозубый василиск", koKR = "무쇠턱 바실리스크", zhCN = "铁腭蜥蜴", zhTW = "鐵齶蜥蜴"},
 		zones = {33},
 	},
 	[1553] = {
@@ -2690,6 +2815,11 @@ rm.npcDB = {
 		names = {enUS = "Elder Mistvale Gorilla", deDE = "Alter Nebeltalgorilla", esES = "Gorila del Valle Velo de Bruma viejo", esMX = "Gorila Velo de Bruma anciano", frFR = "Ancien gorille de Valbrume", ptBR = "Gorila Ancião do Vale da Névoa", ruRU = "Старая горилла из Мглистой долины", koKR = "덩치큰 안개계곡고릴라", zhCN = "老迈的迷雾谷猩猩", zhTW = "老邁的迷霧谷猩猩"},
 		zones = {33},
 	},
+	[1558] = {
+		level = "42 - 43",
+		names = {enUS = "Silverback Patriarch", deDE = "Silberrückenpatriarch", esES = "Patriarca Lomoplata", esMX = "Patriarca Lomoplata", frFR = "Patriarche Dos argenté", ptBR = "Patriarca Costalva", ruRU = "Среброспин-патриарх", koKR = "은빛털고릴라 우두머리", zhCN = "银背雌猩猩", zhTW = "銀背雌猩猩"},
+		zones = {33},
+	},
 	[1561] = {
 		level = "40 - 41",
 		names = {enUS = "Bloodsail Raider", deDE = "Räuber der Blutsegelbukaniere", esES = "Asaltante Velasangre", esMX = "Asaltante Velasangre", frFR = "Ecumeur de la Voile sanglante", ptBR = "Saqueador da Vela Sangrenta", ruRU = "Налетчик из шайки Кровавого Паруса", koKR = "붉은해적단 약탈자", zhCN = "血帆袭击者", zhTW = "血帆襲擊者"},
@@ -2701,7 +2831,7 @@ rm.npcDB = {
 		zones = {33},
 	},
 	[1563] = {
-		level = "41 - 43",
+		level = "42 - 43",
 		names = {enUS = "Bloodsail Swashbuckler", deDE = "Schwadroneur der Blutsegelbukaniere", esES = "Aventurero Velasangre", esMX = "Espadachín Velasangre", frFR = "Bretteur de la Voile sanglante", ptBR = "Espadachim da Vela Sangrenta", ruRU = "Висельник из шайки Кровавого Паруса", koKR = "붉은해적단 칼잡이", zhCN = "血帆流氓", zhTW = "血帆流氓"},
 		zones = {33},
 	},
@@ -2712,7 +2842,7 @@ rm.npcDB = {
 	},
 	[1565] = {
 		level = "44 - 45",
-		names = {enUS = "Bloodsail Sea Dog", deDE = "Seebär der Blutsegelbukaniere", esES = "Perro de mar Velasangre", frFR = "Loup de mer de la Voile sanglante", ptBR = "Lobo-do-mar da Vela Sangrenta", ruRU = "Морской волк из шайки Кровавого Паруса", koKR = "붉은해적단원", zhCN = "血帆水手", zhTW = "血帆水手"},
+		names = {enUS = "Bloodsail Sea Dog", deDE = "Seebär der Blutsegelbukaniere", esES = "Perro de mar Velasangre", esMX = "Lobo de mar Velasangre", frFR = "Loup de mer de la Voile sanglante", ptBR = "Lobo-do-mar da Vela Sangrenta", ruRU = "Морской волк из шайки Кровавого Паруса", koKR = "붉은해적단원", zhCN = "血帆水手", zhTW = "血帆水手"},
 		zones = {33},
 	},
 	[1632] = {
@@ -2729,7 +2859,7 @@ rm.npcDB = {
 	},
 	[1653] = {
 		level = "44 - 45",
-		names = {enUS = "Bloodsail Elder Magus", deDE = "Hochmagus der Blutsegelbukaniere", esES = "Magus viejo Velasangre", frFR = "Ancien magus de la Voile sanglante", ptBR = "Mago Ancião da Vela Sangrenta", ruRU = "Старший волхв из шайки Кровавого Паруса", koKR = "붉은해적단 장로", zhCN = "血帆大法师", zhTW = "血帆大法師"},
+		names = {enUS = "Bloodsail Elder Magus", deDE = "Hochmagus der Blutsegelbukaniere", esES = "Magus viejo Velasangre", esMX = "Magus viejo Velasangre", frFR = "Ancien magus de la Voile sanglante", ptBR = "Mago Ancião da Vela Sangrenta", ruRU = "Старший волхв из шайки Кровавого Паруса", koKR = "붉은해적단 장로", zhCN = "血帆大法师", zhTW = "血帆大法師"},
 		zones = {33},
 	},
 	[1654] = {
@@ -2786,7 +2916,7 @@ rm.npcDB = {
 	[1666] = {
 		classification = "Elite",
 		level = "27",
-		names = {enUS = "Kam Deepfury", esES = "Kam Furiahonda", ptBR = "Kam Fundafúria", ruRU = "Кам Гневливый", koKR = "캄 딥퓨리", zhCN = "卡姆·深怒", zhTW = "卡姆·深怒"},
+		names = {enUS = "Kam Deepfury", esES = "Kam Furiahonda", esMX = "Kam Furiahonda", ptBR = "Kam Fundafúria", ruRU = "Кам Гневливый", koKR = "캄 딥퓨리", zhCN = "卡姆·深怒", zhTW = "卡姆·深怒"},
 		zones = {717},
 	},
 	[1669] = {
@@ -2831,7 +2961,7 @@ rm.npcDB = {
 	[1683] = {
 		faction = "Alliance",
 		level = "15",
-		names = {enUS = "Warg Deepwater", esES = "Warg Aguahonda", ptBR = "Warg Aguafunda", ruRU = "Варг Рыбовод", koKR = "워그 딥워터", zhCN = "瓦格·深水", zhTW = "瓦格·深水"},
+		names = {enUS = "Warg Deepwater", esES = "Warg Aguahonda", esMX = "Warg Aguahonda", ptBR = "Warg Aguafunda", ruRU = "Варг Рыбовод", koKR = "워그 딥워터", zhCN = "瓦格·深水", zhTW = "瓦格·深水"},
 		zones = {38},
 	},
 	[1684] = {
@@ -2859,7 +2989,7 @@ rm.npcDB = {
 	[1696] = {
 		classification = "Elite",
 		level = "24",
-		names = {enUS = "Targorr the Dread", deDE = "Targorr der Schreckliche", esES = "Targor el Pavoroso", frFR = "Targorr le Terrifiant", ptBR = "Targorr, o Horror", ruRU = "Таргорр Ужасный", koKR = "흉악범 타고르", zhCN = "可怕的塔格尔", zhTW = "可怕的塔高爾"},
+		names = {enUS = "Targorr the Dread", deDE = "Targorr der Schreckliche", esES = "Targor el Pavoroso", esMX = "Targorr el Pavoroso", frFR = "Targorr le Terrifiant", ptBR = "Targorr, o Horror", ruRU = "Таргорр Ужасный", koKR = "흉악범 타고르", zhCN = "可怕的塔格尔", zhTW = "可怕的塔高爾"},
 		zones = {717},
 	},
 	[1698] = {
@@ -2889,7 +3019,7 @@ rm.npcDB = {
 	[1702] = {
 		faction = "Alliance",
 		level = "24",
-		names = {enUS = "Bronk Guzzlegear", esES = "Bronk Comengranaje", ptBR = "Bronk Gargrenagem", ruRU = "Бронк Пропойца", koKR = "브롱크 거즐기어", zhCN = "布隆克", zhTW = "布隆克"},
+		names = {enUS = "Bronk Guzzlegear", esES = "Bronk Comengranaje", esMX = "Bronk Comengranaje", ptBR = "Bronk Gargrenagem", ruRU = "Бронк Пропойца", koKR = "브롱크 거즐기어", zhCN = "布隆克", zhTW = "布隆克"},
 		zones = {1},
 	},
 	[1703] = {
@@ -2913,7 +3043,7 @@ rm.npcDB = {
 	[1708] = {
 		classification = "Elite",
 		level = "24 - 25",
-		names = {enUS = "Defias Inmate", deDE = "Verurteilter Defias", esES = "Recluso Defias", frFR = "Interné défias", ptBR = "Recluso Défias", ruRU = "Заключенный из Братства Справедливости", koKR = "데피아즈단 전과자", zhCN = "迪菲亚狱友", zhTW = "迪菲亞獄友"},
+		names = {enUS = "Defias Inmate", deDE = "Verurteilter Defias", esES = "Recluso Defias", esMX = "Recluso Defias", frFR = "Interné défias", ptBR = "Recluso Défias", ruRU = "Заключенный из Братства Справедливости", koKR = "데피아즈단 전과자", zhCN = "迪菲亚狱友", zhTW = "迪菲亞獄友"},
 		zones = {717},
 	},
 	[1711] = {
@@ -2924,7 +3054,7 @@ rm.npcDB = {
 	},
 	[1713] = {
 		level = "42 - 43",
-		names = {enUS = "Elder Shadowmaw Panther", deDE = "Alter Schattentatzenpanther", esES = "Pantera Faucesombría vieja", frFR = "Ancienne panthère Ombregueule", ptBR = "Pantera Umbragorja Anciã", ruRU = "Старая тенебрюхая пантера", koKR = "덩치큰 그림자퓨마", zhCN = "老年深喉猎豹", zhTW = "老年深喉獵豹"},
+		names = {enUS = "Elder Shadowmaw Panther", deDE = "Alter Schattentatzenpanther", esES = "Pantera Faucesombría vieja", esMX = "Pantera Faucesombría vieja", frFR = "Ancienne panthère Ombregueule", ptBR = "Pantera Umbragorja Anciã", ruRU = "Старая тенебрюхая пантера", koKR = "덩치큰 그림자퓨마", zhCN = "老年深喉猎豹", zhTW = "老年深喉獵豹"},
 		zones = {33},
 	},
 	[1715] = {
@@ -3004,7 +3134,7 @@ rm.npcDB = {
 	},
 	[1755] = {
 		level = "30",
-		names = {enUS = "Marzon the Silent Blade", deDE = "Marzon die Stille Klinge", esES = "Marzon el Filo Silencioso", frFR = "Marzon Lame silencieuse", ptBR = "Marzon, a Lâmina Silente", ruRU = "Марзон Бесшумный Клинок", koKR = "소리없는검객 마르존", zhCN = "沉默之刃马尔松", zhTW = "沉默之刃馬爾松"},
+		names = {enUS = "Marzon the Silent Blade", deDE = "Marzon die Stille Klinge", esES = "Marzon el Filo Silencioso", esMX = "Marzon el Filo Silencioso", frFR = "Marzon Lame silencieuse", ptBR = "Marzon, a Lâmina Silente", ruRU = "Марзон Бесшумный Клинок", koKR = "소리없는검객 마르존", zhCN = "沉默之刃马尔松", zhTW = "沉默之刃馬爾松"},
 		zones = {1519},
 	},
 	[1763] = {
@@ -3098,6 +3228,12 @@ rm.npcDB = {
 		names = {enUS = "Skeletal Executioner", deDE = "Skeletthenker", esES = "Ejecutor esquelético", esMX = "Verdugo esquelético", frFR = "Bourreau Squelette", ptBR = "Carrasco Descarnado", ruRU = "Скелет-палач", koKR = "해골 사형집행인", zhCN = "骷髅刽子手", zhTW = "骷髏劊子手"},
 		zones = {28},
 	},
+	[1788] = {
+		classification = "Elite",
+		level = "56 - 57",
+		names = {enUS = "Skeletal Warlord", deDE = "Skelettkriegsherr", esES = "Señor de la Guerra esquelético", esMX = "Señor de la guerra esquelético", frFR = "Chef de guerre Squelette", ptBR = "Senhor da Guerra Descarnado", ruRU = "Скелет-вождь", koKR = "해골 사령관", zhCN = "骷髅军官", zhTW = "骷髏軍官"},
+		zones = {28},
+	},
 	[1789] = {
 		level = "55 - 56",
 		names = {enUS = "Skeletal Acolyte", deDE = "Skelettakolyth", esES = "Acólito esquelético", esMX = "Acólito esquelético", frFR = "Acolyte Squelette", ptBR = "Acólito Descarnado", ruRU = "Скелет-послушник", koKR = "해골 수행사제", zhCN = "骷髅侍僧", zhTW = "骷髏侍僧"},
@@ -3106,6 +3242,11 @@ rm.npcDB = {
 	[1791] = {
 		level = "50 - 52",
 		names = {enUS = "Slavering Ghoul", deDE = "Sabbernder Ghul", esES = "Necrófago esclavizante", esMX = "Necrófago esclavizante", frFR = "Goule écumante", ptBR = "Carniçal Salivante", ruRU = "Слюнявый вурдалак", koKR = "걸신들린 구울", zhCN = "被奴役的食尸鬼", zhTW = "被奴役的食屍鬼"},
+		zones = {28},
+	},
+	[1793] = {
+		level = "54 - 55",
+		names = {enUS = "Rotting Ghoul", deDE = "Faulender Ghul", esES = "Necrófago putrefacto", esMX = "Necrófago en podredumbre", frFR = "Goule purulente", ptBR = "Carniçal Apodrecido", ruRU = "Гниющий вурдалак", koKR = "썩어가는 구울", zhCN = "腐烂的食尸鬼", zhTW = "腐爛的食屍鬼"},
 		zones = {28},
 	},
 	[1794] = {
@@ -3118,10 +3259,31 @@ rm.npcDB = {
 		names = {enUS = "Searing Ghoul", deDE = "Sengender Ghul", esES = "Necrófago abrasador", esMX = "Necrófago abrasador", frFR = "Goule incendiaire", ptBR = "Carniçal Ardente", ruRU = "Опаляющий вурдалак", koKR = "불타죽은 구울", zhCN = "灼热的食尸鬼", zhTW = "灼熱的食屍鬼"},
 		zones = {28},
 	},
+	[1796] = {
+		level = "55 - 56",
+		names = {enUS = "Freezing Ghoul", deDE = "Eiskalter Ghul", esES = "Necrófago gélido", frFR = "Goule glaciale", ptBR = "Carniçal Friento", ruRU = "Леденящий вурдалак", koKR = "얼어죽은 구울", zhCN = "冰冷的食尸鬼", zhTW = "冰冷的食屍鬼"},
+		zones = {28},
+	},
 	[1797] = {
 		level = "12 - 13",
 		names = {enUS = "Giant Grizzled Bear", deDE = "Ergrauter Riesenbär", esES = "Grisoso gigante", esMX = "Oso grisáceo gigante", frFR = "Vieil ours géant", ptBR = "Urso Cinzento Gigante", ruRU = "Гигантский седой медведь", koKR = "거대한 불곰", zhCN = "巨型灰斑熊", zhTW = "巨型灰斑熊"},
 		zones = {130},
+	},
+	[1802] = {
+		level = "56 - 58",
+		names = {enUS = "Hungering Wraith", deDE = "Hungerndes Gespenst", esES = "Espectro hambriento", esMX = "Ánima hambrienta", frFR = "Ame en peine affamée", ptBR = "Assombração Voraz", ruRU = "Алчущий призрак", koKR = "굶주린 망령", zhCN = "饥饿的鬼魂", zhTW = "饑餓的鬼魂"},
+		zones = {28},
+	},
+	[1804] = {
+		level = "56 - 57",
+		names = {enUS = "Wailing Death", deDE = "Klagender Tod", esES = "Muerte de los Lamentos", esMX = "Muerte gemebunda", frFR = "Morte gémissante", ptBR = "Morte Lamentosa", ruRU = "Вопящая Смерть", koKR = "울부짖는 망자", zhCN = "哀嚎的死者", zhTW = "哀嚎的死者"},
+		zones = {28},
+	},
+	[1805] = {
+		classification = "Elite",
+		level = "56 - 57",
+		names = {enUS = "Flesh Golem", deDE = "Fleischgolem", esES = "Gólem de carne", esMX = "Gólem de carne", frFR = "Golem de chair", ptBR = "Golem de Carne", ruRU = "Мясной голем", koKR = "살덩어리 골렘", zhCN = "血肉傀儡", zhTW = "血肉傀儡"},
+		zones = {28},
 	},
 	[1806] = {
 		level = "54 - 55",
@@ -3131,6 +3293,41 @@ rm.npcDB = {
 	[1808] = {
 		level = "55 - 56",
 		names = {enUS = "Devouring Ooze", deDE = "Verschlingender Brühschlammer", esES = "Moco devorador", esMX = "Moco devorador", frFR = "Limon dévorant", ptBR = "Gosma Devoradora", ruRU = "Всепожирающий слизнюк", koKR = "포식성 수액괴물", zhCN = "吞噬淤泥怪", zhTW = "吞噬淤泥怪"},
+		zones = {28},
+	},
+	[1809] = {
+		level = "50 - 52",
+		names = {enUS = "Carrion Vulture", deDE = "Aasgeier", esES = "Buitre carroñero", esMX = "Buitre carroñero", frFR = "Vautour putride", ptBR = "Abutre Carniceiro", ruRU = "Падальщик", koKR = "청소부 독수리", zhCN = "食腐秃鹫", zhTW = "食腐禿鷲"},
+		zones = {28, 85},
+	},
+	[1811] = {
+		level = "56 - 58",
+		names = {enUS = "Plaguewing Vulture", deDE = "Pestschwingengeier", esES = "Buitre Alapeste", esMX = "Buitre Alapeste", frFR = "Vautour pestaile", ptBR = "Abutre Pestilento", ruRU = "Чумокрылый стервятник", koKR = "썩은날개 독수리", zhCN = "瘟疫秃鹫", zhTW = "瘟疫禿鷲"},
+		zones = {28},
+	},
+	[1812] = {
+		level = "55 - 56",
+		names = {enUS = "Rotting Behemoth", deDE = "Faulendes Ungetüm", esES = "Benemoth putrefacto", esMX = "Behemoth en podredumbre", frFR = "Béhémoth pourrissant", ptBR = "Beemote Apodrecido", ruRU = "Гниющее чудище", koKR = "썩어가는 늪괴물", zhCN = "腐烂的巨兽", zhTW = "腐爛的巨獸"},
+		zones = {28},
+	},
+	[1813] = {
+		level = "56 - 57",
+		names = {enUS = "Decaying Horror", deDE = "Verfallender Schrecken", esES = "Horror en descomposición", esMX = "Horror putrefacto", frFR = "Horreur décomposée", ptBR = "Terror em Decomposição", ruRU = "Гниющий ужас", koKR = "부패한 늪괴물", zhCN = "枯萎的恐兽", zhTW = "枯萎的恐獸"},
+		zones = {28, 139},
+	},
+	[1815] = {
+		level = "51 - 52",
+		names = {enUS = "Diseased Black Bear", deDE = "Kranker Schwarzbär", esES = "Oso negro malsano", esMX = "Oso negro malsano", frFR = "Ours noir malade", ptBR = "Urso Preto Doente", ruRU = "Больной черный медведь", koKR = "오염된 흑곰", zhCN = "生病的黑熊", zhTW = "生病的黑熊"},
+		zones = {28, 85},
+	},
+	[1816] = {
+		level = "55 - 56",
+		names = {enUS = "Diseased Grizzly", deDE = "Kranker Grizzly", esES = "Grisezno malsano", esMX = "Oso pardo malsano", frFR = "Grizzly malade", ptBR = "Urso-cinzento Doente", ruRU = "Болезненный гризли", koKR = "오염된 불곰", zhCN = "生病的灰熊", zhTW = "生病的灰熊"},
+		zones = {28},
+	},
+	[1817] = {
+		level = "53 - 54",
+		names = {enUS = "Diseased Wolf", deDE = "Kranker Wolf", esES = "Lobo malsano", esMX = "Lobo malsano", frFR = "Loup malade", ptBR = "Lobo Doente", ruRU = "Больной волк", koKR = "역병에 걸린 늑대", zhCN = "生病的狼", zhTW = "生病的狼"},
 		zones = {28},
 	},
 	[1821] = {
@@ -3148,15 +3345,60 @@ rm.npcDB = {
 		names = {enUS = "Plague Lurker", deDE = "Seuchenlauerer", esES = "Rondador de la Peste", esMX = "Rondador de peste", frFR = "Rôdeuse pestilentielle", ptBR = "Tocaieira Pestilenta", ruRU = "Чумной воронковый паук", koKR = "돌연변이 늑대거미", zhCN = "瘟疫潜伏者", zhTW = "瘟疫潛伏者"},
 		zones = {28},
 	},
+	[1826] = {
+		level = "55 - 56",
+		names = {enUS = "Scarlet Mage", deDE = "Scharlachroter Magier", esES = "Mago Escarlata", esMX = "Mago Escarlata", frFR = "Mage écarlate", ptBR = "Mago Escarlate", ruRU = "Маг из Алого ордена", koKR = "붉은십자군 마법사", zhCN = "血色法师", zhTW = "血色法師"},
+		zones = {28},
+	},
+	[1827] = {
+		classification = "Elite",
+		level = "55 - 56",
+		names = {enUS = "Scarlet Sentinel", deDE = "Scharlachrote Schildwache", esES = "Centinela Escarlata", esMX = "Centinela Escarlata", frFR = "Sentinelle écarlate", ptBR = "Sentinela Escarlate", ruRU = "Часовой из Алого ордена", koKR = "붉은십자군 파수꾼", zhCN = "血色徘徊者", zhTW = "血色徘徊者"},
+		zones = {28},
+	},
 	[1831] = {
 		level = "52 - 53",
 		names = {enUS = "Scarlet Hunter", deDE = "Scharlachroter Jäger", esES = "Cazador Escarlata", esMX = "Cazador Escarlata", frFR = "Chasseur écarlate", ptBR = "Caçador Escarlate", ruRU = "Охотник из Алого ордена", koKR = "붉은십자군 사냥꾼", zhCN = "血色猎人", zhTW = "血色獵人"},
+		zones = {28},
+	},
+	[1833] = {
+		level = "54 - 55",
+		names = {enUS = "Scarlet Knight", deDE = "Scharlachroter Ritter", esES = "Caballero Escarlata", esMX = "Caballero Escarlata", frFR = "Chevalier écarlate", ptBR = "Cavaleiro Escarlate", ruRU = "Рыцарь из Алого ордена", koKR = "붉은십자군 기사", zhCN = "血色骑士", zhTW = "血色騎士"},
 		zones = {28},
 	},
 	[1834] = {
 		classification = "Elite",
 		level = "55 - 56",
 		names = {enUS = "Scarlet Paladin", deDE = "Scharlachroter Paladin", esES = "Paladín Escarlata", esMX = "Paladín Escarlata", frFR = "Paladin écarlate", ptBR = "Paladino Escarlate", ruRU = "Паладин из Алого ордена", koKR = "붉은십자군 성기사", zhCN = "血色圣骑士", zhTW = "血色聖騎士"},
+		zones = {28},
+	},
+	[1835] = {
+		level = "53 - 54",
+		names = {enUS = "Scarlet Invoker", deDE = "Scharlachroter Herbeirufer", esES = "Invocador Escarlata", esMX = "Convocador Escarlata", frFR = "Conjureur écarlate", ptBR = "Evocador Escarlate", ruRU = "Призыватель духов из Алого ордена", koKR = "붉은십자군 기원사", zhCN = "血色祈求者", zhTW = "血色祈求者"},
+		zones = {28},
+	},
+	[1836] = {
+		classification = "Elite",
+		level = "57 - 58",
+		names = {enUS = "Scarlet Cavalier", deDE = "Scharlachroter Chevalier", esES = "Hidalgo Escarlata", esMX = "Hidalgo Escarlata", frFR = "Cavalier écarlate", ptBR = "Fidalgo Escarlate", ruRU = "Кавалерист из Алого ордена", koKR = "붉은십자군 근위병", zhCN = "血色骑兵", zhTW = "血色騎兵"},
+		zones = {28},
+	},
+	[1844] = {
+		classification = "Rare",
+		level = "58",
+		names = {enUS = "Foreman Marcrid", deDE = "Großknecht Marcrid", esES = "Supervisor Marcrid", esMX = "Supervisor Marcrid", frFR = "Contremaître Marcrid", ptBR = "Encarregado Marcrid", ruRU = "Штейгер Маркрид", koKR = "현장감독 마크리드", zhCN = "工头玛希瑞德", zhTW = "工頭瑪希瑞德"},
+		zones = {28},
+	},
+	[1846] = {
+		classification = "Elite",
+		level = "61",
+		names = {enUS = "High Protector Lorik", deDE = "Hochbeschützer Lorik", esES = "Sumo Protector Lorik", esMX = "Sumo Protector Lorik", frFR = "Haut Protecteur Lorik", ptBR = "Sumo Protetor Lorik", ruRU = "Верховный заступник Лорик", koKR = "수호대장 로릭", zhCN = "保卫者洛瑞克", zhTW = "保衛者洛瑞克"},
+		zones = {28},
+	},
+	[1852] = {
+		classification = "Elite",
+		level = "61",
+		names = {enUS = "Araj the Summoner", deDE = "Araj der Beschwörer", esES = "Araj el Invocador", esMX = "Araj el Invocador", frFR = "Araj l'Invocateur", ptBR = "Araj, o Evocador", ruRU = "Араж Призыватель", koKR = "소환사 아라즈", zhCN = "召唤者阿拉基", zhTW = "召喚者阿拉基"},
 		zones = {28},
 	},
 	[1853] = {
@@ -3176,7 +3418,6 @@ rm.npcDB = {
 		zones = {130},
 	},
 	[1867] = {
-		faction = "Alliance",
 		level = "13 - 14",
 		names = {enUS = "Dalaran Apprentice", deDE = "Lehrling von Dalaran", esES = "Aprendiz Dalaran", esMX = "Aprendiz de Dalaran", frFR = "Apprenti de Dalaran", ptBR = "Aprendiz de Dalaran", ruRU = "Даларанский ученик", koKR = "달라란 수습마법사", zhCN = "达拉然学徒", zhTW = "達拉然學徒"},
 		zones = {130},
@@ -3196,13 +3437,23 @@ rm.npcDB = {
 		names = {enUS = "Hand of Ravenclaw", deDE = "Hand von Rabenklaue", esES = "Mano de Corvozarpa", esMX = "Mano de Corvozarpa", frFR = "Main de Ravenclaw", ptBR = "Mão de Corvinalle", ruRU = "Длань Когтя Ворона", koKR = "까마귀발톱 심복", zhCN = "鸦爪之手", zhTW = "鴉爪之手"},
 		zones = {130},
 	},
+	[1883] = {
+		level = "55 - 57",
+		names = {enUS = "Scarlet Worker", deDE = "Scharlachroter Tagelöhner", esES = "Trabajador Escarlata", esMX = "Trabajador Escarlata", frFR = "Ouvrier écarlate", ptBR = "Trabalhador Escarlate", ruRU = "Рабочий из Алого Ордена", koKR = "붉은십자군 노동자", zhCN = "血色工人", zhTW = "血色工人"},
+		zones = {28},
+	},
 	[1884] = {
 		level = "54 - 56",
 		names = {enUS = "Scarlet Lumberjack", deDE = "Scharlachroter Holzfäller", esES = "Leñador Escarlata", esMX = "Leñador Escarlata", frFR = "Bûcheron écarlate", ptBR = "Lenhador Escarlate", ruRU = "Дровосек из Алого ордена", koKR = "붉은십자군 벌목꾼", zhCN = "血色伐木工", zhTW = "血色伐木工"},
 		zones = {28},
 	},
+	[1885] = {
+		classification = "Rare",
+		level = "58 - 59",
+		names = {enUS = "Scarlet Smith", deDE = "Scharlachroter Schmied", esES = "Herrero Escarlata", esMX = "Herrero Escarlata", frFR = "Forgeron écarlate", ptBR = "Ferreiro Escarlate", ruRU = "Кузнец из Алого ордена", koKR = "붉은십자군 대장장이", zhCN = "血色铁匠", zhTW = "血色鐵匠"},
+		zones = {28},
+	},
 	[1888] = {
-		faction = "Alliance",
 		level = "18 - 19",
 		names = {enUS = "Dalaran Watcher", deDE = "Behüter von Dalaran", esES = "Vigilante Dalaran", esMX = "Vigía de Dalaran", frFR = "Gardien de Dalaran", ptBR = "Vigia de Dalaran", ruRU = "Даларанский дозорный", koKR = "달라란 파수꾼", zhCN = "达拉然卫士", zhTW = "達拉然衛士"},
 		zones = {130},
@@ -3291,6 +3542,13 @@ rm.npcDB = {
 		names = {enUS = "Dalaran Conjuror", deDE = "Herbeizauberer von Dalaran", esES = "Conjurador Dalaran", esMX = "Conjuradora de Dalaran", frFR = "Conjurateur de Dalaran", ptBR = "Conjurador de Dalaran", ruRU = "Даларанский окудник", koKR = "달라란 요술사", zhCN = "达拉然咒术师", zhTW = "達拉然咒術師"},
 		zones = {130},
 	},
+	[1920] = {
+		classification = "Rare",
+		faction = "Alliance",
+		level = "21",
+		names = {enUS = "Dalaran Spellscribe", deDE = "Zauberschreiber von Dalaran", esES = "Escribachizo Dalaran", esMX = "Escribachizo de Dalaran", frFR = "Copiste de Dalaran", ptBR = "Escriba Mágico de Dalaran", ruRU = "Даларанский чарокнижник", koKR = "달라란 역술사", zhCN = "达拉然书记员", zhTW = "達拉然書記員"},
+		zones = {130},
+	},
 	[1922] = {
 		level = "7 - 8",
 		names = {enUS = "Gray Forest Wolf", deDE = "Grauer Forstwolf", esES = "Lobo gris del bosque", esMX = "Lobo grisáceo del bosque", frFR = "Loup forestier gris", ptBR = "Lobo Cinza da Floresta", ruRU = "Серый лесной волк", koKR = "회색 숲늑대", zhCN = "森林灰狼", zhTW = "森林灰狼"},
@@ -3314,6 +3572,12 @@ rm.npcDB = {
 	[1935] = {
 		level = "5 - 6",
 		names = {enUS = "Tirisfal Farmhand", deDE = "Landarbeiter von Tirisfal", esES = "Mozo de labranza de Tirisfal", esMX = "Mozo de labranza de Tirisfal", frFR = "Journalier de Tirisfal", ptBR = "Lavrador de Tirisfal", ruRU = "Тирисфальский батрак", koKR = "티리스팔 농장 일꾼", zhCN = "提瑞斯法雇农", zhTW = "提里斯法雇農"},
+		zones = {85},
+	},
+	[1936] = {
+		classification = "Rare",
+		level = "8",
+		names = {enUS = "Farmer Solliden", deDE = "Bauer Solliden", esES = "Granjero Solliden", esMX = "Granjero Solliden", frFR = "Fermier de Solliden", ptBR = "Fazendeiro Solliden", ruRU = "Фермер Соллиден", koKR = "농부 솔리덴", zhCN = "农夫索利丹", zhTW = "農夫索利丹"},
 		zones = {85},
 	},
 	[1937] = {
@@ -3422,7 +3686,7 @@ rm.npcDB = {
 	},
 	[1981] = {
 		level = "10",
-		names = {enUS = "Dark Iron Ambusher", deDE = "Wegelagerer der Dunkeleisenzwerge", esES = "Emboscador Hierro Negro", frFR = "Embusqué Sombrefer", ptBR = "Emboscador Ferro Negro", ruRU = "Душитель из клана Черного Железа", koKR = "검은무쇠 복병", zhCN = "黑铁伏击者", zhTW = "黑鐵伏擊者"},
+		names = {enUS = "Dark Iron Ambusher", deDE = "Wegelagerer der Dunkeleisenzwerge", esES = "Emboscador Hierro Negro", esMX = "Emboscador Hierro Negro", frFR = "Embusqué Sombrefer", ptBR = "Emboscador Ferro Negro", ruRU = "Душитель из клана Черного Железа", koKR = "검은무쇠 복병", zhCN = "黑铁伏击者", zhTW = "黑鐵伏擊者"},
 		zones = {38},
 	},
 	[1983] = {
@@ -3530,6 +3794,11 @@ rm.npcDB = {
 		names = {enUS = "Gnarlpine Avenger", deDE = "Rächer der Knarzklauen", esES = "Vengador Tuercepinos", esMX = "Vengador Tuercepinos", frFR = "Vengeur Pin-tordu", ptBR = "Vingador Masca-pinho", ruRU = "Мститель из племени Кривой Сосны", koKR = "나무옹이일족 복수자", zhCN = "瘤背复仇者", zhTW = "瘤背復仇者"},
 		zones = {141},
 	},
+	[2014] = {
+		level = "10 - 11",
+		names = {enUS = "Gnarlpine Totemic", deDE = "Totemiker der Knarzklauen", esES = "Totémico Tuercepinos", esMX = "Totémico Tuercepinos", frFR = "Totémique Pin-tordu", ptBR = "Totemista Masca-pinho", ruRU = "Тотемист из племени Кривой Сосны", koKR = "나무옹이일족 토템술사", zhCN = "瘤背图腾师", zhTW = "瘤背圖騰師"},
+		zones = {141},
+	},
 	[2015] = {
 		level = "8 - 9",
 		names = {enUS = "Bloodfeather Harpy", deDE = "Harpyie der Blutfedern", esES = "Arpía Sangrepluma", esMX = "Arpía Sangrepluma", frFR = "Harpie Plumesang", ptBR = "Harpia Plumassangue", ruRU = "Гарпия из стаи Кровавого Пера", koKR = "붉은깃털하피", zhCN = "血羽鹰身人", zhTW = "血羽鷹身人"},
@@ -3558,11 +3827,6 @@ rm.npcDB = {
 	[2021] = {
 		level = "11",
 		names = {enUS = "Bloodfeather Matriarch", deDE = "Matriarchin der Blutfedern", esES = "Matriarca Sangrepluma", esMX = "Matriarca Sangrepluma", frFR = "Matriarche Plumesang", ptBR = "Matriarca Plumassangue", ruRU = "Матриарх стаи Кровавого Пера", koKR = "붉은깃털일족 우두머리", zhCN = "血羽女族长", zhTW = "血羽女族長"},
-		zones = {141},
-	},
-	[2022] = {
-		level = "5 - 6",
-		names = {enUS = "Timberling", deDE = "Bäumling", esES = "Brezomadera", esMX = "Brezomadera", frFR = "Sylvain", ptBR = "Muscoide", ruRU = "Древесник", koKR = "나무괴물", zhCN = "林精", zhTW = "林精"},
 		zones = {141},
 	},
 	[2025] = {
@@ -3651,6 +3915,12 @@ rm.npcDB = {
 		names = {enUS = "Councilman Wilhelm", deDE = "Ratsherr Wilhelm", esES = "Consejero Fijalontad", esMX = "Consejero Wilhelm", frFR = "Conseiller Wilhelm", ptBR = "Conselheiro Wilhelm", ruRU = "Член совета Вильгельм", koKR = "원로원 빌헬름", zhCN = "议员维尔海姆", zhTW = "議員維爾海姆"},
 		zones = {130},
 	},
+	[2064] = {
+		classification = "Elite",
+		level = "13",
+		names = {enUS = "Councilman Hartin", deDE = "Ratsherr Hartin", esES = "Consejero Hartin", esMX = "Consejero Hartin", frFR = "Conseiller Hartin", ptBR = "Conselheiro Hartin", ruRU = "Член совета Хартин", koKR = "원로원 하틴", zhCN = "议员哈尔丁", zhTW = "議員哈爾丁"},
+		zones = {130},
+	},
 	[2065] = {
 		classification = "Elite",
 		level = "13",
@@ -3687,7 +3957,7 @@ rm.npcDB = {
 	},
 	[2071] = {
 		level = "19 - 20",
-		names = {enUS = "Moonstalker Matriarch", deDE = "Mondpirschermatriarchin", esES = "Matriarca Acechalunas", frFR = "Matriarche traquelune", ptBR = "Matriarca Espreitaluna", ruRU = "Лунопард-матриарх", koKR = "우두머리 달표범", zhCN = "月夜雌虎", zhTW = "月夜雌虎"},
+		names = {enUS = "Moonstalker Matriarch", deDE = "Mondpirschermatriarchin", esES = "Matriarca Acechalunas", esMX = "Matriarca Acechalunas", frFR = "Matriarche traquelune", ptBR = "Matriarca Espreitaluna", ruRU = "Лунопард-матриарх", koKR = "우두머리 달표범", zhCN = "月夜雌虎", zhTW = "月夜雌虎"},
 		zones = {148},
 	},
 	[2089] = {
@@ -3736,7 +4006,6 @@ rm.npcDB = {
 		zones = {85},
 	},
 	[2120] = {
-		faction = "Alliance",
 		level = "22",
 		names = {enUS = "Archmage Ataeric", deDE = "Erzmagier Ataeric", esES = "Archimago Ataeric", esMX = "Archimago Ataeric", frFR = "Archimage Ataeric", ptBR = "Arquimago Ataeric", ruRU = "Верховный маг Атаерик", koKR = "대마법사 아테릭", zhCN = "大法师阿塔瑞克", zhTW = "大法師阿塔瑞克"},
 		zones = {130},
@@ -3755,7 +4024,7 @@ rm.npcDB = {
 	},
 	[2149] = {
 		level = "14",
-		names = {enUS = "Dark Iron Raider", deDE = "Räuber der Dunkeleisenzwerge", esES = "Asantante Hierro Negro", frFR = "Ecumeur Sombrefer", ptBR = "Saqueador Ferro Negro", ruRU = "Налетчик из клана Черного Железа", koKR = "검은무쇠 약탈자", zhCN = "黑铁袭击者", zhTW = "黑鐵襲擊者"},
+		names = {enUS = "Dark Iron Raider", deDE = "Räuber der Dunkeleisenzwerge", esES = "Asantante Hierro Negro", esMX = "Asaltante Hierro Negro", frFR = "Ecumeur Sombrefer", ptBR = "Saqueador Ferro Negro", ruRU = "Налетчик из клана Черного Железа", koKR = "검은무쇠 약탈자", zhCN = "黑铁袭击者", zhTW = "黑鐵襲擊者"},
 		zones = {38},
 	},
 	[2152] = {
@@ -3775,17 +4044,17 @@ rm.npcDB = {
 	},
 	[2158] = {
 		level = "18 - 19",
-		names = {enUS = "Gravelflint Scout", deDE = "Späher der Kieselsplittertroggs", esES = "Explorador Gravacal", frFR = "Eclaireur des Gravières", ptBR = "Batedor Pedrarneira", ruRU = "Разведчик из племени Золотоносного Песка", koKR = "자갈부싯돌일족 정찰병", zhCN = "砂石斥候", zhTW = "砂石斥候"},
+		names = {enUS = "Gravelflint Scout", deDE = "Späher der Kieselsplittertroggs", esES = "Explorador Gravacal", esMX = "Explorador Gravacal", frFR = "Eclaireur des Gravières", ptBR = "Batedor Pedrarneira", ruRU = "Разведчик из племени Золотоносного Песка", koKR = "자갈부싯돌일족 정찰병", zhCN = "砂石斥候", zhTW = "砂石斥候"},
 		zones = {148},
 	},
 	[2159] = {
 		level = "19 - 20",
-		names = {enUS = "Gravelflint Bonesnapper", deDE = "Knochenknacker der Kieselsplittertroggs", esES = "Partehuesos Gravacal", frFR = "Briseur d’os des Gravières", ptBR = "Quebraossos Pedrarneira", ruRU = "Костегрыз из племени Золотого Песка", koKR = "자갈부싯돌일족 망치잡이", zhCN = "砂石断骨者", zhTW = "砂石斷骨者"},
+		names = {enUS = "Gravelflint Bonesnapper", deDE = "Knochenknacker der Kieselsplittertroggs", esES = "Partehuesos Gravacal", esMX = "Cascahuesos Gravacal", frFR = "Briseur d’os des Gravières", ptBR = "Quebraossos Pedrarneira", ruRU = "Костегрыз из племени Золотого Песка", koKR = "자갈부싯돌일족 망치잡이", zhCN = "砂石断骨者", zhTW = "砂石斷骨者"},
 		zones = {148},
 	},
 	[2160] = {
 		level = "20 - 21",
-		names = {enUS = "Gravelflint Geomancer", deDE = "Geomant der Kieselsplittertroggs", esES = "Geomántico Gravacal", frFR = "Géomancien des Gravières", ptBR = "Geomante Pedrarneira", ruRU = "Геомант из племени Золотого Песка", koKR = "자갈부싯돌일족 흙점쟁이", zhCN = "砂石地占师", zhTW = "砂石地占師"},
+		names = {enUS = "Gravelflint Geomancer", deDE = "Geomant der Kieselsplittertroggs", esES = "Geomántico Gravacal", esMX = "Geomántico Gravacal", frFR = "Géomancien des Gravières", ptBR = "Geomante Pedrarneira", ruRU = "Геомант из племени Золотого Песка", koKR = "자갈부싯돌일족 흙점쟁이", zhCN = "砂石地占师", zhTW = "砂石地占師"},
 		zones = {148},
 	},
 	[2163] = {
@@ -3826,12 +4095,18 @@ rm.npcDB = {
 	},
 	[2170] = {
 		level = "18 - 19",
-		names = {enUS = "Blackwood Ursa", deDE = "Ursa der Schwarzfelle", esES = "Ursa Bosque Negro", frFR = "Ursa Noirbois", ptBR = "Ursino Bosquenero", ruRU = "Фурболг из племени Чернолесья", koKR = "검은나무일족 펄볼그", zhCN = "黑木巨熊怪", zhTW = "黑木巨熊怪"},
+		names = {enUS = "Blackwood Ursa", deDE = "Ursa der Schwarzfelle", esES = "Ursa Bosque Negro", esMX = "Ursa Bosque Negro", frFR = "Ursa Noirbois", ptBR = "Ursino Bosquenero", ruRU = "Фурболг из племени Чернолесья", koKR = "검은나무일족 펄볼그", zhCN = "黑木巨熊怪", zhTW = "黑木巨熊怪"},
 		zones = {148},
 	},
 	[2171] = {
 		level = "19 - 20",
-		names = {enUS = "Blackwood Shaman", deDE = "Schamane der Schwarzfelle", esES = "Chamán Bosque Negro", frFR = "Chaman Noirbois", ptBR = "Xamã Bosquenero", ruRU = "Шаман из племени Чернолесья", koKR = "검은나무일족 주술사", zhCN = "黑木萨满祭司", zhTW = "黑木薩滿"},
+		names = {enUS = "Blackwood Shaman", deDE = "Schamane der Schwarzfelle", esES = "Chamán Bosque Negro", esMX = "Chamán Bosque Negro", frFR = "Chaman Noirbois", ptBR = "Xamã Bosquenero", ruRU = "Шаман из племени Чернолесья", koKR = "검은나무일족 주술사", zhCN = "黑木萨满祭司", zhTW = "黑木薩滿"},
+		zones = {148},
+	},
+	[2172] = {
+		classification = "Rare",
+		level = "20",
+		names = {enUS = "Strider Clutchmother", deDE = "Schreitergelegemutter", esES = "Zancador Pedalar", esMX = "Zancador Madrezarpa", frFR = "Matriarche trotteuse", ptBR = "Mamãe Moa da Floresta", ruRU = "Долгоног-несушка", koKR = "우두머리 타조", zhCN = "雌性森林陆行鸟", zhTW = "雌性森林陸行鳥"},
 		zones = {148},
 	},
 	[2174] = {
@@ -3938,7 +4213,7 @@ rm.npcDB = {
 	},
 	[2206] = {
 		level = "16 - 17",
-		names = {enUS = "Greymist Hunter", deDE = "Jäger der Grauflossen", esES = "Cazador Brumagris", frFR = "Chasseur Grisebrume", ptBR = "Caçador Brumagris", ruRU = "Охотник из клана Серой Мглы", koKR = "잿빛안개멀록 사냥꾼", zhCN = "灰雾猎人", zhTW = "灰霧獵人"},
+		names = {enUS = "Greymist Hunter", deDE = "Jäger der Grauflossen", esES = "Cazador Brumagris", esMX = "Cazador Brumagris", frFR = "Chasseur Grisebrume", ptBR = "Caçador Brumagris", ruRU = "Охотник из клана Серой Мглы", koKR = "잿빛안개멀록 사냥꾼", zhCN = "灰雾猎人", zhTW = "灰霧獵人"},
 		zones = {148},
 	},
 	[2207] = {
@@ -4005,8 +4280,8 @@ rm.npcDB = {
 	},
 	[2240] = {
 		level = "32 - 33",
-		names = {enUS = "Syndicate Footpad", deDE = "Schleicher des Syndikats", esES = "Asaltante de caminos de la Hermandad", frFR = "Détrousseur du Syndicat", ptBR = "Salteador da Camarilha", ruRU = "Преступник Синдиката", koKR = "비밀결사대 노상강도", zhCN = "辛迪加劫匪", zhTW = "辛迪加劫匪"},
-		zones = {36},
+		names = {enUS = "Syndicate Footpad", deDE = "Schleicher des Syndikats", esES = "Asaltante de caminos de la Hermandad", esMX = "Asaltante de caminos de la Hermandad", frFR = "Détrousseur du Syndicat", ptBR = "Salteador da Camarilha", ruRU = "Преступник Синдиката", koKR = "비밀결사대 노상강도", zhCN = "辛迪加劫匪", zhTW = "辛迪加劫匪"},
+		zones = {36, 267},
 	},
 	[2241] = {
 		level = "33 - 34",
@@ -4015,12 +4290,12 @@ rm.npcDB = {
 	},
 	[2242] = {
 		level = "35 - 36",
-		names = {enUS = "Syndicate Spy", deDE = "Spion des Syndikats", esES = "Espía del Sindicato", frFR = "Espion du Syndicat", ptBR = "Espião da Camarilha", ruRU = "Шпион Синдиката", koKR = "비밀결사대 염탐꾼", zhCN = "辛迪加间谍", zhTW = "辛迪加間諜"},
+		names = {enUS = "Syndicate Spy", deDE = "Spion des Syndikats", esES = "Espía de la Hermandad", frFR = "Espion du Syndicat", ptBR = "Espião da Camarilha", ruRU = "Шпион Синдиката", koKR = "비밀결사대 염탐꾼", zhCN = "辛迪加间谍", zhTW = "辛迪加間諜"},
 		zones = {36},
 	},
 	[2243] = {
 		level = "36 - 37",
-		names = {enUS = "Syndicate Sentry", deDE = "Wachposten des Syndikats", esES = "Argos del Sindicato", esMX = "Avizor de la Hermandad", frFR = "Sentinelle du Syndicat", ptBR = "Sentinela da Camarilha", ruRU = "Караульный Синдиката", koKR = "비밀결사대 보초병", zhCN = "辛迪加哨兵", zhTW = "辛迪加哨兵"},
+		names = {enUS = "Syndicate Sentry", deDE = "Wachposten des Syndikats", esES = "Avizor de la Hermandad", esMX = "Avizor de la Hermandad", frFR = "Sentinelle du Syndicat", ptBR = "Sentinela da Camarilha", ruRU = "Караульный Синдиката", koKR = "비밀결사대 보초병", zhCN = "辛迪加哨兵", zhTW = "辛迪加哨兵"},
 		zones = {36},
 	},
 	[2244] = {
@@ -4030,7 +4305,7 @@ rm.npcDB = {
 	},
 	[2245] = {
 		level = "37 - 38",
-		names = {enUS = "Syndicate Saboteur", deDE = "Saboteur des Syndikats", esES = "Saboteador del Sindicato", esMX = "Saboteador de la Hermandad", frFR = "Saboteur du Syndicat", ptBR = "Sabotador da Camarilha", ruRU = "Саботажник Синдиката", koKR = "비밀결사대 정찰병", zhCN = "辛迪加破坏者", zhTW = "辛迪加破壞者"},
+		names = {enUS = "Syndicate Saboteur", deDE = "Saboteur des Syndikats", esES = "Saboteador de la Hermandad", esMX = "Saboteador de la Hermandad", frFR = "Saboteur du Syndicat", ptBR = "Sabotador da Camarilha", ruRU = "Саботажник Синдиката", koKR = "비밀결사대 정찰병", zhCN = "辛迪加破坏者", zhTW = "辛迪加破壞者"},
 		zones = {36},
 	},
 	[2246] = {
@@ -4055,12 +4330,12 @@ rm.npcDB = {
 	},
 	[2250] = {
 		level = "32 - 33",
-		names = {enUS = "Mountain Yeti", deDE = "Bergyeti", esES = "Yeti montés", frFR = "Yéti des montagnes", ptBR = "Yeti das Montanhas", ruRU = "Горный йети", koKR = "산악 설인", zhCN = "山岭雪人", zhTW = "山嶺雪人"},
+		names = {enUS = "Mountain Yeti", deDE = "Bergyeti", esES = "Yeti montés", esMX = "Yeti montés", frFR = "Yéti des montagnes", ptBR = "Yeti das Montanhas", ruRU = "Горный йети", koKR = "산악 설인", zhCN = "山岭雪人", zhTW = "山嶺雪人"},
 		zones = {36},
 	},
 	[2251] = {
 		level = "33 - 34",
-		names = {enUS = "Giant Yeti", deDE = "Riesenyeti", esES = "Yeti gigante", frFR = "Yéti géant", ptBR = "Yeti Gigante", ruRU = "Гигантский йети", koKR = "거대한 설인", zhCN = "巨型雪人", zhTW = "巨型雪人"},
+		names = {enUS = "Giant Yeti", deDE = "Riesenyeti", esES = "Yeti gigante", esMX = "Yeti gigante", frFR = "Yéti géant", ptBR = "Yeti Gigante", ruRU = "Гигантский йети", koKR = "거대한 설인", zhCN = "巨型雪人", zhTW = "巨型雪人"},
 		zones = {36},
 	},
 	[2252] = {
@@ -4076,19 +4351,25 @@ rm.npcDB = {
 	[2254] = {
 		classification = "Elite",
 		level = "36 - 37",
-		names = {enUS = "Crushridge Mauler", deDE = "Crushridge-Raufer", esES = "Destructor Aplastacresta", frFR = "Mutileur Cassecrête", ptBR = "Espancador Massacrista", ruRU = "Изверг из клана Раздробленного Хребта", koKR = "산사태일족 싸움꾼", zhCN = "破碎岭虐待者", zhTW = "破碎嶺虐待者"},
+		names = {enUS = "Crushridge Mauler", deDE = "Crushridge-Raufer", esES = "Destructor Aplastacresta", esMX = "Aplastador Aplastacresta", frFR = "Mutileur Cassecrête", ptBR = "Espancador Massacrista", ruRU = "Изверг из клана Раздробленного Хребта", koKR = "산사태일족 싸움꾼", zhCN = "破碎岭虐待者", zhTW = "破碎嶺虐待者"},
 		zones = {36},
 	},
 	[2255] = {
 		classification = "Elite",
 		level = "37 - 38",
-		names = {enUS = "Crushridge Mage", deDE = "Crushridge-Magier", esES = "Mago Aplastacresta", frFR = "Mage Cassecrête", ptBR = "Mago Massacrista", ruRU = "Маг из клана Раздробленного Хребта", koKR = "산사태일족 마법사", zhCN = "破碎岭法师", zhTW = "破碎嶺法師"},
+		names = {enUS = "Crushridge Mage", deDE = "Crushridge-Magier", esES = "Mago Aplastacresta", esMX = "Mago Aplastacresta", frFR = "Mage Cassecrête", ptBR = "Mago Massacrista", ruRU = "Маг из клана Раздробленного Хребта", koKR = "산사태일족 마법사", zhCN = "破碎岭法师", zhTW = "破碎嶺法師"},
 		zones = {36},
 	},
 	[2256] = {
 		classification = "Elite",
 		level = "38 - 39",
-		names = {enUS = "Crushridge Enforcer", deDE = "Crushridge-Vollstrecker", esES = "Déspota Aplastacresta", frFR = "Massacreur Cassecrête", ptBR = "Impositor Massacrista", ruRU = "Головорез из клана Раздробленного Хребта", koKR = "산사태일족 집행자", zhCN = "破碎岭执行者", zhTW = "破碎嶺執行者"},
+		names = {enUS = "Crushridge Enforcer", deDE = "Crushridge-Vollstrecker", esES = "Déspota Aplastacresta", esMX = "Déspota Aplastacresta", frFR = "Massacreur Cassecrête", ptBR = "Impositor Massacrista", ruRU = "Головорез из клана Раздробленного Хребта", koKR = "산사태일족 집행자", zhCN = "破碎岭执行者", zhTW = "破碎嶺執行者"},
+		zones = {36},
+	},
+	[2257] = {
+		classification = "Elite",
+		level = "43",
+		names = {enUS = "Mug'thol", esMX = "Jarra'thol", ruRU = "Муг'тол", koKR = "무그톨", zhCN = "玛格索尔", zhTW = "瑪格索爾"},
 		zones = {36},
 	},
 	[2260] = {
@@ -4146,24 +4427,30 @@ rm.npcDB = {
 	[2271] = {
 		level = "31 - 32",
 		names = {enUS = "Dalaran Shield Guard", deDE = "Schildwache von Dalaran", esES = "Guardia escudero Dalaran", esMX = "Guardia escudero de Dalaran", frFR = "Défenseur de Dalaran", ptBR = "Escudeiro de Dalaran", ruRU = "Даларанский стражник со щитом", koKR = "달라란 수호기사", zhCN = "达拉然持盾守卫", zhTW = "達拉然持盾守衛"},
-		zones = {36, 267},
+		zones = {36, 267, 130},
 	},
 	[2272] = {
 		level = "32 - 33",
 		names = {enUS = "Dalaran Theurgist", deDE = "Theurgiker von Dalaran", esES = "Teurgista Dalaran", esMX = "Teúrgo de Dalaran", frFR = "Théurge de Dalaran", ptBR = "Teurgo de Dalaran", ruRU = "Даларанский чудотворец", koKR = "달라란 사술사", zhCN = "达拉然法师", zhTW = "達拉然法師"},
 		zones = {36, 267},
 	},
+	[2283] = {
+		classification = "Rare",
+		level = "22",
+		names = {enUS = "Ravenclaw Regent", deDE = "Regent von Rabenklaue", esES = "Regente Corvozarpa", esMX = "Regente Corvozarpa", frFR = "Régent Ravenclaw", ptBR = "Regente de Corvinalle", ruRU = "Регент Когтя Ворона", koKR = "까마귀발톱 섭정", zhCN = "鸦爪摄政者", zhTW = "鴉爪攝政者"},
+		zones = {130},
+	},
 	[2287] = {
 		classification = "Elite",
 		level = "39 - 40",
-		names = {enUS = "Crushridge Warmonger", deDE = "Crushridge-Kriegstreiber", esES = "Belicista Aplastacresta", frFR = "Combattant Cassecrête", ptBR = "Fomentador da Guerra Massacrista", ruRU = "Солдат-наемник из клана Раздробленного Хребта", koKR = "산사태일족 전사", zhCN = "破碎岭好战者", zhTW = "破碎嶺好戰者"},
+		names = {enUS = "Crushridge Warmonger", deDE = "Crushridge-Kriegstreiber", esES = "Belicista Aplastacresta", esMX = "Belicista Aplastacresta", frFR = "Combattant Cassecrête", ptBR = "Fomentador da Guerra Massacrista", ruRU = "Солдат-наемник из клана Раздробленного Хребта", koKR = "산사태일족 전사", zhCN = "破碎岭好战者", zhTW = "破碎嶺好戰者"},
 		zones = {36},
 	},
 	[2304] = {
 		classification = "Elite",
 		faction = "Alliance",
 		level = "32",
-		names = {enUS = "Captain Ironhill", deDE = "Captain Eisenberg", esES = "Capitán Ferrocolina", frFR = "Capitaine Ironhill", ptBR = "Capitão Monteferro", ruRU = "Капитан Железная Гора", koKR = "부대장 아이언힐", zhCN = "达伦·铁山上尉", zhTW = "達倫·鐵山上尉"},
+		names = {enUS = "Captain Ironhill", deDE = "Captain Eisenberg", esES = "Capitán Ferrocolina", esMX = "Capitán Ferrocolina", frFR = "Capitaine Ironhill", ptBR = "Capitão Monteferro", ruRU = "Капитан Железная Гора", koKR = "부대장 아이언힐", zhCN = "达伦·铁山上尉", zhTW = "達倫·鐵山上尉"},
 		zones = {267},
 	},
 	[2305] = {
@@ -4178,12 +4465,12 @@ rm.npcDB = {
 	},
 	[2318] = {
 		level = "35 - 36",
-		names = {enUS = "Argus Shadow Mage", deDE = "Schattenmagier der Arguswacht", esES = "Mago oscuro Artus", esMX = "Mago oscuro Argus", frFR = "Mage de l'ombre d'Argus", ptBR = "Mago das Sombras Argus", ruRU = "Темный маг Недремлющего Аргуса", koKR = "아르거스재림회 어둠마법사", zhCN = "暗影大法师", zhTW = "暗影大法師"},
+		names = {enUS = "Argus Shadow Mage", deDE = "Schattenmagier der Arguswacht", esES = "Mago oscuro Artus", esMX = "Mago oscuro Argus", frFR = "Mage de l'ombre d'Argus", ptBR = "Mago das Sombras Argus", ruRU = "Темный маг Недремлющего Аргуса", koKR = "아르거스재림회 어둠마법사", zhCN = "暗影大法师", zhTW = "阿古斯暗影法師"},
 		zones = {36},
 	},
 	[2319] = {
 		level = "34 - 35",
-		names = {enUS = "Syndicate Wizard", deDE = "Hexer des Syndikats", esES = "Zahorí del Sindicato", frFR = "Sorcier du Syndicat", ptBR = "Teurgo da Camarilha", ruRU = "Волшебник Синдиката", koKR = "비밀결사대 마술사", zhCN = "辛迪加巫师", zhTW = "辛迪加巫師"},
+		names = {enUS = "Syndicate Wizard", deDE = "Hexer des Syndikats", esES = "Zahorí de la Hermandad", esMX = "Zahorí de la Hermandad", frFR = "Sorcier du Syndicat", ptBR = "Teurgo da Camarilha", ruRU = "Волшебник Синдиката", koKR = "비밀결사대 마술사", zhCN = "辛迪加巫师", zhTW = "辛迪加巫師"},
 		zones = {36},
 	},
 	[2321] = {
@@ -4248,7 +4535,7 @@ rm.npcDB = {
 	},
 	[2338] = {
 		level = "16 - 17",
-		names = {enUS = "Twilight Disciple", deDE = "Twilight-Jünger", esES = "Discípulo Crepuscular", frFR = "Disciple du crépuscule", ptBR = "Discipulo do Crepúsculo", ruRU = "Послушник из культа Сумеречного Молота", koKR = "황혼의망치단 신도", zhCN = "暮光信徒", zhTW = "暮光信徒"},
+		names = {enUS = "Twilight Disciple", deDE = "Twilight-Jünger", esES = "Discípulo Crepuscular", esMX = "Discípulo Crepuscular", frFR = "Disciple du crépuscule", ptBR = "Discipulo do Crepúsculo", ruRU = "Послушник из культа Сумеречного Молота", koKR = "황혼의망치단 신도", zhCN = "暮光信徒", zhTW = "暮光信徒"},
 		zones = {148},
 	},
 	[2339] = {
@@ -4260,21 +4547,21 @@ rm.npcDB = {
 		classification = "Elite",
 		faction = "Alliance",
 		level = "28 - 29",
-		names = {enUS = "Dun Garok Mountaineer", deDE = "Gebirgsjäger von Dun Garok", esES = "Montaraz de Dun Garok", frFR = "Montagnard de Dun Garok", ptBR = "Montanhista de Dun Garok", ruRU = "Горный пехотинец Дун Гарока", koKR = "던 가록 산악경비대", zhCN = "丹加洛克巡山人", zhTW = "丹加洛克巡山人"},
+		names = {enUS = "Dun Garok Mountaineer", deDE = "Gebirgsjäger von Dun Garok", esES = "Montaraz de Dun Garok", esMX = "Montaraz de Dun Garok", frFR = "Montagnard de Dun Garok", ptBR = "Montanhista de Dun Garok", ruRU = "Горный пехотинец Дун Гарока", koKR = "던 가록 산악경비대", zhCN = "丹加洛克巡山人", zhTW = "丹加洛克巡山人"},
 		zones = {267},
 	},
 	[2345] = {
 		classification = "Elite",
 		faction = "Alliance",
 		level = "29 - 30",
-		names = {enUS = "Dun Garok Rifleman", deDE = "Scharfschütze von Dun Garok", esES = "Fusilero de Dun Garok", frFR = "Fusilier de Dun Garok", ptBR = "Carabineiro de Dun Garok", ruRU = "Ружейник Дун Гарока", koKR = "던 가록 소총병", zhCN = "丹加洛克火枪手", zhTW = "丹加洛克火槍手"},
+		names = {enUS = "Dun Garok Rifleman", deDE = "Scharfschütze von Dun Garok", esES = "Fusilero de Dun Garok", esMX = "Fusilero de Dun Garok", frFR = "Fusilier de Dun Garok", ptBR = "Carabineiro de Dun Garok", ruRU = "Ружейник Дун Гарока", koKR = "던 가록 소총병", zhCN = "丹加洛克火枪手", zhTW = "丹加洛克火槍手"},
 		zones = {267},
 	},
 	[2346] = {
 		classification = "Elite",
 		faction = "Alliance",
 		level = "29 - 30",
-		names = {enUS = "Dun Garok Priest", deDE = "Priester von Dun Garok", esES = "Sacerdote de Dun Garok", frFR = "Prêtre de Dun Garok", ptBR = "Sacerdote de Dun Garok", ruRU = "Жрец Дун Гарока", koKR = "던 가록 사제", zhCN = "丹加洛克牧师", zhTW = "丹加洛克牧師"},
+		names = {enUS = "Dun Garok Priest", deDE = "Priester von Dun Garok", esES = "Sacerdote de Dun Garok", esMX = "Sacerdote de Dun Garok", frFR = "Prêtre de Dun Garok", ptBR = "Sacerdote de Dun Garok", ruRU = "Жрец Дун Гарока", koKR = "던 가록 사제", zhCN = "丹加洛克牧师", zhTW = "丹加洛克牧師"},
 		zones = {267},
 	},
 	[2347] = {
@@ -4284,13 +4571,13 @@ rm.npcDB = {
 	},
 	[2348] = {
 		level = "26 - 27",
-		names = {enUS = "Elder Moss Creeper", deDE = "Alter Mooskrabbler", esES = "Trepamusgo mayor", frFR = "Ancienne Rampemousse", ptBR = "Rastejamusgo Anciã", ruRU = "Старый моховой ползун", koKR = "덩치큰 이끼거미", zhCN = "老食苔蛛", zhTW = "老食苔蛛"},
+		names = {enUS = "Elder Moss Creeper", deDE = "Alter Mooskrabbler", esES = "Trepamusgo mayor", esMX = "Trepamusgo anciano", frFR = "Ancienne Rampemousse", ptBR = "Rastejamusgo Anciã", ruRU = "Старый моховой ползун", koKR = "덩치큰 이끼거미", zhCN = "老食苔蛛", zhTW = "老食苔蛛"},
 		zones = {267},
 	},
 	[2349] = {
 		level = "24 - 25",
 		names = {enUS = "Giant Moss Creeper", deDE = "Riesiger Mooskrabbler", esES = "Trepamusgo gigante", esMX = "Trepamusgo gigante", frFR = "Rampemousse géante", ptBR = "Rastejante do Musgo Gigante", ruRU = "Гигантский моховой ползун", koKR = "거대한 이끼거미", zhCN = "巨型食苔蛛", zhTW = "巨型食苔蛛"},
-		zones = {267, 36, 130, 45},
+		zones = {267, 130, 36, 45},
 	},
 	[2350] = {
 		level = "20 - 21",
@@ -4356,12 +4643,12 @@ rm.npcDB = {
 	},
 	[2372] = {
 		level = "26 - 27",
-		names = {enUS = "Mudsnout Gnoll", deDE = "Gnoll der Morastschnauzen", esES = "Gnoll Fangorroca", frFR = "Gnoll Fangemufle", ptBR = "Gnoll Fuçalama", ruRU = "Гнолл из стаи Грязнорылов", koKR = "진흙주둥이 놀", zhCN = "泥嘴豺狼人", zhTW = "泥嘴豺狼人"},
+		names = {enUS = "Mudsnout Gnoll", deDE = "Gnoll der Morastschnauzen", esES = "Gnoll Fangorroca", esMX = "Gnoll Morrobarro", frFR = "Gnoll Fangemufle", ptBR = "Gnoll Fuçalama", ruRU = "Гнолл из стаи Грязнорылов", koKR = "진흙주둥이 놀", zhCN = "泥嘴豺狼人", zhTW = "泥嘴豺狼人"},
 		zones = {267},
 	},
 	[2373] = {
 		level = "27 - 28",
-		names = {enUS = "Mudsnout Shaman", deDE = "Schamane der Morastschnauzen", esES = "Chamán Fangorroca", frFR = "Chaman Fangemufle", ptBR = "Xamã Fuçalama", ruRU = "Шаман из стаи Грязнорылов", koKR = "진흙주둥이일족 주술사", zhCN = "泥嘴萨满祭司", zhTW = "泥嘴薩滿"},
+		names = {enUS = "Mudsnout Shaman", deDE = "Schamane der Morastschnauzen", esES = "Chamán Fangorroca", esMX = "Chamán Morrobarro", frFR = "Chaman Fangemufle", ptBR = "Xamã Fuçalama", ruRU = "Шаман из стаи Грязнорылов", koKR = "진흙주둥이일족 주술사", zhCN = "泥嘴萨满祭司", zhTW = "泥嘴薩滿"},
 		zones = {267},
 	},
 	[2374] = {
@@ -4399,7 +4686,7 @@ rm.npcDB = {
 	[2382] = {
 		faction = "Alliance",
 		level = "30",
-		names = {enUS = "Darren Malvew", esES = "Darren Malavista", ptBR = "Dario Malavista", ruRU = "Даррен Малвей", koKR = "다렌 말뷰", zhCN = "达伦·玛尔维", zhTW = "達倫·瑪爾維"},
+		names = {enUS = "Darren Malvew", esES = "Darren Malavista", esMX = "Darren Malavista", ptBR = "Dario Malavista", ruRU = "Даррен Малвей", koKR = "다렌 말뷰", zhCN = "达伦·玛尔维", zhTW = "達倫·瑪爾維"},
 		zones = {267},
 	},
 	[2383] = {
@@ -4411,11 +4698,11 @@ rm.npcDB = {
 	[2384] = {
 		level = "23 - 24",
 		names = {enUS = "Starving Mountain Lion", deDE = "Verhungernder Berglöwe", esES = "León montés hambriento", esMX = "León de montaña famélico", frFR = "Lion des montagnes affamé", ptBR = "Leão da Montanha Esfomeado", ruRU = "Голодный горный лев", koKR = "굶주린 산사자", zhCN = "饥饿的山地狮", zhTW = "饑餓的山地獅"},
-		zones = {267},
+		zones = {267, 36},
 	},
 	[2385] = {
 		level = "27 - 28",
-		names = {enUS = "Feral Mountain Lion", deDE = "Wilder Berglöwe", esES = "León montés feral", frFR = "Lion des montagnes farouche", ptBR = "Leão da Montanha Selvagem", ruRU = "Яростный горный лев", koKR = "흉포한 산사자", zhCN = "野生山地狮", zhTW = "野生山地獅"},
+		names = {enUS = "Feral Mountain Lion", deDE = "Wilder Berglöwe", esES = "León montés feral", esMX = "León de montaña feral", frFR = "Lion des montagnes farouche", ptBR = "Leão da Montanha Selvagem", ruRU = "Яростный горный лев", koKR = "흉포한 산사자", zhCN = "野生山地狮", zhTW = "野生山地獅"},
 		zones = {267},
 	},
 	[2387] = {
@@ -4461,8 +4748,9 @@ rm.npcDB = {
 		zones = {267},
 	},
 	[2403] = {
+		faction = "Alliance",
 		level = "24",
-		names = {enUS = "Farmer Getz", deDE = "Bauer Getz", esES = "Granjero Getz", frFR = "Getz le fermier", ptBR = "Fazendeiro Pegaz", ruRU = "Фермер Гетц", koKR = "농부 게츠", zhCN = "农夫盖兹", zhTW = "農夫蓋茲"},
+		names = {enUS = "Farmer Getz", deDE = "Bauer Getz", esES = "Granjero Getz", esMX = "Granjero Getz", frFR = "Getz le fermier", ptBR = "Fazendeiro Pegaz", ruRU = "Фермер Гетц", koKR = "농부 게츠", zhCN = "农夫盖兹", zhTW = "農夫蓋茲"},
 		zones = {267},
 	},
 	[2404] = {
@@ -4482,28 +4770,33 @@ rm.npcDB = {
 		zones = {36, 267},
 	},
 	[2408] = {
-		level = "29 - 31",
+		level = "30 - 31",
 		names = {enUS = "Snapjaw", deDE = "Schnappkiefer", esES = "Quijaforte", esMX = "Quijaforte", frFR = "Gueule d'acier", ptBR = "Mordelisca", ruRU = "Хрустогрыз", koKR = "무쇠턱거북", zhCN = "钳嘴龟", zhTW = "鉗嘴龜"},
-		zones = {36, 267, 130},
+		zones = {36, 267, 28, 130},
 	},
 	[2411] = {
 		level = "33",
 		names = {enUS = "Ricter", ruRU = "Рихтер", koKR = "릭터", zhCN = "瑞克特尔", zhTW = "瑞克特爾"},
-		zones = {36, 267},
+		zones = {36},
 	},
 	[2412] = {
 		level = "33",
 		names = {enUS = "Alina", ruRU = "Алина", koKR = "앨리나", zhCN = "奥丽娜", zhTW = "奧麗娜"},
-		zones = {36},
+		zones = {36, 267},
 	},
 	[2413] = {
 		level = "33 - 34",
 		names = {enUS = "Dermot", ruRU = "Дермот", koKR = "더모트", zhCN = "德莫特", zhTW = "德莫特"},
-		zones = {36},
+		zones = {36, 267},
 	},
 	[2414] = {
 		level = "33 - 35",
 		names = {enUS = "Kegan Darkmar", ptBR = "Kegan Trevaneiro", ruRU = "Кеган Мракмар", koKR = "케간 다크마르", zhCN = "克甘达玛", zhTW = "克甘達瑪"},
+		zones = {36},
+	},
+	[2415] = {
+		level = "33 - 36",
+		names = {enUS = "Warden Belamoore", deDE = "Aufseherin Belamoore", esES = "Alcaide Belamoore", esMX = "Celadora Belamoore", frFR = "Gardienne Belamoore", ptBR = "Vigia Belamore", ruRU = "Тюремщица Беламур", koKR = "관리인 벨라무어", zhCN = "典狱官贝拉摩尔", zhTW = "典獄官貝拉摩爾"},
 		zones = {36},
 	},
 	[2416] = {
@@ -4527,7 +4820,7 @@ rm.npcDB = {
 	[2421] = {
 		classification = "Elite",
 		level = "40",
-		names = {enUS = "Muckrake", esES = "Rastricacas", frFR = "Fouilleboue", ptBR = "Revirestrume", ruRU = "Навозер", koKR = "무크라케", zhCN = "玛克拉克", zhTW = "瑪克拉克"},
+		names = {enUS = "Muckrake", esES = "Rastricacas", esMX = "Rastrazo", frFR = "Fouilleboue", ptBR = "Revirestrume", ruRU = "Навозер", koKR = "무크라케", zhCN = "玛克拉克", zhTW = "瑪克拉克"},
 		zones = {36},
 	},
 	[2422] = {
@@ -4536,9 +4829,19 @@ rm.npcDB = {
 		names = {enUS = "Glommus", ruRU = "Гломмус", koKR = "글롬무스", zhCN = "戈洛姆斯", zhTW = "戈洛姆斯"},
 		zones = {36},
 	},
+	[2423] = {
+		level = "41",
+		names = {enUS = "Lord Aliden Perenolde", frFR = "Seigneur Aliden Perenolde", ptBR = "Lorde Aliden Perenolde", ruRU = "Лорд Алиден Перенольд", koKR = "앨리덴 페레놀드 경", zhCN = "奥里登·匹瑞诺德领主", zhTW = "奧里登·匹瑞諾德領主"},
+		zones = {36},
+	},
 	[2427] = {
 		level = "24",
-		names = {enUS = "Jailor Eston", deDE = "Kerkermeister Eston", frFR = "Geôlier Eston", ptBR = "Carcereiro Elton", ruRU = "Тюремный надзиратель Эстон", koKR = "교도관 에스턴", zhCN = "狱卒埃斯顿", zhTW = "獄卒埃斯頓"},
+		names = {enUS = "Jailor Eston", deDE = "Kerkermeister Eston", esMX = "Carcelero Eston", frFR = "Geôlier Eston", ptBR = "Carcereiro Elton", ruRU = "Тюремный надзиратель Эстон", koKR = "교도관 에스턴", zhCN = "狱卒埃斯顿", zhTW = "獄卒埃斯頓"},
+		zones = {267},
+	},
+	[2428] = {
+		level = "24",
+		names = {enUS = "Jailor Marlgen", deDE = "Kerkermeister Marlgen", esMX = "Carcelero Marlgen", frFR = "Geôlier Marlgen", ptBR = "Carcereiro Mairo", ruRU = "Тюремный надзиратель Малгрен", koKR = "교도관 마리젠", zhCN = "狱卒玛尔根", zhTW = "獄卒瑪爾根"},
 		zones = {267},
 	},
 	[2430] = {
@@ -4556,13 +4859,13 @@ rm.npcDB = {
 	},
 	[2434] = {
 		level = "37 - 38",
-		names = {enUS = "Shadowy Assassin", deDE = "Schattenhafter Auftragsmörder", esES = "Asesino enigmático", frFR = "Assassin des ténèbres", ptBR = "Assassino Sombrio", ruRU = "Мрачный убийца", koKR = "어둠의 암살자", zhCN = "暗影刺客", zhTW = "暗影刺客"},
+		names = {enUS = "Shadowy Assassin", deDE = "Schattenhafter Auftragsmörder", esES = "Asesino enigmático", esMX = "Asesino enigmático", frFR = "Assassin des ténèbres", ptBR = "Assassino Sombrio", ruRU = "Мрачный убийца", koKR = "어둠의 암살자", zhCN = "暗影刺客", zhTW = "暗影刺客"},
 		zones = {267},
 	},
 	[2440] = {
 		level = "32 - 33",
-		names = {enUS = "Drunken Footpad", deDE = "Betrunkener Schleicher", esES = "Asaltante de caminos borracho", frFR = "Détrousseur ivre", ptBR = "Salteador Bêbado", ruRU = "Пьяный преступник", koKR = "술취한 노상강도", zhCN = "醉酒的劫匪", zhTW = "醉酒的劫匪"},
-		zones = {36},
+		names = {enUS = "Drunken Footpad", deDE = "Betrunkener Schleicher", esES = "Asaltante de caminos borracho", esMX = "Asaltante de caminos borracho", frFR = "Détrousseur ivre", ptBR = "Salteador Bêbado", ruRU = "Пьяный преступник", koKR = "술취한 노상강도", zhCN = "醉酒的劫匪", zhTW = "醉酒的劫匪"},
+		zones = {36, 267},
 	},
 	[2448] = {
 		faction = "Alliance",
@@ -4573,7 +4876,7 @@ rm.npcDB = {
 	[2449] = {
 		faction = "Alliance",
 		level = "25",
-		names = {enUS = "Citizen Wilkes", deDE = "Bürger Wilkes", esES = "Ciudadano Wilkes", frFR = "Citoyen Wilkes", ptBR = "Cidadão Urbano", ruRU = "Горожанин Вилкс", koKR = "민간인 윌키스", zhCN = "平民维尔克斯", zhTW = "平民維爾克斯"},
+		names = {enUS = "Citizen Wilkes", deDE = "Bürger Wilkes", esES = "Ciudadano Wilkes", esMX = "Ciudadano Wilkes", frFR = "Citoyen Wilkes", ptBR = "Cidadão Urbano", ruRU = "Горожанин Вилкс", koKR = "민간인 윌키스", zhCN = "平民维尔克斯", zhTW = "平民維爾克斯"},
 		zones = {267},
 	},
 	[2450] = {
@@ -4587,20 +4890,44 @@ rm.npcDB = {
 		names = {enUS = "Farmer Kalaba", deDE = "Bäuerin Kalaba", esES = "Granjero Kalaba", esMX = "Granjera Kalaba", frFR = "Kalaba la fermière", ptBR = "Fazendeira Kalaba", ruRU = "Фермерша Калаба", koKR = "농부 칼라바", zhCN = "农夫卡拉巴", zhTW = "農夫卡拉巴"},
 		zones = {267},
 	},
+	[2453] = {
+		classification = "Rare",
+		level = "39",
+		names = {enUS = "Lo'Grosh", ruRU = "Ло'Грош", koKR = "로그로쉬", zhCN = "洛格罗什", zhTW = "洛格羅什"},
+		zones = {36},
+	},
+	[2473] = {
+		faction = "Alliance",
+		level = "40",
+		names = {enUS = "Granistad", ruRU = "Гранистад", koKR = "그라니스타드", zhCN = "格拉尼斯塔德", zhTW = "格拉尼斯塔德"},
+		zones = {267},
+	},
+	[2474] = {
+		faction = "Alliance",
+		level = "40",
+		names = {enUS = "Kurdros", ptBR = "Kordros", ruRU = "Курдрос", koKR = "쿠르드로스", zhCN = "库德鲁斯", zhTW = "庫德魯斯"},
+		zones = {267},
+	},
+	[2476] = {
+		classification = "Rare",
+		level = "22",
+		names = {enUS = "Large Loch Crocolisk", deDE = "Großer Lochkrokilisk", esES = "Grande crocolisco del lago", esMX = "Crocolisco del lago grande", frFR = "Grand crocilisque du loch", ptBR = "Crocolisco Lacustre Grande", ruRU = "Большой озерный кроколиск", koKR = "큰 호수악어", zhCN = "大型洛克鳄", zhTW = "大型洛克鱷"},
+		zones = {38},
+	},
 	[2478] = {
 		classification = "Elite",
 		faction = "Horde",
 		level = "19 - 21",
-		names = {enUS = "Haren Swifthoof", esES = "Haren Pezuñaveloz", ptBR = "Haren Cascopronto", ruRU = "Харен Быстрое Копыто", koKR = "하렌 스위프트후프", zhCN = "哈伦·迅蹄", zhTW = "哈倫·迅蹄"},
+		names = {enUS = "Haren Swifthoof", esES = "Haren Pezuñaveloz", esMX = "Haren Pezuña Presta", ptBR = "Haren Cascopronto", ruRU = "Харен Быстрое Копыто", koKR = "하렌 스위프트후프", zhCN = "哈伦·迅蹄", zhTW = "哈倫·迅蹄"},
 		zones = {38},
 	},
 	[2480] = {
+		faction = "Alliance",
 		level = "49",
 		names = {enUS = "Bro'kin", ptBR = "Ke'bradas", ruRU = "Бро'кин", koKR = "브로킨", zhCN = "布洛金", zhTW = "布洛金"},
 		zones = {36},
 	},
 	[2481] = {
-		faction = "Alliance",
 		level = "36",
 		names = {enUS = "Bliztik", ruRU = "Близтик", koKR = "블리즈틱", zhCN = "布里兹提克", zhTW = "布里茲提克"},
 		zones = {10},
@@ -4627,8 +4954,13 @@ rm.npcDB = {
 		zones = {47},
 	},
 	[2521] = {
-		level = "49 - 50",
+		level = "50",
 		names = {enUS = "Skymane Gorilla", deDE = "Blaumähnengorilla", esES = "Gorila Cieloleno", frFR = "Gorille Crins-de-ciel", ptBR = "Gorila Grenhacéu", ruRU = "Небогривая горилла", koKR = "하늘갈기고릴라", zhCN = "蓝鬃猩猩", zhTW = "藍鬃猩猩"},
+		zones = {33},
+	},
+	[2522] = {
+		level = "50",
+		names = {enUS = "Jaguero Stalker", deDE = "Jagueropirscher", esES = "Acechador Jaguero", frFR = "Traqueur jaguero", ptBR = "Espreitador Jaguara", ruRU = "Жагуар", koKR = "긴발톱 흑표범", zhCN = "丛林猎豹", zhTW = "叢林獵豹"},
 		zones = {33},
 	},
 	[2529] = {
@@ -4649,12 +4981,12 @@ rm.npcDB = {
 	},
 	[2535] = {
 		level = "43 - 44",
-		names = {enUS = "Maury \"Club Foot\" Wilkins", deDE = "Maury \"Klumpfuß\" Wilkins", esES = "Maury \"Patón\" Wilkins", frFR = "Maury \"Pied bot\" Wilkins", ptBR = "Maury Wilkins, o Manco", ruRU = "Моури \"Деревянная Нога\" Вилкинс", koKR = "\"절름발이\" 마우리 윌킨스", zhCN = "“畸形足”玛雷·维尔金斯", zhTW = "「畸形足」瑪雷·維爾金斯"},
+		names = {enUS = "Maury \"Club Foot\" Wilkins", deDE = "Maury \"Klumpfuß\" Wilkins", esES = "Maury \"Patón\" Wilkins", esMX = "Maury \"Patapalo\" Wilkins", frFR = "Maury \"Pied bot\" Wilkins", ptBR = "Maury Wilkins, o Manco", ruRU = "Моури \"Деревянная Нога\" Вилкинс", koKR = "\"절름발이\" 마우리 윌킨스", zhCN = "“畸形足”玛雷·维尔金斯", zhTW = "「畸形足」瑪雷·維爾金斯"},
 		zones = {33},
 	},
 	[2536] = {
 		level = "43 - 44",
-		names = {enUS = "Jon-Jon the Crow", deDE = "Jon-Jon die Krähe", esES = "Jon-Jon el Cuervo", frFR = "Jon-Jon le Corbeau", ptBR = "Janjão, o Corvo", ruRU = "Джон-Джон Ворон", koKR = "\"까마귀\" 존존", zhCN = "火柴棍乔乔", zhTW = "火柴棍喬喬"},
+		names = {enUS = "Jon-Jon the Crow", deDE = "Jon-Jon die Krähe", esES = "Jon-Jon el Cuervo", esMX = "Jon-Jon el Cuervo", frFR = "Jon-Jon le Corbeau", ptBR = "Janjão, o Corvo", ruRU = "Джон-Джон Ворон", koKR = "\"까마귀\" 존존", zhCN = "火柴棍乔乔", zhTW = "火柴棍喬喬"},
 		zones = {33},
 	},
 	[2537] = {
@@ -4662,9 +4994,29 @@ rm.npcDB = {
 		names = {enUS = "Chucky \"Ten Thumbs\"", deDE = "Chucky \"Zehn Daumen\"", esES = "Chucky \"Diezdedos\"", frFR = "Chucky \"Dix pouces\"", ptBR = "Chucky \"Sem-Jeito\"", ruRU = "Чаки \"Недотепа\"", koKR = "\"왕손가락\" 처키", zhCN = "拇指苏克", zhTW = "拇指蘇克"},
 		zones = {33},
 	},
+	[2544] = {
+		level = "40 - 41",
+		names = {enUS = "Southern Sand Crawler", deDE = "Südlicher Sandkriecher", esES = "Reptador de las sudarenas", frFR = "Clampant des sables du sud", ptBR = "Aretisco Austral", ruRU = "Южный песчаный краб", koKR = "남쪽바다 모래게", zhCN = "南部沙蟹", zhTW = "南部沙蟹"},
+		zones = {33},
+	},
+	[2545] = {
+		level = "39",
+		names = {enUS = "\"Pretty Boy\" Duncan", deDE = "Schönling Duncan", esES = "\"El Guapo\" Duncan", esMX = "\"El Guapo\" Duncan", frFR = "Duncan \"le Beau garçon\"", ptBR = "Duncan \"Bonitão\"", ruRU = "\"Красавчик\" Дункан", koKR = "\"꽃미남\" 던컨", zhCN = "帅小伙子邓肯", zhTW = "「帥小子」鄧肯"},
+		zones = {33},
+	},
+	[2546] = {
+		level = "48",
+		names = {enUS = "Fleet Master Firallon", deDE = "Flottenmeister Firallon", esES = "Maestro de Flota Firallon", frFR = "Amiral Firallon", ptBR = "Mestre de Frota Firalião", ruRU = "Командир флота Фираллон", koKR = "함장 피랠론", zhCN = "舰队指挥官菲尔拉伦", zhTW = "艦隊指揮官菲爾拉倫"},
+		zones = {33},
+	},
 	[2547] = {
 		level = "43",
 		names = {enUS = "Ironpatch", deDE = "Stahlauge", esES = "Parchierro", frFR = "Oeil de fer", ptBR = "Olho de Ferro", ruRU = "Многоглаз", koKR = "아이언패치", zhCN = "艾隆帕", zhTW = "艾隆帕"},
+		zones = {33},
+	},
+	[2548] = {
+		level = "47",
+		names = {enUS = "Captain Keelhaul", deDE = "Käpt'n Kielhol", esES = "Capitán Sinquilla", frFR = "Capitaine Keelhaul", ptBR = "Capitão Querena", ruRU = "Капитан Кильватель", koKR = "선장 킬하울", zhCN = "尼哈鲁船长", zhTW = "尼哈魯船長"},
 		zones = {33},
 	},
 	[2549] = {
@@ -4709,13 +5061,13 @@ rm.npcDB = {
 	},
 	[2557] = {
 		level = "35 - 36",
-		names = {enUS = "Witherbark Shadow Hunter", deDE = "Schattenjäger der Witherbark", esES = "Cazador de las Sombras Secacorteza", frFR = "Chasseur des ombres Witherbark", ptBR = "Caçador Sombrio Cascasseca", ruRU = "Темный охотник из племени Сухокожих", koKR = "마른나무껍질부족 어둠사냥꾼", zhCN = "枯木暗影猎手", zhTW = "枯木暗影獵手"},
+		names = {enUS = "Witherbark Shadow Hunter", deDE = "Schattenjäger der Witherbark", esES = "Cazador de las Sombras Secacorteza", esMX = "Cazador de las Sombras Secacorteza", frFR = "Chasseur des ombres Witherbark", ptBR = "Caçador Sombrio Cascasseca", ruRU = "Темный охотник из племени Сухокожих", koKR = "마른나무껍질부족 어둠사냥꾼", zhCN = "枯木暗影猎手", zhTW = "枯木暗影獵手"},
 		zones = {45},
 	},
 	[2558] = {
 		classification = "Elite",
 		level = "36 - 37",
-		names = {enUS = "Witherbark Berserker", deDE = "Berserker der Witherbark", esES = "Rabioso Secacorteza", frFR = "Berserker Witherbark", ptBR = "Berserker Cascasseca", ruRU = "Берсерк из племени Сухокожих", koKR = "마른나무껍질부족 광전사", zhCN = "枯木狂战士", zhTW = "枯木狂戰士"},
+		names = {enUS = "Witherbark Berserker", deDE = "Berserker der Witherbark", esES = "Rabioso Secacorteza", esMX = "Rabioso Secacorteza", frFR = "Berserker Witherbark", ptBR = "Berserker Cascasseca", ruRU = "Берсерк из племени Сухокожих", koKR = "마른나무껍질부족 광전사", zhCN = "枯木狂战士", zhTW = "枯木狂戰士"},
 		zones = {45},
 	},
 	[2559] = {
@@ -4741,7 +5093,7 @@ rm.npcDB = {
 	[2563] = {
 		level = "32 - 33",
 		names = {enUS = "Plains Creeper", deDE = "Ebenenkrabbler", esES = "Trepador de las llanuras", esMX = "Trepador de las llanuras", frFR = "Rampant des plaines", ptBR = "Rastejante das Planícies", ruRU = "Равнинный ползун", koKR = "평원타란툴라", zhCN = "平原狼蛛", zhTW = "平原狼蛛"},
-		zones = {45},
+		zones = {45, 267},
 	},
 	[2564] = {
 		level = "33 - 34",
@@ -4755,30 +5107,30 @@ rm.npcDB = {
 	},
 	[2566] = {
 		level = "35 - 36",
-		names = {enUS = "Boulderfist Brute", deDE = "Schläger der Felsfäuste", esES = "Tosco Puño de Roca", frFR = "Brute Rochepoing", ptBR = "Brutamontes Punho de Pedra", ruRU = "Громила из клана Тяжелого Кулака", koKR = "돌주먹일족 투사", zhCN = "石拳蛮兵", zhTW = "石拳蠻兵"},
+		names = {enUS = "Boulderfist Brute", deDE = "Schläger der Felsfäuste", esES = "Tosco Puño de Roca", esMX = "Tosco Puño de Roca", frFR = "Brute Rochepoing", ptBR = "Brutamontes Punho de Pedra", ruRU = "Громила из клана Тяжелого Кулака", koKR = "돌주먹일족 투사", zhCN = "石拳蛮兵", zhTW = "石拳蠻兵"},
 		zones = {45},
 	},
 	[2567] = {
 		level = "36 - 37",
-		names = {enUS = "Boulderfist Magus", deDE = "Magus der Felsfäuste", esES = "Magus Puño de Roca", frFR = "Magus Rochepoing", ptBR = "Magus Punho de Pedra", ruRU = "Волхв клана Тяжелого Кулака", koKR = "돌주먹일족 사제", zhCN = "石拳法师", zhTW = "石拳法師"},
+		names = {enUS = "Boulderfist Magus", deDE = "Magus der Felsfäuste", esES = "Magus Puño de Roca", esMX = "Magus Puño de Roca", frFR = "Magus Rochepoing", ptBR = "Magus Punho de Pedra", ruRU = "Волхв клана Тяжелого Кулака", koKR = "돌주먹일족 사제", zhCN = "石拳法师", zhTW = "石拳法師"},
 		zones = {45},
 	},
 	[2569] = {
 		classification = "Elite",
 		level = "37 - 38",
-		names = {enUS = "Boulderfist Mauler", deDE = "Raufer der Felsfäuste", esES = "Destructor Puño de Roca", frFR = "Marteleur Rochepoing", ptBR = "Espancador Punho de Pedra", ruRU = "Изверг из клана Тяжелого Кулака", koKR = "돌주먹일족 싸움꾼", zhCN = "石拳虐待者", zhTW = "石拳虐待者"},
+		names = {enUS = "Boulderfist Mauler", deDE = "Raufer der Felsfäuste", esES = "Destructor Puño de Roca", esMX = "Aplastador Puño de Roca", frFR = "Marteleur Rochepoing", ptBR = "Espancador Punho de Pedra", ruRU = "Изверг из клана Тяжелого Кулака", koKR = "돌주먹일족 싸움꾼", zhCN = "石拳虐待者", zhTW = "石拳虐待者"},
 		zones = {45},
 	},
 	[2570] = {
 		classification = "Elite",
 		level = "38 - 39",
-		names = {enUS = "Boulderfist Shaman", deDE = "Schamane der Felsfäuste", esES = "Chamán Puño de Roca", frFR = "Chaman Rochepoing", ptBR = "Xamã Punho de Pedra", ruRU = "Шаман клана Тяжелого Кулака", koKR = "돌주먹일족 주술사", zhCN = "石拳萨满祭司", zhTW = "石拳薩滿"},
+		names = {enUS = "Boulderfist Shaman", deDE = "Schamane der Felsfäuste", esES = "Chamán Puño de Roca", esMX = "Chamán Puño de Roca", frFR = "Chaman Rochepoing", ptBR = "Xamã Punho de Pedra", ruRU = "Шаман клана Тяжелого Кулака", koKR = "돌주먹일족 주술사", zhCN = "石拳萨满祭司", zhTW = "石拳薩滿"},
 		zones = {45},
 	},
 	[2571] = {
 		classification = "Elite",
 		level = "39 - 40",
-		names = {enUS = "Boulderfist Lord", deDE = "Lord der Felsfäuste", esES = "Señor Puño de Roca", frFR = "Seigneur Rochepoing", ptBR = "Senhor dos Punho de Pedra", ruRU = "Вождь клана Тяжелого Кулака", koKR = "돌주먹일족 우두머리", zhCN = "石拳领主", zhTW = "石拳領主"},
+		names = {enUS = "Boulderfist Lord", deDE = "Lord der Felsfäuste", esES = "Señor Puño de Roca", esMX = "Señor Puño de Roca", frFR = "Seigneur Rochepoing", ptBR = "Senhor dos Punho de Pedra", ruRU = "Вождь клана Тяжелого Кулака", koKR = "돌주먹일족 우두머리", zhCN = "石拳领主", zhTW = "石拳領主"},
 		zones = {45},
 	},
 	[2572] = {
@@ -4788,18 +5140,23 @@ rm.npcDB = {
 	},
 	[2573] = {
 		level = "37 - 38",
-		names = {enUS = "Drywhisker Surveyor", deDE = "Feldvermesser der Trockenstoppel", esES = "Perito Mostacho Seco", frFR = "Géomètre Sèche-moustache", ptBR = "Topógrafo Bigodesseco", ruRU = "Геодезист из племени Сухоусов", koKR = "마른수염일족 흙점쟁이", zhCN = "枯须勘探员", zhTW = "枯鬚勘探員"},
+		names = {enUS = "Drywhisker Surveyor", deDE = "Feldvermesser der Trockenstoppel", esES = "Perito Mostacho Seco", esMX = "Perito Mostacho Seco", frFR = "Géomètre Sèche-moustache", ptBR = "Topógrafo Bigodesseco", ruRU = "Геодезист из племени Сухоусов", koKR = "마른수염일족 흙점쟁이", zhCN = "枯须勘探员", zhTW = "枯鬚勘探員"},
 		zones = {45},
 	},
 	[2574] = {
 		level = "36 - 37",
-		names = {enUS = "Drywhisker Digger", deDE = "Buddler der Trockenstoppel", esES = "Cavador Mostacho Seco", frFR = "Terrassier Sèche-moustache", ptBR = "Escavador Bigodesseco", ruRU = "Землекоп из племени Сухоусов", koKR = "마른수염일족 채굴꾼", zhCN = "枯须掘地工", zhTW = "枯鬚掘地工"},
+		names = {enUS = "Drywhisker Digger", deDE = "Buddler der Trockenstoppel", esES = "Cavador Mostacho Seco", esMX = "Cavador Mostacho Seco", frFR = "Terrassier Sèche-moustache", ptBR = "Escavador Bigodesseco", ruRU = "Землекоп из племени Сухоусов", koKR = "마른수염일족 채굴꾼", zhCN = "枯须掘地工", zhTW = "枯鬚掘地工"},
 		zones = {45},
 	},
 	[2577] = {
 		level = "31 - 32",
-		names = {enUS = "Dark Iron Shadowcaster", deDE = "Schattenzauberer der Dunkeleisenzwerge", esES = "Nigromante Hierro Negro", esMX = "Taumaturgo umbrío Hierro Negro", frFR = "Exhalombre Sombrefer", ptBR = "Lança-sombras Ferro Negro", ruRU = "Темный чародей из клана Черного Железа", koKR = "검은무쇠단 흑마술사", zhCN = "黑铁暗法师", zhTW = "黑鐵暗法師"},
+		names = {enUS = "Dark Iron Shadowcaster", deDE = "Schattenzauberer der Dunkeleisenzwerge", esES = "Nigromante Hierro Negro", esMX = "Taumaturgo umbrío Hierro Negro", frFR = "Exhalombre Sombrefer", ptBR = "Lança-sombras Ferro Negro", ruRU = "Темный чародей из клана Черного Железа", koKR = "검은무쇠 흑마술사", zhCN = "黑铁暗法师", zhTW = "黑鐵暗法師"},
 		zones = {45},
+	},
+	[2578] = {
+		level = "31 - 32",
+		names = {enUS = "Young Mesa Buzzard", deDE = "Junger Mesabussard", esES = "Águila ratonera joven Mesa", esMX = "Águila ratonera de meseta joven", frFR = "Jeune busard des mésas", ptBR = "Filhote de Urubu da Chapada", ruRU = "Молодой равнинный канюк", koKR = "새끼 절벽대머리수리", zhCN = "山地秃鹰幼崽", zhTW = "小山地禿鷹"},
+		zones = {45, 267},
 	},
 	[2579] = {
 		level = "34 - 35",
@@ -4820,33 +5177,33 @@ rm.npcDB = {
 	[2582] = {
 		faction = "Alliance",
 		level = "30 - 31",
-		names = {enUS = "Dabyrie Laborer", deDE = "Hilfsarbeiter der Dabyries", esES = "Obrero Dabyrie", esMX = "Obrero Dabyrie", frFR = "Travailleur des Dabyrie", ptBR = "Operário Dabyrie", ruRU = "Работник из усадьбы Дабири", koKR = "다비리 일꾼", zhCN = "达比雷劳工", zhTW = "達比雷勞工"},
+		names = {enUS = "Dabyrie Laborer", deDE = "Hilfsarbeiter der Dabyries", esES = "Trabajador Dabyrie", esMX = "Obrero Dabyrie", frFR = "Travailleur des Dabyrie", ptBR = "Operário Dabyrie", ruRU = "Работник из усадьбы Дабири", koKR = "다비리 일꾼", zhCN = "达比雷劳工", zhTW = "達比雷勞工"},
 		zones = {45},
 	},
 	[2583] = {
 		classification = "Elite",
 		faction = "Alliance",
 		level = "37 - 38",
-		names = {enUS = "Stromgarde Troll Hunter", deDE = "Trolljäger von Stromgarde", esES = "Cazatrols de Stromgarde", frFR = "Chasseur de trolls de Stromgarde", ptBR = "Caça-trolls de Stromgarde", ruRU = "Стромгардский охотник на троллей", koKR = "스트롬가드 트롤사냥꾼", zhCN = "激流堡猎巨魔者", zhTW = "激流堡獵食人妖者"},
+		names = {enUS = "Stromgarde Troll Hunter", deDE = "Trolljäger von Stromgarde", esES = "Cazatrols de Stromgarde", esMX = "Cazatrols de Stromgarde", frFR = "Chasseur de trolls de Stromgarde", ptBR = "Caça-trolls de Stromgarde", ruRU = "Стромгардский охотник на троллей", koKR = "스트롬가드 트롤사냥꾼", zhCN = "激流堡猎巨魔者", zhTW = "激流堡獵食人妖者"},
 		zones = {45},
 	},
 	[2584] = {
 		classification = "Elite",
 		faction = "Alliance",
 		level = "38 - 39",
-		names = {enUS = "Stromgarde Defender", deDE = "Verteidiger von Stromgarde", esES = "Defensor de Stromgarde", frFR = "Défenseur de Stromgarde", ptBR = "Defensor de Stromgarde", ruRU = "Стромгардский защитник", koKR = "스트롬가드 수호병", zhCN = "激流堡防御者", zhTW = "激流堡防禦者"},
+		names = {enUS = "Stromgarde Defender", deDE = "Verteidiger von Stromgarde", esES = "Defensor de Stromgarde", esMX = "Defensor de Stromgarde", frFR = "Défenseur de Stromgarde", ptBR = "Defensor de Stromgarde", ruRU = "Стромгардский защитник", koKR = "스트롬가드 수호병", zhCN = "激流堡防御者", zhTW = "激流堡防禦者"},
 		zones = {45},
 	},
 	[2585] = {
 		classification = "Elite",
 		faction = "Alliance",
 		level = "39 - 40",
-		names = {enUS = "Stromgarde Vindicator", deDE = "Verteidiger von Stromgarde", esES = "Vindicador de Stromgarde", frFR = "Redresseur de torts de Stromgarde", ptBR = "Vindicante de Stromgarde", ruRU = "Стромгардский воздаятель", koKR = "스트롬가드 성기사", zhCN = "激流堡仲裁者", zhTW = "激流堡仲裁者"},
+		names = {enUS = "Stromgarde Vindicator", deDE = "Verteidiger von Stromgarde", esES = "Vindicador de Stromgarde", esMX = "Vindicador de Stromgarde", frFR = "Redresseur de torts de Stromgarde", ptBR = "Vindicante de Stromgarde", ruRU = "Стромгардский воздаятель", koKR = "스트롬가드 성기사", zhCN = "激流堡仲裁者", zhTW = "激流堡仲裁者"},
 		zones = {45},
 	},
 	[2586] = {
 		level = "30 - 31",
-		names = {enUS = "Syndicate Highwayman", deDE = "Straßenräuber des Syndikats", esES = "Bandolero de la Hermandad", esMX = "Bandolero de la Hermandad", frFR = "Malandrin du Syndicat", ptBR = "Bandoleiro da Camarilha", ruRU = "Проходимец Синдиката", koKR = "비밀결사대 강도", zhCN = "辛迪加路霸", zhTW = "辛迪加路霸"},
+		names = {enUS = "Syndicate Highwayman", deDE = "Straßenräuber des Syndikats", esES = "Bandolero del Sindicato", esMX = "Bandolero de la Hermandad", frFR = "Malandrin du Syndicat", ptBR = "Bandoleiro da Camarilha", ruRU = "Проходимец Синдиката", koKR = "비밀결사대 강도", zhCN = "辛迪加路霸", zhTW = "辛迪加路霸"},
 		zones = {45},
 	},
 	[2587] = {
@@ -4857,7 +5214,7 @@ rm.npcDB = {
 	[2588] = {
 		classification = "Elite",
 		level = "36 - 37",
-		names = {enUS = "Syndicate Prowler", deDE = "Streuner des Syndikats", esES = "Merodeador del Sindicato", frFR = "Rôdeur du Syndicat", ptBR = "Predador da Camarilha", ruRU = "Тать Синдиката", koKR = "비밀결사대 좀도둑", zhCN = "辛迪加潜伏者", zhTW = "辛迪加潛伏者"},
+		names = {enUS = "Syndicate Prowler", deDE = "Streuner des Syndikats", esES = "Merodeador de la Hermandad", esMX = "Merodeador de la Hermandad", frFR = "Rôdeur du Syndicat", ptBR = "Predador da Camarilha", ruRU = "Тать Синдиката", koKR = "비밀결사대 좀도둑", zhCN = "辛迪加潜伏者", zhTW = "辛迪加潛伏者"},
 		zones = {45},
 	},
 	[2589] = {
@@ -4868,13 +5225,13 @@ rm.npcDB = {
 	[2590] = {
 		classification = "Elite",
 		level = "35 - 36",
-		names = {enUS = "Syndicate Conjuror", deDE = "Herbeizauberer des Syndikats", esES = "Conjurador del Sindicato", frFR = "Conjurateur du Syndicat", ptBR = "Conjurador da Camarilha", ruRU = "Окудник Синдиката", koKR = "비밀결사대 요술사", zhCN = "辛迪咒术师", zhTW = "辛蒂咒術師"},
+		names = {enUS = "Syndicate Conjuror", deDE = "Herbeizauberer des Syndikats", esES = "Conjurador de la Hermandad", esMX = "Conjurador de la Hermandad", frFR = "Conjurateur du Syndicat", ptBR = "Conjurador da Camarilha", ruRU = "Окудник Синдиката", koKR = "비밀결사대 요술사", zhCN = "辛迪咒术师", zhTW = "辛蒂咒術師"},
 		zones = {45},
 	},
 	[2591] = {
 		classification = "Elite",
 		level = "37 - 38",
-		names = {enUS = "Syndicate Magus", deDE = "Magus des Syndikats", esES = "Magus del Sindicato", frFR = "Magus du Syndicat", ptBR = "Magus da Camarilha", ruRU = "Волхв Синдиката", koKR = "비밀결사대 사제", zhCN = "辛迪加占星师", zhTW = "辛迪加占星師"},
+		names = {enUS = "Syndicate Magus", deDE = "Magus des Syndikats", esES = "Magus de la Hermandad", esMX = "Magus de la Hermandad", frFR = "Magus du Syndicat", ptBR = "Magus da Camarilha", ruRU = "Волхв Синдиката", koKR = "비밀결사대 사제", zhCN = "辛迪加占星师", zhTW = "辛迪加占星師"},
 		zones = {45},
 	},
 	[2592] = {
@@ -4896,6 +5253,12 @@ rm.npcDB = {
 		classification = "Elite",
 		level = "40",
 		names = {enUS = "Lord Falconcrest", deDE = "Lord Falkenstein", esES = "Lord Cresta de Halcón", frFR = "Seigneur Falconcrest", ptBR = "Lorde Falcocrista", ruRU = "Лорд Фалконкрест", koKR = "팰컨크레스트 경", zhCN = "法库雷斯特公爵", zhTW = "法庫雷斯特公爵"},
+		zones = {45},
+	},
+	[2598] = {
+		classification = "Rare Elite",
+		level = "39",
+		names = {enUS = "Darbel Montrose", esES = "Darbel Montrosa", esMX = "Darbel Montrosa", ruRU = "Дарбелла Монтроуз", koKR = "다벨 몬트로즈", zhCN = "达贝尔·蒙特罗斯", zhTW = "達貝爾·蒙特羅斯"},
 		zones = {45},
 	},
 	[2599] = {
@@ -4955,6 +5318,12 @@ rm.npcDB = {
 		names = {enUS = "Dalaran Worker", deDE = "Tagelöhner von Dalaran", esES = "Trabajador Dalaran", esMX = "Trabajador de Dalaran", frFR = "Ouvrier de Dalaran", ptBR = "Trabalhador de Dalaran", ruRU = "Даларанский рабочий", koKR = "달라란 일꾼", zhCN = "达拉然工人", zhTW = "達拉然工人"},
 		zones = {36},
 	},
+	[2635] = {
+		classification = "Elite",
+		level = "38",
+		names = {enUS = "Elder Saltwater Crocolisk", deDE = "Alter Salzwasserkrokilisk", esES = "Crocolisco de agua salada viejo", esMX = "Crocolisco marino mayor", frFR = "Ancien crocilisque marin", ptBR = "Crocolisco de Água Salgada Ancião", ruRU = "Старый солоноводный кроколиск", koKR = "덩치큰 바다악어", zhCN = "老海鳄", zhTW = "老海鱷"},
+		zones = {33},
+	},
 	[2636] = {
 		level = "38 - 39",
 		names = {enUS = "Blackwater Deckhand", deDE = "Deckmatrose der Schwarzmeerräuber", esES = "Marinero Negrasaguas", frFR = "Matelot des Flots noirs", ptBR = "Marujo Aguanegra", ruRU = "Подручный пиратов Черноводья", koKR = "검은바다 해적단의 갑판원", zhCN = "黑水船工", zhTW = "黑水船工"},
@@ -4973,49 +5342,49 @@ rm.npcDB = {
 	[2641] = {
 		classification = "Elite",
 		level = "46 - 47",
-		names = {enUS = "Vilebranch Headhunter", deDE = "Kopfjäger der Vilebranch", esES = "Rebanacabezas Vilrama", frFR = "Chasseur de têtes Vilebranch", ptBR = "Caçador de Cabeças Ramatorpe", ruRU = "Охотник за головами из племени Порочной Ветви", koKR = "썩은가지부족 인간사냥꾼", zhCN = "邪枝猎头者", zhTW = "邪枝獵頭者"},
+		names = {enUS = "Vilebranch Headhunter", deDE = "Kopfjäger der Vilebranch", esES = "Rebanacabezas Vilrama", esMX = "Rebanacabezas Vilrama", frFR = "Chasseur de têtes Vilebranch", ptBR = "Caçador de Cabeças Ramatorpe", ruRU = "Охотник за головами из племени Порочной Ветви", koKR = "썩은가지부족 인간사냥꾼", zhCN = "邪枝猎头者", zhTW = "邪枝獵頭者"},
 		zones = {47},
 	},
 	[2642] = {
 		classification = "Elite",
 		level = "47 - 48",
-		names = {enUS = "Vilebranch Shadowcaster", deDE = "Schattenzauberer der Vilebranch", esES = "Nigromante Vilrama", frFR = "Exhalombre Vilebranch", ptBR = "Lança-sombras Ramatorpe", ruRU = "Темный чародей из племени Порочной Ветви", koKR = "썩은가지부족 흑마술사", zhCN = "邪枝暗影法师", zhTW = "邪枝暗影法師"},
+		names = {enUS = "Vilebranch Shadowcaster", deDE = "Schattenzauberer der Vilebranch", esES = "Nigromante Vilrama", esMX = "Taumaturgo umbrío Vilrama", frFR = "Exhalombre Vilebranch", ptBR = "Lança-sombras Ramatorpe", ruRU = "Темный чародей из племени Порочной Ветви", koKR = "썩은가지부족 흑마술사", zhCN = "邪枝暗影法师", zhTW = "邪枝暗影法師"},
 		zones = {47},
 	},
 	[2643] = {
 		classification = "Elite",
 		level = "47 - 48",
-		names = {enUS = "Vilebranch Berserker", deDE = "Berserker der Vilebranch", esES = "Rabioso Vilrama", frFR = "Berserker Vilebranch", ptBR = "Berserker Ramatorpe", ruRU = "Берсерк из племени Порочной Ветви", koKR = "썩은가지부족 광전사", zhCN = "邪枝狂战士", zhTW = "邪枝狂戰士"},
+		names = {enUS = "Vilebranch Berserker", deDE = "Berserker der Vilebranch", esES = "Rabioso Vilrama", esMX = "Rabioso Vilrama", frFR = "Berserker Vilebranch", ptBR = "Berserker Ramatorpe", ruRU = "Берсерк из племени Порочной Ветви", koKR = "썩은가지부족 광전사", zhCN = "邪枝狂战士", zhTW = "邪枝狂戰士"},
 		zones = {47},
 	},
 	[2644] = {
 		classification = "Elite",
 		level = "48 - 49",
-		names = {enUS = "Vilebranch Hideskinner", deDE = "Balgabzieher der Vilebranch", esES = "Desollador Vilrama", frFR = "Ecorcheur Vilebranch", ptBR = "Esfola-couro Ramatorpe", ruRU = "Шкуродер из племени Порочной Ветви", koKR = "썩은가지부족 암살자", zhCN = "邪枝剥皮者", zhTW = "邪枝剝皮者"},
+		names = {enUS = "Vilebranch Hideskinner", deDE = "Balgabzieher der Vilebranch", esES = "Desollador Vilrama", esMX = "Desollador Vilrama", frFR = "Ecorcheur Vilebranch", ptBR = "Esfola-couro Ramatorpe", ruRU = "Шкуродер из племени Порочной Ветви", koKR = "썩은가지부족 암살자", zhCN = "邪枝剥皮者", zhTW = "邪枝剝皮者"},
 		zones = {47},
 	},
 	[2645] = {
 		classification = "Elite",
 		level = "48 - 49",
-		names = {enUS = "Vilebranch Shadow Hunter", deDE = "Schattenjäger der Vilebranch", esES = "Cazador de las Sombras Vilrama", frFR = "Chasseur des ombres Vilebranch", ptBR = "Caçador Sombrio Ramatorpe", ruRU = "Темный охотник из племени Порочной Ветви", koKR = "썩은가지부족 어둠사냥꾼", zhCN = "邪枝暗影猎手", zhTW = "邪枝暗影獵手"},
+		names = {enUS = "Vilebranch Shadow Hunter", deDE = "Schattenjäger der Vilebranch", esES = "Cazador de las Sombras Vilrama", esMX = "Cazador de las Sombras Vilrama", frFR = "Chasseur des ombres Vilebranch", ptBR = "Caçador Sombrio Ramatorpe", ruRU = "Темный охотник из племени Порочной Ветви", koKR = "썩은가지부족 어둠사냥꾼", zhCN = "邪枝暗影猎手", zhTW = "邪枝暗影獵手"},
 		zones = {47},
 	},
 	[2646] = {
 		classification = "Elite",
 		level = "49 - 50",
-		names = {enUS = "Vilebranch Blood Drinker", deDE = "Bluttrinker der Vilebranch", esES = "Bebesangre Vilrama", frFR = "Sanguinaire Vilebranch", ptBR = "Bebe-sangue Ramatorpe", ruRU = "Кровопийца из племени Порочной Ветви", koKR = "썩은가지부족 혈투사", zhCN = "邪枝饮血者", zhTW = "邪枝飲血者"},
+		names = {enUS = "Vilebranch Blood Drinker", deDE = "Bluttrinker der Vilebranch", esES = "Bebesangre Vilrama", esMX = "Bebesangre Vilrama", frFR = "Sanguinaire Vilebranch", ptBR = "Bebe-sangue Ramatorpe", ruRU = "Кровопийца из племени Порочной Ветви", koKR = "썩은가지부족 혈투사", zhCN = "邪枝饮血者", zhTW = "邪枝飲血者"},
 		zones = {47},
 	},
 	[2647] = {
 		classification = "Elite",
 		level = "49 - 50",
-		names = {enUS = "Vilebranch Soul Eater", deDE = "Seelenfresser der Vilebranch", esES = "Comealmas Vilrama", frFR = "Mangeur d’âmes Vilebranch", ptBR = "Devorador de Almas Ramatorpe", ruRU = "Пожиратель душ из племени Порочной Ветви", koKR = "썩은가지부족 영혼사냥꾼", zhCN = "邪枝噬魂者", zhTW = "邪枝噬魂者"},
+		names = {enUS = "Vilebranch Soul Eater", deDE = "Seelenfresser der Vilebranch", esES = "Comealmas Vilrama", esMX = "Comealmas Vilrama", frFR = "Mangeur d’âmes Vilebranch", ptBR = "Devorador de Almas Ramatorpe", ruRU = "Пожиратель душ из племени Порочной Ветви", koKR = "썩은가지부족 영혼사냥꾼", zhCN = "邪枝噬魂者", zhTW = "邪枝噬魂者"},
 		zones = {47},
 	},
 	[2648] = {
 		classification = "Elite",
 		level = "50 - 51",
-		names = {enUS = "Vilebranch Aman'zasi Guard", deDE = "Aman'zasiwache der Vilebranch", esES = "Guardia Aman'zasi Vilrama", frFR = "Garde Aman'zasi Vilebranch", ptBR = "Guarda Aman'zasi Ramatorpe", ruRU = "Страж Аман'заси из племени Порочной Ветви", koKR = "썩은가지부족 아만자시 경비병", zhCN = "邪枝精英卫兵", zhTW = "邪枝精英衛兵"},
+		names = {enUS = "Vilebranch Aman'zasi Guard", deDE = "Aman'zasiwache der Vilebranch", esES = "Guardia Aman'zasi Vilrama", esMX = "Guardia Aman'zasi Vilrama", frFR = "Garde Aman'zasi Vilebranch", ptBR = "Guarda Aman'zasi Ramatorpe", ruRU = "Страж Аман'заси из племени Порочной Ветви", koKR = "썩은가지부족 아만자시 경비병", zhCN = "邪枝精英卫兵", zhTW = "邪枝精英衛兵"},
 		zones = {47},
 	},
 	[2649] = {
@@ -5070,6 +5439,12 @@ rm.npcDB = {
 		names = {enUS = "Razorbeak Gryphon", deDE = "Klingenschnabelgreif", esES = "Grifo Picovaja", frFR = "Gryphon Bec-rasoir", ptBR = "Grifo Bicavalha", ruRU = "Грифон-остроклюв", koKR = "뾰족부리그리핀", zhCN = "锋喙狮鹫", zhTW = "鋒喙獅鷲獸"},
 		zones = {47},
 	},
+	[2659] = {
+		faction = "Alliance",
+		level = "46 - 48",
+		names = {enUS = "Razorbeak Skylord", deDE = "Klingenschnabelhimmelsfürst", esES = "Señor del Cielo Picovaja", frFR = "Seigneur du ciel Bec-rasoir", ptBR = "Senhor Celeste Bicavalha", ruRU = "Остроклюв-повелитель небес", koKR = "우두머리 뾰족부리그리핀", zhCN = "翱翔的锋喙狮鹫", zhTW = "翱翔的鋒喙獅鷲獸"},
+		zones = {47},
+	},
 	[2663] = {
 		level = "42",
 		names = {enUS = "Narkk", ruRU = "Наркк", koKR = "나르크", zhCN = "纳尔克", zhTW = "納爾克"},
@@ -5093,6 +5468,7 @@ rm.npcDB = {
 		zones = {10},
 	},
 	[2670] = {
+		faction = "Alliance",
 		level = "43",
 		names = {enUS = "Xizk Goodstitch", esES = "Xizk Cortefino", esMX = "Xizk Cortefino", ptBR = "Xizk Pontobom", ruRU = "Зиск Ладноскрой", koKR = "시즈크 굿스티치", zhCN = "希兹克·古斯提", zhTW = "希茲克·古斯提"},
 		zones = {33},
@@ -5122,7 +5498,7 @@ rm.npcDB = {
 	[2682] = {
 		faction = "Alliance",
 		level = "24",
-		names = {enUS = "Fradd Swiftgear", esES = "Fradd Cambioveloz", ptBR = "Fradd Entrós", ruRU = "Фрадд Бынструмент", koKR = "프래드 스위프트기어", zhCN = "弗拉德", zhTW = "弗拉德"},
+		names = {enUS = "Fradd Swiftgear", esES = "Fradd Cambioveloz", esMX = "Fradd Cambioveloz", ptBR = "Fradd Entrós", ruRU = "Фрадд Бынструмент", koKR = "프래드 스위프트기어", zhCN = "弗拉德", zhTW = "弗拉德"},
 		zones = {11},
 	},
 	[2683] = {
@@ -5158,7 +5534,7 @@ rm.npcDB = {
 	[2691] = {
 		faction = "Alliance",
 		level = "43 - 44",
-		names = {enUS = "Highvale Outrunner", deDE = "Hochtalkundschafterin", esES = "Avanzada Vallealto", frFR = "Estafette du Haut-val", ptBR = "Vanguardeiro do Altovale", ruRU = "Гонец высокодолья", koKR = "깊은골짜기 길잡이", zhCN = "高原前锋", zhTW = "高原前鋒"},
+		names = {enUS = "Highvale Outrunner", deDE = "Hochtalkundschafterin", esES = "Avanzado Vallealto", frFR = "Estafette du Haut-val", ptBR = "Vanguardeiro do Altovale", ruRU = "Гонец высокодолья", koKR = "깊은골짜기 길잡이", zhCN = "高原前锋", zhTW = "高原前鋒"},
 		zones = {47},
 	},
 	[2692] = {
@@ -5170,13 +5546,13 @@ rm.npcDB = {
 	[2693] = {
 		faction = "Alliance",
 		level = "45 - 46",
-		names = {enUS = "Highvale Marksman", deDE = "Hochtalschütze", esES = "Tirador Vallealto", frFR = "Tireur d'élite du Haut-val", ptBR = "Atirador Perito do Altovale", ruRU = "Стрелок высодолья", koKR = "깊은골짜기 명사수", zhCN = "高原神射手", zhTW = "高原神射手"},
+		names = {enUS = "Highvale Marksman", deDE = "Hochtalschütze", esES = "Tirador de Nido Alto", frFR = "Tireur d'élite du Haut-val", ptBR = "Atirador Perito do Altovale", ruRU = "Стрелок высодолья", koKR = "깊은골짜기 명사수", zhCN = "高原神射手", zhTW = "高原神射手"},
 		zones = {47},
 	},
 	[2694] = {
 		faction = "Alliance",
 		level = "46 - 47",
-		names = {enUS = "Highvale Ranger", deDE = "Hochtalwaldläuferin", esES = "Forestal Vallealto", frFR = "Forestier du Haut-val", ptBR = "Patrulheiro do Altovale", ruRU = "Следопыт высокодолья", koKR = "깊은골짜기 순찰대", zhCN = "高原游侠", zhTW = "高原遊俠"},
+		names = {enUS = "Highvale Ranger", deDE = "Hochtalwaldläuferin", esES = "Especialista Vallealto", frFR = "Forestier du Haut-val", ptBR = "Patrulheiro do Altovale", ruRU = "Следопыт высокодолья", koKR = "깊은골짜기 순찰대", zhCN = "高原游侠", zhTW = "高原遊俠"},
 		zones = {47},
 	},
 	[2697] = {
@@ -5201,6 +5577,12 @@ rm.npcDB = {
 		names = {enUS = "Dustbelcher Ogre", deDE = "Oger der Staubspeier", esES = "Ogro Rotapolvo", esMX = "Ogro Rotapolvo", frFR = "Ogre Crache-poussières", ptBR = "Ogro Arrota-pó", ruRU = "Огр из клана Гнилобрюхов", koKR = "먼지목도리 오우거", zhCN = "火烟食人魔", zhTW = "火煙巨魔"},
 		zones = {3},
 	},
+	[2714] = {
+		faction = "Horde",
+		level = "35",
+		names = {enUS = "Forsaken Courier", deDE = "Kurier der Verlassenen", esES = "Mensajero Renegado", esMX = "Mensajera Renegada", frFR = "Messagère des Réprouvés", ptBR = "Mensageira Renegada", ruRU = "Отрекшийся-курьер", koKR = "포세이큰 급사", zhCN = "被遗忘者信使", zhTW = "被遺忘者信差"},
+		zones = {45, 267},
+	},
 	[2715] = {
 		level = "39 - 40",
 		names = {enUS = "Dustbelcher Brute", deDE = "Schläger der Staubspeier", esES = "Tosco Rotapolvo", esMX = "Tosco Rotapolvo", frFR = "Brute Crache-poussières", ptBR = "Brutamontes Arrota-pó", ruRU = "Громила из клана Гнилобрюхов", koKR = "먼지목도리일족 투사", zhCN = "火烟蛮兵", zhTW = "火煙蠻兵"},
@@ -5221,10 +5603,15 @@ rm.npcDB = {
 		names = {enUS = "Dustbelcher Shaman", deDE = "Schamane der Staubspeier", esES = "Chamán Rotapolvo", esMX = "Chamán Rotapolvo", frFR = "Chaman Crache-poussières", ptBR = "Xamã Arrota-pó", ruRU = "Шаман из клана Гнилобрюхов", koKR = "먼지목도리일족 주술사", zhCN = "火烟萨满祭司", zhTW = "火煙薩滿"},
 		zones = {3},
 	},
+	[2719] = {
+		level = "44 - 45",
+		names = {enUS = "Dustbelcher Lord", deDE = "Lord der Staubspeier", esES = "Señor Rotapolvo", esMX = "Señor Rotapolvo", frFR = "Seigneur Crache-poussières", ptBR = "Grande Arrota-pó", ruRU = "Вождь клана Гнилобрюхов", koKR = "먼지목도리일족 우두머리", zhCN = "火烟领主", zhTW = "火煙領主"},
+		zones = {3, 46},
+	},
 	[2720] = {
 		level = "43 - 44",
-		names = {enUS = "Dustbelcher Ogre Mage", deDE = "Ogermagier der Staubspeier", esES = "Mago ogro Rotapolvo", frFR = "Ogre-mage Crache-poussières", ptBR = "Ogro-mago Arrota-pó", ruRU = "Огр-маг из клана Гнилобрюхов", koKR = "먼지목도리일족 오우거 마법사", zhCN = "火烟食人魔法师", zhTW = "火煙巨魔法師"},
-		zones = {3},
+		names = {enUS = "Dustbelcher Ogre Mage", deDE = "Ogermagier der Staubspeier", esES = "Mago ogro Rotapolvo", esMX = "Ogro mago Rotapolvo", frFR = "Ogre-mage Crache-poussières", ptBR = "Ogro-mago Arrota-pó", ruRU = "Огр-маг из клана Гнилобрюхов", koKR = "먼지목도리일족 오우거 마법사", zhCN = "火烟食人魔法师", zhTW = "火煙巨魔法師"},
+		zones = {3, 46},
 	},
 	[2721] = {
 		faction = "Horde",
@@ -5234,7 +5621,7 @@ rm.npcDB = {
 	},
 	[2723] = {
 		level = "38 - 39",
-		names = {enUS = "Stone Golem", deDE = "Steingolem", esES = "Gólem de piedra", frFR = "Golem de pierre", ptBR = "Golem de Pedra", ruRU = "Каменный голем", koKR = "돌 골렘", zhCN = "石头傀儡", zhTW = "石頭傀儡"},
+		names = {enUS = "Stone Golem", deDE = "Steingolem", esES = "Gólem de piedra", esMX = "Gólem de piedra", frFR = "Golem de pierre", ptBR = "Golem de Pedra", ruRU = "Каменный голем", koKR = "돌 골렘", zhCN = "石头傀儡", zhTW = "石頭傀儡"},
 		zones = {3},
 	},
 	[2725] = {
@@ -5272,6 +5659,12 @@ rm.npcDB = {
 		level = "38 - 39",
 		names = {enUS = "Ridge Huntress", deDE = "Kammjägerin", esES = "Cazadora de la cresta", esMX = "Cazadora de la cresta", frFR = "Chasseresse des récifs", ptBR = "Caçadora da Serra", ruRU = "Горная охотница", koKR = "덩치큰 바위산표범", zhCN = "山脊雌豹", zhTW = "山脊雌豹"},
 		zones = {3},
+	},
+	[2733] = {
+		faction = "Horde",
+		level = "36",
+		names = {enUS = "Apothecary Jorell", deDE = "Apotheker Jorell", esES = "Boticario Jorell", esMX = "Boticario Jorell", frFR = "Apothicaire Jorell", ptBR = "Boticário Jorel", ruRU = "Аптекарь Йорель", koKR = "연금술사 조렐", zhCN = "药剂师乔瑞尔", zhTW = "藥劑師喬瑞爾"},
+		zones = {45},
 	},
 	[2734] = {
 		level = "40 - 41",
@@ -5321,6 +5714,12 @@ rm.npcDB = {
 		names = {enUS = "Archaedas", ptBR = "Arkhaedas", ruRU = "Аркедас", koKR = "아카에다스", zhCN = "阿扎达斯", zhTW = "阿札達斯"},
 		zones = {1337},
 	},
+	[2753] = {
+		classification = "Rare",
+		level = "38",
+		names = {enUS = "Barnabus", ruRU = "Барнабус", koKR = "바르나부스", zhCN = "巴纳布斯", zhTW = "巴納布斯"},
+		zones = {3},
+	},
 	[2755] = {
 		classification = "Elite",
 		level = "44",
@@ -5342,6 +5741,17 @@ rm.npcDB = {
 		names = {enUS = "Thundering Exile", deDE = "Donnernder Verbannter", esES = "Exiliado tronador", esMX = "Exiliado tronador", frFR = "Exilé foudroyant", ptBR = "Exilado Trovejante", ruRU = "Грохочущий изгнанник", koKR = "떠도는 천둥 정령", zhCN = "雷霆流放者", zhTW = "雷霆流放者"},
 		zones = {45},
 	},
+	[2763] = {
+		classification = "Elite",
+		level = "42",
+		names = {enUS = "Thenan", ruRU = "Тенан", koKR = "테난", zhCN = "瑟恩纳", zhTW = "瑟恩納"},
+		zones = {45},
+	},
+	[2765] = {
+		level = "39",
+		names = {enUS = "Znort", ptBR = "Kirronka", ruRU = "Знорт", koKR = "즈노트", zhCN = "兹诺特", zhTW = "茲諾特"},
+		zones = {45},
+	},
 	[2773] = {
 		classification = "Elite",
 		level = "40",
@@ -5352,30 +5762,30 @@ rm.npcDB = {
 		classification = "Elite",
 		faction = "Alliance",
 		level = "41",
-		names = {enUS = "Caretaker Nevlin", deDE = "Verwalter Nevlin", esES = "Custodio Nevlin", frFR = "Conservateur Nevlin", ptBR = "Zelador Nevlin", ruRU = "Управляющий Невлин", koKR = "관리인 네블린", zhCN = "管理员奈夫林", zhTW = "管理員奈夫林"},
+		names = {enUS = "Caretaker Nevlin", deDE = "Verwalter Nevlin", esES = "Custodio Nevlin", esMX = "Custodio Nevlin", frFR = "Conservateur Nevlin", ptBR = "Zelador Nevlin", ruRU = "Управляющий Невлин", koKR = "관리인 네블린", zhCN = "管理员奈夫林", zhTW = "管理員奈夫林"},
 		zones = {45},
 	},
 	[2781] = {
 		classification = "Elite",
 		faction = "Alliance",
 		level = "41",
-		names = {enUS = "Caretaker Weston", deDE = "Verwalter Weston", esES = "Custodio Weston", frFR = "Conservateur Weston", ptBR = "Zelador Weston", ruRU = "Управляющий Вестон", koKR = "관리인 웨스턴", zhCN = "管理员温斯顿", zhTW = "管理員溫斯頓"},
+		names = {enUS = "Caretaker Weston", deDE = "Verwalter Weston", esES = "Custodio Weston", esMX = "Custodio Weston", frFR = "Conservateur Weston", ptBR = "Zelador Weston", ruRU = "Управляющий Вестон", koKR = "관리인 웨스턴", zhCN = "管理员温斯顿", zhTW = "管理員溫斯頓"},
 		zones = {45},
 	},
 	[2783] = {
 		classification = "Elite",
 		level = "40",
-		names = {enUS = "Marez Cowl", ptBR = "Marez Capucho", ruRU = "Марез Клобук", koKR = "마레즈 코울", zhCN = "玛雷兹·考尔", zhTW = "瑪雷茲·考爾"},
+		names = {enUS = "Marez Cowl", esMX = "Marez Cogulla", ptBR = "Marez Capucho", ruRU = "Марез Клобук", koKR = "마레즈 코울", zhCN = "玛雷兹·考尔", zhTW = "瑪雷茲·考爾"},
 		zones = {45},
 	},
 	[2791] = {
 		level = "42 - 43",
-		names = {enUS = "Enraged Rock Elemental", deDE = "Wütender Felselementar", esES = "Elemental de piedra enfurecido", frFR = "Elémentaire de roche enragé", ptBR = "Elemental da Rocha Enfurecido", ruRU = "Разъяренный каменный элементаль", koKR = "광포한 바위 정령", zhCN = "被激怒的石元素", zhTW = "被激怒的石元素"},
-		zones = {3},
+		names = {enUS = "Enraged Rock Elemental", deDE = "Wütender Felselementar", esES = "Elemental de piedra enfurecido", esMX = "Elemental de roca iracundo", frFR = "Elémentaire de roche enragé", ptBR = "Elemental da Rocha Enfurecido", ruRU = "Разъяренный каменный элементаль", koKR = "광포한 바위 정령", zhCN = "被激怒的石元素", zhTW = "被激怒的石元素"},
+		zones = {3, 16591},
 	},
 	[2793] = {
 		level = "39",
-		names = {enUS = "Kor'gresh Coldrage", deDE = "Kor'gresh Frostzorn", esES = "Kor'gresh Ira Helada", ptBR = "Kor'gresh Furiafria", ruRU = "Кор'греш Холодная Ярость", koKR = "한파의 코르그레쉬", zhCN = "考格雷什", zhTW = "考格雷什"},
+		names = {enUS = "Kor'gresh Coldrage", deDE = "Kor'gresh Frostzorn", esES = "Kor'gresh Ira Helada", esMX = "Kor'gresh Ira Helada", ptBR = "Kor'gresh Furiafria", ruRU = "Кор'греш Холодная Ярость", koKR = "한파의 코르그레쉬", zhCN = "考格雷什", zhTW = "考格雷什"},
 		zones = {45},
 	},
 	[2794] = {
@@ -5406,7 +5816,7 @@ rm.npcDB = {
 	[2806] = {
 		faction = "Horde",
 		level = "55",
-		names = {enUS = "Bale", ptBR = "Fardo", ruRU = "Тюкн", koKR = "베일", zhCN = "拜尔", zhTW = "拜爾"},
+		names = {enUS = "Bale", esMX = "Fardo", ptBR = "Fardo", ruRU = "Тюкн", koKR = "베일", zhCN = "拜尔", zhTW = "拜爾"},
 		zones = {361},
 	},
 	[2810] = {
@@ -5434,6 +5844,7 @@ rm.npcDB = {
 		zones = {45},
 	},
 	[2817] = {
+		faction = "Alliance",
 		level = "37",
 		names = {enUS = "Rigglefuzz", esES = "Aparejez", esMX = "Aparejez", ptBR = "Bertolezo", ruRU = "Ригглфазз", koKR = "리글퍼즈", zhCN = "里格弗兹", zhTW = "里格弗茲"},
 		zones = {3},
@@ -5477,6 +5888,7 @@ rm.npcDB = {
 		zones = {33},
 	},
 	[2837] = {
+		faction = "Alliance",
 		level = "46",
 		names = {enUS = "Jaxin Chong", ruRU = "Джаксин Чонг", koKR = "야신 총", zhCN = "加克森", zhTW = "加克森"},
 		zones = {33},
@@ -5520,6 +5932,12 @@ rm.npcDB = {
 		names = {enUS = "Thund", ptBR = "Tunda", ruRU = "Тунд", koKR = "선드", zhCN = "桑德", zhTW = "桑德"},
 		zones = {1637},
 	},
+	[2892] = {
+		classification = "Elite",
+		level = "39 - 40",
+		names = {enUS = "Stonevault Seer", deDE = "Seher der Steingrufttroggs", esES = "Profeta Grutacanto", esMX = "Vidente Grutacanto", frFR = "Prophète Cavepierre", ptBR = "Vidente da Abóbada de Pedra", ruRU = "Ясновидец из племени Каменного Свода", koKR = "바위동굴일족 점쟁이", zhCN = "石窟先知", zhTW = "石窟先知"},
+		zones = {3},
+	},
 	[2893] = {
 		level = "39 - 40",
 		names = {enUS = "Stonevault Bonesnapper", deDE = "Knochenknacker der Steingrufttroggs", esES = "Partehuesos Grutacanto", esMX = "Cascahuesos Grutacanto", frFR = "Briseur d’os Cavepierre", ptBR = "Quebraossos da Abóbada de Pedra", ruRU = "Костегрыз из племени Каменного Свода", koKR = "바위동굴일족 뼈다귀싸움꾼", zhCN = "石窟断骨者", zhTW = "石窟斷骨者"},
@@ -5552,7 +5970,7 @@ rm.npcDB = {
 	},
 	[2924] = {
 		level = "43 - 44",
-		names = {enUS = "Silvermane Wolf", deDE = "Silbermähnenwolf", esES = "Lobo melenargenta", frFR = "Loup Crins-d'argent", ptBR = "Lobo Jubaprata", ruRU = "Среброгривый волк", koKR = "은빛갈기늑대", zhCN = "银鬃狼", zhTW = "銀鬃狼"},
+		names = {enUS = "Silvermane Wolf", deDE = "Silbermähnenwolf", esES = "Lobo Melenargenta", frFR = "Loup Crins-d'argent", ptBR = "Lobo Jubaprata", ruRU = "Среброгривый волк", koKR = "은빛갈기늑대", zhCN = "银鬃狼", zhTW = "銀鬃狼"},
 		zones = {47},
 	},
 	[2925] = {
@@ -5579,6 +5997,17 @@ rm.npcDB = {
 		level = "46 - 47",
 		names = {enUS = "Savage Owlbeast", deDE = "Wilde Eulenbestie", esES = "Lechubestia salvaje", frFR = "Chouettard sauvage", ptBR = "Feruja Selvagem", ruRU = "Дикий совух", koKR = "포악한 올빼미야수", zhCN = "野蛮的枭兽", zhTW = "野蠻的梟獸"},
 		zones = {47},
+	},
+	[2937] = {
+		classification = "Elite",
+		level = "43",
+		names = {enUS = "Dagun the Ravenous", deDE = "Dagun der Gefräßige", esES = "Dagun el Voraz", esMX = "Dagun el Voraz", frFR = "Dagun le Vorace", ptBR = "Dagun, o Voraz", ruRU = "Дагун Ненасытный", koKR = "포악한 다군", zhCN = "贪婪的达古恩", zhTW = "貪婪的達古恩"},
+		zones = {15},
+	},
+	[2945] = {
+		level = "42",
+		names = {enUS = "Murdaloc", ruRU = "Мурдалок", koKR = "멀달록", zhCN = "莫达洛克", zhTW = "莫達洛克"},
+		zones = {3},
 	},
 	[2949] = {
 		level = "5 - 6",
@@ -5678,7 +6107,7 @@ rm.npcDB = {
 	[2974] = {
 		level = "11 - 12",
 		names = {enUS = "Kodo Matriarch", deDE = "Kodomatriarchin", esES = "Matriarca Kodo", esMX = "Matriarca kodo", frFR = "Matriarche kodo", ptBR = "Kodo Matriarca", ruRU = "Кодо-матриарх", koKR = "우두머리 코도", zhCN = "雌科多兽", zhTW = "雌科多獸"},
-		zones = {215},
+		zones = {1638, 215},
 	},
 	[2975] = {
 		level = "5 - 6",
@@ -5708,7 +6137,7 @@ rm.npcDB = {
 	[2989] = {
 		faction = "Alliance",
 		level = "7 - 8",
-		names = {enUS = "Bael'dun Digger", deDE = "Buddler von Bael'dun", esES = "Cavador Bael'dun", frFR = "Terrassier de Bael'dun", ptBR = "Escavador de Bael'Dun", ruRU = "Бейл'данский землекоп", koKR = "바엘던 채굴꾼", zhCN = "巴尔丹掘地工", zhTW = "巴爾丹掘地工"},
+		names = {enUS = "Bael'dun Digger", deDE = "Buddler von Bael'dun", esES = "Cavador Bael'dun", esMX = "Cavador de Bael'dun", frFR = "Terrassier de Bael'dun", ptBR = "Escavador de Bael'Dun", ruRU = "Бейл'данский землекоп", koKR = "바엘던 채굴꾼", zhCN = "巴尔丹掘地工", zhTW = "巴爾丹掘地工"},
 		zones = {215},
 	},
 	[2990] = {
@@ -5870,15 +6299,20 @@ rm.npcDB = {
 		names = {enUS = "Franklin Hamar", ruRU = "Франклин Хамар", koKR = "프랭클린 하머", zhCN = "富兰克林·哈玛", zhTW = "佛蘭克林·哈瑪"},
 		zones = {44},
 	},
+	[3094] = {
+		level = "49 - 51",
+		names = {enUS = "Unseen", deDE = "Unsichtbarer", esES = "No visto", frFR = "Invisible", ptBR = "Oculto", ruRU = "Незримый", koKR = "혼령", zhCN = "隐迹鬼魂", zhTW = "隱跡鬼魂"},
+		zones = {10},
+	},
 	[3096] = {
 		level = "22",
 		names = {enUS = "Captured Servant of Azora", deDE = "Gefangener Diener von Azora", esES = "Sirviente de Azora capturado", esMX = "Sirviente de Azora capturado", frFR = "Serviteur d’Azora capturé", ptBR = "Serviçal de Azora Capturado", ruRU = "Пленный слуга Азоры", koKR = "사로잡힌 아조라의 하인", zhCN = "阿祖拉的仆从", zhTW = "阿祖拉的僕從"},
 		zones = {44},
 	},
 	[3099] = {
-		level = "3 - 7",
+		level = "6 - 7",
 		names = {enUS = "Dire Mottled Boar", deDE = "Scheckiger Terroreber", esES = "Jabalí jaspeado feroz", esMX = "Jabalí jaspeado temible", frFR = "Sanglier tacheté redoutable", ptBR = "Mosquetusco Hediondo", ruRU = "Лютый пятнистый вепрь", koKR = "사나운 점박이멧돼지", zhCN = "可怕的杂斑野猪", zhTW = "可怕的雜斑野豬"},
-		zones = {1637, 14},
+		zones = {14, 1637},
 	},
 	[3100] = {
 		level = "8 - 9",
@@ -5903,6 +6337,11 @@ rm.npcDB = {
 	[3107] = {
 		level = "7 - 8",
 		names = {enUS = "Surf Crawler", deDE = "Brandungskriecher", esES = "Correspuma", esMX = "Reptador de espuma", frFR = "Clampant de l'écume", ptBR = "Surfatisco", ruRU = "Приливный краб", koKR = "붉은톱니게", zhCN = "海浪蟹", zhTW = "海浪蟹"},
+		zones = {14},
+	},
+	[3108] = {
+		level = "9 - 10",
+		names = {enUS = "Encrusted Surf Crawler", deDE = "Verkrusteter Brandungskriecher", esES = "Correspuma escamado", esMX = "Reptador de espuma escamado", frFR = "Clampant de l'écume incrusté", ptBR = "Surfatisco Incrustado", ruRU = "Поросший водорослями краб", koKR = "딱딱한 붉은톱니게", zhCN = "硬壳海浪蟹", zhTW = "硬殼海浪蟹"},
 		zones = {14},
 	},
 	[3110] = {
@@ -5951,7 +6390,7 @@ rm.npcDB = {
 		zones = {14},
 	},
 	[3119] = {
-		level = "4 - 7",
+		level = "6 - 7",
 		names = {enUS = "Kolkar Drudge", deDE = "Zwangsarbeiter der Kolkar", esES = "Esclavo Kolkar", esMX = "Bracero Kolkar", frFR = "Manoeuvre kolkar", ptBR = "Mourejante Kolkar", ruRU = "Чернорабочий из племени Колкар", koKR = "콜카르일족 싸움꾼", zhCN = "科卡尔苦工", zhTW = "科卡爾苦工"},
 		zones = {14},
 	},
@@ -5961,7 +6400,7 @@ rm.npcDB = {
 		zones = {14},
 	},
 	[3121] = {
-		level = "4 - 8",
+		level = "7 - 8",
 		names = {enUS = "Durotar Tiger", deDE = "Durotar-Tiger", esES = "Tigre de Durotar", esMX = "Tigre de Durotar", frFR = "Tigre de Durotar", ptBR = "Tigre de Durotar", ruRU = "Дуротарский тигр", koKR = "듀로타 호랑이", zhCN = "杜隆塔尔猛虎", zhTW = "杜洛塔猛虎"},
 		zones = {14},
 	},
@@ -5973,7 +6412,7 @@ rm.npcDB = {
 	[3123] = {
 		level = "8 - 10",
 		names = {enUS = "Bloodtalon Scythemaw", deDE = "Blutkrallensensenschlund", esES = "Garrasangre Rojomorro", esMX = "Rojomorro Garrasangre", frFR = "Tranche-gueule Griffesang", ptBR = "Bocalfanje Garrassangre", ruRU = "Лезвезуб Кровавого Когтя", koKR = "채찍꼬리 붉은발톱랩터", zhCN = "血爪锐齿龙", zhTW = "血爪銳齒龍"},
-		zones = {14},
+		zones = {14, 17},
 	},
 	[3125] = {
 		level = "5 - 6",
@@ -6013,7 +6452,6 @@ rm.npcDB = {
 		zones = {14},
 	},
 	[3134] = {
-		faction = "Alliance",
 		level = "25",
 		names = {enUS = "Kzixx", ruRU = "Кзикс", koKR = "크직스", zhCN = "卡兹克斯", zhTW = "卡茲克斯"},
 		zones = {10},
@@ -6029,6 +6467,11 @@ rm.npcDB = {
 		level = "20",
 		names = {enUS = "Matt Johnson", ptBR = "Mateus João", ruRU = "Мэтт Джонсон", koKR = "매트 존슨", zhCN = "玛特·约翰森", zhTW = "瑪特·約翰森"},
 		zones = {10},
+	},
+	[3141] = {
+		level = "8 - 9",
+		names = {enUS = "Makrura Elder", deDE = "Makruraältester", esES = "Viejo Makrura", esMX = "Anciano makrura", frFR = "Ancien makrura", ptBR = "Ancião Makrura", ruRU = "Старый макрура", koKR = "우두머리 마크루라", zhCN = "龙虾人长者", zhTW = "龍蝦人長者"},
+		zones = {14},
 	},
 	[3168] = {
 		faction = "Horde",
@@ -6160,6 +6603,16 @@ rm.npcDB = {
 		names = {enUS = "Corrupted Bloodtalon Scythemaw", deDE = "Verderbter Blutkrallensensenschlund", esES = "Garrasangre corrupto Rojomorro", esMX = "Rojomorro Garrasangre corrupto", frFR = "Tranche-gueule Griffesang corrompu", ptBR = "Bocalfanje Garrassangre Corrompido", ruRU = "Оскверненный лезвезуб Кровавого Когтя", koKR = "오염된 붉은발톱랩터", zhCN = "堕落的血爪锐齿龙", zhTW = "墮落的血爪銳齒龍"},
 		zones = {14},
 	},
+	[3228] = {
+		level = "10 - 11",
+		names = {enUS = "Corrupted Surf Crawler", deDE = "Verderbter Brandungskriecher", esES = "Corruspuma corrupto", esMX = "Reptador de espuma corrupto", frFR = "Clampant de l'écume corrompu", ptBR = "Surfatisco Corrompido", ruRU = "Порочный приливный краб", koKR = "오염된 붉은톱니게", zhCN = "堕落海浪蟹", zhTW = "墮落海浪蟹"},
+		zones = {14},
+	},
+	[3231] = {
+		level = "11 - 12",
+		names = {enUS = "Corrupted Dreadmaw Crocolisk", deDE = "Verderbter Schaudermagenkrokilisk", esES = "Crocolisco Fauzatroz corrupto", esMX = "Crocolisco Fauzatroz corrupto", frFR = "Crocilisque Gueule-d'effroi corrompu", ptBR = "Crocolisco Bocarrão Corrompido", ruRU = "Оскверненный крупнозубый кроколиск", koKR = "오염된 철갑악어", zhCN = "堕落的巨齿鳄鱼", zhTW = "墮落的巨齒鱷魚"},
+		zones = {14, 17},
+	},
 	[3232] = {
 		level = "9 - 10",
 		names = {enUS = "Bristleback Interloper", deDE = "Eindringling der Borstennacken", esES = "Intruso Lomopelo", esMX = "Intruso Erizapúas", frFR = "Intrus Dos-hirsute", ptBR = "Traiçoeiro Costagulha", ruRU = "Злоумышленник из племени Дыбогривов", koKR = "뾰족털일족 약탈자", zhCN = "刺背干涉者", zhTW = "刺背干涉者"},
@@ -6180,10 +6633,15 @@ rm.npcDB = {
 		names = {enUS = "Barrens Kodo", deDE = "Brachlandkodo", esES = "Kodo de los Baldíos", esMX = "Kodo de Los Baldíos", frFR = "Kodo des Tarides", ptBR = "Kodo dos Sertões", ruRU = "Степной кодо", koKR = "황무지 코도", zhCN = "草原科多兽", zhTW = "草原科多獸"},
 		zones = {17},
 	},
+	[3237] = {
+		level = "25 - 26",
+		names = {enUS = "Wooly Kodo", deDE = "Wollkodo", esES = "Kodo lanudo", esMX = "Kodo lanudo", frFR = "Kodo laineux", ptBR = "Kodo Lanoso", ruRU = "Мохнатый кодо", koKR = "털복숭이 코도", zhCN = "长毛科多兽", zhTW = "長毛科多獸"},
+		zones = {17},
+	},
 	[3238] = {
 		level = "22 - 23",
 		names = {enUS = "Stormhide", deDE = "Sturmechse", esES = "Tormentero", esMX = "Tormentero", frFR = "Orageux", ptBR = "Borrascouro", ruRU = "Грозошкур", koKR = "폭풍도마뱀", zhCN = "雷鳞蜥蜴", zhTW = "雷鱗蜥蜴"},
-		zones = {17},
+		zones = {17, 15},
 	},
 	[3239] = {
 		level = "20 - 21",
@@ -6407,6 +6865,12 @@ rm.npcDB = {
 		names = {enUS = "Deek Fizzlebizz", esES = "Deek Malnegocio", esMX = "Deek Malnegocio", ptBR = "Deek Crepitante", ruRU = "Сыщ Жужело", koKR = "디크 피즐비즈", zhCN = "迪克", zhTW = "迪克"},
 		zones = {38},
 	},
+	[3295] = {
+		classification = "Rare",
+		level = "19",
+		names = {enUS = "Sludge Beast", deDE = "Schlammbestie", esES = "Bestia barroso", esMX = "Bestia de lodo", frFR = "Limace bestiale", ptBR = "Fera Lodosa", ruRU = "Слякохлюп", koKR = "녹괴물", zhCN = "淤泥兽", zhTW = "淤泥獸"},
+		zones = {17},
+	},
 	[3327] = {
 		faction = "Horde",
 		level = "40",
@@ -6530,19 +6994,19 @@ rm.npcDB = {
 	[3376] = {
 		faction = "Alliance",
 		level = "23 - 24",
-		names = {enUS = "Bael'dun Soldier", deDE = "Soldat von Bael'dun", esES = "Soldado Bael'dun", frFR = "Soldat de Bael'dun", ptBR = "Soldado de Bael'dun", ruRU = "Солдат Бейл'дана", koKR = "바엘던 병사", zhCN = "巴尔丹士兵", zhTW = "巴爾丹士兵"},
+		names = {enUS = "Bael'dun Soldier", deDE = "Soldat von Bael'dun", esES = "Soldado Bael'dun", esMX = "Soldado de Bael'dun", frFR = "Soldat de Bael'dun", ptBR = "Soldado de Bael'dun", ruRU = "Солдат Бейл'дана", koKR = "바엘던 병사", zhCN = "巴尔丹士兵", zhTW = "巴爾丹士兵"},
 		zones = {17},
 	},
 	[3377] = {
 		faction = "Alliance",
 		level = "24 - 25",
-		names = {enUS = "Bael'dun Rifleman", deDE = "Scharfschütze von Bael'dun", esES = "Fusilero Bael'dun", frFR = "Fusilier de Bael'dun", ptBR = "Carabineiro de Bael'dun", ruRU = "Бейл'данский ружейник", koKR = "바엘던 소총병", zhCN = "巴尔丹火枪手", zhTW = "巴爾丹火槍手"},
+		names = {enUS = "Bael'dun Rifleman", deDE = "Scharfschütze von Bael'dun", esES = "Fusilero Bael'dun", esMX = "Fusilero de Bael'dun", frFR = "Fusilier de Bael'dun", ptBR = "Carabineiro de Bael'dun", ruRU = "Бейл'данский ружейник", koKR = "바엘던 소총병", zhCN = "巴尔丹火枪手", zhTW = "巴爾丹火槍手"},
 		zones = {17},
 	},
 	[3378] = {
 		faction = "Alliance",
 		level = "26",
-		names = {enUS = "Bael'dun Officer", deDE = "Offizier von Bael'dun", esES = "Oficial Bael'Dun", frFR = "Officier de Bael'dun", ptBR = "Oficial de Bael'dun", ruRU = "Бейл'данский офицер", koKR = "바엘던 장교", zhCN = "巴尔丹军官", zhTW = "巴爾丹軍官"},
+		names = {enUS = "Bael'dun Officer", deDE = "Offizier von Bael'dun", esES = "Oficial Bael'Dun", esMX = "Oficial de Bael'dun", frFR = "Officier de Bael'dun", ptBR = "Oficial de Bael'dun", ruRU = "Бейл'данский офицер", koKR = "바엘던 장교", zhCN = "巴尔丹军官", zhTW = "巴爾丹軍官"},
 		zones = {17},
 	},
 	[3379] = {
@@ -6662,7 +7126,7 @@ rm.npcDB = {
 	[3414] = {
 		faction = "Alliance",
 		level = "30",
-		names = {enUS = "General Twinbraid", deDE = "General Doppelzopf", esES = "General Dobletrenza", frFR = "Général Twinbraid", ptBR = "General Duas-tranças", ruRU = "Генерал Двукосса", koKR = "장군 트윈브레이드", zhCN = "塔文布莱德将军", zhTW = "塔文布萊德將軍"},
+		names = {enUS = "General Twinbraid", deDE = "General Doppelzopf", esES = "General Dobletrenza", esMX = "General Trenzado", frFR = "Général Twinbraid", ptBR = "General Duas-tranças", ruRU = "Генерал Двукосса", koKR = "장군 트윈브레이드", zhCN = "塔文布莱德将军", zhTW = "塔文布萊德將軍"},
 		zones = {17},
 	},
 	[3415] = {
@@ -6697,7 +7161,7 @@ rm.npcDB = {
 	},
 	[3435] = {
 		level = "25",
-		names = {enUS = "Lok Orcbane", esES = "Lok Aterraorcos", frFR = "Lok Plaie-des-orcs", ptBR = "Lok Mataorc", ruRU = "Лок Оркобой", koKR = "로크 오크베인", zhCN = "洛克·奥克班恩", zhTW = "洛克·奧克班恩"},
+		names = {enUS = "Lok Orcbane", esES = "Lok Aterraorcos", esMX = "Lok Aterraorcos", frFR = "Lok Plaie-des-orcs", ptBR = "Lok Mataorc", ruRU = "Лок Оркобой", koKR = "로크 오크베인", zhCN = "洛克·奥克班恩", zhTW = "洛克·奧克班恩"},
 		zones = {17},
 	},
 	[3436] = {
@@ -6721,6 +7185,11 @@ rm.npcDB = {
 		names = {enUS = "Supervisor Lugwizzle", deDE = "Vorsteher Lugwizzle", esMX = "Supervisor Palarrastre", frFR = "Superviseur Lugwizzle", ptBR = "Supervisor Rancatraca", ruRU = "Бригадир Зубовиззл", koKR = "관리자 러그위즐", zhCN = "鲁格维兹主管", zhTW = "魯格維茲主管"},
 		zones = {17},
 	},
+	[3452] = {
+		level = "20",
+		names = {enUS = "Serena Bloodfeather", deDE = "Serena Blutfeder", esES = "Serena Sangrepluma", esMX = "Serena Sangrepluma", frFR = "Serena Plumesang", ptBR = "Serena Plumassangue", ruRU = "Серена Кровавое Перо", koKR = "붉은깃털 세레나", zhCN = "塞瑞娜·血羽", zhTW = "塞瑞娜·血羽"},
+		zones = {17},
+	},
 	[3454] = {
 		level = "19",
 		names = {enUS = "Cannoneer Smythe", deDE = "Kanonier Hecksler", esES = "Cañonero Smythe", esMX = "Cañonero Smythe", frFR = "Canonnier Smythe", ptBR = "Canhoneiro Smythe", ruRU = "Канонир Смайт", koKR = "포병 스미스", zhCN = "炮兵斯密瑟", zhTW = "炮兵斯密瑟"},
@@ -6738,7 +7207,7 @@ rm.npcDB = {
 	},
 	[3457] = {
 		level = "22 - 23",
-		names = {enUS = "Razormane Stalker", deDE = "Schleicher der Grimmhauer", esES = "Acechador Crines de Acero", frFR = "Traqueur Tranchecrin", ptBR = "Espreitador Crinavalha", ruRU = "Ловчий из племени Иглогривых", koKR = "서슬갈기일족 정찰꾼", zhCN = "钢鬃捕猎者", zhTW = "鋼鬃捕獵者"},
+		names = {enUS = "Razormane Stalker", deDE = "Schleicher der Grimmhauer", esES = "Acechador Crines de Acero", esMX = "Acechador Crines de Acero", frFR = "Traqueur Tranchecrin", ptBR = "Espreitador Crinavalha", ruRU = "Ловчий из племени Иглогривых", koKR = "서슬갈기일족 정찰꾼", zhCN = "钢鬃捕猎者", zhTW = "鋼鬃捕獵者"},
 		zones = {17},
 	},
 	[3458] = {
@@ -6748,7 +7217,7 @@ rm.npcDB = {
 	},
 	[3459] = {
 		level = "24 - 25",
-		names = {enUS = "Razormane Warfrenzy", deDE = "Kriegsberserker der Grimmhauer", esES = "Demente bélico Crines de Acero", frFR = "Frénétique Tranchecrin", ptBR = "Belicoso Crinavalha", ruRU = "Бешенер из племени Иглогривых", koKR = "서슬갈기일족 광전사", zhCN = "钢鬃战士", zhTW = "鋼鬃戰士"},
+		names = {enUS = "Razormane Warfrenzy", deDE = "Kriegsberserker der Grimmhauer", esES = "Demente bélico Crines de Acero", esMX = "Frenético bélico Crines de Acero", frFR = "Frénétique Tranchecrin", ptBR = "Belicoso Crinavalha", ruRU = "Бешенер из племени Иглогривых", koKR = "서슬갈기일족 광전사", zhCN = "钢鬃战士", zhTW = "鋼鬃戰士"},
 		zones = {17},
 	},
 	[3461] = {
@@ -6769,6 +7238,12 @@ rm.npcDB = {
 	[3467] = {
 		level = "16",
 		names = {enUS = "Baron Longshore", deDE = "Baron Küstenschipper", esES = "Barón Longavera", esMX = "Barón Longavera", frFR = "Baron de Longrivage", ptBR = "Barão Longacosta", ruRU = "Барон Дольноберег", koKR = "남작 롱쇼어", zhCN = "巴隆·朗绍尔", zhTW = "巴隆·朗紹爾"},
+		zones = {17},
+	},
+	[3470] = {
+		classification = "Rare",
+		level = "15",
+		names = {enUS = "Rathorian", ruRU = "Раториан", koKR = "라소리안", zhCN = "拉索利安", zhTW = "拉索利安"},
 		zones = {17},
 	},
 	[3471] = {
@@ -6792,7 +7267,7 @@ rm.npcDB = {
 		zones = {17},
 	},
 	[3475] = {
-		level = "16 - 60",
+		level = "16",
 		names = {enUS = "Echeyakee", ptBR = "Echeyaki", ruRU = "Ичияки", koKR = "에체야키", zhCN = "埃其亚基", zhTW = "埃其亞基"},
 		zones = {17},
 	},
@@ -6838,11 +7313,13 @@ rm.npcDB = {
 		zones = {17},
 	},
 	[3494] = {
+		faction = "Horde",
 		level = "25",
 		names = {enUS = "Tinkerwiz", esES = "Manitas de Oro", esMX = "Manitas de Oro", ptBR = "Guariba", ruRU = "Оловень", koKR = "팅커위즈", zhCN = "廷克维斯", zhTW = "廷克維斯"},
 		zones = {17},
 	},
 	[3495] = {
+		faction = "Horde",
 		level = "20",
 		names = {enUS = "Gagsprocket", esES = "Dentolio", esMX = "Dentolio", ptBR = "Grampola", ruRU = "Заглушестер", koKR = "객스프로켓", zhCN = "加格斯普吉特", zhTW = "加格斯普吉特"},
 		zones = {17},
@@ -6853,8 +7330,14 @@ rm.npcDB = {
 		zones = {17},
 	},
 	[3499] = {
+		faction = "Horde",
 		level = "22",
 		names = {enUS = "Ranik", ruRU = "Раник", koKR = "래니크", zhCN = "拉尼克", zhTW = "拉尼克"},
+		zones = {17},
+	},
+	[3503] = {
+		level = "18 - 19",
+		names = {enUS = "Silithid Protector", deDE = "Silithidbeschützer", esES = "Protector silítido", esMX = "Protector silítido", frFR = "Protecteur silithide", ptBR = "Protetor Silitídeo", ruRU = "Заступник-силитид", koKR = "병정 실리시드", zhCN = "异种护卫者", zhTW = "異種護衛者"},
 		zones = {17},
 	},
 	[3522] = {
@@ -6954,6 +7437,11 @@ rm.npcDB = {
 		level = "9",
 		names = {enUS = "Flatland Prowler", deDE = "Flachlandstreuner", esES = "Merodeador de las estepas", esMX = "Merodeador de las estepas", frFR = "Rôdeur des basses plaines", ptBR = "Predador das Estepes", ruRU = "Хищник плоскогорья", koKR = "굶주린 평원퓨마", zhCN = "平原徘徊者", zhTW = "平原徘徊者"},
 		zones = {215, 1638},
+	},
+	[3577] = {
+		level = "15 - 16",
+		names = {enUS = "Dalaran Brewmaster", deDE = "Braumeister von Dalaran", esES = "Cebador Dalaran", esMX = "Maestro cervecero de Dalaran", frFR = "Brasseur de Dalaran", ptBR = "Mestre Cervejeiro de Dalaran", ruRU = "Даларанский пивовар", koKR = "달라란 양조장이", zhCN = "达拉然酿酒师", zhTW = "達拉然釀酒師"},
+		zones = {130},
 	},
 	[3586] = {
 		classification = "Rare Elite",
@@ -7090,6 +7578,11 @@ rm.npcDB = {
 		names = {enUS = "Delmanis the Hated", deDE = "Delmanis der Verhasste", esES = "Delmanis el Odiado", esMX = "Delmanis el Odiado", frFR = "Delmanis le Haï", ptBR = "Delmanis, o Odiado", ruRU = "Делманис Ненавистный", koKR = "증오의 델마니스", zhCN = "被憎恨的德玛尼斯", zhTW = "被憎恨的德瑪尼斯"},
 		zones = {148},
 	},
+	[3664] = {
+		level = "24",
+		names = {enUS = "Ilkrud Magthrull", ruRU = "Илкруд Магтрулл", koKR = "일크루드 마그스룰", zhCN = "伊克鲁德·玛格苏尔", zhTW = "伊克魯德·瑪格蘇爾"},
+		zones = {331},
+	},
 	[3667] = {
 		level = "16",
 		names = {enUS = "Anaya Dawnrunner", esES = "Anaia Correalba", esMX = "Anaia Correalba", ptBR = "Anaya Correalba", ruRU = "Анайя Вестница Рассвета", koKR = "아나야 돈러너", zhCN = "安娜雅·晨路", zhTW = "安娜雅·晨路"},
@@ -7191,45 +7684,45 @@ rm.npcDB = {
 	},
 	[3725] = {
 		level = "18 - 19",
-		names = {enUS = "Dark Strand Cultist", deDE = "Kultist des dunklen Strangs", esES = "Fiel de la Facción Oscura", frFR = "Sectateur de la Rive noire", ptBR = "Sectário da Linhagem das Trevas", ruRU = "Сектант из клана Темной Нити", koKR = "암흑이교도 제사장", zhCN = "暗滩祭司", zhTW = "暗灘祭司"},
+		names = {enUS = "Dark Strand Cultist", deDE = "Kultist des dunklen Strangs", esES = "Fiel de la Facción Oscura", esMX = "Cultor de la Facción Oscura", frFR = "Sectateur de la Rive noire", ptBR = "Sectário da Linhagem das Trevas", ruRU = "Сектант из клана Темной Нити", koKR = "암흑이교도 제사장", zhCN = "暗滩祭司", zhTW = "暗灘祭司"},
 		zones = {331, 148},
 	},
 	[3727] = {
 		level = "20 - 21",
-		names = {enUS = "Dark Strand Enforcer", deDE = "Vollstrecker des dunklen Strangs", esES = "Déspota de la Facción Oscura", frFR = "Massacreur de la Rive noire", ptBR = "Impositor da Linhagem das Trevas", ruRU = "Головорез из клана Темной Нити", koKR = "암흑이교도 집행자", zhCN = "暗滩执行者", zhTW = "暗灘執行者"},
+		names = {enUS = "Dark Strand Enforcer", deDE = "Vollstrecker des dunklen Strangs", esES = "Déspota de la Facción Oscura", esMX = "Déspota de la Facción Oscura", frFR = "Massacreur de la Rive noire", ptBR = "Impositor da Linhagem das Trevas", ruRU = "Головорез из клана Темной Нити", koKR = "암흑이교도 집행자", zhCN = "暗滩执行者", zhTW = "暗灘執行者"},
 		zones = {331, 148},
 	},
 	[3728] = {
 		level = "18 - 19",
-		names = {enUS = "Dark Strand Adept", deDE = "Adept des dunklen Strangs", esES = "Adepto de la Facción Oscura", frFR = "Adepte de la Rive noire", ptBR = "Adepto da Linhagem das Trevas", ruRU = "Адепт из клана Темной Нити", koKR = "암흑이교도 마법사", zhCN = "暗滩精兵", zhTW = "暗灘精兵"},
+		names = {enUS = "Dark Strand Adept", deDE = "Adept des dunklen Strangs", esES = "Adepto de la Facción Oscura", esMX = "Adepto de la Facción Oscura", frFR = "Adepte de la Rive noire", ptBR = "Adepto da Linhagem das Trevas", ruRU = "Адепт из клана Темной Нити", koKR = "암흑이교도 마법사", zhCN = "暗滩精兵", zhTW = "暗灘精兵"},
 		zones = {331, 148},
 	},
 	[3730] = {
 		level = "19 - 20",
-		names = {enUS = "Dark Strand Excavator", deDE = "Ausgräber des dunklen Strangs", esES = "Excavador de la Facción Oscura", frFR = "Excavateur de la Rive noire", ptBR = "Escavador da Linhagem das Trevas", ruRU = "Землечерп из клана Темной Нити", koKR = "암흑이교도 굴착자", zhCN = "暗滩挖掘者", zhTW = "暗灘挖掘者"},
+		names = {enUS = "Dark Strand Excavator", deDE = "Ausgräber des dunklen Strangs", esES = "Excavador de la Facción Oscura", esMX = "Excavador de la Facción Oscura", frFR = "Excavateur de la Rive noire", ptBR = "Escavador da Linhagem das Trevas", ruRU = "Землечерп из клана Темной Нити", koKR = "암흑이교도 굴착자", zhCN = "暗滩挖掘者", zhTW = "暗灘挖掘者"},
 		zones = {331, 148},
 	},
 	[3732] = {
 		faction = "Horde",
 		level = "18 - 19",
-		names = {enUS = "Forsaken Seeker", deDE = "Sucher der Verlassenen", esES = "Buscador Renegado", frFR = "Chercheur Réprouvé", ptBR = "Perscrutador Renegado", ruRU = "Отрекшийся-искатель", koKR = "포세이큰 수색꾼", zhCN = "亡灵搜寻者", zhTW = "亡靈搜尋者"},
+		names = {enUS = "Forsaken Seeker", deDE = "Sucher der Verlassenen", esES = "Buscador Renegado", esMX = "Buscador Renegado", frFR = "Chercheur Réprouvé", ptBR = "Perscrutador Renegado", ruRU = "Отрекшийся-искатель", koKR = "포세이큰 수색꾼", zhCN = "亡灵搜寻者", zhTW = "亡靈搜尋者"},
 		zones = {331},
 	},
 	[3733] = {
 		faction = "Horde",
 		level = "18 - 19",
-		names = {enUS = "Forsaken Herbalist", deDE = "Kräuterkundiger der Verlassenen", esES = "Herborista Renegado", frFR = "Herboriste Réprouvé", ptBR = "Herborista Renegado", ruRU = "Отрекшийся-травник", koKR = "포세이큰 약초채집사", zhCN = "亡灵草药师", zhTW = "亡靈草藥師"},
+		names = {enUS = "Forsaken Herbalist", deDE = "Kräuterkundiger der Verlassenen", esES = "Herborista Renegado", esMX = "Herborista Renegado", frFR = "Herboriste Réprouvé", ptBR = "Herborista Renegado", ruRU = "Отрекшийся-травник", koKR = "포세이큰 약초채집사", zhCN = "亡灵草药师", zhTW = "亡靈草藥師"},
 		zones = {331},
 	},
 	[3734] = {
 		faction = "Horde",
 		level = "20",
-		names = {enUS = "Forsaken Thug", deDE = "Rohling der Verlassenen", esES = "Matón Renegado", frFR = "Nervi Réprouvé", ptBR = "Capanga Renegada", ruRU = "Отрекшийся-лиходей", koKR = "포세이큰 암살단원", zhCN = "亡灵暴徒", zhTW = "亡靈暴徒"},
+		names = {enUS = "Forsaken Thug", deDE = "Rohling der Verlassenen", esES = "Matón Renegado", esMX = "Matón Renegado", frFR = "Nervi Réprouvé", ptBR = "Capanga Renegada", ruRU = "Отрекшийся-лиходей", koKR = "포세이큰 암살단원", zhCN = "亡灵暴徒", zhTW = "亡靈暴徒"},
 		zones = {331},
 	},
 	[3737] = {
 		level = "19 - 20",
-		names = {enUS = "Saltspittle Puddlejumper", deDE = "Pfützenspringer der Salzflossen", esES = "Saltacharco Gapo Salino", frFR = "Bondisseur Crache-sel", ptBR = "Saltapoças Babassal", ruRU = "Прыгун из клана Соленой Слюны", koKR = "소금거품멀록 보초", zhCN = "盐沫污水鱼人", zhTW = "鹽沫污水魚人"},
+		names = {enUS = "Saltspittle Puddlejumper", deDE = "Pfützenspringer der Salzflossen", esES = "Saltacharco Gapo Salino", esMX = "Saltacharco Gapo Salino", frFR = "Bondisseur Crache-sel", ptBR = "Saltapoças Babassal", ruRU = "Прыгун из клана Соленой Слюны", koKR = "소금거품멀록 보초", zhCN = "盐沫污水鱼人", zhTW = "鹽沫污水魚人"},
 		zones = {331},
 	},
 	[3739] = {
@@ -7239,12 +7732,12 @@ rm.npcDB = {
 	},
 	[3740] = {
 		level = "20 - 21",
-		names = {enUS = "Saltspittle Muckdweller", deDE = "Matschkrabbler der Salzflossen", esES = "Habitabosta Gapo Salino", frFR = "Marche-boue Crache-sel", ptBR = "Moralodo Babassal", ruRU = "Грязекоп из племени Соленой Слюны", koKR = "소금거품멀록 땅꾼", zhCN = "盐沫泥浆鱼人", zhTW = "鹽沫泥漿魚人"},
+		names = {enUS = "Saltspittle Muckdweller", deDE = "Matschkrabbler der Salzflossen", esES = "Habitabosta Gapo Salino", esMX = "Habitabosta Gapo Salino", frFR = "Marche-boue Crache-sel", ptBR = "Moralodo Babassal", ruRU = "Грязекоп из племени Соленой Слюны", koKR = "소금거품멀록 땅꾼", zhCN = "盐沫泥浆鱼人", zhTW = "鹽沫泥漿魚人"},
 		zones = {331},
 	},
 	[3742] = {
 		level = "20 - 21",
-		names = {enUS = "Saltspittle Oracle", deDE = "Orakel der Salzflossen", esES = "Oráculo Gapo Salino", frFR = "Oracle Crache-sel", ptBR = "Oráculo Babassal", ruRU = "Оракул из племени Соленой Слюны", koKR = "소금거품멀록 점쟁이", zhCN = "盐沫智者", zhTW = "鹽沫智者"},
+		names = {enUS = "Saltspittle Oracle", deDE = "Orakel der Salzflossen", esES = "Oráculo Gapo Salino", esMX = "Oráculo Gapo Salino", frFR = "Oracle Crache-sel", ptBR = "Oráculo Babassal", ruRU = "Оракул из племени Соленой Слюны", koKR = "소금거품멀록 점쟁이", zhCN = "盐沫智者", zhTW = "鹽沫智者"},
 		zones = {331},
 	},
 	[3743] = {
@@ -7279,22 +7772,22 @@ rm.npcDB = {
 	},
 	[3752] = {
 		level = "29 - 30",
-		names = {enUS = "Xavian Rogue", deDE = "Schurke von Xavian", esES = "Pícaro Xavian", frFR = "Voleur de Xavian", ptBR = "Ladino Xaviano", ruRU = "Разбойник из племени Ксавиан", koKR = "사비안 도적", zhCN = "萨维亚潜行者", zhTW = "薩維亞盜賊"},
+		names = {enUS = "Xavian Rogue", deDE = "Schurke von Xavian", esES = "Pícaro Xavian", esMX = "Pícaro Xavian", frFR = "Voleur de Xavian", ptBR = "Ladino Xaviano", ruRU = "Разбойник из племени Ксавиан", koKR = "사비안 도적", zhCN = "萨维亚潜行者", zhTW = "薩維亞盜賊"},
 		zones = {331},
 	},
 	[3754] = {
 		level = "28 - 29",
-		names = {enUS = "Xavian Betrayer", deDE = "Verräter von Xavian", esES = "Desertor Xavian", frFR = "Traître de Xavian", ptBR = "Traidor Xaviano", ruRU = "Предатель из племени Ксавиан", koKR = "사비안 배반자", zhCN = "萨维亚叛徒", zhTW = "薩維亞叛徒"},
+		names = {enUS = "Xavian Betrayer", deDE = "Verräter von Xavian", esES = "Desertor Xavian", esMX = "Desertor Xavian", frFR = "Traître de Xavian", ptBR = "Traidor Xaviano", ruRU = "Предатель из племени Ксавиан", koKR = "사비안 배반자", zhCN = "萨维亚叛徒", zhTW = "薩維亞叛徒"},
 		zones = {331},
 	},
 	[3755] = {
 		level = "28 - 29",
-		names = {enUS = "Xavian Felsworn", deDE = "Teufelsanbeter von Xavian", esES = "Jurapenas Xavian", frFR = "Lige de la corruption de Xavian", ptBR = "Devoto Vil Xaviano", ruRU = "Скверноподданный из племени Ксавиан", koKR = "사비안 악마추종자", zhCN = "萨维亚魔仆", zhTW = "薩維亞魔僕"},
+		names = {enUS = "Xavian Felsworn", deDE = "Teufelsanbeter von Xavian", esES = "Jurapenas Xavian", esMX = "Jurapenas Xavian", frFR = "Lige de la corruption de Xavian", ptBR = "Devoto Vil Xaviano", ruRU = "Скверноподданный из племени Ксавиан", koKR = "사비안 악마추종자", zhCN = "萨维亚魔仆", zhTW = "薩維亞魔僕"},
 		zones = {331},
 	},
 	[3757] = {
 		level = "29 - 30",
-		names = {enUS = "Xavian Hellcaller", deDE = "Höllenrufer von Xavian", esES = "Clamainferno Xavian", frFR = "Implorateur de l’enfer de Xavian", ptBR = "Infernarauto Xaviano", ruRU = "Призыватель огня из племени Ксавиан", koKR = "사비안 지옥소환사", zhCN = "萨维亚招魔师", zhTW = "薩維亞招魔師"},
+		names = {enUS = "Xavian Hellcaller", deDE = "Höllenrufer von Xavian", esES = "Clamainferno Xavian", esMX = "Clamainferno Xavian", frFR = "Implorateur de l’enfer de Xavian", ptBR = "Infernarauto Xaviano", ruRU = "Призыватель огня из племени Ксавиан", koKR = "사비안 지옥소환사", zhCN = "萨维亚招魔师", zhTW = "薩維亞招魔師"},
 		zones = {331},
 	},
 	[3758] = {
@@ -7339,22 +7832,22 @@ rm.npcDB = {
 	},
 	[3772] = {
 		level = "23 - 24",
-		names = {enUS = "Lesser Felguard", deDE = "Geringe Teufelswache", esES = "Guardia maldito inferior", frFR = "Gangregarde inférieur", ptBR = "Guarda Vil Inferior", ruRU = "Младший страж Скверны", koKR = "하급 지옥수호병", zhCN = "燃烧军团士兵", zhTW = "燃燒軍團士兵"},
+		names = {enUS = "Lesser Felguard", deDE = "Geringe Teufelswache", esES = "Guardia maldito inferior", esMX = "Guardia vil inferior", frFR = "Gangregarde inférieur", ptBR = "Guarda Vil Inferior", ruRU = "Младший страж Скверны", koKR = "하급 지옥수호병", zhCN = "燃烧军团士兵", zhTW = "燃燒軍團士兵"},
 		zones = {331},
 	},
 	[3774] = {
 		level = "22 - 23",
-		names = {enUS = "Felslayer", deDE = "Teufelstöter", esES = "Destripador vil", frFR = "Gangretueur", ptBR = "Matador Vil", ruRU = "Душегуб Скверны", koKR = "긴뿔지옥사냥개", zhCN = "恶魔杀手", zhTW = "惡魔殺手"},
+		names = {enUS = "Felslayer", deDE = "Teufelstöter", esES = "Destripador vil", esMX = "Destripador vil", frFR = "Gangretueur", ptBR = "Matador Vil", ruRU = "Душегуб Скверны", koKR = "긴뿔지옥사냥개", zhCN = "恶魔杀手", zhTW = "惡魔殺手"},
 		zones = {331},
 	},
 	[3780] = {
 		level = "21 - 23",
-		names = {enUS = "Shadethicket Moss Eater", deDE = "Schattendickichtmoosfresser", esES = "Comemusgo Sombramatorral", frFR = "Mange-mousse Sombretaillis", ptBR = "Come-musgo da Sombra-cerrada", ruRU = "Чащобный поедатель мха", koKR = "그늘덤불 이끼늪괴물", zhCN = "食苔沼泽兽", zhTW = "食苔沼澤獸"},
+		names = {enUS = "Shadethicket Moss Eater", deDE = "Schattendickichtmoosfresser", esES = "Comemusgo Sombramatorral", esMX = "Comemusgo Sombramatorral", frFR = "Mange-mousse Sombretaillis", ptBR = "Come-musgo da Sombra-cerrada", ruRU = "Чащобный поедатель мха", koKR = "그늘덤불 이끼늪괴물", zhCN = "食苔沼泽兽", zhTW = "食苔沼澤獸"},
 		zones = {331},
 	},
 	[3781] = {
 		level = "23 - 24",
-		names = {enUS = "Shadethicket Wood Shaper", deDE = "Schattendickichtholzformer", esES = "Formadera Sombramatorral", frFR = "Forme-bois Sombretaillis", ptBR = "Molda-bosques Umbrárvore", ruRU = "Чащобный древотес", koKR = "그늘덤불 나무늪괴물", zhCN = "噬木沼泽兽", zhTW = "噬木沼澤獸"},
+		names = {enUS = "Shadethicket Wood Shaper", deDE = "Schattendickichtholzformer", esES = "Formadera Sombramatorral", esMX = "Formadera Sombramatorral", frFR = "Forme-bois Sombretaillis", ptBR = "Molda-bosques Umbrárvore", ruRU = "Чащобный древотес", koKR = "그늘덤불 나무늪괴물", zhCN = "噬木沼泽兽", zhTW = "噬木沼澤獸"},
 		zones = {331},
 	},
 	[3782] = {
@@ -7364,7 +7857,7 @@ rm.npcDB = {
 	},
 	[3783] = {
 		level = "22 - 23",
-		names = {enUS = "Shadethicket Raincaller", deDE = "Schattendickichtregenrufer", esES = "Clamalluvias Sombramatorral", frFR = "Invocateur de pluie Sombretaillis", ptBR = "Chama-chuva Umbrárvore", ruRU = "Чащобный призыватель дождя", koKR = "그늘덤불 천둥늪괴물", zhCN = "招雨沼泽兽", zhTW = "招雨沼澤獸"},
+		names = {enUS = "Shadethicket Raincaller", deDE = "Schattendickichtregenrufer", esES = "Clamalluvias Sombramatorral", esMX = "Clamalluvias Sombramatorral", frFR = "Invocateur de pluie Sombretaillis", ptBR = "Chama-chuva Umbrárvore", ruRU = "Чащобный призыватель дождя", koKR = "그늘덤불 천둥늪괴물", zhCN = "招雨沼泽兽", zhTW = "招雨沼澤獸"},
 		zones = {331},
 	},
 	[3784] = {
@@ -7374,12 +7867,12 @@ rm.npcDB = {
 	},
 	[3789] = {
 		level = "28 - 29",
-		names = {enUS = "Terrowulf Fleshripper", deDE = "Terrowulf-Fleischreißer", esES = "Desgarrador Luporror", frFR = "Déchireur Frayeloup", ptBR = "Ripa-carne Terrorlupo", ruRU = "Терроволк-шкуродер", koKR = "테로울프 식인전사", zhCN = "恐狼撕裂者", zhTW = "恐狼撕裂者"},
+		names = {enUS = "Terrowulf Fleshripper", deDE = "Terrowulf-Fleischreißer", esES = "Desgarrador Luporror", esMX = "Desgarrador Luporror", frFR = "Déchireur Frayeloup", ptBR = "Ripa-carne Terrorlupo", ruRU = "Терроволк-шкуродер", koKR = "테로울프 식인전사", zhCN = "恐狼撕裂者", zhTW = "恐狼撕裂者"},
 		zones = {331},
 	},
 	[3791] = {
 		level = "29 - 30",
-		names = {enUS = "Terrowulf Shadow Weaver", deDE = "Terrowulf-Schattenwirker", esES = "Tejesombra Luporror", frFR = "Tisseur des ombres Frayeloup", ptBR = "Tece-sombras Terrorlupo", ruRU = "Терровульф-тенеплет", koKR = "테로울프 흑마술사", zhCN = "恐狼影法师", zhTW = "恐狼影法師"},
+		names = {enUS = "Terrowulf Shadow Weaver", deDE = "Terrowulf-Schattenwirker", esES = "Tejesombra Luporror", esMX = "Tejesombra Luporror", frFR = "Tisseur des ombres Frayeloup", ptBR = "Tece-sombras Terrorlupo", ruRU = "Терровульф-тенеплет", koKR = "테로울프 흑마술사", zhCN = "恐狼影法师", zhTW = "恐狼影法師"},
 		zones = {331},
 	},
 	[3797] = {
@@ -7390,40 +7883,46 @@ rm.npcDB = {
 	},
 	[3799] = {
 		level = "28 - 29",
-		names = {enUS = "Severed Druid", deDE = "Abtrünniger Druide", esES = "Druida aislado", frFR = "Druide austère", ptBR = "Druida Cindido", ruRU = "Покалеченный друид", koKR = "드루이드의 망령", zhCN = "痛苦的德鲁伊", zhTW = "痛苦的德魯伊"},
+		names = {enUS = "Severed Druid", deDE = "Abtrünniger Druide", esES = "Druida aislado", esMX = "Druida aislado", frFR = "Druide austère", ptBR = "Druida Cindido", ruRU = "Покалеченный друид", koKR = "드루이드의 망령", zhCN = "痛苦的德鲁伊", zhTW = "痛苦的德魯伊"},
 		zones = {331},
 	},
 	[3801] = {
 		level = "28 - 29",
-		names = {enUS = "Severed Sleeper", deDE = "Abtrünniger Schläfer", esES = "Durmiente aislado", frFR = "Dormeur austère", ptBR = "Adormecido Cindido", ruRU = "Покалеченный спящий", koKR = "잠든 드루이드의 망령", zhCN = "痛苦的沉睡者", zhTW = "痛苦的沉睡者"},
+		names = {enUS = "Severed Sleeper", deDE = "Abtrünniger Schläfer", esES = "Durmiente aislado", esMX = "Durmiente aislado", frFR = "Dormeur austère", ptBR = "Adormecido Cindido", ruRU = "Покалеченный спящий", koKR = "잠든 드루이드의 망령", zhCN = "痛苦的沉睡者", zhTW = "痛苦的沉睡者"},
 		zones = {331},
 	},
 	[3802] = {
 		level = "29 - 30",
-		names = {enUS = "Severed Dreamer", deDE = "Abtrünniger Träumer", esES = "Soñador aislado", frFR = "Rêveur austère", ptBR = "Sonhador Cindido", ruRU = "Покалеченный сновидец", koKR = "꿈꾸는 드루이드의 망령", zhCN = "痛苦的梦游者", zhTW = "痛苦的夢遊者"},
+		names = {enUS = "Severed Dreamer", deDE = "Abtrünniger Träumer", esES = "Soñador aislado", esMX = "Soñador aislado", frFR = "Rêveur austère", ptBR = "Sonhador Cindido", ruRU = "Покалеченный сновидец", koKR = "꿈꾸는 드루이드의 망령", zhCN = "痛苦的梦游者", zhTW = "痛苦的夢遊者"},
 		zones = {331},
 	},
 	[3803] = {
 		level = "29 - 30",
-		names = {enUS = "Severed Keeper", deDE = "Abtrünniger Bewahrer", esES = "Vigilante aislado", frFR = "Gardien austère", ptBR = "Guardião Cindido", ruRU = "Покалеченный хранитель", koKR = "문지기 드루이드의 망령", zhCN = "痛苦的守卫者", zhTW = "痛苦的守衛者"},
+		names = {enUS = "Severed Keeper", deDE = "Abtrünniger Bewahrer", esES = "Vigilante aislado", esMX = "Vigilante aislado", frFR = "Gardien austère", ptBR = "Guardião Cindido", ruRU = "Покалеченный хранитель", koKR = "문지기 드루이드의 망령", zhCN = "痛苦的守卫者", zhTW = "痛苦的守衛者"},
+		zones = {331},
+	},
+	[3804] = {
+		faction = "Horde",
+		level = "28 - 29",
+		names = {enUS = "Forsaken Intruder", deDE = "Eindringling der Verlassenen", esES = "Intruso Renegado", esMX = "Intruso Renegado", frFR = "Intrus Réprouvé", ptBR = "Renegado Intruso", ruRU = "Вторгшийся отрекшийся", koKR = "포세이큰 침략자", zhCN = "亡灵入侵者", zhTW = "亡靈入侵者"},
 		zones = {331},
 	},
 	[3806] = {
 		faction = "Horde",
 		level = "29 - 30",
-		names = {enUS = "Forsaken Infiltrator", deDE = "Spitzel der Verlassenen", esES = "Infiltrado Renegado", frFR = "Infiltrateur Réprouvé", ptBR = "Renegado Infiltrado", ruRU = "Секретный агент Отрекшихся", koKR = "포세이큰 첩보원", zhCN = "亡灵间谍", zhTW = "亡靈間諜"},
+		names = {enUS = "Forsaken Infiltrator", deDE = "Spitzel der Verlassenen", esES = "Infiltrado Renegado", esMX = "Infiltrado Renegado", frFR = "Infiltrateur Réprouvé", ptBR = "Renegado Infiltrado", ruRU = "Секретный агент Отрекшихся", koKR = "포세이큰 첩보원", zhCN = "亡灵间谍", zhTW = "亡靈間諜"},
 		zones = {331},
 	},
 	[3807] = {
 		faction = "Horde",
 		level = "29 - 30",
-		names = {enUS = "Forsaken Assassin", deDE = "Auftragsmörder der Verlassenen", esES = "Asesino Renegado", frFR = "Assassin Réprouvé", ptBR = "Assassino Renegado", ruRU = "Отрекшийся-убийца", koKR = "포세이큰 암살자", zhCN = "亡灵刺客", zhTW = "亡靈刺客"},
+		names = {enUS = "Forsaken Assassin", deDE = "Auftragsmörder der Verlassenen", esES = "Asesino Renegado", esMX = "Asesino Renegado", frFR = "Assassin Réprouvé", ptBR = "Assassino Renegado", ruRU = "Отрекшийся-убийца", koKR = "포세이큰 암살자", zhCN = "亡灵刺客", zhTW = "亡靈刺客"},
 		zones = {331},
 	},
 	[3808] = {
 		faction = "Horde",
 		level = "28 - 29",
-		names = {enUS = "Forsaken Dark Stalker", deDE = "Dunkelpirscher der Verlassenen", esES = "Acechador negro Renegado", frFR = "Traqueur noir Réprouvé", ptBR = "Renegado Espreita-trevas", ruRU = "Отрекшийся-темнолов", koKR = "포세이큰 어둠의추적자", zhCN = "亡灵潜伏者", zhTW = "亡靈潛伏者"},
+		names = {enUS = "Forsaken Dark Stalker", deDE = "Dunkelpirscher der Verlassenen", esES = "Acechador negro Renegado", esMX = "Acechador oscuro Renegado", frFR = "Traqueur noir Réprouvé", ptBR = "Renegado Espreita-trevas", ruRU = "Отрекшийся-темнолов", koKR = "포세이큰 어둠의추적자", zhCN = "亡灵潜伏者", zhTW = "亡靈潛伏者"},
 		zones = {331},
 	},
 	[3809] = {
@@ -7433,12 +7932,12 @@ rm.npcDB = {
 	},
 	[3810] = {
 		level = "25 - 26",
-		names = {enUS = "Elder Ashenvale Bear", deDE = "Alter Ashenvalebär", esES = "Oso viejo de Vallefresno", esMX = "Oso viejo de Vallefresno", frFR = "Vieil ours d’Ashenvale", ptBR = "Urso Ancião do Vale Gris", ruRU = "Старый медведь Ясеневого леса", koKR = "덩치큰 잿빛골짜기곰", zhCN = "老灰谷熊", zhTW = "老梣谷熊"},
+		names = {enUS = "Elder Ashenvale Bear", deDE = "Alter Ashenvalebär", esES = "Oso viejo de Vallefresno", esMX = "Oso viejo de Vallefresno", frFR = "Vieil ours d’Ashenvale", ptBR = "Urso Ancião do Vale Gris", ruRU = "Старый медведь Ясеневого леса", koKR = "덩치큰 잿빛 골짜기곰", zhCN = "老灰谷熊", zhTW = "老梣谷熊"},
 		zones = {331},
 	},
 	[3811] = {
 		level = "29 - 30",
-		names = {enUS = "Giant Ashenvale Bear", deDE = "Riesiger Ashenvalebär", esES = "Oso giagante de Vallefresno", esMX = "Oso gigante de Vallefresno", frFR = "Ours d’Ashenvale géant", ptBR = "Urso Gigante do Vale Gris", ruRU = "Гигантский медведь Ясеневого леса", koKR = "거대한 잿빛골짜기곰", zhCN = "灰谷巨熊", zhTW = "梣谷巨熊"},
+		names = {enUS = "Giant Ashenvale Bear", deDE = "Riesiger Ashenvalebär", esES = "Oso giagante de Vallefresno", esMX = "Oso gigante de Vallefresno", frFR = "Ours d’Ashenvale géant", ptBR = "Urso Gigante do Vale Gris", ruRU = "Гигантский медведь Ясеневого леса", koKR = "거대한 잿빛 골짜기곰", zhCN = "灰谷巨熊", zhTW = "梣谷巨熊"},
 		zones = {331},
 	},
 	[3812] = {
@@ -7499,6 +7998,12 @@ rm.npcDB = {
 	[3825] = {
 		level = "27 - 28",
 		names = {enUS = "Ghostpaw Alpha", deDE = "Geisterpfotenalpha", esES = "Alfa Fangarra", esMX = "Alfa Garraespectro", frFR = "Alpha Patte-fantôme", ptBR = "Patalmas Alfa", ruRU = "Светлолапый вожак", koKR = "우두머리 유령발늑대", zhCN = "幽爪前锋", zhTW = "幽爪前鋒"},
+		zones = {331},
+	},
+	[3833] = {
+		faction = "Alliance",
+		level = "26 - 27",
+		names = {enUS = "Cenarion Vindicator", deDE = "Cenarischer Verteidiger", esES = "Vindicador Cenarion", esMX = "Vindicador Cenarion", frFR = "Redresseur de torts cénarien", ptBR = "Vindicante Cenariano", ruRU = "Кенарийский воздаятель", koKR = "세나리온 문지기", zhCN = "塞纳里奥辩护者", zhTW = "塞納里奧辯護者"},
 		zones = {331},
 	},
 	[3834] = {
@@ -7630,7 +8135,7 @@ rm.npcDB = {
 	},
 	[3879] = {
 		level = "21",
-		names = {enUS = "Dark Strand Assassin", deDE = "Auftragsmörder des dunklen Strangs", esES = "Asesino de la Facción Oscura", frFR = "Assassin de la rive noire", ptBR = "Assassino da Linhagem das Trevas", ruRU = "Убийца из клана Темной Нити", koKR = "암흑이교도 암살자", zhCN = "暗滩刺客", zhTW = "暗灘刺客"},
+		names = {enUS = "Dark Strand Assassin", deDE = "Auftragsmörder des dunklen Strangs", esES = "Asesino de la Facción Oscura", esMX = "Asesino de la Facción Oscura", frFR = "Assassin de la rive noire", ptBR = "Assassino da Linhagem das Trevas", ruRU = "Убийца из клана Темной Нити", koKR = "암흑이교도 암살자", zhCN = "暗滩刺客", zhTW = "暗灘刺客"},
 		zones = {331},
 	},
 	[3881] = {
@@ -7653,17 +8158,22 @@ rm.npcDB = {
 	},
 	[3893] = {
 		level = "23",
-		names = {enUS = "Forsaken Scout", deDE = "Späher der Verlassenen", esES = "Explorador Renegado", frFR = "Eclaireur Réprouvé", ptBR = "Batedor Renegado", ruRU = "Отрекшийся разведчик", koKR = "포세이큰 정찰병", zhCN = "亡灵斥候", zhTW = "亡靈斥候"},
+		names = {enUS = "Forsaken Scout", deDE = "Späher der Verlassenen", esES = "Explorador Renegado", esMX = "Explorador Renegado", frFR = "Eclaireur Réprouvé", ptBR = "Batedor Renegado", ruRU = "Отрекшийся разведчик", koKR = "포세이큰 정찰병", zhCN = "亡灵斥候", zhTW = "亡靈斥候"},
 		zones = {331},
 	},
 	[3898] = {
 		level = "24",
-		names = {enUS = "Aligar the Tormentor", deDE = "Aligar der Peiniger", esES = "Aligar el Torturador", frFR = "Aligar le Tourmenteur", ptBR = "Aligar, o Atormentador", ruRU = "Алигар Мучитель", koKR = "원한의 알리가르", zhCN = "折磨者奥利加尔", zhTW = "折磨者奧利加爾"},
+		names = {enUS = "Aligar the Tormentor", deDE = "Aligar der Peiniger", esES = "Aligar el Torturador", esMX = "Aligar el Torturador", frFR = "Aligar le Tourmenteur", ptBR = "Aligar, o Atormentador", ruRU = "Алигар Мучитель", koKR = "원한의 알리가르", zhCN = "折磨者奥利加尔", zhTW = "折磨者奧利加爾"},
+		zones = {331, 148},
+	},
+	[3899] = {
+		level = "24",
+		names = {enUS = "Balizar the Umbrage", deDE = "Balizar der Anstößige", esES = "Balizar el Agraviado", esMX = "Balizar el Agraviado", frFR = "Balizar l’Ombrageux", ptBR = "Balizar, o Ofensor", ruRU = "Бализар Скверный", koKR = "증오의 발리자르", zhCN = "幽怨的巴利扎尔", zhTW = "幽怨的巴利札爾"},
 		zones = {331, 148},
 	},
 	[3900] = {
 		level = "24",
-		names = {enUS = "Caedakar the Vicious", deDE = "Caedakar der Heimtückische", esES = "Caedakar el Vicioso", frFR = "Caedakar le Vicieux", ptBR = "Caedakar, o Malévolo", ruRU = "Землеройный червь", koKR = "타락의 캘다카르", zhCN = "邪恶的凯达卡尔", zhTW = "邪惡的凱達卡爾"},
+		names = {enUS = "Caedakar the Vicious", deDE = "Caedakar der Heimtückische", esES = "Caedakar el Vicioso", esMX = "Caedakar el Sañoso", frFR = "Caedakar le Vicieux", ptBR = "Caedakar, o Malévolo", ruRU = "Землеройный червь", koKR = "타락의 캘다카르", zhCN = "邪恶的凯达卡尔", zhTW = "邪惡的凱達卡爾"},
 		zones = {331, 148},
 	},
 	[3914] = {
@@ -7721,7 +8231,7 @@ rm.npcDB = {
 	[3928] = {
 		level = "20 - 22",
 		names = {enUS = "Rotting Slime", deDE = "Faulender Brühschleimer", esES = "Babosa putrefacta", esMX = "Babosa en podredumbre", frFR = "Gelée pourrissante", ptBR = "Visco Putrefato", ruRU = "Гниющая слизь", koKR = "썩어가는 진흙괴물", zhCN = "腐烂的泥浆怪", zhTW = "腐爛的泥漿怪"},
-		zones = {331},
+		zones = {331, 17},
 	},
 	[3931] = {
 		level = "30",
@@ -7730,13 +8240,18 @@ rm.npcDB = {
 	},
 	[3932] = {
 		level = "27 - 28",
-		names = {enUS = "Bloodtooth Guard", deDE = "Wache von Blutreißer", esES = "Guardia Dentesangre", frFR = "Garde de Dent-rouge", ptBR = "Guarda Dente Sangrento", ruRU = "Кровозубый страж", koKR = "붉은송곳니 경비병", zhCN = "血牙守卫", zhTW = "血牙守衛"},
+		names = {enUS = "Bloodtooth Guard", deDE = "Wache von Blutreißer", esES = "Guardia Dentesangre", esMX = "Guardia Sangradientes", frFR = "Garde de Dent-rouge", ptBR = "Guarda Dente Sangrento", ruRU = "Кровозубый страж", koKR = "붉은송곳니 경비병", zhCN = "血牙守卫", zhTW = "血牙守衛"},
+		zones = {331},
+	},
+	[3940] = {
+		level = "32",
+		names = {enUS = "Taneel Darkwood", esES = "Taneel Leñoscuro", esMX = "Taneel Leñoscuro", ptBR = "Taneel Lenhanegra", ruRU = "Таниэль Темный Лес", koKR = "타닐 다크우드", zhCN = "坦尼尔·黑木", zhTW = "坦尼爾·黑木"},
 		zones = {331},
 	},
 	[3943] = {
 		level = "22",
 		names = {enUS = "Ruuzel", ruRU = "Руузель", koKR = "루젤", zhCN = "卢泽尔", zhTW = "盧澤爾"},
-		zones = {331},
+		zones = {331, 148},
 	},
 	[3944] = {
 		level = "20 - 21",
@@ -7764,7 +8279,7 @@ rm.npcDB = {
 	[3956] = {
 		faction = "Alliance",
 		level = "24",
-		names = {enUS = "Harklan Moongrove", esES = "Harklan Arboluna", ptBR = "Harklan Bosqueluna", ruRU = "Харклан Лунная Роща", koKR = "하클란 문그로브", zhCN = "哈克兰·月林", zhTW = "哈克蘭·月林"},
+		names = {enUS = "Harklan Moongrove", esES = "Harklan Arboluna", esMX = "Harklan Arboluna", ptBR = "Harklan Bosqueluna", ruRU = "Харклан Лунная Роща", koKR = "하클란 문그로브", zhCN = "哈克兰·月林", zhTW = "哈克蘭·月林"},
 		zones = {331},
 	},
 	[3958] = {
@@ -7788,7 +8303,7 @@ rm.npcDB = {
 	[3965] = {
 		faction = "Alliance",
 		level = "24",
-		names = {enUS = "Cylania Rootstalker", esES = "Acecharaíces Cilania", ptBR = "Cylania Querrádix", ruRU = "Цилания Искательница Корней", koKR = "사일라니아 루트스토커", zhCN = "塞兰妮娅·伏根", zhTW = "塞蘭妮婭·伏根"},
+		names = {enUS = "Cylania Rootstalker", esES = "Acecharaíces Cilania", esMX = "Cilania Acecharraíces", ptBR = "Cylania Querrádix", ruRU = "Цилания Искательница Корней", koKR = "사일라니아 루트스토커", zhCN = "塞兰妮娅·伏根", zhTW = "塞蘭妮婭·伏根"},
 		zones = {331},
 	},
 	[3967] = {
@@ -7818,13 +8333,13 @@ rm.npcDB = {
 	[3977] = {
 		classification = "Elite",
 		level = "42",
-		names = {enUS = "High Inquisitor Whitemane", deDE = "Hochinquisitor Whitemane", esES = "Alta Inquisidora Melenablanca", esMX = "Alta inquisidora Melenablanca", frFR = "Grand Inquisiteur Whitemane", ptBR = "Alta-inquisidora Cristalba", ruRU = "Верховный инквизитор Вайтмейн", koKR = "종교재판관 화이트메인", zhCN = "大检察官怀特迈恩", zhTW = "大檢察官懷特邁恩"},
+		names = {enUS = "High Inquisitor Whitemane", deDE = "Hochinquisitor Whitemane", esES = "Alta inquisidora Melenablanca", esMX = "Alta inquisidora Melenablanca", frFR = "Grand Inquisiteur Whitemane", ptBR = "Alta-inquisidora Cristalba", ruRU = "Верховный инквизитор Вайтмейн", koKR = "종교재판관 화이트메인", zhCN = "大检察官怀特迈恩", zhTW = "高階審判官懷特邁恩"},
 		zones = {796},
 	},
 	[3983] = {
 		classification = "Elite",
 		level = "32",
-		names = {enUS = "Interrogator Vishas", deDE = "Befrager Vishas", esES = "Interrogador Vishas", frFR = "Interrogateur Vishas", ptBR = "Interrogador Vishas", ruRU = "Дознаватель Вишас", koKR = "심문관 비샤스", zhCN = "审讯员韦沙斯", zhTW = "審訊員韋沙斯"},
+		names = {enUS = "Interrogator Vishas", deDE = "Befrager Vishas", esES = "Interrogador Vishas", esMX = "Interrogador Vishas", frFR = "Interrogateur Vishas", ptBR = "Interrogador Vishas", ruRU = "Дознаватель Вишас", koKR = "심문관 비샤스", zhCN = "审讯员韦沙斯", zhTW = "審訊員韋沙斯"},
 		zones = {796},
 	},
 	[3984] = {
@@ -7861,17 +8376,17 @@ rm.npcDB = {
 	},
 	[3992] = {
 		level = "20 - 21",
-		names = {enUS = "Venture Co. Engineer", deDE = "Ingenieur der Venture Co.", esES = "Ingeniero de Ventura y Cía.", frFR = "Ingénieur de la KapitalRisk", ptBR = "Engenheiro da Empreendimentos S.A.", ruRU = "Инженер Торговой компании", koKR = "투자개발회사 기술자", zhCN = "风险投资公司工程师", zhTW = "風險投資公司工程師"},
+		names = {enUS = "Venture Co. Engineer", deDE = "Ingenieur der Venture Co.", esES = "Ingeniero de Ventura y Cía.", esMX = "Ingeniero de Ventura y Cía.", frFR = "Ingénieur de la KapitalRisk", ptBR = "Engenheiro da Empreendimentos S.A.", ruRU = "Инженер Торговой компании", koKR = "투자개발회사 기술자", zhCN = "风险投资公司工程师", zhTW = "風險投資公司工程師"},
 		zones = {406},
 	},
 	[3993] = {
 		level = "21 - 22",
-		names = {enUS = "Venture Co. Machine Smith", deDE = "Maschinenschmied der Venture Co.", esES = "Maquinista de Ventura y Cía.", frFR = "Forgeur de machines de la KapitalRisk", ptBR = "Maquinista da Empreendimentos S.A.", ruRU = "Машиностроитель Торговой компании", koKR = "투자개발회사 기계공", zhCN = "风险投资公司机械师", zhTW = "風險投資公司機械師"},
+		names = {enUS = "Venture Co. Machine Smith", deDE = "Maschinenschmied der Venture Co.", esES = "Maquinista de Ventura y Cía.", esMX = "Maquinista de Ventura y Cía.", frFR = "Forgeur de machines de la KapitalRisk", ptBR = "Maquinista da Empreendimentos S.A.", ruRU = "Машиностроитель Торговой компании", koKR = "투자개발회사 기계공", zhCN = "风险投资公司机械师", zhTW = "風險投資公司機械師"},
 		zones = {406},
 	},
 	[3998] = {
 		level = "20 - 21",
-		names = {enUS = "Windshear Vermin", deDE = "Gezücht der Scherwindmine", esES = "Alimaña Cortaviento", frFR = "Vermine des Cisailles", ptBR = "Daninho de Cortavento", ruRU = "Вредитель из племени Ветрорезов", koKR = "칼바람일족 졸개", zhCN = "风剪歹徒", zhTW = "風剪歹徒"},
+		names = {enUS = "Windshear Vermin", deDE = "Gezücht der Scherwindmine", esES = "Alimaña Cortaviento", esMX = "Alimaña Cortaviento", frFR = "Vermine des Cisailles", ptBR = "Daninho de Cortavento", ruRU = "Вредитель из племени Ветрорезов", koKR = "칼바람일족 졸개", zhCN = "风剪歹徒", zhTW = "風剪歹徒"},
 		zones = {406},
 	},
 	[3999] = {
@@ -7881,7 +8396,7 @@ rm.npcDB = {
 	},
 	[4002] = {
 		level = "22 - 23",
-		names = {enUS = "Windshear Stonecutter", deDE = "Steinfräser der Scherwindmine", esES = "Cortapiedras Cortaviento", frFR = "Tailleur de pierre des Cisailles", ptBR = "Talhador de Cortavento", ruRU = "Камнерез из племени Ветрорезов", koKR = "칼바람일족 석공", zhCN = "风剪凿石者", zhTW = "風剪鑿石者"},
+		names = {enUS = "Windshear Stonecutter", deDE = "Steinfräser der Scherwindmine", esES = "Cortapiedras Cortaviento", esMX = "Cortapiedras Cortaviento", frFR = "Tailleur de pierre des Cisailles", ptBR = "Talhador de Cortavento", ruRU = "Камнерез из племени Ветрорезов", koKR = "칼바람일족 석공", zhCN = "风剪凿石者", zhTW = "風剪鑿石者"},
 		zones = {406},
 	},
 	[4003] = {
@@ -7909,9 +8424,19 @@ rm.npcDB = {
 		names = {enUS = "Deepmoss Venomspitter", deDE = "Kluftmoosgiftspucker", esES = "Escupeveneno Musgondo", esMX = "Escupetósigo Musgondo", frFR = "Venimeux des mousses profondes", ptBR = "Cospeçonha de Fundolimo", ruRU = "Моховой ядоплюй", koKR = "동굴이끼 독거미", zhCN = "深苔毒蜘蛛", zhTW = "深苔毒蜘蛛"},
 		zones = {406},
 	},
+	[4008] = {
+		level = "15 - 17",
+		names = {enUS = "Cliff Stormer", deDE = "Klippenstürmer", esES = "Tormentabisal", esMX = "Agitador de precipicio", frFR = "Lézard-tempête des falaises", ptBR = "Eletrocutor do Penhasco", ruRU = "Скалозавр", koKR = "천둥절벽도마뱀", zhCN = "峭壁雷鸣蜥蜴", zhTW = "峭壁雷鳴蜥蜴"},
+		zones = {406},
+	},
 	[4009] = {
 		level = "18 - 19",
 		names = {enUS = "Raging Cliff Stormer", deDE = "Tobender Klippenstürmer", esES = "Tormentabisal enfurecido", esMX = "Agitador de precipicio enfurecido", frFR = "Lézard-tempête enragé des falaises", ptBR = "Eletrocutor da Montanha Enfurecido", ruRU = "Гневный скалозавр", koKR = "흉포한 천둥절벽도마뱀", zhCN = "狂怒的峭壁雷鸣蜥蜴", zhTW = "狂怒的峭壁雷鳴蜥蜴"},
+		zones = {406},
+	},
+	[4011] = {
+		level = "19 - 20",
+		names = {enUS = "Young Pridewing", deDE = "Junge Prachtschwinge", esES = "Alargullo joven", esMX = "Alaorgullo joven", frFR = "Jeune Aile-fière", ptBR = "Asaltiva Jovem", ruRU = "Молодая величавая виверна", koKR = "새끼 사자날개 와이번", zhCN = "幼年巨翼双足飞龙", zhTW = "幼年巨翼蠍尾獅"},
 		zones = {406},
 	},
 	[4012] = {
@@ -7927,6 +8452,12 @@ rm.npcDB = {
 	[4014] = {
 		level = "22 - 23",
 		names = {enUS = "Pridewing Consort", deDE = "Prachtschwingenkonsort", esES = "Consorte Alargullo", esMX = "Consorte Alaorgullo", frFR = "Concubine Aile-fière", ptBR = "Consorte Asaltiva", ruRU = "Гордокрылый соправитель", koKR = "어미 사자날개 와이번", zhCN = "雄性巨翼双足飞龙", zhTW = "雄性巨翼蠍尾獅"},
+		zones = {406},
+	},
+	[4015] = {
+		classification = "Rare",
+		level = "25",
+		names = {enUS = "Pridewing Patriarch", deDE = "Prachtschwingenpatriarch", esES = "Patriarca Alargullo", esMX = "Patriarca Alaorgullo", frFR = "Patriarche Aile-fière", ptBR = "Patriarca Asaltiva", ruRU = "Патриарх Славнокрылов", koKR = "우두머리 사자날개 와이번", zhCN = "巨翼雄兽", zhTW = "巨翼雄獸"},
 		zones = {406},
 	},
 	[4016] = {
@@ -8007,7 +8538,7 @@ rm.npcDB = {
 	},
 	[4031] = {
 		level = "25 - 27",
-		names = {enUS = "Fledgling Chimaera", deDE = "Schimärenjunges", esES = "Quimera volantona", esMX = "Quimera volantona", frFR = "Petite chimère", ptBR = "Quimera Filhote", ruRU = "Химера-слеток", koKR = "어린 키메라", zhCN = "奇美拉雏兽", zhTW = "奇美拉雛獸"},
+		names = {enUS = "Fledgling Chimaera", deDE = "Schimärenjunges", esES = "Quimera Fugalante", esMX = "Quimera volantona", frFR = "Petite chimère", ptBR = "Quimera Filhote", ruRU = "Химера-слеток", koKR = "어린 키메라", zhCN = "奇美拉雏兽", zhTW = "奇美拉雛獸"},
 		zones = {406},
 	},
 	[4032] = {
@@ -8017,12 +8548,12 @@ rm.npcDB = {
 	},
 	[4034] = {
 		level = "24 - 25",
-		names = {enUS = "Enraged Stone Spirit", deDE = "Wütender Steingeist", esES = "Espíritu de piedra iracundo", esMX = "Espíritu de piedra iracundo", frFR = "Esprit rocheux enragé", ptBR = "Espírito de Pedra Enfurecido", ruRU = "Разъяренный дух камня", koKR = "분노한 돌의 정령", zhCN = "狂怒的石灵", zhTW = "狂怒的石靈"},
+		names = {enUS = "Enraged Stone Spirit", deDE = "Wütender Steingeist", esES = "Filoja enfurecido", esMX = "Espíritu de piedra iracundo", frFR = "Esprit rocheux enragé", ptBR = "Espírito de Pedra Enfurecido", ruRU = "Разъяренный дух камня", koKR = "분노한 돌의 정령", zhCN = "狂怒的石灵", zhTW = "狂怒的石靈"},
 		zones = {406},
 	},
 	[4035] = {
 		level = "26 - 27",
-		names = {enUS = "Furious Stone Spirit", deDE = "Wutschäumender Steingeist", esES = "Espíritu de piedra furioso", esMX = "Espíritu de piedra furioso", frFR = "Esprit rocheux furieux", ptBR = "Espírito de Pedra Furioso", ruRU = "Взбешенный дух камня", koKR = "사나운 돌의 정령", zhCN = "暴烈的石灵", zhTW = "暴烈的石靈"},
+		names = {enUS = "Furious Stone Spirit", deDE = "Wutschäumender Steingeist", esES = "Espíritu de Piedra furioso", esMX = "Espíritu de piedra furioso", frFR = "Esprit rocheux furieux", ptBR = "Espírito de Pedra Furioso", ruRU = "Взбешенный дух камня", koKR = "사나운 돌의 정령", zhCN = "暴烈的石灵", zhTW = "暴烈的石靈"},
 		zones = {406},
 	},
 	[4036] = {
@@ -8047,7 +8578,7 @@ rm.npcDB = {
 	},
 	[4041] = {
 		level = "27 - 28",
-		names = {enUS = "Scorched Basilisk", deDE = "Versengter Basilisk", esES = "Basilisco agostado", esMX = "Basilisco agostado", frFR = "Basilic cramoisi", ptBR = "Basilisco Calcinado", ruRU = "Опаленный василиск", koKR = "오염된 바실리스크", zhCN = "炭色石化蜥蜴", zhTW = "炭色石化蜥蜴"},
+		names = {enUS = "Scorched Basilisk", deDE = "Versengter Basilisk", esES = "Basilisco desdeñado", esMX = "Basilisco agostado", frFR = "Basilic cramoisi", ptBR = "Basilisco Calcinado", ruRU = "Опаленный василиск", koKR = "오염된 바실리스크", zhCN = "炭色石化蜥蜴", zhTW = "炭色石化蜥蜴"},
 		zones = {406},
 	},
 	[4042] = {
@@ -8114,13 +8645,18 @@ rm.npcDB = {
 	},
 	[4062] = {
 		level = "30 - 31",
-		names = {enUS = "Dark Iron Bombardier", deDE = "Bombenschütze der Dunkeleisenzwerge", esES = "Bombardero Hierro Negro", esMX = "Bombardero Hierro Negro", frFR = "Bombardier Sombrefer", ptBR = "Bombardeiro Ferro Negro", ruRU = "Бомбардир из клана Черного Железа", koKR = "검은무쇠단 포수", zhCN = "黑铁投弹手", zhTW = "黑鐵投彈手"},
+		names = {enUS = "Dark Iron Bombardier", deDE = "Bombenschütze der Dunkeleisenzwerge", esES = "Bombardero Hierro Negro", esMX = "Bombardero Hierro Negro", frFR = "Bombardier Sombrefer", ptBR = "Bombardeiro Ferro Negro", ruRU = "Бомбардир из клана Черного Железа", koKR = "검은무쇠 포수", zhCN = "黑铁投弹手", zhTW = "黑鐵投彈手"},
 		zones = {45, 11},
+	},
+	[4063] = {
+		level = "39",
+		names = {enUS = "Feeboz", ptBR = "Flágil", ruRU = "Фибоз", koKR = "피보즈", zhCN = "费伯兹", zhTW = "費伯茲"},
+		zones = {45},
 	},
 	[4064] = {
 		classification = "Elite",
 		level = "20 - 21",
-		names = {enUS = "Blackrock Scout", deDE = "Späher der Blackrock", esES = "Explorador Roca Negra", frFR = "Eclaireur rochenoire", ptBR = "Batedor Rocha Negra", ruRU = "Разведчик из клана Черной Горы", koKR = "검은바위부족 정찰병", zhCN = "黑石斥候", zhTW = "黑石斥候"},
+		names = {enUS = "Blackrock Scout", deDE = "Späher der Blackrock", esES = "Explorador Roca Negra", esMX = "Explorador Roca Negra", frFR = "Eclaireur rochenoire", ptBR = "Batedor Rocha Negra", ruRU = "Разведчик из клана Черной Горы", koKR = "검은바위부족 정찰병", zhCN = "黑石斥候", zhTW = "黑石斥候"},
 		zones = {44},
 	},
 	[4065] = {
@@ -8136,7 +8672,7 @@ rm.npcDB = {
 	},
 	[4070] = {
 		level = "20 - 21",
-		names = {enUS = "Venture Co. Builder", deDE = "Erbauer der Venture Co.", esES = "Constructor de Ventura y Cía.", frFR = "Bâtisseur de la KapitalRisk", ptBR = "Construtor da Empreendimentos S.A.", ruRU = "Строитель Торговой компании", koKR = "투자개발회사 목수", zhCN = "风险投资公司建筑师", zhTW = "風險投資公司建築師"},
+		names = {enUS = "Venture Co. Builder", deDE = "Erbauer der Venture Co.", esES = "Constructor de Ventura y Cía.", esMX = "Constructor de Ventura y Cía.", frFR = "Bâtisseur de la KapitalRisk", ptBR = "Construtor da Empreendimentos S.A.", ruRU = "Строитель Торговой компании", koKR = "투자개발회사 목수", zhCN = "风险投资公司建筑师", zhTW = "風險投資公司建築師"},
 		zones = {406},
 	},
 	[4073] = {
@@ -8207,7 +8743,7 @@ rm.npcDB = {
 	},
 	[4107] = {
 		level = "28 - 29",
-		names = {enUS = "Highperch Wyvern", deDE = "Steilhangflügeldrache", esES = "Dracoleón Nido Alto", esMX = "Dracoleón de Nido Alto", frFR = "Wyverne de Haut-perchoir", ptBR = "Mantícora de Alcândora", ruRU = "Виверна Скального гнездовья", koKR = "마루둥지 와이번", zhCN = "风巢双足飞龙", zhTW = "風巢雙足飛龍"},
+		names = {enUS = "Highperch Wyvern", deDE = "Steilhangflügeldrache", esES = "Dracoleón Nido Alto", esMX = "Dracoleón de Nido Alto", frFR = "Wyverne de Haut-perchoir", ptBR = "Mantícora de Alcândora", ruRU = "Виверна Скального гнездовья", koKR = "마루둥지 와이번", zhCN = "风巢双足飞龙", zhTW = "風巢蠍尾獅"},
 		zones = {400},
 	},
 	[4109] = {
@@ -8217,7 +8753,7 @@ rm.npcDB = {
 	},
 	[4110] = {
 		level = "30 - 31",
-		names = {enUS = "Highperch Patriarch", deDE = "Steilhangpatriarch", esES = "Patriarca de Nido Alto", esMX = "Patriarca de Nido Alto", frFR = "Patriarche de Haut-perchoir", ptBR = "Patriarca de Alcândora", ruRU = "Патриарх Скального гнездовья", koKR = "우두머리 마루둥지 와이번", zhCN = "雌性风巢飞龙", zhTW = "雌性風巢飛龍"},
+		names = {enUS = "Highperch Patriarch", deDE = "Steilhangpatriarch", esES = "Patriarca Nido Alto", esMX = "Patriarca de Nido Alto", frFR = "Patriarche de Haut-perchoir", ptBR = "Patriarca de Alcândora", ruRU = "Патриарх Скального гнездовья", koKR = "우두머리 마루둥지 와이번", zhCN = "雌性风巢飞龙", zhTW = "雌性風巢飛龍"},
 		zones = {400},
 	},
 	[4111] = {
@@ -8228,7 +8764,7 @@ rm.npcDB = {
 	[4113] = {
 		level = "28 - 29",
 		names = {enUS = "Gravelsnout Digger", deDE = "Buddler der Bruchschnauzen", esES = "Cavador Gravamorro", esMX = "Cavador Gravamorro", frFR = "Mineur Mufle-de-gravier", ptBR = "Escavador Britanapa", ruRU = "Землекоп из племени Камнерылов", koKR = "자갈주둥이일족 채굴꾼", zhCN = "砂齿掘地工", zhTW = "砂齒掘地工"},
-		zones = {400},
+		zones = {400, 357},
 	},
 	[4114] = {
 		level = "27 - 28",
@@ -8404,6 +8940,11 @@ rm.npcDB = {
 		names = {enUS = "Laird", ruRU = "Лайрд", koKR = "레어드", zhCN = "莱尔德", zhTW = "賴爾德"},
 		zones = {148},
 	},
+	[4202] = {
+		level = "27",
+		names = {enUS = "Gerenzo Wrenchwhistle", esES = "Gerenzo Silbillave", esMX = "Gerenzo Silbillave", ptBR = "Hanfritz Schaventorck", ruRU = "Геренцо Терминатрикс", koKR = "게렌조 렌치휘슬", zhCN = "格雷苏", zhTW = "格雷蘇"},
+		zones = {406},
+	},
 	[4204] = {
 		faction = "Alliance",
 		level = "35",
@@ -8513,6 +9054,11 @@ rm.npcDB = {
 		names = {enUS = "Deepmoss Hatchling", deDE = "Kluftmoosjungtier", esES = "Trampedor Musgondo", esMX = "Prole de Musgondo", frFR = "Jeune des mousses profondes", ptBR = "Filhote de Aranha de Fundolimo", ruRU = "Детеныш густого мха", koKR = "동굴이끼 새끼거미", zhCN = "深苔幼蛛", zhTW = "深苔幼蛛"},
 		zones = {406},
 	},
+	[4264] = {
+		level = "22",
+		names = {enUS = "Deepmoss Matriarch", deDE = "Kluftmoosmatriarchin", esES = "Matriarca Musgondo", esMX = "Matriarca Musgondo", frFR = "Matriarche des mousses profondes", ptBR = "Matriarca de Fundolimo", ruRU = "Моховая паучиха", koKR = "동굴이끼 우두머리거미", zhCN = "深苔雌蜘蛛", zhTW = "深苔雌蜘蛛"},
+		zones = {406},
+	},
 	[4265] = {
 		faction = "Alliance",
 		level = "20",
@@ -8564,133 +9110,133 @@ rm.npcDB = {
 	[4283] = {
 		classification = "Elite",
 		level = "30 - 31",
-		names = {enUS = "Scarlet Sentry", deDE = "Scharlachroter Wachposten", esES = "Argos Escarlata", frFR = "Sentinelle écarlate", ptBR = "Sentinela Escarlate", ruRU = "Караульный из Алого ордена", koKR = "붉은십자군 파수병", zhCN = "血色哨兵", zhTW = "血色哨兵"},
+		names = {enUS = "Scarlet Sentry", deDE = "Scharlachroter Wachposten", esES = "Avizor Escarlata", esMX = "Avizor Escarlata", frFR = "Sentinelle écarlate", ptBR = "Sentinela Escarlate", ruRU = "Караульный из Алого ордена", koKR = "붉은십자군 파수병", zhCN = "血色哨兵", zhTW = "血色哨兵"},
 		zones = {85, 796},
 	},
 	[4284] = {
 		classification = "Elite",
 		level = "30 - 31",
-		names = {enUS = "Scarlet Augur", deDE = "Scharlachroter Augur", esES = "Augurio Escarlata", frFR = "Augure écarlate", ptBR = "Áugure Escarlate", ruRU = "Авгур из Алого ордена", koKR = "붉은십자군 예언자", zhCN = "血色预言师", zhTW = "血色預言師"},
+		names = {enUS = "Scarlet Augur", deDE = "Scharlachroter Augur", esES = "Augurio Escarlata", esMX = "Augur Escarlata", frFR = "Augure écarlate", ptBR = "Áugure Escarlate", ruRU = "Авгур из Алого ордена", koKR = "붉은십자군 예언자", zhCN = "血色预言师", zhTW = "血色預言師"},
 		zones = {85},
 	},
 	[4285] = {
 		classification = "Elite",
 		level = "30 - 31",
-		names = {enUS = "Scarlet Disciple", deDE = "Scharlachroter Jünger", esES = "Discípulo Escarlata", frFR = "Disciple écarlate", ptBR = "Discípulo Escarlate", ruRU = "Послушник из Алого ордена", koKR = "붉은십자군 신도", zhCN = "血色追随者", zhTW = "血色追隨者"},
+		names = {enUS = "Scarlet Disciple", deDE = "Scharlachroter Jünger", esES = "Discípulo Escarlata", esMX = "Discípulo Escarlata", frFR = "Disciple écarlate", ptBR = "Discípulo Escarlate", ruRU = "Послушник из Алого ордена", koKR = "붉은십자군 신도", zhCN = "血色追随者", zhTW = "血色追隨者"},
 		zones = {85},
 	},
 	[4286] = {
 		classification = "Elite",
 		level = "35 - 36",
-		names = {enUS = "Scarlet Soldier", deDE = "Scharlachroter Soldat", esES = "Soldado Escarlata", frFR = "Soldat écarlate", ptBR = "Soldado Escarlate", ruRU = "Солдат из Алого ордена", koKR = "붉은십자군 병사", zhCN = "血色士兵", zhTW = "血色士兵"},
+		names = {enUS = "Scarlet Soldier", deDE = "Scharlachroter Soldat", esES = "Soldado Escarlata", esMX = "Soldado Escarlata", frFR = "Soldat écarlate", ptBR = "Soldado Escarlate", ruRU = "Солдат из Алого ордена", koKR = "붉은십자군 병사", zhCN = "血色士兵", zhTW = "血色士兵"},
 		zones = {796},
 	},
 	[4287] = {
 		classification = "Elite",
 		level = "33 - 34",
-		names = {enUS = "Scarlet Gallant", deDE = "Scharlachroter Kavalier", esES = "Gallardo Escarlata", frFR = "Vaillant écarlate", ptBR = "Nobre Escarlate", ruRU = "Орденоносец из Алого ордена", koKR = "붉은십자군 수행원", zhCN = "血色豪侠", zhTW = "血色豪俠"},
+		names = {enUS = "Scarlet Gallant", deDE = "Scharlachroter Kavalier", esES = "Galante Escarlata", esMX = "Gallardo Escarlata", frFR = "Vaillant écarlate", ptBR = "Nobre Escarlate", ruRU = "Орденоносец из Алого ордена", koKR = "붉은십자군 수행원", zhCN = "血色豪侠", zhTW = "血色豪俠"},
 		zones = {796},
 	},
 	[4288] = {
 		classification = "Elite",
 		level = "34 - 35",
-		names = {enUS = "Scarlet Beastmaster", deDE = "Scharlachroter Bestienmeister", esES = "Maestro de bestias Escarlata", frFR = "Belluaire écarlate", ptBR = "Senhor das Feras Escarlate", ruRU = "Зверолов из Алого ордена", koKR = "붉은십자군 조련사", zhCN = "血色驯兽员", zhTW = "血色馴獸員"},
+		names = {enUS = "Scarlet Beastmaster", deDE = "Scharlachroter Bestienmeister", esES = "Maestro de bestias Escarlata", esMX = "Maestro de bestias Escarlata", frFR = "Belluaire écarlate", ptBR = "Senhor das Feras Escarlate", ruRU = "Зверолов из Алого ордена", koKR = "붉은십자군 조련사", zhCN = "血色驯兽员", zhTW = "血色馴獸員"},
 		zones = {796},
 	},
 	[4289] = {
 		classification = "Elite",
 		level = "36 - 37",
-		names = {enUS = "Scarlet Evoker", deDE = "Scharlachroter Rufer", esES = "Evocador Escarlata", frFR = "Evocateur écarlate", ptBR = "Evocador Escarlate", ruRU = "Вызыватель из Алого ордена", koKR = "붉은십자군 강령사", zhCN = "血色招魂师", zhTW = "血色招魂師"},
+		names = {enUS = "Scarlet Evoker", deDE = "Scharlachroter Rufer", esES = "Evocador Escarlata", esMX = "Evocador Escarlata", frFR = "Evocateur écarlate", ptBR = "Evocador Escarlate", ruRU = "Вызыватель из Алого ордена", koKR = "붉은십자군 강령사", zhCN = "血色招魂师", zhTW = "血色招魂師"},
 		zones = {796},
 	},
 	[4290] = {
 		classification = "Elite",
 		level = "36 - 37",
-		names = {enUS = "Scarlet Guardsman", deDE = "Scharlachroter Gardist", esES = "Custodio Escarlata", frFR = "Gardien écarlate", ptBR = "Guarda Escarlate", ruRU = "Охранник из Алого ордена", koKR = "붉은십자군 보초", zhCN = "血色卫兵", zhTW = "血色衛兵"},
+		names = {enUS = "Scarlet Guardsman", deDE = "Scharlachroter Gardist", esES = "Custodio Escarlata", esMX = "Custodio Escarlata", frFR = "Gardien écarlate", ptBR = "Guarda Escarlate", ruRU = "Охранник из Алого ордена", koKR = "붉은십자군 보초", zhCN = "血色卫兵", zhTW = "血色衛兵"},
 		zones = {796},
 	},
 	[4291] = {
 		classification = "Elite",
 		level = "34 - 35",
-		names = {enUS = "Scarlet Diviner", deDE = "Scharlachroter Rutengänger", esES = "Adivinador Escarlata", frFR = "Devin écarlate", ptBR = "Vaticinador Escarlate", ruRU = "Гадатель из Алого ордена", koKR = "붉은십자군 풍수사", zhCN = "血色教士", zhTW = "血色教士"},
+		names = {enUS = "Scarlet Diviner", deDE = "Scharlachroter Rutengänger", esES = "Adivinador Escarlata", esMX = "Adivinador Escarlata", frFR = "Devin écarlate", ptBR = "Vaticinador Escarlate", ruRU = "Гадатель из Алого ордена", koKR = "붉은십자군 풍수사", zhCN = "血色教士", zhTW = "血色教士"},
 		zones = {796},
 	},
 	[4292] = {
 		classification = "Elite",
 		level = "36 - 37",
-		names = {enUS = "Scarlet Protector", deDE = "Scharlachroter Beschützer", esES = "Protector Escarlata", frFR = "Protecteur écarlate", ptBR = "Protetor Escarlate", ruRU = "Заступник из Алого ордена", koKR = "붉은십자군 수호병", zhCN = "血色保卫者", zhTW = "血色保衛者"},
+		names = {enUS = "Scarlet Protector", deDE = "Scharlachroter Beschützer", esES = "Protector Escarlata", esMX = "Protector Escarlata", frFR = "Protecteur écarlate", ptBR = "Protetor Escarlate", ruRU = "Заступник из Алого ордена", koKR = "붉은십자군 수호병", zhCN = "血色保卫者", zhTW = "血色保衛者"},
 		zones = {796},
 	},
 	[4293] = {
 		classification = "Elite",
 		level = "30 - 31",
-		names = {enUS = "Scarlet Scryer", deDE = "Scharlachroter Wahrsager", esES = "Arúspice Escarlata", frFR = "Clairvoyant écarlate", ptBR = "Áugure Escarlate", ruRU = "Провидец из Алого ордена", koKR = "붉은십자군 점술사", zhCN = "血色占卜师", zhTW = "血色占卜師"},
+		names = {enUS = "Scarlet Scryer", deDE = "Scharlachroter Wahrsager", esES = "Arúspice Escarlata", esMX = "Arúspice Escarlata", frFR = "Clairvoyant écarlate", ptBR = "Áugure Escarlate", ruRU = "Провидец из Алого ордена", koKR = "붉은십자군 점술사", zhCN = "血色占卜师", zhTW = "血色占卜師"},
 		zones = {796},
 	},
 	[4294] = {
 		classification = "Elite",
 		level = "37 - 38",
-		names = {enUS = "Scarlet Sorcerer", deDE = "Scharlachroter Zauberhexer", esES = "Hechicero Escarlata", frFR = "Ensorceleur écarlate", ptBR = "Feiticeiro Escarlate", ruRU = "Колдун из Алого ордена", koKR = "붉은십자군 빙술사", zhCN = "血色魔术师", zhTW = "血色魔術師"},
+		names = {enUS = "Scarlet Sorcerer", deDE = "Scharlachroter Zauberhexer", esES = "Hechicero Escarlata", esMX = "Hechicero Escarlata", frFR = "Ensorceleur écarlate", ptBR = "Feiticeiro Escarlate", ruRU = "Колдун из Алого ордена", koKR = "붉은십자군 빙술사", zhCN = "血色魔术师", zhTW = "血色魔術師"},
 		zones = {796},
 	},
 	[4295] = {
 		classification = "Elite",
 		level = "37 - 38",
-		names = {enUS = "Scarlet Myrmidon", deDE = "Scharlachroter Myrmidone", esES = "Myrmidón Escarlata", frFR = "Myrmidon écarlate", ptBR = "Mirmidão Escarlate", ruRU = "Мирмидон из Алого ордена", koKR = "붉은십자군 정예병", zhCN = "血色仆从", zhTW = "血色僕從"},
+		names = {enUS = "Scarlet Myrmidon", deDE = "Scharlachroter Myrmidone", esES = "Mirmidón Escarlata", esMX = "Mirmidón Escarlata", frFR = "Myrmidon écarlate", ptBR = "Mirmidão Escarlate", ruRU = "Мирмидон из Алого ордена", koKR = "붉은십자군 정예병", zhCN = "血色仆从", zhTW = "血色僕從"},
 		zones = {796},
 	},
 	[4296] = {
 		classification = "Elite",
 		level = "33 - 34",
-		names = {enUS = "Scarlet Adept", deDE = "Scharlachroter Adept", esES = "Adepto Escarlata", frFR = "Adepte écarlate", ptBR = "Adepto Escarlate", ruRU = "Адепт из Алого ордена", koKR = "붉은십자군 상급사제", zhCN = "血色老兵", zhTW = "血色老兵"},
+		names = {enUS = "Scarlet Adept", deDE = "Scharlachroter Adept", esES = "Adepto Escarlata", esMX = "Adepto Escarlata", frFR = "Adepte écarlate", ptBR = "Adepto Escarlate", ruRU = "Адепт из Алого ордена", koKR = "붉은십자군 상급사제", zhCN = "血色老兵", zhTW = "血色老兵"},
 		zones = {796},
 	},
 	[4297] = {
 		classification = "Elite",
 		level = "35 - 36",
-		names = {enUS = "Scarlet Conjuror", deDE = "Scharlachroter Herbeizauberer", esES = "Conjurador Escarlata", frFR = "Conjurateur écarlate", ptBR = "Conjurador Escarlate", ruRU = "Окудник из Алого ордена", koKR = "붉은십자군 요술사", zhCN = "血色咒术师", zhTW = "血色咒術師"},
+		names = {enUS = "Scarlet Conjuror", deDE = "Scharlachroter Herbeizauberer", esES = "Conjurador Escarlata", esMX = "Conjurador Escarlata", frFR = "Conjurateur écarlate", ptBR = "Conjurador Escarlate", ruRU = "Окудник из Алого ордена", koKR = "붉은십자군 요술사", zhCN = "血色咒术师", zhTW = "血色咒術師"},
 		zones = {796},
 	},
 	[4298] = {
 		classification = "Elite",
 		level = "37 - 38",
-		names = {enUS = "Scarlet Defender", deDE = "Scharlachroter Verteidiger", esES = "Defensor Escarlata", frFR = "Défenseur écarlate", ptBR = "Defensor Escarlate", ruRU = "Защитник из Алого ордена", koKR = "붉은십자군 호위병", zhCN = "血色防御者", zhTW = "血色防禦者"},
+		names = {enUS = "Scarlet Defender", deDE = "Scharlachroter Verteidiger", esES = "Defensor Escarlata", esMX = "Defensor Escarlata", frFR = "Défenseur écarlate", ptBR = "Defensor Escarlate", ruRU = "Защитник из Алого ордена", koKR = "붉은십자군 호위병", zhCN = "血色防御者", zhTW = "血色防禦者"},
 		zones = {796},
 	},
 	[4299] = {
 		classification = "Elite",
 		level = "34 - 36",
-		names = {enUS = "Scarlet Chaplain", deDE = "Scharlachroter Kaplan", esES = "Capellán Escarlata", frFR = "Chapelain écarlate", ptBR = "Capelão Escarlate", ruRU = "Капеллан из Алого ордена", koKR = "붉은십자군 전도사", zhCN = "血色牧师", zhTW = "血色牧師"},
+		names = {enUS = "Scarlet Chaplain", deDE = "Scharlachroter Kaplan", esES = "Capellán Escarlata", esMX = "Capellán Escarlata", frFR = "Chapelain écarlate", ptBR = "Capelão Escarlate", ruRU = "Капеллан из Алого ордена", koKR = "붉은십자군 전도사", zhCN = "血色牧师", zhTW = "血色牧師"},
 		zones = {796},
 	},
 	[4300] = {
 		classification = "Elite",
 		level = "38 - 39",
-		names = {enUS = "Scarlet Wizard", deDE = "Scharlachroter Hexer", esES = "Zahorí Escarlata", frFR = "Sorcier écarlate", ptBR = "Teurgo Escarlate", ruRU = "Волшебник из Алого ордена", koKR = "붉은십자군 마술사", zhCN = "血色巫师", zhTW = "血色巫師"},
+		names = {enUS = "Scarlet Wizard", deDE = "Scharlachroter Hexer", esES = "Zahorí Escarlata", esMX = "Zahorí Escarlata", frFR = "Sorcier écarlate", ptBR = "Teurgo Escarlate", ruRU = "Волшебник из Алого ордена", koKR = "붉은십자군 마술사", zhCN = "血色巫师", zhTW = "血色巫師"},
 		zones = {796},
 	},
 	[4301] = {
 		classification = "Elite",
 		level = "38 - 39",
-		names = {enUS = "Scarlet Centurion", deDE = "Scharlachroter Zenturio", esES = "Centurión Escarlata", frFR = "Centurion écarlate", ptBR = "Centurião Escarlate", ruRU = "Центурион из Алого ордена", koKR = "붉은십자군 백인대장", zhCN = "血色百夫长", zhTW = "血色百夫長"},
+		names = {enUS = "Scarlet Centurion", deDE = "Scharlachroter Zenturio", esES = "Centurión Escarlata", esMX = "Centurión Escarlata", frFR = "Centurion écarlate", ptBR = "Centurião Escarlate", ruRU = "Центурион из Алого ордена", koKR = "붉은십자군 백인대장", zhCN = "血色百夫长", zhTW = "血色百夫長"},
 		zones = {796},
 	},
 	[4302] = {
 		classification = "Elite",
 		level = "39 - 40",
-		names = {enUS = "Scarlet Champion", deDE = "Scharlachroter Held", esES = "Campeón Escarlata", frFR = "Champion écarlate", ptBR = "Campeão Escarlate", ruRU = "Воитель из Алого ордена", koKR = "붉은십자군 용사", zhCN = "血色勇士", zhTW = "血色勇士"},
+		names = {enUS = "Scarlet Champion", deDE = "Scharlachroter Held", esES = "Campeón Escarlata", esMX = "Campeón Escarlata", frFR = "Champion écarlate", ptBR = "Campeão Escarlate", ruRU = "Воитель из Алого ордена", koKR = "붉은십자군 용사", zhCN = "血色勇士", zhTW = "血色勇士"},
 		zones = {796},
 	},
 	[4303] = {
 		classification = "Elite",
 		level = "39 - 40",
-		names = {enUS = "Scarlet Abbot", deDE = "Scharlachroter Abt", esES = "Abad Escarlata", frFR = "Abbé écarlate", ptBR = "Abade Escarlate", ruRU = "Аббат из Алого ордена", koKR = "붉은십자군 대수도원장", zhCN = "血色修士", zhTW = "血色修士"},
+		names = {enUS = "Scarlet Abbot", deDE = "Scharlachroter Abt", esES = "Abad Escarlata", esMX = "Abad Escarlata", frFR = "Abbé écarlate", ptBR = "Abade Escarlate", ruRU = "Аббат из Алого ордена", koKR = "붉은십자군 대수도원장", zhCN = "血色修士", zhTW = "血色修士"},
 		zones = {796},
 	},
 	[4304] = {
 		classification = "Elite",
 		level = "33 - 34",
-		names = {enUS = "Scarlet Tracking Hound", deDE = "Scharlachroter Fährtenleserhund", esES = "Sabueso Escarlata", frFR = "Chien de chasse écarlate", ptBR = "Cão Farejador Escarlate", ruRU = "Ищейка из Алого ордена", koKR = "붉은십자군 추적용 하이에나", zhCN = "血色捕猎犬", zhTW = "血色捕獵犬"},
+		names = {enUS = "Scarlet Tracking Hound", deDE = "Scharlachroter Fährtenleserhund", esES = "Sabueso Escarlata", esMX = "Sabueso Escarlata", frFR = "Chien de chasse écarlate", ptBR = "Cão Farejador Escarlate", ruRU = "Ищейка из Алого ордена", koKR = "붉은십자군 추적용 하이에나", zhCN = "血色捕猎犬", zhTW = "血色捕獵犬"},
 		zones = {796},
 	},
 	[4305] = {
@@ -8702,7 +9248,7 @@ rm.npcDB = {
 	[4306] = {
 		classification = "Elite",
 		level = "30 - 31",
-		names = {enUS = "Scarlet Torturer", deDE = "Scharlachroter Folterknecht", esES = "Torturador Escarlata", frFR = "Tortionnaire écarlate", ptBR = "Torturador Escarlate", ruRU = "Истязатель из Алого ордена", koKR = "붉은십자군 고문관", zhCN = "血色拷问者", zhTW = "血色拷問者"},
+		names = {enUS = "Scarlet Torturer", deDE = "Scharlachroter Folterknecht", esES = "Torturador Escarlata", esMX = "Torturador Escarlata", frFR = "Tortionnaire écarlate", ptBR = "Torturador Escarlate", ruRU = "Истязатель из Алого ордена", koKR = "붉은십자군 고문관", zhCN = "血色拷问者", zhTW = "血色拷問者"},
 		zones = {796},
 	},
 	[4307] = {
@@ -8713,7 +9259,7 @@ rm.npcDB = {
 	},
 	[4308] = {
 		level = "31 - 32",
-		names = {enUS = "Unfettered Spirit", deDE = "Ungefesselter Geist", esES = "Espíritu encadenado", frFR = "Esprit libéré", ptBR = "Espírito Desopresso", ruRU = "Освобожденный дух", koKR = "해방된 영혼", zhCN = "自由的幽魂", zhTW = "自由的幽魂"},
+		names = {enUS = "Unfettered Spirit", deDE = "Ungefesselter Geist", esES = "Espíritu encadenado", esMX = "Espíritu sin grilletes", frFR = "Esprit libéré", ptBR = "Espírito Desopresso", ruRU = "Освобожденный дух", koKR = "해방된 영혼", zhCN = "自由的幽魂", zhTW = "自由的幽魂"},
 		zones = {796},
 	},
 	[4316] = {
@@ -8733,7 +9279,7 @@ rm.npcDB = {
 	},
 	[4328] = {
 		level = "43 - 44",
-		names = {enUS = "Firemane Scalebane", deDE = "Bannschuppe der Feuermähnen", esES = "Horrocrusto Pirocabello", frFR = "Plaiedécaille Crins-de-feu", ptBR = "Escamorte Flamigrenha", ruRU = "Огнегривый чешуйчатый губитель", koKR = "화염갈기혈족 맹독전사", zhCN = "火鬃守卫", zhTW = "火鬃守衛"},
+		names = {enUS = "Firemane Scalebane", deDE = "Bannschuppe der Feuermähnen", esES = "Horrocrusto Pirocabello", frFR = "Plaiedécaille Crins-de-feu", ptBR = "Escamorte Flamigrenha", ruRU = "Огнегривый чешуйчатый губитель", koKR = "화염갈기혈족 맹독전사", zhCN = "火鬃守卫", zhTW = "火鬃逆鱗龍人"},
 		zones = {15},
 	},
 	[4329] = {
@@ -8753,7 +9299,7 @@ rm.npcDB = {
 	},
 	[4341] = {
 		level = "35 - 36",
-		names = {enUS = "Drywallow Crocolisk", deDE = "Staubsuhlerkrokilisk", esES = "Crocolisco secorrón", frFR = "Crocilisque Sèchefange", ptBR = "Crocolísco Secâmoro", ruRU = "Кроколиск-грязекуп", koKR = "늪지악어", zhCN = "尘泥鳄鱼", zhTW = "塵泥鱷魚"},
+		names = {enUS = "Drywallow Crocolisk", deDE = "Staubsuhlerkrokilisk", esES = "Crocolisco secorrón", esMX = "Crocolisco secorrón", frFR = "Crocilisque Sèchefange", ptBR = "Crocolísco Secâmoro", ruRU = "Кроколиск-грязекуп", koKR = "늪지악어", zhCN = "尘泥鳄鱼", zhTW = "塵泥鱷魚"},
 		zones = {15},
 	},
 	[4342] = {
@@ -8766,6 +9312,11 @@ rm.npcDB = {
 		names = {enUS = "Drywallow Snapper", deDE = "Staubsuhlerschnapper", esES = "Sacudidor secorrón", esMX = "Sacudidor secorrón", frFR = "Mordeur Sèchefange", ptBR = "Abocalisco Secâmoro", ruRU = "Грязекуп-крепкохват", koKR = "무쇠턱 늪지악어", zhCN = "尘泥钳嘴鳄鱼", zhTW = "塵泥鉗嘴鱷魚"},
 		zones = {15},
 	},
+	[4344] = {
+		level = "38 - 39",
+		names = {enUS = "Mottled Drywallow Crocolisk", deDE = "Scheckiger Staubsuhlerkrokilisk", esES = "Crocolisco secorrón jaspeado", esMX = "Crocolisco secorrón jaspeado", frFR = "Crocilisque tacheté Sèchefange", ptBR = "Crocolísco Secâmoro Mosqueado", ruRU = "Крапчатый кроколиск-грязекуп", koKR = "얼룩무늬 늪지악어", zhCN = "尘泥杂斑鳄鱼", zhTW = "塵泥雜斑鱷魚"},
+		zones = {15},
+	},
 	[4345] = {
 		level = "40 - 41",
 		names = {enUS = "Drywallow Daggermaw", deDE = "Staubsuhlerdolchrachen", esES = "Faucedaga secorrón", frFR = "Crocs-lames Sèchefange", ptBR = "Secâmoro Gorjadaga", ruRU = "Грязекуп-острозуб", koKR = "비수송곳니 늪지악어", zhCN = "尘泥利齿鳄鱼", zhTW = "塵泥利齒鱷魚"},
@@ -8773,12 +9324,12 @@ rm.npcDB = {
 	},
 	[4351] = {
 		level = "35 - 36",
-		names = {enUS = "Bloodfen Raptor", deDE = "Blutsumpfraptor", esES = "Raptor Faucerroja", frFR = "Raptor Rougefange", ptBR = "Raptor Dinossangue", ruRU = "Ящер Кровавой Топи", koKR = "붉은늪지랩터", zhCN = "血沼迅猛龙", zhTW = "血沼迅猛龍"},
+		names = {enUS = "Bloodfen Raptor", deDE = "Blutsumpfraptor", esES = "Raptor Faucerroja", esMX = "Raptor Cienorrojo", frFR = "Raptor Rougefange", ptBR = "Raptor Dinossangue", ruRU = "Ящер Кровавой Топи", koKR = "붉은늪지랩터", zhCN = "血沼迅猛龙", zhTW = "血沼迅猛龍"},
 		zones = {15},
 	},
 	[4352] = {
 		level = "36 - 37",
-		names = {enUS = "Bloodfen Screecher", deDE = "Blutsumpfkreischer", esES = "Estridador Faucerroja", frFR = "Hurleur Rougefange", ptBR = "Gritador Dinossangue", ruRU = "Крикун Кровавой Топи", koKR = "긴송곳니 붉은늪지랩터", zhCN = "血沼尖啸龙", zhTW = "血沼尖嘯龍"},
+		names = {enUS = "Bloodfen Screecher", deDE = "Blutsumpfkreischer", esES = "Estridador Faucerroja", esMX = "Estridador Cienorrojo", frFR = "Hurleur Rougefange", ptBR = "Gritador Dinossangue", ruRU = "Крикун Кровавой Топи", koKR = "긴송곳니 붉은늪지랩터", zhCN = "血沼尖啸龙", zhTW = "血沼尖嘯龍"},
 		zones = {15},
 	},
 	[4355] = {
@@ -8788,7 +9339,7 @@ rm.npcDB = {
 	},
 	[4356] = {
 		level = "39 - 40",
-		names = {enUS = "Bloodfen Razormaw", deDE = "Blutsumpfscharfzahn", esES = "Tajobuche Faucerroja", frFR = "Tranchegueule rougefange", ptBR = "Rasgaqueixo Dinossangue", ruRU = "Острозуб Кровавой Топи", koKR = "무쇠턱 붉은늪지랩터", zhCN = "血沼刺喉龙", zhTW = "血沼刺喉龍"},
+		names = {enUS = "Bloodfen Razormaw", deDE = "Blutsumpfscharfzahn", esES = "Tajobuche Faucerroja", esMX = "Tajobuche Cienorrojo", frFR = "Tranchegueule rougefange", ptBR = "Rasgaqueixo Dinossangue", ruRU = "Острозуб Кровавой Топи", koKR = "무쇠턱 붉은늪지랩터", zhCN = "血沼刺喉龙", zhTW = "血沼刺喉龍"},
 		zones = {15},
 	},
 	[4357] = {
@@ -8798,27 +9349,27 @@ rm.npcDB = {
 	},
 	[4358] = {
 		level = "35 - 36",
-		names = {enUS = "Mirefin Puddlejumper", deDE = "Pfützenspringer der Schlammflossen", esES = "Saltacharco Ancalodo", frFR = "Bondisseur Aileron boueux", ptBR = "Saltapoças Lamapina", ruRU = "Пачкун из племени Болотного Плавника", koKR = "진흙아가미멀록 보초", zhCN = "黑鳍污水鱼人", zhTW = "黑鰭污水魚人"},
+		names = {enUS = "Mirefin Puddlejumper", deDE = "Pfützenspringer der Schlammflossen", esES = "Saltacharco Ancalodo", esMX = "Saltacharco Ancalodo", frFR = "Bondisseur Aileron boueux", ptBR = "Saltapoças Lamapina", ruRU = "Пачкун из племени Болотного Плавника", koKR = "진흙아가미멀록 보초", zhCN = "黑鳍污水鱼人", zhTW = "黑鰭污水魚人"},
 		zones = {15},
 	},
 	[4359] = {
 		level = "35 - 36",
-		names = {enUS = "Mirefin Murloc", deDE = "Murloc der Schlammflossen", esES = "Múrloc Ancalodo", frFR = "Murloc Aileron boueux", ptBR = "Murloc Lamapina", ruRU = "Мурлок из племени Болотного Плавника", koKR = "진흙아가미멀록", zhCN = "黑鳍鱼人", zhTW = "黑鰭魚人"},
+		names = {enUS = "Mirefin Murloc", deDE = "Murloc der Schlammflossen", esES = "Múrloc Ancalodo", esMX = "Múrloc Ancalodo", frFR = "Murloc Aileron boueux", ptBR = "Murloc Lamapina", ruRU = "Мурлок из племени Болотного Плавника", koKR = "진흙아가미멀록", zhCN = "黑鳍鱼人", zhTW = "黑鰭魚人"},
 		zones = {15},
 	},
 	[4360] = {
 		level = "37 - 38",
-		names = {enUS = "Mirefin Warrior", deDE = "Krieger der Schlammflossen", esES = "Guerrero Ancalodo", frFR = "Guerrier Aileron boueux", ptBR = "Guerreiro Lamapina", ruRU = "Воин из племени Болотного Плавника", koKR = "진흙아가미멀록 전사", zhCN = "黑鳍战士", zhTW = "黑鰭戰士"},
-		zones = {15},
+		names = {enUS = "Mirefin Warrior", deDE = "Krieger der Schlammflossen", esES = "Guerrero Ancalodo", esMX = "Guerrero Ancalodo", frFR = "Guerrier Aileron boueux", ptBR = "Guerreiro Lamapina", ruRU = "Воин из племени Болотного Плавника", koKR = "진흙아가미멀록 전사", zhCN = "黑鳍战士", zhTW = "黑鰭戰士"},
+		zones = {15, 17},
 	},
 	[4361] = {
 		level = "36 - 37",
-		names = {enUS = "Mirefin Muckdweller", deDE = "Matschkrabbler der Schlammflossen", esES = "Habitabosta Ancalodo", frFR = "Marche-boue Aileron boueux", ptBR = "Moralodo Lamapina", ruRU = "Грязекоп из племени Болотного Плавника", koKR = "진흙아가미멀록 땅꾼", zhCN = "黑鳍泥浆鱼人", zhTW = "黑鰭泥漿魚人"},
+		names = {enUS = "Mirefin Muckdweller", deDE = "Matschkrabbler der Schlammflossen", esES = "Habitabosta Ancalodo", esMX = "Habitabosta Ancalodo", frFR = "Marche-boue Aileron boueux", ptBR = "Moralodo Lamapina", ruRU = "Грязекоп из племени Болотного Плавника", koKR = "진흙아가미멀록 땅꾼", zhCN = "黑鳍泥浆鱼人", zhTW = "黑鰭泥漿魚人"},
 		zones = {15},
 	},
 	[4362] = {
 		level = "36 - 37",
-		names = {enUS = "Mirefin Coastrunner", deDE = "Küstenläufer der Schlammflossen", esES = "Correcostas Mirefín", frFR = "Cours-la-côte Aileron boueux", ptBR = "Correcosta Lamapina", ruRU = "Береговик из племени Болотного Плавника", koKR = "진흙아가미멀록 길잡이", zhCN = "黑鳍滩行鱼人", zhTW = "黑鰭灘行魚人"},
+		names = {enUS = "Mirefin Coastrunner", deDE = "Küstenläufer der Schlammflossen", esES = "Correcostas Mirefín", esMX = "Correcostas Ancalodo", frFR = "Cours-la-côte Aileron boueux", ptBR = "Correcosta Lamapina", ruRU = "Береговик из племени Болотного Плавника", koKR = "진흙아가미멀록 길잡이", zhCN = "黑鳍滩行鱼人", zhTW = "黑鰭灘行魚人"},
 		zones = {15},
 	},
 	[4363] = {
@@ -8826,15 +9377,45 @@ rm.npcDB = {
 		names = {enUS = "Mirefin Oracle", deDE = "Orakel der Schlammflossen", esES = "Oráculo Ancalodo", esMX = "Oráculo Ancalodo", frFR = "Oracle Aileron boueux", ptBR = "Oráculo Lamapina", ruRU = "Оракул из племени Болотного Плавника", koKR = "진흙아가미멀록 점쟁이", zhCN = "黑鳍智者", zhTW = "黑鰭智者"},
 		zones = {15},
 	},
+	[4364] = {
+		classification = "Elite",
+		level = "59 - 60",
+		names = {enUS = "Strashaz Warrior", deDE = "Strashazkrieger", esES = "Guerrero Strashaz", esMX = "Guerrero Strashaz", frFR = "Guerrier Strashaz", ptBR = "Guerreiro Strashaz", ruRU = "Воин из клана Страшаз", koKR = "스트라샤즈 전사", zhCN = "斯塔莎兹战士", zhTW = "斯塔莎茲戰士"},
+		zones = {15},
+	},
+	[4366] = {
+		classification = "Elite",
+		level = "59 - 61",
+		names = {enUS = "Strashaz Serpent Guard", deDE = "Strashazschlangenwache", esES = "Guardia serpiente Strashaz", esMX = "Guardia serpiente Strashaz", frFR = "Garde-serpent Strashaz", ptBR = "Guarda Viperino Strashaz", ruRU = "Змеестраж из клана Страшаз", koKR = "스트라샤즈 수호병", zhCN = "斯塔莎兹毒蛇守卫", zhTW = "斯塔莎茲毒蛇守衛"},
+		zones = {15},
+	},
+	[4368] = {
+		classification = "Elite",
+		level = "60 - 61",
+		names = {enUS = "Strashaz Myrmidon", deDE = "Strashazmyrmidone", esES = "Mirmidón Strashaz", esMX = "Mirmidón Strashaz", frFR = "Myrmidon Strashaz", ptBR = "Mirmidão Strashaz", ruRU = "Мирмидон из клана Страшаз", koKR = "스트라샤즈 미르미돈", zhCN = "斯塔莎兹侍从", zhTW = "斯塔莎茲侍從"},
+		zones = {15},
+	},
+	[4370] = {
+		classification = "Elite",
+		level = "60 - 61",
+		names = {enUS = "Strashaz Sorceress", deDE = "Strashazzauberhexerin", esES = "Hechicera Strashaz", esMX = "Hechicera Strashaz", frFR = "Sorcière de Strashaz", ptBR = "Feiticeira Strashaz", ruRU = "Колдунья из клана Страшаз", koKR = "스트라샤즈 여마법사", zhCN = "斯塔莎兹巫师", zhTW = "斯塔莎茲巫師"},
+		zones = {15},
+	},
+	[4371] = {
+		classification = "Elite",
+		level = "59 - 60",
+		names = {enUS = "Strashaz Siren", deDE = "Strashazsirene", esES = "Sirena Strashaz", esMX = "Sirena Strashaz", frFR = "Sirène Strashaz", ptBR = "Sirena Strashaz", ruRU = "Сирена из клана Страшаз", koKR = "스트라샤즈 세이렌", zhCN = "斯塔莎兹海妖", zhTW = "斯塔莎茲海妖"},
+		zones = {15},
+	},
 	[4374] = {
 		classification = "Elite",
 		level = "47 - 61",
-		names = {enUS = "Strashaz Hydra", deDE = "Strashazhydra", esES = "Hidra Strashaz", frFR = "Hydre Strashaz", ptBR = "Hidra Strashaz", ruRU = "Гидра клана Страшаз", koKR = "스트라샤즈 히드라", zhCN = "斯塔沙兹多头蛇", zhTW = "斯塔沙茲多頭蛇"},
+		names = {enUS = "Strashaz Hydra", deDE = "Strashazhydra", esES = "Hidra Strashaz", esMX = "Hidra Strashaz", frFR = "Hydre Strashaz", ptBR = "Hidra Strashaz", ruRU = "Гидра клана Страшаз", koKR = "스트라샤즈 히드라", zhCN = "斯塔沙兹多头蛇", zhTW = "斯塔沙茲多頭蛇"},
 		zones = {15},
 	},
 	[4376] = {
 		level = "35 - 36",
-		names = {enUS = "Darkmist Spider", deDE = "Graunebelspinne", esES = "Araña Niebla Negra", frFR = "Araignée de Sombrebrume", ptBR = "Aranha Névoa Negra", ruRU = "Паук Мглистой пещеры", koKR = "암흑안개 거미", zhCN = "黑雾蜘蛛", zhTW = "暗霧蜘蛛"},
+		names = {enUS = "Darkmist Spider", deDE = "Graunebelspinne", esES = "Araña Niebla Negra", esMX = "Araña Niebla Negra", frFR = "Araignée de Sombrebrume", ptBR = "Aranha Névoa Negra", ruRU = "Паук Мглистой пещеры", koKR = "암흑안개 거미", zhCN = "黑雾蜘蛛", zhTW = "暗霧蜘蛛"},
 		zones = {15},
 	},
 	[4377] = {
@@ -8844,7 +9425,7 @@ rm.npcDB = {
 	},
 	[4378] = {
 		level = "36 - 37",
-		names = {enUS = "Darkmist Recluse", deDE = "Graunebelremit", esES = "Ermitaña Niebla Negra", frFR = "Solitaire de Sombrebrume", ptBR = "Reclusa Névoa Negra", ruRU = "Паук-отшельник Мглистой пещеры", koKR = "암흑안개 그늘거미", zhCN = "暗雾独行蛛", zhTW = "暗霧獨行蛛"},
+		names = {enUS = "Darkmist Recluse", deDE = "Graunebelremit", esES = "Ermitaña Niebla Negra", esMX = "Ermitaña Niebla Negra", frFR = "Solitaire de Sombrebrume", ptBR = "Reclusa Névoa Negra", ruRU = "Паук-отшельник Мглистой пещеры", koKR = "암흑안개 그늘거미", zhCN = "暗雾独行蛛", zhTW = "暗霧獨行蛛"},
 		zones = {15},
 	},
 	[4379] = {
@@ -8854,12 +9435,17 @@ rm.npcDB = {
 	},
 	[4382] = {
 		level = "35 - 36",
-		names = {enUS = "Withervine Creeper", deDE = "Moderrankenkrabbler", esES = "Trepador Parramustia", frFR = "Rampant Fane-liane", ptBR = "Rastejante Murchavinha", ruRU = "Сухолистый ползун", koKR = "시든덩굴 이끼괴물", zhCN = "枯藤爬行者", zhTW = "枯藤爬行者"},
+		names = {enUS = "Withervine Creeper", deDE = "Moderrankenkrabbler", esES = "Trepador Parramustia", esMX = "Trepador Parramustia", frFR = "Rampant Fane-liane", ptBR = "Rastejante Murchavinha", ruRU = "Сухолистый ползун", koKR = "시든덩굴 이끼괴물", zhCN = "枯藤爬行者", zhTW = "枯藤爬行者"},
+		zones = {15},
+	},
+	[4386] = {
+		level = "36 - 37",
+		names = {enUS = "Withervine Bark Ripper", deDE = "Moderrankenborkenreißer", esES = "Desgarrador Parramustia", esMX = "Desgarrador Parramustia", frFR = "Arracheur Fane-liane", ptBR = "Ranca-casca Murchavinha", ruRU = "Суходревый заскорузлый потрошитель", koKR = "시든덩굴 껍질괴물", zhCN = "枯藤断木者", zhTW = "枯藤斷木者"},
 		zones = {15},
 	},
 	[4388] = {
 		level = "39 - 41",
-		names = {enUS = "Young Murk Thresher", deDE = "Junger Düsterdrescher", esES = "Trillador de la oscuridad joven", frFR = "Jeune batteur des boues", ptBR = "Mangualama Jovem", ruRU = "Молодой черный крепкозуб", koKR = "새끼 늪지트레샤돈", zhCN = "幼年黑色蛇颈龙", zhTW = "幼年黑色蛇頸龍"},
+		names = {enUS = "Young Murk Thresher", deDE = "Junger Düsterdrescher", esES = "Trillador de la oscuridad joven", esMX = "Trillador de la oscuridad joven", frFR = "Jeune batteur des boues", ptBR = "Mangualama Jovem", ruRU = "Молодой черный крепкозуб", koKR = "새끼 늪지트레샤돈", zhCN = "幼年黑色蛇颈龙", zhTW = "幼年黑色蛇頸龍"},
 		zones = {15},
 	},
 	[4391] = {
@@ -8869,27 +9455,37 @@ rm.npcDB = {
 	},
 	[4392] = {
 		level = "38 - 40",
-		names = {enUS = "Corrosive Swamp Ooze", deDE = "Ätzender Sumpfbrühschlammer", esES = "Moco corrosivo del pantano", frFR = "Limon des marais corrosif", ptBR = "Gosma Corrosiva do Pântano", ruRU = "Разъедающий болотный слизнюк", koKR = "부식성 늪수액괴물", zhCN = "腐蚀性的沼泽软泥怪", zhTW = "腐蝕性的沼澤軟泥怪"},
+		names = {enUS = "Corrosive Swamp Ooze", deDE = "Ätzender Sumpfbrühschlammer", esES = "Moco corrosivo del pantano", esMX = "Moco del pantano corrosivo", frFR = "Limon des marais corrosif", ptBR = "Gosma Corrosiva do Pântano", ruRU = "Разъедающий болотный слизнюк", koKR = "부식성 늪수액괴물", zhCN = "腐蚀性的沼泽软泥怪", zhTW = "腐蝕性的沼澤軟泥怪"},
+		zones = {15},
+	},
+	[4393] = {
+		level = "39 - 41",
+		names = {enUS = "Acidic Swamp Ooze", deDE = "Säurehaltiger Sumpfbrühschlammer", esES = "Moco ácido del pantano", esMX = "Moco del pantano ácido", frFR = "Limon des marais acide", ptBR = "Gosma Ácida do Pântano", ruRU = "Кислотный болотный слизнюк", koKR = "산성 늪수액괴물", zhCN = "酸性沼泽软泥怪", zhTW = "酸性沼澤軟泥怪"},
 		zones = {15},
 	},
 	[4396] = {
 		level = "36 - 37",
-		names = {enUS = "Mudrock Tortoise", deDE = "Schlammpanzerschildkröte", esES = "Tortuga Fangorroca", frFR = "Tortue Rochefange", ptBR = "Quelônio Pedralama", ruRU = "Глинистая черепаха", koKR = "진흙바위거북", zhCN = "泥石海龟", zhTW = "泥石海龜"},
+		names = {enUS = "Mudrock Tortoise", deDE = "Schlammpanzerschildkröte", esES = "Tortuga Fangorroca", esMX = "Tortuga Fangorroca", frFR = "Tortue Rochefange", ptBR = "Quelônio Pedralama", ruRU = "Глинистая черепаха", koKR = "진흙바위거북", zhCN = "泥石海龟", zhTW = "泥石海龜"},
 		zones = {15},
 	},
 	[4397] = {
 		level = "37 - 38",
-		names = {enUS = "Mudrock Spikeshell", deDE = "Dornenschlammpanzer", esES = "Caparapico Fangorroca", frFR = "Epineuse Rochefange", ptBR = "Espicasca Pedralama", ruRU = "Глинистая колючая черепаха", koKR = "뾰족껍질 진흙바위거북", zhCN = "泥石刺壳龟", zhTW = "泥石刺殼龜"},
+		names = {enUS = "Mudrock Spikeshell", deDE = "Dornenschlammpanzer", esES = "Caparapico Fangorroca", esMX = "Caparapico Fangorroca", frFR = "Epineuse Rochefange", ptBR = "Espicasca Pedralama", ruRU = "Глинистая колючая черепаха", koKR = "뾰족껍질 진흙바위거북", zhCN = "泥石刺壳龟", zhTW = "泥石刺殼龜"},
 		zones = {15},
 	},
 	[4398] = {
 		level = "39 - 40",
-		names = {enUS = "Mudrock Burrower", deDE = "Schlammpanzereinbuddler", esES = "Hurgador Fangorroca", frFR = "Creuseuse Rochefange", ptBR = "Toqueira Pedralama", ruRU = "Глинистый землеглот", koKR = "등딱지 진흙바위거북", zhCN = "泥石穴居龟", zhTW = "泥石穴居龜"},
+		names = {enUS = "Mudrock Burrower", deDE = "Schlammpanzereinbuddler", esES = "Hurgador Fangorroca", esMX = "Perforador Fangorroca", frFR = "Creuseuse Rochefange", ptBR = "Toqueira Pedralama", ruRU = "Глинистый землеглот", koKR = "등딱지 진흙바위거북", zhCN = "泥石穴居龟", zhTW = "泥石穴居龜"},
 		zones = {15},
 	},
 	[4401] = {
 		level = "39 - 40",
-		names = {enUS = "Muckshell Clacker", deDE = "Matschpanzerklacker", esES = "Pinzador Valvafango", frFR = "Claqueur Bourbecoque", ptBR = "Estalador Conchalodo", ruRU = "Грязнопанцирный трещот", koKR = "딸깍이 진흙껍질마크루라", zhCN = "污壳巨钳龙虾人", zhTW = "汙殼巨鉗龍蝦人"},
+		names = {enUS = "Muckshell Clacker", deDE = "Matschpanzerklacker", esES = "Pinzador Valvafango", esMX = "Pinzador Valvafango", frFR = "Claqueur Bourbecoque", ptBR = "Estalador Conchalodo", ruRU = "Грязнопанцирный трещот", koKR = "딸깍이 진흙껍질마크루라", zhCN = "污壳巨钳龙虾人", zhTW = "汙殼巨鉗龍蝦人"},
+		zones = {15},
+	},
+	[4402] = {
+		level = "40 - 41",
+		names = {enUS = "Muckshell Snapclaw", deDE = "Matschpanzerschnappklaue", esES = "Quebrador Valvafango", esMX = "Quebrador Valvafango", frFR = "Claque-pinces Bourbecoque", ptBR = "Estalagarra Conchalodo", ruRU = "Грязнопанцирный клешнехват", koKR = "집게발 진흙껍질마크루라", zhCN = "污壳硬爪龙虾人", zhTW = "汙殼硬爪龍蝦人"},
 		zones = {15},
 	},
 	[4404] = {
@@ -8906,17 +9502,17 @@ rm.npcDB = {
 		classification = "Elite",
 		faction = "Alliance",
 		level = "25",
-		names = {enUS = "Gatekeeper Kordurus", deDE = "Torhüter Kordurus", esES = "Guardián Kordurus", esMX = "Guardián Kordurus", frFR = "Gardien de la porte Kordurus", ptBR = "Guardião do Portal Kordurus", ruRU = "Кордор Хранитель Врат", koKR = "문지기 콜두러스", zhCN = "守门人克杜鲁斯", zhTW = "守門人克杜魯斯"},
+		names = {enUS = "Gatekeeper Kordurus", deDE = "Torhüter Kordurus", esES = "Portero Kordurus", esMX = "Guardián Kordurus", frFR = "Gardien de la porte Kordurus", ptBR = "Guardião do Portal Kordurus", ruRU = "Кордор Хранитель Врат", koKR = "문지기 콜두러스", zhCN = "守门人克杜鲁斯", zhTW = "守門人克杜魯斯"},
 		zones = {406},
 	},
 	[4411] = {
 		level = "36 - 37",
-		names = {enUS = "Darkfang Lurker", deDE = "Dunkelzahnlauerer", esES = "Rondador Colmilloumbrío", frFR = "Rôdeuse Sombrecroc", ptBR = "Tocaieira Presanegra", ruRU = "Скрытень-темножвал", koKR = "검은송곳니 늑대거미", zhCN = "暗牙潜伏者", zhTW = "暗牙潛伏者"},
+		names = {enUS = "Darkfang Lurker", deDE = "Dunkelzahnlauerer", esES = "Rondador Colmilloumbrío", esMX = "Rondador Colmiumbrío", frFR = "Rôdeuse Sombrecroc", ptBR = "Tocaieira Presanegra", ruRU = "Скрытень-темножвал", koKR = "검은송곳니 늑대거미", zhCN = "暗牙潜伏者", zhTW = "暗牙潛伏者"},
 		zones = {15},
 	},
 	[4413] = {
 		level = "35 - 36",
-		names = {enUS = "Darkfang Spider", deDE = "Dunkelzahnspinne", esES = "Araña Colmilloumbrío", frFR = "Araignée Sombrecroc", ptBR = "Aranha Presanegra", ruRU = "Паук-темножвал", koKR = "검은송곳니 거미", zhCN = "暗牙蜘蛛", zhTW = "暗牙蜘蛛"},
+		names = {enUS = "Darkfang Spider", deDE = "Dunkelzahnspinne", esES = "Araña Colmilloumbrío", esMX = "Araña Colmiumbrío", frFR = "Araignée Sombrecroc", ptBR = "Aranha Presanegra", ruRU = "Паук-темножвал", koKR = "검은송곳니 거미", zhCN = "暗牙蜘蛛", zhTW = "暗牙蜘蛛"},
 		zones = {15},
 	},
 	[4414] = {
@@ -8967,7 +9563,7 @@ rm.npcDB = {
 	[4424] = {
 		classification = "Elite",
 		level = "30",
-		names = {enUS = "Aggem Thorncurse", deDE = "Aggem Dornfluch", esES = "Aggem Malaespina", esMX = "Aggem Malaespina", frFR = "Aggem Mantépine", ptBR = "Aggem Pragacardo", ruRU = "Аггем Терновое Проклятие", koKR = "저주의가시 아겜", zhCN = "阿格姆", zhTW = "阿格姆"},
+		names = {enUS = "Aggem Thorncurse", deDE = "Aggem Dornfluch", esES = "Aggem Malaespina", esMX = "Aggem Malaespina", frFR = "Aggem Mantépine", ptBR = "Aggem Pragacardo", ruRU = "Аггем Терновое Проклятие", koKR = "저주의가시 아겜", zhCN = "阿格姆", zhTW = "阿葛金‧棘咒"},
 		zones = {491},
 	},
 	[4425] = {
@@ -8979,7 +9575,7 @@ rm.npcDB = {
 	[4427] = {
 		classification = "Elite",
 		level = "31",
-		names = {enUS = "Ward Guardian", deDE = "Zauberschutzwächter", esES = "Guardián del resguardo", esMX = "Guardián del resguardo", frFR = "Gardien du sceau", ptBR = "Guarda da Passagem", ruRU = "Страж чертогов", koKR = "보호실 수호병", zhCN = "结界卫士", zhTW = "結界衛士"},
+		names = {enUS = "Ward Guardian", deDE = "Zauberschutzwächter", esES = "Guardabalí", esMX = "Guardián del resguardo", frFR = "Gardien du sceau", ptBR = "Guarda da Passagem", ruRU = "Страж чертогов", koKR = "보호실 수호병", zhCN = "结界卫士", zhTW = "結界衛士"},
 		zones = {491},
 	},
 	[4428] = {
@@ -8997,13 +9593,13 @@ rm.npcDB = {
 	[4436] = {
 		classification = "Elite",
 		level = "25 - 26",
-		names = {enUS = "Razorfen Quilguard", deDE = "Stachelwache von Razorfen", esES = "Jabaguardia de Rajacieno", esMX = "Jabaguardia de Rajacieno", frFR = "Garde-huran de Tranchebauge", ptBR = "Guardatusco do Urzal", ruRU = "Свиностраж племени Иглошкурых", koKR = "가시덩굴일족 가시경비병", zhCN = "剃刀沼泽卫兵", zhTW = "剃刀沼澤衛兵"},
+		names = {enUS = "Razorfen Quilguard", deDE = "Stachelwache von Razorfen", esES = "Jabaguardia Rajacieno", esMX = "Jabaguardia de Rajacieno", frFR = "Garde-huran de Tranchebauge", ptBR = "Guardatusco do Urzal", ruRU = "Свиностраж племени Иглошкурых", koKR = "가시덩굴일족 가시경비병", zhCN = "剃刀沼泽卫兵", zhTW = "剃刀沼澤衛兵"},
 		zones = {491},
 	},
 	[4437] = {
 		classification = "Elite",
 		level = "25 - 26",
-		names = {enUS = "Razorfen Warden", deDE = "Aufseher von Razorfen", esES = "Celador de Rajacieno", esMX = "Celador de Rajacieno", frFR = "Gardien de Tranchebauge", ptBR = "Guardião do Urzal", ruRU = "Страж-смотритель из племени Иглошкурых", koKR = "가시덩굴일족 문지기", zhCN = "剃刀沼泽守卫", zhTW = "剃刀沼澤守衛"},
+		names = {enUS = "Razorfen Warden", deDE = "Aufseher von Razorfen", esES = "Alcaide Rajacieno", esMX = "Celador de Rajacieno", frFR = "Gardien de Tranchebauge", ptBR = "Guardião do Urzal", ruRU = "Страж-смотритель из племени Иглошкурых", koKR = "가시덩굴일족 문지기", zhCN = "剃刀沼泽守卫", zhTW = "剃刀沼澤守衛"},
 		zones = {491},
 	},
 	[4438] = {
@@ -9015,7 +9611,7 @@ rm.npcDB = {
 	[4440] = {
 		classification = "Elite",
 		level = "29",
-		names = {enUS = "Razorfen Totemic", deDE = "Totemiker von Razorfen", esES = "Totémica de Rajacieno", esMX = "Totémica de Rajacieno", frFR = "Totémique de Tranchebauge", ptBR = "Totemista do Urzal", ruRU = "Тотемист племени Иглошкурых", koKR = "가시덩굴일족 토템술사", zhCN = "剃刀沼泽图腾师", zhTW = "剃刀沼澤圖騰師"},
+		names = {enUS = "Razorfen Totemic", deDE = "Totemiker von Razorfen", esES = "Totémico de Rajacieno", esMX = "Totémica de Rajacieno", frFR = "Totémique de Tranchebauge", ptBR = "Totemista do Urzal", ruRU = "Тотемист племени Иглошкурых", koKR = "가시덩굴일족 토템술사", zhCN = "剃刀沼泽图腾师", zhTW = "剃刀沼澤圖騰師"},
 		zones = {491},
 	},
 	[4442] = {
@@ -9023,6 +9619,16 @@ rm.npcDB = {
 		level = "27 - 28",
 		names = {enUS = "Razorfen Defender", deDE = "Verteidiger von Razorfen", esES = "Defensor de Rajacieno", esMX = "Defensor de Rajacieno", frFR = "Défenseur de Tranchebauge", ptBR = "Defensor do Urzal", ruRU = "Защитник из племени Иглошкурых", koKR = "가시덩굴일족 파수병", zhCN = "剃刀沼泽防御者", zhTW = "剃刀沼澤防禦者"},
 		zones = {491},
+	},
+	[4457] = {
+		level = "35 - 36",
+		names = {enUS = "Murkgill Forager", deDE = "Futterwühler der Düsterkiemen", esES = "Batidor Ancaniebla", esMX = "Batidor Ancaniebla", frFR = "Fourrageur Branchie-bistre", ptBR = "Colhedor Umbrânquia", ruRU = "Добытчик из племени Черножабрых", koKR = "검은아가미멀록 채집꾼", zhCN = "黑腮强盗", zhTW = "黑腮強盜"},
+		zones = {33},
+	},
+	[4458] = {
+		level = "35 - 36",
+		names = {enUS = "Murkgill Hunter", deDE = "Jäger der Düsterkiemen", esES = "Cazador Ancaniebla", esMX = "Cazador Ancaniebla", frFR = "Chasseur Branchie-bistre", ptBR = "Caçador Umbrânquia", ruRU = "Охотник из племени Черножабрых", koKR = "검은아가미멀록 사냥꾼", zhCN = "黑腮猎人", zhTW = "黑腮獵人"},
+		zones = {33},
 	},
 	[4461] = {
 		level = "35 - 36",
@@ -9032,7 +9638,7 @@ rm.npcDB = {
 	[4462] = {
 		classification = "Elite",
 		level = "23 - 24",
-		names = {enUS = "Blackrock Hunter", deDE = "Jäger der Blackrock", esES = "Cazador Roca Negra", frFR = "Chasseur rochenoire", ptBR = "Caçador Rocha Negra", ruRU = "Охотник из клана Черной Горы", koKR = "검은바위부족 사냥꾼", zhCN = "黑石猎人", zhTW = "黑石獵人"},
+		names = {enUS = "Blackrock Hunter", deDE = "Jäger der Blackrock", esES = "Cazador Roca Negra", esMX = "Cazador Roca Negra", frFR = "Chasseur rochenoire", ptBR = "Caçador Rocha Negra", ruRU = "Охотник из клана Черной Горы", koKR = "검은바위부족 사냥꾼", zhCN = "黑石猎人", zhTW = "黑石獵人"},
 		zones = {44},
 	},
 	[4463] = {
@@ -9043,7 +9649,7 @@ rm.npcDB = {
 	[4464] = {
 		classification = "Elite",
 		level = "24 - 25",
-		names = {enUS = "Blackrock Gladiator", deDE = "Gladiator der Blackrock", esES = "Gladiador Roca Negra", frFR = "Gladiateur rochenoire", ptBR = "Gladiador Rocha Negra", ruRU = "Гладиатор из клана Черной Горы", koKR = "검은바위부족 검투사", zhCN = "黑石角斗士", zhTW = "黑石角鬥士"},
+		names = {enUS = "Blackrock Gladiator", deDE = "Gladiator der Blackrock", esES = "Gladiador Roca Negra", esMX = "Gladiador Roca Negra", frFR = "Gladiateur rochenoire", ptBR = "Gladiador Rocha Negra", ruRU = "Гладиатор из клана Черной Горы", koKR = "검은바위부족 검투사", zhCN = "黑石角斗士", zhTW = "黑石角鬥士"},
 		zones = {44},
 	},
 	[4465] = {
@@ -9065,13 +9671,13 @@ rm.npcDB = {
 	[4468] = {
 		classification = "Elite",
 		level = "47 - 48",
-		names = {enUS = "Jade Sludge", deDE = "Jadegrüner Schlamm", esES = "Barroso de jade", frFR = "Limace de jade", ptBR = "Lodo Jade", ruRU = "Нефритовый слякоч", koKR = "비취 녹괴물", zhCN = "玉石淤泥怪", zhTW = "玉石淤泥怪"},
+		names = {enUS = "Jade Sludge", deDE = "Jadegrüner Schlamm", esES = "Barroso de jade", esMX = "Lodo de jade", frFR = "Limace de jade", ptBR = "Lodo Jade", ruRU = "Нефритовый слякоч", koKR = "비취 녹괴물", zhCN = "玉石淤泥怪", zhTW = "玉石淤泥怪"},
 		zones = {47},
 	},
 	[4469] = {
 		classification = "Elite",
 		level = "46 - 47",
-		names = {enUS = "Emerald Ooze", deDE = "Smaragdgrüner Brühschlammer", esES = "Moco Esmeralda", frFR = "Limon émeraude", ptBR = "Gosma Esmeralda", ruRU = "Изумрудный слизнюк", koKR = "에메랄드 수액괴물", zhCN = "碧绿软泥怪", zhTW = "碧綠軟泥怪"},
+		names = {enUS = "Emerald Ooze", deDE = "Smaragdgrüner Brühschlammer", esES = "Moco Esmeralda", esMX = "Moco esmeralda", frFR = "Limon émeraude", ptBR = "Gosma Esmeralda", ruRU = "Изумрудный слизнюк", koKR = "에메랄드 수액괴물", zhCN = "碧绿软泥怪", zhTW = "碧綠軟泥怪"},
 		zones = {47},
 	},
 	[4472] = {
@@ -9093,6 +9699,12 @@ rm.npcDB = {
 		faction = "Alliance",
 		level = "33",
 		names = {enUS = "Fardel Dabyrie", ruRU = "Фардел Дабири", koKR = "파델 다비리", zhCN = "法迪尔·达比雷", zhTW = "法迪爾·達比雷"},
+		zones = {45},
+	},
+	[4480] = {
+		faction = "Alliance",
+		level = "35",
+		names = {enUS = "Kenata Dabyrie", ruRU = "Кената Дабири", koKR = "케나타 다비리", zhCN = "科娜塔·达比雷", zhTW = "科娜塔·達比雷"},
 		zones = {45},
 	},
 	[4481] = {
@@ -9124,7 +9736,7 @@ rm.npcDB = {
 	},
 	[4504] = {
 		level = "37",
-		names = {enUS = "Frostmaw", deDE = "Frostrachen", esES = "Faucehielo", frFR = "Gueule-glacée", ptBR = "Bocarragelo", ruRU = "Ледочрев", koKR = "서리갈기 설인", zhCN = "霜喉雪人", zhTW = "霜喉雪人"},
+		names = {enUS = "Frostmaw", deDE = "Frostrachen", esES = "Faucehielo", esMX = "Faucehielo", frFR = "Gueule-glacée", ptBR = "Bocarragelo", ruRU = "Ледочрев", koKR = "서리갈기 설인", zhCN = "霜喉雪人", zhTW = "霜喉雪人"},
 		zones = {36},
 	},
 	[4505] = {
@@ -9133,7 +9745,7 @@ rm.npcDB = {
 		zones = {33},
 	},
 	[4506] = {
-		level = "42 - 44",
+		level = "43 - 44",
 		names = {enUS = "Bloodsail Swabby", deDE = "Deckhelfer der Blutsegelbukaniere", esES = "Bisoño Velasangre", frFR = "Mousse de la Voile sanglante", ptBR = "Grumete Vela Sangrenta", ruRU = "Юнга из шайки Кровавого Паруса", koKR = "붉은해적단 선원", zhCN = "血帆水兵", zhTW = "血帆水兵"},
 		zones = {33},
 	},
@@ -9164,7 +9776,7 @@ rm.npcDB = {
 	[4516] = {
 		classification = "Elite",
 		level = "27 - 28",
-		names = {enUS = "Death's Head Adept", deDE = "Adept der Totenköpfe", esES = "Adepta Caramuerte", esMX = "Adepta Caramuerte", frFR = "Adepte de la Tête de Mort", ptBR = "Adepto da Cabeça da Morte", ruRU = "Адепт из племени Мертвой Головы", koKR = "죽음의 머리교 상급마술사", zhCN = "亡首专家", zhTW = "亡首專家"},
+		names = {enUS = "Death's Head Adept", deDE = "Adept der Totenköpfe", esES = "Adepto Caramuerte", esMX = "Adepta Caramuerte", frFR = "Adepte de la Tête de Mort", ptBR = "Adepto da Cabeça da Morte", ruRU = "Адепт из племени Мертвой Головы", koKR = "죽음의 머리교 상급마술사", zhCN = "亡首专家", zhTW = "亡首專家"},
 		zones = {491},
 	},
 	[4517] = {
@@ -9176,19 +9788,19 @@ rm.npcDB = {
 	[4518] = {
 		classification = "Elite",
 		level = "29 - 30",
-		names = {enUS = "Death's Head Sage", deDE = "Weiser der Totenköpfe", esES = "Sabia Caramuerte", esMX = "Sabia Caramuerte", frFR = "Sage de la Tête de Mort", ptBR = "Sábio da Cabeça da Morte", ruRU = "Ведунья из племени Мертвой Головы", koKR = "죽음의 머리교 현자", zhCN = "亡首圣贤", zhTW = "亡首聖賢"},
+		names = {enUS = "Death's Head Sage", deDE = "Weiser der Totenköpfe", esES = "Sabio Caramuerte", esMX = "Sabia Caramuerte", frFR = "Sage de la Tête de Mort", ptBR = "Sábio da Cabeça da Morte", ruRU = "Ведунья из племени Мертвой Головы", koKR = "죽음의 머리교 현자", zhCN = "亡首圣贤", zhTW = "亡首聖賢"},
 		zones = {491},
 	},
 	[4519] = {
 		classification = "Elite",
 		level = "28 - 29",
-		names = {enUS = "Death's Head Seer", deDE = "Seher der Totenköpfe", esES = "Vidente Caramuerte", esMX = "Vidente Caramuerte", frFR = "Prophète de la Tête de Mort", ptBR = "Vidente da Cabeça da Morte", ruRU = "Ясновидица из племени Мертвой Головы", koKR = "죽음의 머리교 예언자", zhCN = "亡首先知", zhTW = "亡首先知"},
+		names = {enUS = "Death's Head Seer", deDE = "Seher der Totenköpfe", esES = "Profeta Caramuerte", esMX = "Vidente Caramuerte", frFR = "Prophète de la Tête de Mort", ptBR = "Vidente da Cabeça da Morte", ruRU = "Ясновидица из племени Мертвой Головы", koKR = "죽음의 머리교 예언자", zhCN = "亡首先知", zhTW = "亡首先知"},
 		zones = {491},
 	},
 	[4520] = {
 		classification = "Elite",
 		level = "25 - 26",
-		names = {enUS = "Razorfen Geomancer", deDE = "Geomant von Razorfen", esES = "Geomántica de Rajacieno", esMX = "Geomántica de Rajacieno", frFR = "Géomancienne de Tranchebauge", ptBR = "Geomante do Urzal", ruRU = "Геомант племени Иглошкурых", koKR = "가시덩굴일족 흙점쟁이", zhCN = "剃刀沼泽地占师", zhTW = "剃刀沼澤地占師"},
+		names = {enUS = "Razorfen Geomancer", deDE = "Geomant von Razorfen", esES = "Geomántico Rajacieno", esMX = "Geomántica de Rajacieno", frFR = "Géomancienne de Tranchebauge", ptBR = "Geomante do Urzal", ruRU = "Геомант племени Иглошкурых", koKR = "가시덩굴일족 흙점쟁이", zhCN = "剃刀沼泽地占师", zhTW = "剃刀沼澤地占師"},
 		zones = {491},
 	},
 	[4522] = {
@@ -9212,19 +9824,19 @@ rm.npcDB = {
 	[4530] = {
 		classification = "Elite",
 		level = "25 - 26",
-		names = {enUS = "Razorfen Handler", deDE = "Tierführer von Razorfen", esES = "Controlador de Rajacieno", esMX = "Controlador de Rajacieno", frFR = "Dresseur de Tranchebauge", ptBR = "Tratador do Urzal", ruRU = "Укротитель из племени Иглошкурых", koKR = "가시덩굴일족 조련사", zhCN = "剃刀沼泽训练师", zhTW = "剃刀沼澤訓練師"},
+		names = {enUS = "Razorfen Handler", deDE = "Tierführer von Razorfen", esES = "Controlador Rajacieno", esMX = "Controlador de Rajacieno", frFR = "Dresseur de Tranchebauge", ptBR = "Tratador do Urzal", ruRU = "Укротитель из племени Иглошкурых", koKR = "가시덩굴일족 조련사", zhCN = "剃刀沼泽训练师", zhTW = "剃刀沼澤訓練師"},
 		zones = {491},
 	},
 	[4531] = {
 		classification = "Elite",
 		level = "28 - 29",
-		names = {enUS = "Razorfen Beast Trainer", deDE = "Bestienausbilder von Razorfen", esES = "Instructor de bestias de Rajacieno", esMX = "Instructor de bestias de Rajacieno", frFR = "Maître des bêtes de Tranchebauge", ptBR = "Adestrador de Feras do Urzal", ruRU = "Дрессировщик из племени Иглошкурых", koKR = "가시덩굴일족 사냥꾼", zhCN = "剃刀沼泽驯兽师", zhTW = "剃刀沼澤馴獸師"},
+		names = {enUS = "Razorfen Beast Trainer", deDE = "Bestienausbilder von Razorfen", esES = "Instructor de bestias Rajacieno", esMX = "Instructor de bestias de Rajacieno", frFR = "Maître des bêtes de Tranchebauge", ptBR = "Adestrador de Feras do Urzal", ruRU = "Дрессировщик из племени Иглошкурых", koKR = "가시덩굴일족 사냥꾼", zhCN = "剃刀沼泽驯兽师", zhTW = "剃刀沼澤馴獸師"},
 		zones = {491},
 	},
 	[4532] = {
 		classification = "Elite",
 		level = "30 - 31",
-		names = {enUS = "Razorfen Beastmaster", deDE = "Bestienmeister von Razorfen", esES = "Maestro de bestias de Rajacieno", esMX = "Maestro de bestias de Rajacieno", frFR = "Belluaire de Tranchebauge", ptBR = "Senhor das Feras do Urzal", ruRU = "Повелитель зверей из племени Иглошкурых", koKR = "가시덩굴일족 야수조련사", zhCN = "剃刀沼泽兽王", zhTW = "剃刀沼澤獸王"},
+		names = {enUS = "Razorfen Beastmaster", deDE = "Bestienmeister von Razorfen", esES = "Maestro de bestias Rajacieno", esMX = "Maestro de bestias de Rajacieno", frFR = "Belluaire de Tranchebauge", ptBR = "Senhor das Feras do Urzal", ruRU = "Повелитель зверей из племени Иглошкурых", koKR = "가시덩굴일족 야수조련사", zhCN = "剃刀沼泽兽王", zhTW = "剃刀沼澤獸王"},
 		zones = {491},
 	},
 	[4538] = {
@@ -9236,13 +9848,13 @@ rm.npcDB = {
 	[4539] = {
 		classification = "Elite",
 		level = "32",
-		names = {enUS = "Greater Kraul Bat", deDE = "Große Kral-Fledermaus", esES = "Murciélago del Horado superior", esMX = "Murciélago del Horado superior", frFR = "Grande chauve-souris du kraal", ptBR = "Grande Morcego do Urzal", ruRU = "Большой лабиринтовый нетопырь", koKR = "거대한 동굴박쥐", zhCN = "巨型沼泽蝙蝠", zhTW = "巨型沼澤蝙蝠"},
+		names = {enUS = "Greater Kraul Bat", deDE = "Große Kral-Fledermaus", esES = "Murciélago del Horado mayor", esMX = "Murciélago del Horado superior", frFR = "Grande chauve-souris du kraal", ptBR = "Grande Morcego do Urzal", ruRU = "Большой лабиринтовый нетопырь", koKR = "거대한 동굴박쥐", zhCN = "巨型沼泽蝙蝠", zhTW = "巨型沼澤蝙蝠"},
 		zones = {491},
 	},
 	[4540] = {
 		classification = "Elite",
 		level = "35 - 36",
-		names = {enUS = "Scarlet Monk", deDE = "Scharlachroter Mönch", esES = "Monje Escarlata", frFR = "Moine écarlate", ptBR = "Monge Escarlate", ruRU = "Монах из Алого ордена", koKR = "붉은십자군 수도사", zhCN = "血色僧侣", zhTW = "血色僧侶"},
+		names = {enUS = "Scarlet Monk", deDE = "Scharlachroter Mönch", esES = "Monje Escarlata", esMX = "Monje Escarlata", frFR = "Moine écarlate", ptBR = "Monge Escarlate", ruRU = "Монах из Алого ордена", koKR = "붉은십자군 수도사", zhCN = "血色僧侣", zhTW = "血色僧侶"},
 		zones = {796},
 	},
 	[4541] = {
@@ -9254,7 +9866,7 @@ rm.npcDB = {
 	[4542] = {
 		classification = "Elite",
 		level = "40",
-		names = {enUS = "High Inquisitor Fairbanks", deDE = "Hochinquisitor Fairbanks", esES = "Alto inquisidor Ribalimpia", frFR = "Grand Inquisiteur Fairbanks", ptBR = "Alto-inquisidor Fairbanks", ruRU = "Верховный инквизитор Фэйрбанкс", koKR = "종교재판관 페어뱅크스", zhCN = "大检察官法尔班克斯", zhTW = "大檢察官法爾班克斯"},
+		names = {enUS = "High Inquisitor Fairbanks", deDE = "Hochinquisitor Fairbanks", esES = "Alto inquisidor Ribalimpia", esMX = "Alto inquisidor Ribalimpia", frFR = "Grand Inquisiteur Fairbanks", ptBR = "Alto-inquisidor Fairbanks", ruRU = "Верховный инквизитор Фэйрбанкс", koKR = "종교재판관 페어뱅크스", zhCN = "大检察官法尔班克斯", zhTW = "高階審判官法爾班克斯"},
 		zones = {796},
 	},
 	[4543] = {
@@ -9407,6 +10019,11 @@ rm.npcDB = {
 		names = {enUS = "Thaddeus Webb", ptBR = "Tadeu Uchoa", ruRU = "Таддеус Уэбб", koKR = "타데우스 웨브", zhCN = "萨德乌斯·韦伯", zhTW = "薩德烏斯·韋伯"},
 		zones = {1497},
 	},
+	[4619] = {
+		level = "32",
+		names = {enUS = "Geltharis", ruRU = "Гелтарис", koKR = "겔타리스", zhCN = "加萨里斯", zhTW = "加薩里斯"},
+		zones = {331},
+	},
 	[4623] = {
 		classification = "Elite",
 		level = "30 - 31",
@@ -9420,32 +10037,32 @@ rm.npcDB = {
 	},
 	[4632] = {
 		level = "30 - 31",
-		names = {enUS = "Kolkar Centaur", deDE = "Zentaur der Kolkar", esES = "Centauro Kolkar", frFR = "Centaure kolkar", ptBR = "Centauro Kolkar", ruRU = "Кентавр из племени Колкар", koKR = "콜카르 켄타우로스", zhCN = "科卡尔半人马", zhTW = "科卡爾半人馬"},
+		names = {enUS = "Kolkar Centaur", deDE = "Zentaur der Kolkar", esES = "Centauro Kolkar", esMX = "Centauro Kolkar", frFR = "Centaure kolkar", ptBR = "Centauro Kolkar", ruRU = "Кентавр из племени Колкар", koKR = "콜카르 켄타우로스", zhCN = "科卡尔半人马", zhTW = "科卡爾半人馬"},
 		zones = {405},
 	},
 	[4633] = {
 		level = "30 - 31",
-		names = {enUS = "Kolkar Scout", deDE = "Späher der Kolkar", esES = "Explorador Kolkar", frFR = "Eclaireur kolkar", ptBR = "Batedor Kolkar", ruRU = "Разведчик из племени Колкар", koKR = "콜카르일족 척후병", zhCN = "科卡尔斥候", zhTW = "科卡爾斥候"},
+		names = {enUS = "Kolkar Scout", deDE = "Späher der Kolkar", esES = "Explorador Kolkar", esMX = "Explorador Kolkar", frFR = "Eclaireur kolkar", ptBR = "Batedor Kolkar", ruRU = "Разведчик из племени Колкар", koKR = "콜카르일족 척후병", zhCN = "科卡尔斥候", zhTW = "科卡爾斥候"},
 		zones = {405},
 	},
 	[4634] = {
 		level = "31 - 32",
-		names = {enUS = "Kolkar Mauler", deDE = "Raufer der Kolkar", esES = "Destructor Kolkar", frFR = "Marteleur kolkar", ptBR = "Espancador Kolkar", ruRU = "Изверг из племени Колкар", koKR = "콜카르일족 투사", zhCN = "科卡尔虐待者", zhTW = "科卡爾虐待者"},
+		names = {enUS = "Kolkar Mauler", deDE = "Raufer der Kolkar", esES = "Destructor Kolkar", esMX = "Aplastador Kolkar", frFR = "Marteleur kolkar", ptBR = "Espancador Kolkar", ruRU = "Изверг из племени Колкар", koKR = "콜카르일족 투사", zhCN = "科卡尔虐待者", zhTW = "科卡爾虐待者"},
 		zones = {405},
 	},
 	[4635] = {
 		level = "31 - 32",
-		names = {enUS = "Kolkar Windchaser", deDE = "Windhetzer der Kolkar", esES = "Cazavientos Kolkar", frFR = "Chasse-vent kolkar", ptBR = "Ventilhã Kolkar", ruRU = "Ветроловка из племени Колкар", koKR = "콜카르일족 바람전사", zhCN = "科卡尔逐风者", zhTW = "科卡爾逐風者"},
+		names = {enUS = "Kolkar Windchaser", deDE = "Windhetzer der Kolkar", esES = "Cazavientos Kolkar", esMX = "Cazavientos Kolkar", frFR = "Chasse-vent kolkar", ptBR = "Ventilhã Kolkar", ruRU = "Ветроловка из племени Колкар", koKR = "콜카르일족 바람전사", zhCN = "科卡尔逐风者", zhTW = "科卡爾逐風者"},
 		zones = {405},
 	},
 	[4636] = {
 		level = "32 - 33",
-		names = {enUS = "Kolkar Battle Lord", deDE = "Kampflord der Kolkar", esES = "Señor de Batalla Kolkar", frFR = "Seigneur de guerre kolkar", ptBR = "Senhor de Batalha Kolkar", ruRU = "Полководец племени Колкар", koKR = "콜카르일족 전투대장", zhCN = "科卡尔队长", zhTW = "科卡爾隊長"},
+		names = {enUS = "Kolkar Battle Lord", deDE = "Kampflord der Kolkar", esES = "Señor de Batalla Kolkar", esMX = "Señor de batalla Kolkar", frFR = "Seigneur de guerre kolkar", ptBR = "Senhor de Batalha Kolkar", ruRU = "Полководец племени Колкар", koKR = "콜카르일족 전투대장", zhCN = "科卡尔队长", zhTW = "科卡爾隊長"},
 		zones = {405},
 	},
 	[4637] = {
 		level = "32 - 33",
-		names = {enUS = "Kolkar Destroyer", deDE = "Zerstörer der Kolkar", esES = "Destructor Kolkar", frFR = "Destructeur kolkar", ptBR = "Destruidor Kolkar", ruRU = "Разрушитель из племени Колкар", koKR = "콜카르일족 파괴자", zhCN = "科卡尔摧毁者", zhTW = "科卡爾摧毀者"},
+		names = {enUS = "Kolkar Destroyer", deDE = "Zerstörer der Kolkar", esES = "Destructor Kolkar", esMX = "Destructor Kolkar", frFR = "Destructeur kolkar", ptBR = "Destruidor Kolkar", ruRU = "Разрушитель из племени Колкар", koKR = "콜카르일족 파괴자", zhCN = "科卡尔摧毁者", zhTW = "科卡爾摧毀者"},
 		zones = {405},
 	},
 	[4638] = {
@@ -9461,7 +10078,7 @@ rm.npcDB = {
 	[4640] = {
 		level = "33 - 34",
 		names = {enUS = "Magram Wrangler", deDE = "Zänker der Magram", esES = "Vaquero Maggram", esMX = "Retador Magram", frFR = "Querelleur magram", ptBR = "Cavalgante Magram", ruRU = "Пастух из племени Маграм", koKR = "마그람일족 사냥꾼", zhCN = "玛格拉姆争斗者", zhTW = "瑪格拉姆爭鬥者"},
-		zones = {405},
+		zones = {405, 16651},
 	},
 	[4641] = {
 		level = "33 - 34",
@@ -9471,12 +10088,12 @@ rm.npcDB = {
 	[4642] = {
 		level = "34 - 35",
 		names = {enUS = "Magram Stormer", deDE = "Sturmruferin der Magram", esES = "Tormento Maggram", esMX = "Agitadora Magram", frFR = "Légion-tempête magram", ptBR = "Combatente Magram", ruRU = "Буревестница из племени Маграм", koKR = "마그람일족 번개술사", zhCN = "玛格拉姆狂怒者", zhTW = "瑪格拉姆狂怒者"},
-		zones = {405},
+		zones = {405, 16651},
 	},
 	[4643] = {
 		level = "34 - 35",
 		names = {enUS = "Magram Pack Runner", deDE = "Rudelläufer der Magram", esES = "Corremanadas Maggram", esMX = "Corremanadas Magram", frFR = "Coursier magram", ptBR = "Pisoteiro Magram", ruRU = "Пастух из племени Маграм", koKR = "마그람일족 조련사", zhCN = "玛格拉姆驯犬者", zhTW = "瑪格拉姆馴犬者"},
-		zones = {405},
+		zones = {405, 16651},
 	},
 	[4644] = {
 		level = "35 - 36",
@@ -9538,6 +10155,11 @@ rm.npcDB = {
 		names = {enUS = "Maraudine Windchaser", deDE = "Windhetzer der Maraudine", esES = "Cazavientos Maraudine", esMX = "Cazavientos Maraudine", frFR = "Chasse-vent maraudine", ptBR = "Ventilhã Maraudina", ruRU = "Ветроловка из племени Мародин", koKR = "마라우돈일족 바람전사", zhCN = "玛洛迪逐风者", zhTW = "瑪洛迪逐風者"},
 		zones = {405},
 	},
+	[4658] = {
+		level = "39 - 40",
+		names = {enUS = "Maraudine Stormer", deDE = "Sturmruferin der Maraudine", esES = "Tormento Maraudine", esMX = "Agitadora Maraudine", frFR = "Légion-tempête maraudine", ptBR = "Combatente Maraudino", ruRU = "Буревестница из племени Мародин", koKR = "마라우돈일족 번개술사", zhCN = "玛洛迪狂怒者", zhTW = "瑪洛迪狂怒者"},
+		zones = {405},
+	},
 	[4659] = {
 		level = "39 - 40",
 		names = {enUS = "Maraudine Marauder", deDE = "Marodeur der Maraudine", esES = "Maleante Maraudine", esMX = "Maleante Maraudine", frFR = "Maraudeur maraudine", ptBR = "Espoliador Maraudino", ruRU = "Мародер из племени Мародин", koKR = "마라우돈일족 약탈자", zhCN = "玛洛迪掠夺者", zhTW = "瑪洛迪掠奪者"},
@@ -9551,26 +10173,31 @@ rm.npcDB = {
 	[4662] = {
 		level = "37 - 38",
 		names = {enUS = "Magram Bonepaw", deDE = "Skelettpfote der Magram", esES = "Zarpósea Magram", esMX = "Zarpósea Magram", frFR = "Pattes-d'os magram", ptBR = "Pataóssea Magram", ruRU = "Костелап племени Маграм", koKR = "마그람일족 하이에나", zhCN = "玛格拉姆骨爪土狼", zhTW = "瑪格拉姆骨爪土狼"},
-		zones = {405},
+		zones = {405, 16651},
 	},
 	[4663] = {
 		level = "30 - 31",
-		names = {enUS = "Burning Blade Augur", deDE = "Augur der Burning Blade", esES = "Augur Filo Ardiente", esMX = "Augur Filo Ardiente", frFR = "Augure de la Lame ardente", ptBR = "Áugure da Lâmina Ardente", ruRU = "Авгур из клана Пылающего Клинка", koKR = "불타는칼날단 예언자", zhCN = "火刃预言师", zhTW = "火刃預言師"},
+		names = {enUS = "Burning Blade Augur", deDE = "Augur der Burning Blade", esES = "Augur Filo Ardiente", esMX = "Augur Filo Ardiente", frFR = "Augure de la Lame ardente", ptBR = "Áugure da Lâmina Ardente", ruRU = "Авгур из клана Пылающего Клинка", koKR = "불타는 칼날단 예언자", zhCN = "火刃预言师", zhTW = "燃刃預言師"},
 		zones = {405},
 	},
 	[4664] = {
 		level = "30 - 31",
-		names = {enUS = "Burning Blade Reaver", deDE = "Häscher der Burning Blade", esES = "Atracador Filo Ardiente", esMX = "Atracador Filo Ardiente", frFR = "Saccageur de la Lame ardente", ptBR = "Aniquilador da Lâmina Ardente", ruRU = "Разоритель из клана Пылающего Клинка", koKR = "불타는칼날단 약탈자", zhCN = "火刃劫掠者", zhTW = "火刃劫掠者"},
+		names = {enUS = "Burning Blade Reaver", deDE = "Häscher der Burning Blade", esES = "Atracador Filo Ardiente", esMX = "Atracador Filo Ardiente", frFR = "Saccageur de la Lame ardente", ptBR = "Aniquilador da Lâmina Ardente", ruRU = "Разоритель из клана Пылающего Клинка", koKR = "불타는 칼날단 약탈자", zhCN = "火刃劫掠者", zhTW = "燃刃劫奪者"},
 		zones = {405},
 	},
 	[4665] = {
 		level = "31 - 32",
-		names = {enUS = "Burning Blade Adept", deDE = "Adept der Burning Blade", esES = "Adepto Filo Ardiente", esMX = "Adepto Filo Ardiente", frFR = "Adepte de la Lame ardente", ptBR = "Adepto da Lâmina Ardente", ruRU = "Адепт из клана Пылающего Клинка", koKR = "불타는칼날단 마법사", zhCN = "火刃老兵", zhTW = "火刃老兵"},
+		names = {enUS = "Burning Blade Adept", deDE = "Adept der Burning Blade", esES = "Adepto Filo Ardiente", esMX = "Adepto Filo Ardiente", frFR = "Adepte de la Lame ardente", ptBR = "Adepto da Lâmina Ardente", ruRU = "Адепт из клана Пылающего Клинка", koKR = "불타는 칼날단 마법사", zhCN = "火刃老兵", zhTW = "燃刃老兵"},
 		zones = {405},
 	},
 	[4666] = {
 		level = "31 - 32",
-		names = {enUS = "Burning Blade Felsworn", deDE = "Teufelsanbeter der Burning Blade", esES = "Jurapenas Filo Ardiente", esMX = "Jurapenas Filo Ardiente", frFR = "Lige de la corruption de la Lame ardente", ptBR = "Devoto Vil da Lâmina Ardente", ruRU = "Скверноподданный из клана Пылающего Клинка", koKR = "불타는칼날단 악마추종자", zhCN = "火刃魔仆", zhTW = "火刃魔僕"},
+		names = {enUS = "Burning Blade Felsworn", deDE = "Teufelsanbeter der Burning Blade", esES = "Jurapenas Filo Ardiente", esMX = "Jurapenas Filo Ardiente", frFR = "Lige de la corruption de la Lame ardente", ptBR = "Devoto Vil da Lâmina Ardente", ruRU = "Скверноподданный из клана Пылающего Клинка", koKR = "불타는 칼날단 악마추종자", zhCN = "火刃魔仆", zhTW = "燃刃魔僕"},
+		zones = {405},
+	},
+	[4667] = {
+		level = "32 - 33",
+		names = {enUS = "Burning Blade Shadowmage", deDE = "Schattenmagier der Burning Blade", esES = "Mago oscuro Filo Ardiente", esMX = "Mago oscuro Filo Ardiente", frFR = "Ombremage de la Lame ardente", ptBR = "Umbramante da Lâmina Ardente", ruRU = "Темный маг из клана Пылающего Клинка", koKR = "불타는칼날단 흑마법사", zhCN = "火刃暗影法师", zhTW = "燃刃暗影法師"},
 		zones = {405},
 	},
 	[4668] = {
@@ -9580,17 +10207,17 @@ rm.npcDB = {
 	},
 	[4670] = {
 		level = "31 - 32",
-		names = {enUS = "Hatefury Rogue", deDE = "Schurke der Zornsäer", esES = "Pícaro Odio Feroz", frFR = "Voleur Fielfurie", ptBR = "Errante Furiódio", ruRU = "Разбойник из племени Ярой Ненависти", koKR = "서릿발분노의 암살자", zhCN = "怨怒潜行者", zhTW = "怨怒盜賊"},
+		names = {enUS = "Hatefury Rogue", deDE = "Schurke der Zornsäer", esES = "Pícaro Odio Feroz", esMX = "Pícaro Odio Feroz", frFR = "Voleur Fielfurie", ptBR = "Errante Furiódio", ruRU = "Разбойник из племени Ярой Ненависти", koKR = "서릿발분노의 암살자", zhCN = "怨怒潜行者", zhTW = "怨怒盜賊"},
 		zones = {405},
 	},
 	[4671] = {
 		level = "31 - 32",
-		names = {enUS = "Hatefury Trickster", deDE = "Schwindler der Zornsäer", esES = "Tramposo Odio Feroz", frFR = "Entourloupeur Fielfurie", ptBR = "Trapaceiro Furiódio", ruRU = "Плут из племени Ярой Ненависти", koKR = "서릿발분노의 요술사", zhCN = "怨怒欺诈者", zhTW = "怨怒欺詐者"},
+		names = {enUS = "Hatefury Trickster", deDE = "Schwindler der Zornsäer", esES = "Timador Odio Feroz", esMX = "Tramposo Odio Feroz", frFR = "Entourloupeur Fielfurie", ptBR = "Trapaceiro Furiódio", ruRU = "Плут из племени Ярой Ненависти", koKR = "서릿발분노의 요술사", zhCN = "怨怒欺诈者", zhTW = "怨怒欺詐者"},
 		zones = {405},
 	},
 	[4672] = {
 		level = "31 - 32",
-		names = {enUS = "Hatefury Felsworn", deDE = "Teufelsanbeter der Zornsäer", esES = "Jurapenas Odio Feroz", frFR = "Lige de la corruption Fielfurie", ptBR = "Devoto Vil Furiódio", ruRU = "Скверноподданный из племени Ярой Ненависти", koKR = "서릿발분노의 악마추종자", zhCN = "怨怒魔仆", zhTW = "怨怒魔僕"},
+		names = {enUS = "Hatefury Felsworn", deDE = "Teufelsanbeter der Zornsäer", esES = "Jurapenas Odio Feroz", esMX = "Jurapenas Odio Feroz", frFR = "Lige de la corruption Fielfurie", ptBR = "Devoto Vil Furiódio", ruRU = "Скверноподданный из племени Ярой Ненависти", koKR = "서릿발분노의 악마추종자", zhCN = "怨怒魔仆", zhTW = "怨怒魔僕"},
 		zones = {405},
 	},
 	[4673] = {
@@ -9600,17 +10227,22 @@ rm.npcDB = {
 	},
 	[4674] = {
 		level = "32 - 33",
-		names = {enUS = "Hatefury Shadowstalker", deDE = "Schattenpirscher der Zornsäer", esES = "Acechasombras Odio Feroz", frFR = "Traqueur des ténèbres Fielfurie", ptBR = "Assombrante Furiódio", ruRU = "Тенелов из племени Ярой Ненависти", koKR = "서릿발분노의 그림자추적자", zhCN = "怨怒巡影者", zhTW = "怨怒巡影者"},
+		names = {enUS = "Hatefury Shadowstalker", deDE = "Schattenpirscher der Zornsäer", esES = "Acechasombras Odio Feroz", esMX = "Acechasombras Odio Feroz", frFR = "Traqueur des ténèbres Fielfurie", ptBR = "Assombrante Furiódio", ruRU = "Тенелов из племени Ярой Ненависти", koKR = "서릿발분노의 그림자추적자", zhCN = "怨怒巡影者", zhTW = "怨怒巡影者"},
 		zones = {405},
 	},
 	[4675] = {
 		level = "32 - 33",
-		names = {enUS = "Hatefury Hellcaller", deDE = "Höllenrufer der Zornsäer", esES = "Clamainferno Odio Feroz", frFR = "Implorateur de l’enfer Fielfurie", ptBR = "Infernarauto Furiódio", ruRU = "Призыватель огня из племени Ярой Ненависти", koKR = "서릿발분노의 지옥소환사", zhCN = "怨怒唤魔者", zhTW = "怨怒喚魔者"},
+		names = {enUS = "Hatefury Hellcaller", deDE = "Höllenrufer der Zornsäer", esES = "Clamainferno Odio Feroz", esMX = "Clamainferno Odio Feroz", frFR = "Implorateur de l’enfer Fielfurie", ptBR = "Infernarauto Furiódio", ruRU = "Призыватель огня из племени Ярой Ненависти", koKR = "서릿발분노의 지옥소환사", zhCN = "怨怒唤魔者", zhTW = "怨怒喚魔者"},
 		zones = {405},
 	},
 	[4676] = {
 		level = "36 - 37",
 		names = {enUS = "Lesser Infernal", deDE = "Geringe Höllenbestie", esES = "Infernal inferior", esMX = "Infernal inferior", frFR = "Infernal mineur", ptBR = "Infernal Menor", ruRU = "Младший инфернал", koKR = "하급 지옥불정령", zhCN = "次级地狱火", zhTW = "次級地獄火"},
+		zones = {405},
+	},
+	[4677] = {
+		level = "37 - 38",
+		names = {enUS = "Doomwarder", deDE = "Verdammniswächter", esES = "Guardiavil", esMX = "Guardiavil", frFR = "Garde funeste", ptBR = "Guardião da Ruína", ruRU = "Тюремщик судеб", koKR = "파멸의경비대", zhCN = "末日看守", zhTW = "末日看守"},
 		zones = {405},
 	},
 	[4679] = {
@@ -9620,7 +10252,7 @@ rm.npcDB = {
 	},
 	[4680] = {
 		level = "38 - 39",
-		names = {enUS = "Doomwarder Captain", deDE = "Captain der Verdammniswächter", esES = "Capitán Guardiavil", frFR = "Capitaine de la Garde funeste", ptBR = "Capitão dos Guardiões da Ruína", ruRU = "Капитан тюремщиков судеб", koKR = "파멸의경비대 부대장", zhCN = "末日看守队长", zhTW = "末日看守隊長"},
+		names = {enUS = "Doomwarder Captain", deDE = "Captain der Verdammniswächter", esES = "Capitán Guardiavil", esMX = "Capitán guardiavil", frFR = "Capitaine de la Garde funeste", ptBR = "Capitão dos Guardiões da Ruína", ruRU = "Капитан тюремщиков судеб", koKR = "파멸의경비대 부대장", zhCN = "末日看守队长", zhTW = "末日看守隊長"},
 		zones = {405},
 	},
 	[4681] = {
@@ -9635,7 +10267,17 @@ rm.npcDB = {
 	},
 	[4684] = {
 		level = "39 - 40",
-		names = {enUS = "Nether Sorceress", deDE = "Netherzauberhexerin", esES = "Hechicera infernal", frFR = "Ensorceleuse du Néant", ptBR = "Feiticeira do Éter", ruRU = "Колдунья Пустоты", koKR = "황천의 여마법사", zhCN = "地狱巫女", zhTW = "地獄巫女"},
+		names = {enUS = "Nether Sorceress", deDE = "Netherzauberhexerin", esES = "Hechicera infernal", esMX = "Hechicera abisal", frFR = "Ensorceleuse du Néant", ptBR = "Feiticeira do Éter", ruRU = "Колдунья Пустоты", koKR = "황천의 여마법사", zhCN = "地狱巫女", zhTW = "地獄巫女"},
+		zones = {405},
+	},
+	[4685] = {
+		level = "39 - 40",
+		names = {enUS = "Ley Hunter", deDE = "Leyjäger", esES = "Cazador Ley", esMX = "Cazador Ley", frFR = "Chasseur Ley", ptBR = "Caçador do Meridiano", ruRU = "Охотник за магией", koKR = "평원의 지옥사냥개", zhCN = "灵能猎犬", zhTW = "靈能獵犬"},
+		zones = {405},
+	},
+	[4689] = {
+		level = "30 - 32",
+		names = {enUS = "Starving Bonepaw", deDE = "Verhungernde Skelettpfote", esES = "Zarpósea hambrienta", esMX = "Zarpósea famélica", frFR = "Pattes-d'os affamée", ptBR = "Pataóssea Esfomeada", ruRU = "Голодный костелап", koKR = "굶주린 뼈발톱하이에나", zhCN = "饥饿的骨爪土狼", zhTW = "饑餓的骨爪土狼"},
 		zones = {405},
 	},
 	[4692] = {
@@ -9678,54 +10320,69 @@ rm.npcDB = {
 		names = {enUS = "Dying Kodo", deDE = "Sterbender Kodo", esES = "Kodo moribundo", esMX = "Kodo moribundo", frFR = "Kodo mourant", ptBR = "Kodo Moribundo", ruRU = "Умирающий кодо", koKR = "임종의 코도", zhCN = "濒死的科多兽", zhTW = "瀕死的科多獸"},
 		zones = {405},
 	},
+	[4702] = {
+		level = "36 - 37",
+		names = {enUS = "Ancient Kodo", deDE = "Alter Kodo", esES = "Kodo anciano", esMX = "Kodo anciano", frFR = "Ancien kodo", ptBR = "Kodo Antigo", ruRU = "Древний кодо", koKR = "고대의 코도", zhCN = "远古科多兽", zhTW = "遠古科多獸"},
+		zones = {405},
+	},
 	[4711] = {
 		level = "32 - 33",
-		names = {enUS = "Slitherblade Naga", deDE = "Naga der Zackenkämme", esES = "Naga Filozante", frFR = "Naga Ondulame", ptBR = "Naga Sibilâmina", ruRU = "Нага из клана Скользящего Плавника", koKR = "뱀갈퀴일족 나가", zhCN = "滑刃纳迦", zhTW = "滑刃納迦"},
+		names = {enUS = "Slitherblade Naga", deDE = "Naga der Zackenkämme", esES = "Naga Filozante", esMX = "Naga Filozante", frFR = "Naga Ondulame", ptBR = "Naga Sibilâmina", ruRU = "Нага из клана Скользящего Плавника", koKR = "뱀갈퀴일족 나가", zhCN = "滑刃纳迦", zhTW = "滑刃納迦"},
 		zones = {405},
 	},
 	[4712] = {
 		level = "32 - 33",
-		names = {enUS = "Slitherblade Sorceress", deDE = "Zauberhexerin der Zackenkämme", esES = "Hechicera Filozante", frFR = "Sorcière Ondulame", ptBR = "Feiticeira Sibilâmina", ruRU = "Колдунья из клана Скользящего Плавника", koKR = "뱀갈퀴일족 여마법사", zhCN = "滑刃巫师", zhTW = "滑刃巫師"},
+		names = {enUS = "Slitherblade Sorceress", deDE = "Zauberhexerin der Zackenkämme", esES = "Hechicera Filozante", esMX = "Hechicera Filozante", frFR = "Sorcière Ondulame", ptBR = "Feiticeira Sibilâmina", ruRU = "Колдунья из клана Скользящего Плавника", koKR = "뱀갈퀴일족 여마법사", zhCN = "滑刃巫师", zhTW = "滑刃巫師"},
 		zones = {405},
 	},
 	[4713] = {
 		level = "33 - 34",
-		names = {enUS = "Slitherblade Warrior", deDE = "Krieger der Zackenkämme", esES = "Guerrero Filozante", frFR = "Guerrier Ondulame", ptBR = "Guerreiro Sibilâmina", ruRU = "Воин из клана Скользящего Плавника", koKR = "뱀갈퀴일족 전사", zhCN = "滑刃战士", zhTW = "滑刃戰士"},
+		names = {enUS = "Slitherblade Warrior", deDE = "Krieger der Zackenkämme", esES = "Guerrero Filozante", esMX = "Guerrero Filozante", frFR = "Guerrier Ondulame", ptBR = "Guerreiro Sibilâmina", ruRU = "Воин из клана Скользящего Плавника", koKR = "뱀갈퀴일족 전사", zhCN = "滑刃战士", zhTW = "滑刃戰士"},
 		zones = {405},
 	},
 	[4714] = {
 		level = "34 - 35",
-		names = {enUS = "Slitherblade Myrmidon", deDE = "Myrmidone der Zackenkämme", esES = "Mirmidón Filozante", frFR = "Myrmidon Ondulame", ptBR = "Mirmidão Sibilâmina", ruRU = "Мирмидон из клана Скользящего Плавника", koKR = "뱀갈퀴일족 미르미돈", zhCN = "滑刃侍从", zhTW = "滑刃侍從"},
+		names = {enUS = "Slitherblade Myrmidon", deDE = "Myrmidone der Zackenkämme", esES = "Mirmidón Filozante", esMX = "Mirmidón Filozante", frFR = "Myrmidon Ondulame", ptBR = "Mirmidão Sibilâmina", ruRU = "Мирмидон из клана Скользящего Плавника", koKR = "뱀갈퀴일족 미르미돈", zhCN = "滑刃侍从", zhTW = "滑刃侍從"},
 		zones = {405},
 	},
 	[4715] = {
 		level = "35 - 36",
-		names = {enUS = "Slitherblade Razortail", deDE = "Klingenschwanz der Zackenkämme", esES = "Filón Filozante", frFR = "Queue-rasoir Ondulame", ptBR = "Caudavalha Sibilâmina", ruRU = "Бичехвост из клана Скользящего Плавника", koKR = "뱀갈퀴일족 가시전사", zhCN = "滑刃刺尾纳迦", zhTW = "滑刃刺尾納迦"},
+		names = {enUS = "Slitherblade Razortail", deDE = "Klingenschwanz der Zackenkämme", esES = "Filón Filozante", esMX = "Filón Filozante", frFR = "Queue-rasoir Ondulame", ptBR = "Caudavalha Sibilâmina", ruRU = "Бичехвост из клана Скользящего Плавника", koKR = "뱀갈퀴일족 가시전사", zhCN = "滑刃刺尾纳迦", zhTW = "滑刃刺尾納迦"},
 		zones = {405},
 	},
 	[4716] = {
 		level = "36 - 37",
-		names = {enUS = "Slitherblade Tidehunter", deDE = "Gezeitenjäger der Zackenkämme", esES = "Cazamareas Filozante", frFR = "Chasse-marée Ondulame", ptBR = "Caçamaré Sibilâmina", ruRU = "Волнолов из клана Скользящего Плавника", koKR = "뱀갈퀴일족 바다사냥꾼", zhCN = "滑刃潮行者", zhTW = "滑刃潮行者"},
+		names = {enUS = "Slitherblade Tidehunter", deDE = "Gezeitenjäger der Zackenkämme", esES = "Cazamareas Filozante", esMX = "Cazamareas Filozante", frFR = "Chasse-marée Ondulame", ptBR = "Caçamaré Sibilâmina", ruRU = "Волнолов из клана Скользящего Плавника", koKR = "뱀갈퀴일족 바다사냥꾼", zhCN = "滑刃潮行者", zhTW = "滑刃潮行者"},
 		zones = {405},
 	},
 	[4718] = {
 		level = "34 - 35",
-		names = {enUS = "Slitherblade Oracle", deDE = "Orakel der Zackenkämme", esES = "Oráculo Filozante", frFR = "Oracle Ondulame", ptBR = "Oráculo Sibilâmina", ruRU = "Оракул из клана Скользящего Плавника", koKR = "뱀갈퀴일족 예언자", zhCN = "滑刃智者", zhTW = "滑刃智者"},
+		names = {enUS = "Slitherblade Oracle", deDE = "Orakel der Zackenkämme", esES = "Oráculo Filozante", esMX = "Oráculo Filozante", frFR = "Oracle Ondulame", ptBR = "Oráculo Sibilâmina", ruRU = "Оракул из клана Скользящего Плавника", koKR = "뱀갈퀴일족 예언자", zhCN = "滑刃智者", zhTW = "滑刃智者"},
 		zones = {405},
 	},
 	[4719] = {
 		level = "35 - 36",
-		names = {enUS = "Slitherblade Sea Witch", deDE = "Meerhexe der Zackenkämme", esES = "Bruja de mar Filozante", frFR = "Sorcière des mers Ondulame", ptBR = "Bruxa do Mar Sibilâmina", ruRU = "Морская ведьма из клана Скользящего Плавника", koKR = "뱀갈퀴일족 바다마녀", zhCN = "滑刃海巫", zhTW = "滑刃海巫"},
+		names = {enUS = "Slitherblade Sea Witch", deDE = "Meerhexe der Zackenkämme", esES = "Bruja de mar Filozante", esMX = "Bruja de mar Filozante", frFR = "Sorcière des mers Ondulame", ptBR = "Bruxa do Mar Sibilâmina", ruRU = "Морская ведьма из клана Скользящего Плавника", koKR = "뱀갈퀴일족 바다마녀", zhCN = "滑刃海巫", zhTW = "滑刃海巫"},
 		zones = {405},
+	},
+	[4723] = {
+		level = "38",
+		names = {enUS = "Foreman Cozzle", deDE = "Großknecht Cozzle", esES = "Supervisor Cozzle", esMX = "Supervisor Cozzle", frFR = "Contremaître Cozzle", ptBR = "Encarregado Cosella", ruRU = "Штейгер Коззл", koKR = "현장감독 코즐", zhCN = "工头考兹尔", zhTW = "工頭考茲爾"},
+		zones = {33},
 	},
 	[4725] = {
 		level = "37 - 39",
-		names = {enUS = "Crazed Sandstrider", deDE = "Wahnsinniger Sandschreiter", esES = "Zancarena enloquecido", frFR = "Trotteur des sables fou", ptBR = "Arenomoa Enlouquecido", ruRU = "Бешеный песчаный долгоног", koKR = "광포한 사막타조", zhCN = "疯狂的沙漠陆行鸟", zhTW = "瘋狂的沙漠陸行鳥"},
+		names = {enUS = "Crazed Sandstrider", deDE = "Wahnsinniger Sandschreiter", esES = "Zancarena enloquecido", esMX = "Zancarena enloquecido", frFR = "Trotteur des sables fou", ptBR = "Arenomoa Enlouquecido", ruRU = "Бешеный песчаный долгоног", koKR = "광포한 사막타조", zhCN = "疯狂的沙漠陆行鸟", zhTW = "瘋狂的沙漠陸行鳥"},
 		zones = {405},
 	},
 	[4726] = {
 		level = "33 - 34",
 		names = {enUS = "Raging Thunder Lizard", deDE = "Tobende Donnerechse", esES = "Truenagarto enfurecido", esMX = "Truenagarto enfurecido", frFR = "Lézard-tonnerre enragé", ptBR = "Lagarto Trovejante Enraivecido", ruRU = "Разъяренная рокочущая ящерица", koKR = "흉포한 번개도마뱀", zhCN = "暴怒的雷霆蜥蜴", zhTW = "暴怒的雷霆蜥蜴"},
+		zones = {405},
+	},
+	[4727] = {
+		level = "37 - 38",
+		names = {enUS = "Elder Thunder Lizard", deDE = "Alte Donnerechse", esES = "Ancestro truenagarto", esMX = "Truenagarto anciano", frFR = "Ancien lézard-tonnerre", ptBR = "Lagarto Trovejante Ancião", ruRU = "Старая рокочущая ящерица", koKR = "덩치큰 번개도마뱀", zhCN = "老迈的雷霆蜥蜴", zhTW = "老邁的雷霆蜥蜴"},
 		zones = {405},
 	},
 	[4728] = {
@@ -9754,7 +10411,7 @@ rm.npcDB = {
 		classification = "Elite",
 		level = "21 - 22",
 		names = {enUS = "Fallenroot Rogue", deDE = "Schurke der Leidbringer", esES = "Pícaro Malarraíz", esMX = "Pícaro Malarraíz", frFR = "Voleur Sans-racines", ptBR = "Ladino Satíricon", ruRU = "Разбойник из племени Змеящегося Корня", koKR = "썩은뿌리의 암살자", zhCN = "腐根游荡者", zhTW = "腐根遊蕩者"},
-		zones = {331},
+		zones = {331, 148},
 	},
 	[4798] = {
 		classification = "Elite",
@@ -9772,13 +10429,13 @@ rm.npcDB = {
 		classification = "Elite",
 		level = "20 - 21",
 		names = {enUS = "Blackfathom Tide Priestess", deDE = "Blackfathom-Gezeitenpriesterin", esES = "Sacerdote de las mareas Brazanegra", esMX = "Sacerdotisa de las mareas Brazanegra", frFR = "Prêtresse des marées de Brassenoire", ptBR = "Sacerdotisa da Maré das Profundezas Negras", ruRU = "Жрица прилива из Непроглядной Пучины", koKR = "검은심연의 바다여사제", zhCN = "黑暗深渊海潮祭司", zhTW = "黑澗深淵海潮祭司"},
-		zones = {331},
+		zones = {331, 148},
 	},
 	[4803] = {
 		classification = "Elite",
 		level = "21 - 22",
 		names = {enUS = "Blackfathom Oracle", deDE = "Blackfathom-Orakel", esES = "Oráculo Brazanegra", esMX = "Oráculo Brazanegra", frFR = "Oracle de Brassenoire", ptBR = "Oráculo das Profundezas Negras", ruRU = "Оракул Непроглядной Пучины", koKR = "검은심연의 예언자", zhCN = "黑暗深渊智者", zhTW = "黑澗深淵神諭者"},
-		zones = {331},
+		zones = {331, 148},
 	},
 	[4805] = {
 		classification = "Elite",
@@ -9807,13 +10464,13 @@ rm.npcDB = {
 	[4811] = {
 		classification = "Elite",
 		level = "25 - 26",
-		names = {enUS = "Twilight Aquamancer", deDE = "Twilight-Aquamant", esES = "Acuamántico Crepuscular", esMX = "Acuamántico Crepuscular", frFR = "Aquamancien du crépuscule", ptBR = "Aquamante do Crepúsculo", ruRU = "Аквамант из культа Сумеречного Молота", koKR = "황혼의망치단 정령사", zhCN = "暮光水占师", zhTW = "暮光水占師"},
+		names = {enUS = "Twilight Aquamancer", deDE = "Twilight-Aquamant", esES = "Aquamántivo Crepuscular", esMX = "Acuamántico Crepuscular", frFR = "Aquamancien du crépuscule", ptBR = "Aquamante do Crepúsculo", ruRU = "Аквамант из культа Сумеречного Молота", koKR = "황혼의망치단 정령사", zhCN = "暮光水占师", zhTW = "暮光水占師"},
 		zones = {719},
 	},
 	[4812] = {
 		classification = "Elite",
 		level = "24 - 25",
-		names = {enUS = "Twilight Loreseeker", deDE = "Twilight-Bewahrer der Lehren", esES = "Buscatradición Crepuscular", esMX = "Buscatradición Crepuscular", frFR = "Erudit du crépuscule", ptBR = "Pesquisador do Crepúsculo", ruRU = "Летописец из культа Сумеречного Молота", koKR = "황혼의망치단 진리탐구자", zhCN = "暮光寻知者", zhTW = "暮光尋知者"},
+		names = {enUS = "Twilight Loreseeker", deDE = "Twilight-Bewahrer der Lehren", esES = "Cazatumbres Crepuscular", esMX = "Buscatradición Crepuscular", frFR = "Erudit du crépuscule", ptBR = "Pesquisador do Crepúsculo", ruRU = "Летописец из культа Сумеречного Молота", koKR = "황혼의망치단 진리탐구자", zhCN = "暮光寻知者", zhTW = "暮光尋知者"},
 		zones = {719},
 	},
 	[4813] = {
@@ -9938,7 +10595,7 @@ rm.npcDB = {
 	[4845] = {
 		classification = "Elite",
 		level = "36 - 37",
-		names = {enUS = "Shadowforge Ruffian", deDE = "Grobian der Schattenschmiede", esES = "Rufián Forjatiniebla", frFR = "Forban Ombreforge", ptBR = "Rufião de Umbraforja", ruRU = "Тенегорнский бузотер", koKR = "어둠괴철로단 악당", zhCN = "暗炉恶棍", zhTW = "暗爐惡棍"},
+		names = {enUS = "Shadowforge Ruffian", deDE = "Grobian der Schattenschmiede", esES = "Rufián Forjatiniebla", esMX = "Rufián de Forjatiniebla", frFR = "Forban Ombreforge", ptBR = "Rufião de Umbraforja", ruRU = "Тенегорнский бузотер", koKR = "어둠괴철로단 악당", zhCN = "暗炉恶棍", zhTW = "暗爐惡棍"},
 		zones = {3},
 	},
 	[4846] = {
@@ -9974,7 +10631,7 @@ rm.npcDB = {
 	[4851] = {
 		classification = "Elite",
 		level = "36 - 37",
-		names = {enUS = "Stonevault Rockchewer", deDE = "Felskauer der Steingrufttroggs", esES = "Masticapiedras Grutacanto", frFR = "Mange-roches Cavepierre", ptBR = "Masca-rochas da Abóbada de Pedra", ruRU = "Камнеед из племени Каменного Свода", koKR = "바위동굴일족 돌장이", zhCN = "石窟嚼石者", zhTW = "石窟嚼石者"},
+		names = {enUS = "Stonevault Rockchewer", deDE = "Felskauer der Steingrufttroggs", esES = "Masticapiedras Grutacanto", esMX = "Masticapiedras Grutacanto", frFR = "Mange-roches Cavepierre", ptBR = "Masca-rochas da Abóbada de Pedra", ruRU = "Камнеед из племени Каменного Свода", koKR = "바위동굴일족 돌장이", zhCN = "石窟嚼石者", zhTW = "石窟嚼石者"},
 		zones = {3, 1337},
 	},
 	[4852] = {
@@ -10004,7 +10661,7 @@ rm.npcDB = {
 	[4856] = {
 		classification = "Elite",
 		level = "36 - 37",
-		names = {enUS = "Stonevault Cave Hunter", deDE = "Höhlenjäger der Steingrufttroggs", esES = "Cazador de las cuevas Grutacanto", frFR = "Chasseur Cavepierre", ptBR = "Caçador das Cavernas da Abóbada de Pedra", ruRU = "Охотник из племени Каменного Свода", koKR = "바위동굴일족 굴사냥꾼", zhCN = "石窟猎手", zhTW = "石窟獵手"},
+		names = {enUS = "Stonevault Cave Hunter", deDE = "Höhlenjäger der Steingrufttroggs", esES = "Cazador de las cuevas Grutacanto", esMX = "Cazador de las cuevas Grutacanto", frFR = "Chasseur Cavepierre", ptBR = "Caçador das Cavernas da Abóbada de Pedra", ruRU = "Охотник из племени Каменного Свода", koKR = "바위동굴일족 굴사냥꾼", zhCN = "石窟猎手", zhTW = "石窟獵手"},
 		zones = {3},
 	},
 	[4857] = {
@@ -10022,7 +10679,7 @@ rm.npcDB = {
 	[4861] = {
 		classification = "Elite",
 		level = "38 - 39",
-		names = {enUS = "Shrike Bat", deDE = "Würgerfledermaus", esES = "Alcaudociélago", frFR = "Chauve-souris hurlante", ptBR = "Morcego Corvoide", ruRU = "Крылан-охотник", koKR = "무덤박쥐", zhCN = "利齿蝙蝠", zhTW = "利齒蝙蝠"},
+		names = {enUS = "Shrike Bat", deDE = "Würgerfledermaus", esES = "Alcaudociélago", esMX = "Alcaudociélago", frFR = "Chauve-souris hurlante", ptBR = "Morcego Corvoide", ruRU = "Крылан-охотник", koKR = "무덤박쥐", zhCN = "利齿蝙蝠", zhTW = "利齒蝙蝠"},
 		zones = {1337},
 	},
 	[4863] = {
@@ -10070,18 +10727,18 @@ rm.npcDB = {
 	[4898] = {
 		faction = "Alliance",
 		level = "37",
-		names = {enUS = "Brant Jasperbloom", esES = "Brant Brotojaspe", ptBR = "Brant Brotajaspe", ruRU = "Брент Яшмоцвет", koKR = "브랜트 재스퍼블룸", zhCN = "布兰特·加斯布鲁姆", zhTW = "布蘭特·加斯布魯姆"},
+		names = {enUS = "Brant Jasperbloom", esES = "Brant Brotojaspe", esMX = "Brant Brotojaspe", ptBR = "Brant Brotajaspe", ruRU = "Брент Яшмоцвет", koKR = "브랜트 재스퍼블룸", zhCN = "布兰特·加斯布鲁姆", zhTW = "布蘭特·加斯布魯姆"},
 		zones = {15},
 	},
 	[4900] = {
 		faction = "Alliance",
 		level = "37",
-		names = {enUS = "Alchemist Narett", deDE = "Alchimist Narett", esES = "Alquimista Narett", frFR = "Alchimiste Narett", ptBR = "Alquimista Narett", ruRU = "Алхимик Наретт", koKR = "연금술사 나레트", zhCN = "炼金师纳瑞特", zhTW = "煉金師納瑞特"},
+		names = {enUS = "Alchemist Narett", deDE = "Alchimist Narett", esES = "Alquimista Narett", esMX = "Alquimista Narett", frFR = "Alchimiste Narett", ptBR = "Alquimista Narett", ruRU = "Алхимик Наретт", koKR = "연금술사 나레트", zhCN = "炼金师纳瑞特", zhTW = "鍊金師納瑞特"},
 		zones = {15},
 	},
 	[4969] = {
 		level = "25 - 26",
-		names = {enUS = "Old Town Thug", deDE = "Raufbold der Altstadt", esES = "Matón del casco antiguo", frFR = "Nervi de la vieille ville", ptBR = "Capanga da Cidade Velha", ruRU = "Лиходей из Старого города", koKR = "구시가지 흉악범", zhCN = "旧城区暴徒", zhTW = "舊城區暴徒"},
+		names = {enUS = "Old Town Thug", deDE = "Raufbold der Altstadt", esES = "Matón del casco antiguo", esMX = "Matón del Casco Antiguo", frFR = "Nervi de la vieille ville", ptBR = "Capanga da Cidade Velha", ruRU = "Лиходей из Старого города", koKR = "구시가지 흉악범", zhCN = "旧城区暴徒", zhTW = "舊城區暴徒"},
 		zones = {1519},
 	},
 	[4978] = {
@@ -10094,6 +10751,11 @@ rm.npcDB = {
 		faction = "Alliance",
 		level = "36",
 		names = {enUS = "Theramore Skirmisher", deDE = "Scharmützler von Theramore", esES = "Tramador de Theramonte", frFR = "Tirailleur de Theramore", ptBR = "Escaramuçador de Theramore", ruRU = "Тераморский рыскатель", koKR = "테라모어 척후병", zhCN = "塞拉摩散兵", zhTW = "塞拉摩散兵"},
+		zones = {15},
+	},
+	[5045] = {
+		level = "36",
+		names = {enUS = "Private Hallan", deDE = "Gefreite Hallan", esES = "Soldado Hallan", frFR = "Soldat Hallan", ptBR = "Recruta Hallan", ruRU = "Рядовой Халлан", koKR = "병사 할란", zhCN = "哈兰下士", zhTW = "哈蘭下士"},
 		zones = {15},
 	},
 	[5048] = {
@@ -10176,7 +10838,7 @@ rm.npcDB = {
 	[5161] = {
 		faction = "Alliance",
 		level = "35",
-		names = {enUS = "Grimnur Stonebrand", esES = "Grimnur Marcapedra", ptBR = "Grimnur Marcapedra", ruRU = "Мрачнур Каменное Клеймо", koKR = "그림누르 스톤브랜드", zhCN = "格瑞诺尔·石印", zhTW = "格瑞諾爾·石印"},
+		names = {enUS = "Grimnur Stonebrand", esES = "Grimnur Marcapedra", esMX = "Grimnur Marcapedra", ptBR = "Grimnur Marcapedra", ruRU = "Мрачнур Каменное Клеймо", koKR = "그림누르 스톤브랜드", zhCN = "格瑞诺尔·石印", zhTW = "格瑞諾爾·石印"},
 		zones = {1537},
 	},
 	[5162] = {
@@ -10236,31 +10898,31 @@ rm.npcDB = {
 	[5184] = {
 		faction = "Alliance",
 		level = "35 - 36",
-		names = {enUS = "Theramore Sentry", deDE = "Wachposten von Theramore", esES = "Argos de Theramore", frFR = "Sentinelle de Theramore", ptBR = "Sentinela de Theramore", ruRU = "Караульный Терамора", koKR = "테라모어 보초병", zhCN = "塞拉摩哨兵", zhTW = "塞拉摩哨兵"},
+		names = {enUS = "Theramore Sentry", deDE = "Wachposten von Theramore", esES = "Argos de Theramore", esMX = "Avizor de Theramore", frFR = "Sentinelle de Theramore", ptBR = "Sentinela de Theramore", ruRU = "Караульный Терамора", koKR = "테라모어 보초병", zhCN = "塞拉摩哨兵", zhTW = "塞拉摩哨兵"},
 		zones = {15},
 	},
 	[5224] = {
 		classification = "Elite",
 		level = "45 - 46",
-		names = {enUS = "Murk Slitherer", deDE = "Düstergleiter", esES = "Deslizador de la oscuridad", frFR = "Siffleur des boues", ptBR = "Coleante do Lodo", ruRU = "Мрачный ползун", koKR = "진흙비단뱀", zhCN = "黑暗滑行虫", zhTW = "黑暗滑行蟲"},
+		names = {enUS = "Murk Slitherer", deDE = "Düstergleiter", esES = "Deslizador de la oscuridad", esMX = "Deslizador de la oscuridad", frFR = "Siffleur des boues", ptBR = "Coleante do Lodo", ruRU = "Мрачный ползун", koKR = "진흙비단뱀", zhCN = "黑暗滑行虫", zhTW = "黑暗滑行蟲"},
 		zones = {8},
 	},
 	[5225] = {
 		classification = "Elite",
 		level = "46 - 47",
-		names = {enUS = "Murk Spitter", deDE = "Düsterspeier", esES = "Escupidor de la oscuridad", frFR = "Cracheur des boues", ptBR = "Cospelodo", ruRU = "Мракоплюй", koKR = "진흙맹독뱀", zhCN = "黑暗粘液虫", zhTW = "黑暗粘液蟲"},
+		names = {enUS = "Murk Spitter", deDE = "Düsterspeier", esES = "Escupidor de la oscuridad", esMX = "Escupidor de la oscuridad", frFR = "Cracheur des boues", ptBR = "Cospelodo", ruRU = "Мракоплюй", koKR = "진흙맹독뱀", zhCN = "黑暗粘液虫", zhTW = "黑暗粘液蟲"},
 		zones = {8},
 	},
 	[5226] = {
 		classification = "Elite",
 		level = "47 - 50",
-		names = {enUS = "Murk Worm", deDE = "Düsterwurm", esES = "Gusano de la oscuridad", frFR = "Ver des boues", ptBR = "Verme do Lodo", ruRU = "Мракочервь", koKR = "진흙미늘벌레", zhCN = "黑暗虫", zhTW = "黑暗蟲"},
+		names = {enUS = "Murk Worm", deDE = "Düsterwurm", esES = "Gusano de la oscuridad", esMX = "Gusano de la oscuridad", frFR = "Ver des boues", ptBR = "Verme do Lodo", ruRU = "Мракочервь", koKR = "진흙미늘벌레", zhCN = "黑暗虫", zhTW = "黑暗蟲"},
 		zones = {1477},
 	},
 	[5228] = {
 		classification = "Elite",
 		level = "47 - 48",
-		names = {enUS = "Saturated Ooze", deDE = "Gesättigter Brühschlammer", esES = "Moco saturado", frFR = "Limon saturé", ptBR = "Gosma Saturada", ruRU = "Влажный слизнюк", koKR = "축축한 수액괴물", zhCN = "深色软泥怪", zhTW = "深色軟泥怪"},
+		names = {enUS = "Saturated Ooze", deDE = "Gesättigter Brühschlammer", esES = "Moco saturado", esMX = "Moco saturado", frFR = "Limon saturé", ptBR = "Gosma Saturada", ruRU = "Влажный слизнюк", koKR = "축축한 수액괴물", zhCN = "深色软泥怪", zhTW = "深色軟泥怪"},
 		zones = {1477},
 	},
 	[5229] = {
@@ -10281,7 +10943,7 @@ rm.npcDB = {
 	[5235] = {
 		classification = "Elite",
 		level = "45 - 46",
-		names = {enUS = "Fungal Ooze", deDE = "Fungusbrühschlammer", esES = "Moco fúngico", frFR = "Limon fongique", ptBR = "Gosma Fúngica", ruRU = "Грибковый слизнюк", koKR = "곰팡이 수액괴물", zhCN = "真菌软泥怪", zhTW = "真菌軟泥怪"},
+		names = {enUS = "Fungal Ooze", deDE = "Fungusbrühschlammer", esES = "Moco fúngico", esMX = "Moco fúngico", frFR = "Limon fongique", ptBR = "Gosma Fúngica", ruRU = "Грибковый слизнюк", koKR = "곰팡이 수액괴물", zhCN = "真菌软泥怪", zhTW = "真菌軟泥怪"},
 		zones = {8},
 	},
 	[5236] = {
@@ -10317,7 +10979,7 @@ rm.npcDB = {
 	[5243] = {
 		classification = "Elite",
 		level = "45 - 46",
-		names = {enUS = "Cursed Atal'ai", deDE = "Verfluchter Atal'ai", esES = "Atal'ai maldito", frFR = "Atal'ai maudit", ptBR = "Atal'ai Amaldiçoado", ruRU = "Проклятый тролль из племени Атал'ай", koKR = "저주받은 아탈라이트롤", zhCN = "被诅咒的阿塔莱巨魔", zhTW = "被詛咒的阿塔萊食人妖"},
+		names = {enUS = "Cursed Atal'ai", deDE = "Verfluchter Atal'ai", esES = "Atal'ai maldito", esMX = "Atal'ai maldito", frFR = "Atal'ai maudit", ptBR = "Atal'ai Amaldiçoado", ruRU = "Проклятый тролль из племени Атал'ай", koKR = "저주받은 아탈라이트롤", zhCN = "被诅咒的阿塔莱巨魔", zhTW = "被詛咒的阿塔萊食人妖"},
 		zones = {8},
 	},
 	[5244] = {
@@ -10368,7 +11030,7 @@ rm.npcDB = {
 	[5256] = {
 		classification = "Elite",
 		level = "48 - 49",
-		names = {enUS = "Atal'ai Warrior", deDE = "Krieger der Atal'ai", esES = "Guerrero Atal'ai", frFR = "Guerrier atal'ai", ptBR = "Guerreiro Atal'ai", ruRU = "Воин из племени Атал'ай", koKR = "아탈라이부족 전사", zhCN = "阿塔莱战士", zhTW = "阿塔萊戰士"},
+		names = {enUS = "Atal'ai Warrior", deDE = "Krieger der Atal'ai", esES = "Guerrero Atal'ai", esMX = "Guerrero Atal'ai", frFR = "Guerrier atal'ai", ptBR = "Guerreiro Atal'ai", ruRU = "Воин из племени Атал'ай", koKR = "아탈라이부족 전사", zhCN = "阿塔莱战士", zhTW = "阿塔萊戰士"},
 		zones = {1477},
 	},
 	[5258] = {
@@ -10379,7 +11041,7 @@ rm.npcDB = {
 	[5259] = {
 		classification = "Elite",
 		level = "49 - 50",
-		names = {enUS = "Atal'ai Witch Doctor", deDE = "Hexendoktor der Atal'ai", esES = "Médico brujo Atal'ai", frFR = "Sorcier-docteur atal'ai", ptBR = "Mandingueiro Atal'ai", ruRU = "Знахарь из племени Атал'ай", koKR = "아탈라이부족 의술사", zhCN = "阿塔莱巫医", zhTW = "阿塔萊巫醫"},
+		names = {enUS = "Atal'ai Witch Doctor", deDE = "Hexendoktor der Atal'ai", esES = "Médico brujo Atal'ai", esMX = "Médico brujo Atal'ai", frFR = "Sorcier-docteur atal'ai", ptBR = "Mandingueiro Atal'ai", ruRU = "Знахарь из племени Атал'ай", koKR = "아탈라이부족 의술사", zhCN = "阿塔莱巫医", zhTW = "阿塔萊巫醫"},
 		zones = {1477},
 	},
 	[5260] = {
@@ -10390,7 +11052,7 @@ rm.npcDB = {
 	[5261] = {
 		classification = "Elite",
 		level = "45 - 46",
-		names = {enUS = "Enthralled Atal'ai", deDE = "Bezauberter Atal'ai", esES = "Atal'ai sometido", frFR = "Exalté atal'ai", ptBR = "Atal'ai Enfeitiçado", ruRU = "Порабощенный тролль из племени Атал'ай", koKR = "속박된 아탈라이트롤", zhCN = "被奴役的阿塔莱巨魔", zhTW = "被奴役的阿塔萊食人妖"},
+		names = {enUS = "Enthralled Atal'ai", deDE = "Bezauberter Atal'ai", esES = "Atal'ai sometido", esMX = "Atal'ai sometido", frFR = "Exalté atal'ai", ptBR = "Atal'ai Enfeitiçado", ruRU = "Порабощенный тролль из племени Атал'ай", koKR = "속박된 아탈라이트롤", zhCN = "被奴役的阿塔莱巨魔", zhTW = "被奴役的阿塔萊食人妖"},
 		zones = {8},
 	},
 	[5262] = {
@@ -10401,13 +11063,13 @@ rm.npcDB = {
 	[5263] = {
 		classification = "Elite",
 		level = "46 - 47",
-		names = {enUS = "Mummified Atal'ai", deDE = "Mumifizierter Atal'ai", esES = "Atal'ai momificado", frFR = "Atal'ai momifié", ptBR = "Atal'ai Mumificado", ruRU = "Мумифицированный тролль из племени Атал'ай", koKR = "미라가 된 아탈라이트롤", zhCN = "阿塔莱木乃伊", zhTW = "阿塔萊木乃伊"},
+		names = {enUS = "Mummified Atal'ai", deDE = "Mumifizierter Atal'ai", esES = "Atal'ai momificado", esMX = "Atal'ai momificado", frFR = "Atal'ai momifié", ptBR = "Atal'ai Mumificado", ruRU = "Мумифицированный тролль из племени Атал'ай", koKR = "미라가 된 아탈라이트롤", zhCN = "阿塔莱木乃伊", zhTW = "阿塔萊木乃伊"},
 		zones = {8},
 	},
 	[5267] = {
 		classification = "Elite",
 		level = "48 - 49",
-		names = {enUS = "Unliving Atal'ai", deDE = "Untoter Atal'ai", esES = "Atal'ai sin vida", frFR = "Atal'ai non-vivant", ptBR = "Atal'ai Vivo-Morto", ruRU = "Неживой тролль из племени Атал'ай", koKR = "죽지 못하는 아탈라이트롤", zhCN = "阿塔莱行尸", zhTW = "阿塔萊行屍"},
+		names = {enUS = "Unliving Atal'ai", deDE = "Untoter Atal'ai", esES = "Atal'ai sin vida", esMX = "Atal'ai sin vida", frFR = "Atal'ai non-vivant", ptBR = "Atal'ai Vivo-Morto", ruRU = "Неживой тролль из племени Атал'ай", koKR = "죽지 못하는 아탈라이트롤", zhCN = "阿塔莱行尸", zhTW = "阿塔萊行屍"},
 		zones = {1477},
 	},
 	[5268] = {
@@ -10418,31 +11080,36 @@ rm.npcDB = {
 	[5269] = {
 		classification = "Elite",
 		level = "46 - 47",
-		names = {enUS = "Atal'ai Priest", deDE = "Priester der Atal'ai", esES = "Sacerdote Atal'ai", frFR = "Prêtre atal'ai", ptBR = "Sacerdote Atal'ai", ruRU = "Жрец племени Атал'ай", koKR = "아탈라이부족 사제", zhCN = "阿塔莱祭司", zhTW = "阿塔萊祭司"},
+		names = {enUS = "Atal'ai Priest", deDE = "Priester der Atal'ai", esES = "Sacerdote Atal'ai", esMX = "Sacerdote Atal'ai", frFR = "Prêtre atal'ai", ptBR = "Sacerdote Atal'ai", ruRU = "Жрец племени Атал'ай", koKR = "아탈라이부족 사제", zhCN = "阿塔莱祭司", zhTW = "阿塔萊祭司"},
 		zones = {8},
 	},
 	[5270] = {
 		classification = "Elite",
 		level = "49 - 50",
-		names = {enUS = "Atal'ai Corpse Eater", deDE = "Leichenfresser der Atal'ai", esES = "Comecadáveres Atal'ai", frFR = "Charognard atal'ai", ptBR = "Comedor de Cadáver Atal'ai", ruRU = "Трупоед из племени Атал'ай", koKR = "아탈라이부족 식인트롤", zhCN = "阿塔莱食尸者", zhTW = "阿塔萊食屍者"},
+		names = {enUS = "Atal'ai Corpse Eater", deDE = "Leichenfresser der Atal'ai", esES = "Comecadáveres Atal'ai", esMX = "Comecadáveres Atal'ai", frFR = "Charognard atal'ai", ptBR = "Comedor de Cadáver Atal'ai", ruRU = "Трупоед из племени Атал'ай", koKR = "아탈라이부족 식인트롤", zhCN = "阿塔莱食尸者", zhTW = "阿塔萊食屍者"},
 		zones = {1477},
 	},
 	[5271] = {
 		classification = "Elite",
 		level = "50 - 51",
-		names = {enUS = "Atal'ai Deathwalker", deDE = "Todeswandler der Atal'ai", esES = "Caminamuerte Atal'ai", frFR = "Marche-mort atal'ai", ptBR = "Mortívago Atal'ai", ruRU = "Мертвоброд из племени Атал'ай", koKR = "아탈라이부족 좀비", zhCN = "阿塔莱死亡行者", zhTW = "阿塔萊死亡行者"},
+		names = {enUS = "Atal'ai Deathwalker", deDE = "Todeswandler der Atal'ai", esES = "Caminamuerte Atal'ai", esMX = "Caminamuerte Atal'ai", frFR = "Marche-mort atal'ai", ptBR = "Mortívago Atal'ai", ruRU = "Мертвоброд из племени Атал'ай", koKR = "아탈라이부족 좀비", zhCN = "阿塔莱死亡行者", zhTW = "阿塔萊死亡行者"},
 		zones = {1477},
 	},
 	[5273] = {
 		classification = "Elite",
 		level = "50 - 51",
-		names = {enUS = "Atal'ai High Priest", deDE = "Hohepriester der Atal'ai", esES = "Sumo sacerdote Atal'ai", frFR = "Grand prêtre atal'ai", ptBR = "Sumo Sacerdote Atal'ai", ruRU = "Верховный жрец племени Атал'ай", koKR = "아탈라이부족 대사제", zhCN = "阿塔莱高阶祭司", zhTW = "阿塔萊高階祭司"},
+		names = {enUS = "Atal'ai High Priest", deDE = "Hohepriester der Atal'ai", esES = "Sumo Sacerdote Atal'ai", esMX = "Sumo sacerdote Atal'ai", frFR = "Grand prêtre atal'ai", ptBR = "Sumo Sacerdote Atal'ai", ruRU = "Верховный жрец племени Атал'ай", koKR = "아탈라이부족 대사제", zhCN = "阿塔莱高阶祭司", zhTW = "阿塔萊高階祭司"},
 		zones = {1477},
+	},
+	[5274] = {
+		level = "48 - 49",
+		names = {enUS = "Ironfur Patriarch", deDE = "Eisenfellpatriarch", esES = "Patriarca Cueracero", esMX = "Patriarca Cueracero", frFR = "Patriarche Ferpoil", ptBR = "Patriarca Veloférreo", ruRU = "Сталемех-патриарх", koKR = "우두머리 무쇠가죽곰", zhCN = "铁鬃熊王", zhTW = "鐵鬃熊王"},
+		zones = {357},
 	},
 	[5277] = {
 		classification = "Elite",
 		level = "50 - 51",
-		names = {enUS = "Nightmare Scalebane", deDE = "Nachtmahrbannschuppe", esES = "Horrocrusto pesadilla", frFR = "Cavale de cauchemar Plaiedécaille", ptBR = "Escamorte Apavorante", ruRU = "Кошмарный чешуйчатый губитель", koKR = "악몽의 맹독전사", zhCN = "噩梦刃鳞龙人", zhTW = "噩夢刃鱗龍人"},
+		names = {enUS = "Nightmare Scalebane", deDE = "Nachtmahrbannschuppe", esES = "Horrocrusto pesadilla", esMX = "Horrocrusto pesadilla", frFR = "Cavale de cauchemar Plaiedécaille", ptBR = "Escamorte Apavorante", ruRU = "Кошмарный чешуйчатый губитель", koKR = "악몽의 맹독전사", zhCN = "噩梦刃鳞龙人", zhTW = "噩夢刃鱗龍人"},
 		zones = {1477},
 	},
 	[5278] = {
@@ -10454,13 +11121,13 @@ rm.npcDB = {
 	[5280] = {
 		classification = "Elite",
 		level = "50 - 51",
-		names = {enUS = "Nightmare Wyrmkin", deDE = "Nachtmahrwyrmkin", esES = "Verminte pesadilla", frFR = "Cavale de cauchemar wyrmide", ptBR = "Draconoide Apavorante", ruRU = "Ужасная драконида", koKR = "악몽의 고룡족", zhCN = "噩梦龙族", zhTW = "噩夢龍族"},
+		names = {enUS = "Nightmare Wyrmkin", deDE = "Nachtmahrwyrmkin", esES = "Verminte pesadilla", esMX = "Verminte pesadilla", frFR = "Cavale de cauchemar wyrmide", ptBR = "Draconoide Apavorante", ruRU = "Ужасная драконида", koKR = "악몽의 고룡족", zhCN = "噩梦龙族", zhTW = "噩夢龍族"},
 		zones = {1477},
 	},
 	[5283] = {
 		classification = "Elite",
 		level = "49 - 50",
-		names = {enUS = "Nightmare Wanderer", deDE = "Nachtmahrwanderer", esES = "Errante pesadilla", frFR = "Cavale de cauchemar errante", ptBR = "Vagante Apavorante", ruRU = "Бродяга кошмара", koKR = "떠도는 악몽의 용혈족", zhCN = "噩梦游荡者", zhTW = "噩夢遊蕩者"},
+		names = {enUS = "Nightmare Wanderer", deDE = "Nachtmahrwanderer", esES = "Errante pesadilla", esMX = "Errante pesadilla", frFR = "Cavale de cauchemar errante", ptBR = "Vagante Apavorante", ruRU = "Бродяга кошмара", koKR = "떠도는 악몽의 용혈족", zhCN = "噩梦游荡者", zhTW = "噩夢遊蕩者"},
 		zones = {1477},
 	},
 	[5286] = {
@@ -10474,19 +11141,19 @@ rm.npcDB = {
 		zones = {357},
 	},
 	[5288] = {
-		level = "8 - 48",
-		names = {enUS = "Rabid Longtooth", deDE = "Tollwütiger Langzahn", esES = "Lobo rabioso del bosque", esMX = "Lobo del bosque rabioso", frFR = "Loup des bois enragé", ptBR = "Lobo da Floresta Raivoso", ruRU = "Бешеный лесной волк", koKR = "광포한 송곳니늑대", zhCN = "狂暴森林狼", zhTW = "瘋狂的長牙狼"},
+		level = "47 - 48",
+		names = {enUS = "Rabid Longtooth", deDE = "Tollwütiger Langzahn", esES = "Dientelargo rabioso", esMX = "Dientelargo rabioso", frFR = "Longues-dents enragé", ptBR = "Longodente Raivoso", ruRU = "Бешеный длиннозуб", koKR = "광포한 송곳니늑대", zhCN = "疯狂的长牙狼", zhTW = "瘋狂的長牙狼"},
 		zones = {357, 85},
 	},
 	[5291] = {
 		classification = "Elite",
 		level = "49 - 50",
-		names = {enUS = "Hakkari Frostwing", deDE = "Frostflügler der Hakkari", esES = "Alascarcha Hakkari", frFR = "Aile-de-givre hakkari", ptBR = "Asa Gélida Hakkari", ruRU = "Ледокрыл из племени Хаккари", koKR = "학카르 서리날개천둥매", zhCN = "哈卡莱霜翼飞蛇", zhTW = "哈卡萊霜翼飛蛇"},
+		names = {enUS = "Hakkari Frostwing", deDE = "Frostflügler der Hakkari", esES = "Alascarcha Hakkari", esMX = "Alaescarcha Hakkari", frFR = "Aile-de-givre hakkari", ptBR = "Asa Gélida Hakkari", ruRU = "Ледокрыл из племени Хаккари", koKR = "학카르 서리날개천둥매", zhCN = "哈卡莱霜翼飞蛇", zhTW = "哈卡萊霜翼飛蛇"},
 		zones = {1477},
 	},
 	[5292] = {
 		level = "43 - 44",
-		names = {enUS = "Feral Scar Yeti", deDE = "Wildschrammyeti", esES = "Yeti Cicatriz Feral", frFR = "Yéti Griffe farouche", ptBR = "Yeti Abominável", ruRU = "Йети со Свирепого Утеса", koKR = "원시설인", zhCN = "深痕雪人", zhTW = "深痕雪人"},
+		names = {enUS = "Feral Scar Yeti", deDE = "Wildschrammyeti", esES = "Yeti Fierescara", frFR = "Yéti Griffe farouche", ptBR = "Yeti Abominável", ruRU = "Йети со Свирепого Утеса", koKR = "원시설인", zhCN = "深痕雪人", zhTW = "深痕雪人"},
 		zones = {357},
 	},
 	[5293] = {
@@ -10496,7 +11163,7 @@ rm.npcDB = {
 	},
 	[5295] = {
 		level = "44 - 45",
-		names = {enUS = "Enraged Feral Scar", deDE = "Wütender Wildschrammyeti", esES = "Cicatriz Feral iracundo", frFR = "Enragé Griffe farouche", ptBR = "Abominável do Vale das Cicatrizes", ruRU = "Разъяренный йети со Свирепого Утеса", koKR = "광포한 원시설인", zhCN = "暴怒的深痕雪人", zhTW = "暴怒的深痕雪人"},
+		names = {enUS = "Enraged Feral Scar", deDE = "Wütender Wildschrammyeti", esES = "Fierescara enfurecido", frFR = "Enragé Griffe farouche", ptBR = "Abominável do Vale das Cicatrizes", ruRU = "Разъяренный йети со Свирепого Утеса", koKR = "광포한 원시설인", zhCN = "暴怒的深痕雪人", zhTW = "暴怒的深痕雪人"},
 		zones = {357},
 	},
 	[5296] = {
@@ -10521,7 +11188,7 @@ rm.npcDB = {
 	},
 	[5304] = {
 		level = "44 - 45",
-		names = {enUS = "Frayfeather Stagwing", deDE = "Fransenfederflügler", esES = "Alacervo Plumavieja", frFR = "Cerf ailé Aigreplume", ptBR = "Cervalado Esfiapluma", ruRU = "Крылень с обтрепанными перьями", koKR = "날개발굽 공작날개 히포그리프", zhCN = "乱羽翼鹿", zhTW = "亂羽翼鹿"},
+		names = {enUS = "Frayfeather Stagwing", deDE = "Fransenfederflügler", esES = "Alacervo Rozapluma", frFR = "Cerf ailé Aigreplume", ptBR = "Cervalado Esfiapluma", ruRU = "Крылень с обтрепанными перьями", koKR = "날개발굽 공작날개 히포그리프", zhCN = "乱羽翼鹿", zhTW = "亂羽翼鹿"},
 		zones = {357},
 	},
 	[5305] = {
@@ -10566,7 +11233,7 @@ rm.npcDB = {
 	},
 	[5335] = {
 		level = "41 - 42",
-		names = {enUS = "Hatecrest Screamer", deDE = "Kreischer der Hasskämme", esES = "Vociferadora Crestafuria", frFR = "Hurleuse Hainecrête", ptBR = "Gritador Cristafúria", ruRU = "Визгунья из клана Гребня Ненависти", koKR = "증오의갈기일족 비명술사", zhCN = "憎世尖啸者", zhTW = "憎世尖嘯者"},
+		names = {enUS = "Hatecrest Screamer", deDE = "Kreischer der Hasskämme", esES = "Gritón Crestafuria", frFR = "Hurleuse Hainecrête", ptBR = "Gritador Cristafúria", ruRU = "Визгунья из клана Гребня Ненависти", koKR = "증오의갈기일족 비명술사", zhCN = "憎世尖啸者", zhTW = "憎世尖嘯者"},
 		zones = {357},
 	},
 	[5336] = {
@@ -10611,7 +11278,7 @@ rm.npcDB = {
 	},
 	[5362] = {
 		level = "48 - 49",
-		names = {enUS = "Northspring Harpy", deDE = "Harpyie der Nordschwingen", esES = "Arpía Nortearroyo", frFR = "Harpie Ruissenord", ptBR = "Harpia da Nascente Norte", ruRU = "Гарпия из стаи Студеных Ключей", koKR = "바람계곡일족 하피", zhCN = "北泉鹰身人", zhTW = "北泉鷹身人"},
+		names = {enUS = "Northspring Harpy", deDE = "Harpyie der Nordschwingen", esES = "Harpía Nortearroyo", frFR = "Harpie Ruissenord", ptBR = "Harpia da Nascente Norte", ruRU = "Гарпия из стаи Студеных Ключей", koKR = "바람계곡일족 하피", zhCN = "北泉鹰身人", zhTW = "北泉鷹身人"},
 		zones = {357},
 	},
 	[5363] = {
@@ -10621,7 +11288,7 @@ rm.npcDB = {
 	},
 	[5364] = {
 		level = "49 - 50",
-		names = {enUS = "Northspring Slayer", deDE = "Töterin der Nordschwingen", esES = "Destripadora Nortearroyo", frFR = "Pourfendeuse Ruissenord", ptBR = "Matadora da Nascente Norte", ruRU = "Душегубка из стаи Студеных Ключей", koKR = "바람계곡일족 암살자", zhCN = "北泉杀戮者", zhTW = "北泉殺戮者"},
+		names = {enUS = "Northspring Slayer", deDE = "Töterin der Nordschwingen", esES = "Destripador Nortearroyo", frFR = "Pourfendeuse Ruissenord", ptBR = "Matadora da Nascente Norte", ruRU = "Душегубка из стаи Студеных Ключей", koKR = "바람계곡일족 암살자", zhCN = "北泉杀戮者", zhTW = "北泉殺戮者"},
 		zones = {357},
 	},
 	[5366] = {
@@ -10632,13 +11299,25 @@ rm.npcDB = {
 	[5392] = {
 		faction = "Alliance",
 		level = "10",
-		names = {enUS = "Yarr Hammerstone", esES = "Yarr Martillal", ptBR = "Yarr Malhapedra", ruRU = "Ярр Камнедроб", koKR = "얄 해머스톤", zhCN = "亚尔·锤石", zhTW = "亞爾·錘石"},
+		names = {enUS = "Yarr Hammerstone", esES = "Yarr Martillal", esMX = "Yarr Martillal", ptBR = "Yarr Malhapedra", ruRU = "Ярр Камнедроб", koKR = "얄 해머스톤", zhCN = "亚尔·锤石", zhTW = "亞爾·錘石"},
 		zones = {1},
 	},
 	[5398] = {
 		level = "44",
 		names = {enUS = "Warug", ruRU = "Варуг", koKR = "와루그", zhCN = "瓦鲁格", zhTW = "瓦魯格"},
 		zones = {405},
+	},
+	[5399] = {
+		classification = "Rare Elite",
+		level = "48",
+		names = {enUS = "Veyzhak the Cannibal", deDE = "Veyzhack der Kannibale", esES = "Veyzhak el Caníbal", esMX = "Veyzhak el Caníbal", frFR = "Veyzhak le Cannibale", ptBR = "Veyzhak, o Canibal", ruRU = "Вейжак Каннибал", koKR = "식인트롤 베이쟉", zhCN = "食尸者维萨克", zhTW = "食屍者維薩克"},
+		zones = {8},
+	},
+	[5401] = {
+		classification = "Elite",
+		level = "48",
+		names = {enUS = "Kazkaz the Unholy", deDE = "Kazkaz der Unheilige", esES = "Kazkaz el Blasfemo", esMX = "Kazkaz el Blasfemo", frFR = "Kazkaz l'Impie", ptBR = "Kazkaz, o Profano", ruRU = "Казказ Нечистый", koKR = "타락한 카즈카즈", zhCN = "邪恶的卡萨卡兹", zhTW = "邪惡的卡薩卡茲"},
+		zones = {8},
 	},
 	[5402] = {
 		classification = "Elite",
@@ -10664,7 +11343,7 @@ rm.npcDB = {
 	},
 	[5421] = {
 		level = "48 - 49",
-		names = {enUS = "Glasshide Petrifier", deDE = "Glashautversteinerer", esES = "Petrificador Cristaldermo", frFR = "Pétrificateur Peau-de-verre", ptBR = "Petrificador Silicouro", ruRU = "Стеклошкурый окаменитель", koKR = "유리비늘 돌바실리스크", zhCN = "晶鳞石化蜥蜴", zhTW = "晶鱗石化蜥蜴"},
+		names = {enUS = "Glasshide Petrifier", deDE = "Glashautversteinerer", esES = "Petrificador Cristaldermo", esMX = "Petrificador Cristaldermo", frFR = "Pétrificateur Peau-de-verre", ptBR = "Petrificador Silicouro", ruRU = "Стеклошкурый окаменитель", koKR = "유리비늘 돌바실리스크", zhCN = "晶鳞石化蜥蜴", zhTW = "晶鱗石化蜥蜴"},
 		zones = {440},
 	},
 	[5422] = {
@@ -10679,7 +11358,7 @@ rm.npcDB = {
 	},
 	[5424] = {
 		level = "46 - 47",
-		names = {enUS = "Scorpid Dunestalker", deDE = "Skorpiddünenpirscher", esES = "Acechadunas escórpido", frFR = "Scorpide des sables", ptBR = "Espretareia Escorpídeo", ruRU = "Песчаный скорпид-охотник", koKR = "모래언덕전갈", zhCN = "沙漠疾行蝎", zhTW = "沙漠疾行蠍"},
+		names = {enUS = "Scorpid Dunestalker", deDE = "Skorpiddünenpirscher", esES = "Acechadunas escórpido", esMX = "Acechadunas escórpido", frFR = "Scorpide des sables", ptBR = "Espretareia Escorpídeo", ruRU = "Песчаный скорпид-охотник", koKR = "모래언덕전갈", zhCN = "沙漠疾行蝎", zhTW = "沙漠疾行蠍"},
 		zones = {440},
 	},
 	[5425] = {
@@ -10709,7 +11388,7 @@ rm.npcDB = {
 	},
 	[5430] = {
 		level = "47 - 49",
-		names = {enUS = "Searing Roc", deDE = "Sengender Roc", esES = "Roc abrasador", frFR = "Roc incendiaire", ptBR = "Roca Flamejante", ruRU = "Опаляющий рух", koKR = "불타는 로크", zhCN = "炎鹏", zhTW = "炎鵬"},
+		names = {enUS = "Searing Roc", deDE = "Sengender Roc", esES = "Roc abrasador", esMX = "Roc abrasador", frFR = "Roc incendiaire", ptBR = "Roca Flamejante", ruRU = "Опаляющий рух", koKR = "불타는 로크", zhCN = "炎鹏", zhTW = "炎鵬"},
 		zones = {440},
 	},
 	[5431] = {
@@ -10717,14 +11396,34 @@ rm.npcDB = {
 		names = {enUS = "Surf Glider", deDE = "Brandungsgleiter", esES = "Planoleador", frFR = "Glisseur", ptBR = "Tartaruga Ondesliza", ruRU = "Береговая черепаха", koKR = "파도거북", zhCN = "海浪龟", zhTW = "海浪龜"},
 		zones = {440},
 	},
+	[5441] = {
+		level = "47 - 48",
+		names = {enUS = "Hazzali Wasp", deDE = "Wespe der Hazzali", esES = "Avispa Hazzali", frFR = "Guêpe Hazzali", ptBR = "Vespa Hazzali", ruRU = "Оса из улья Хаззали", koKR = "병정 하잘리", zhCN = "哈扎里异种蝎", zhTW = "哈札里異種蠍"},
+		zones = {440},
+	},
 	[5450] = {
 		level = "49 - 50",
 		names = {enUS = "Hazzali Stinger", deDE = "Stecher der Hazzali", esES = "Aguijonero Hazzali", frFR = "Dard Hazzali", ptBR = "Aguilhante Hazzali", ruRU = "Острожал из улья Хаззали", koKR = "독침 하잘리", zhCN = "哈扎里毒刺蝎", zhTW = "哈札里毒刺蠍"},
 		zones = {440},
 	},
+	[5451] = {
+		level = "49 - 50",
+		names = {enUS = "Hazzali Swarmer", deDE = "Schwärmer der Hazzali", esES = "Enjambrista Hazali", frFR = "Traînard Hazzali", ptBR = "Enxameador Hazzali", ruRU = "Членистоног из улья Хаззали", koKR = "우두머리 하잘리", zhCN = "哈扎里群居蝎", zhTW = "哈札里群居蠍"},
+		zones = {440},
+	},
+	[5452] = {
+		level = "47 - 48",
+		names = {enUS = "Hazzali Worker", deDE = "Arbeiter der Hazzali", esES = "Trabajador Hazzali", frFR = "Ouvrier Hazzali", ptBR = "Trabalhador Hazzali", ruRU = "Рабочий из улья Хаззали", koKR = "일꾼 하잘리", zhCN = "哈扎里工蝎", zhTW = "哈札里工蠍"},
+		zones = {440},
+	},
 	[5453] = {
 		level = "48 - 49",
 		names = {enUS = "Hazzali Tunneler", deDE = "Tunnelgräber der Hazzali", esES = "Tunelador Hazzali", frFR = "Tunnelière Hazzali", ptBR = "Escavador Hazzali", ruRU = "Проходчик из улья Хаззали", koKR = "땅꾼 하잘리", zhCN = "哈扎里掘洞蝎", zhTW = "哈札里掘洞蠍"},
+		zones = {440},
+	},
+	[5454] = {
+		level = "49 - 50",
+		names = {enUS = "Hazzali Sandreaver", deDE = "Sandhäscher der Hazzali", esES = "Atracador Hazzali", frFR = "Ravageur des sables Hazzali", ptBR = "Arrasareias Hazzali", ruRU = "Песчаный разоритель из улья Хаззали", koKR = "모래무지 하잘리", zhCN = "哈扎里沙行者", zhTW = "哈札里沙行者"},
 		zones = {440},
 	},
 	[5455] = {
@@ -10734,13 +11433,23 @@ rm.npcDB = {
 	},
 	[5456] = {
 		level = "48 - 49",
-		names = {enUS = "Centipaar Stinger", deDE = "Stecher der Centipaar", esES = "Aguijonero Centipaar", frFR = "Dard Centipaar", ptBR = "Aguilhante Centiparte", ruRU = "Жалоносец-сентипаар", koKR = "독침 센티파르", zhCN = "森提帕尔毒刺蝎", zhTW = "森提帕爾毒刺蠍"},
+		names = {enUS = "Centipaar Stinger", deDE = "Stecher der Centipaar", esES = "Aguijonero Centipaar", esMX = "Aguijonero Centipaar", frFR = "Dard Centipaar", ptBR = "Aguilhante Centiparte", ruRU = "Жалоносец-сентипаар", koKR = "독침 센티파르", zhCN = "森提帕尔毒刺蝎", zhTW = "森提帕爾毒刺蠍"},
 		zones = {440},
 	},
 	[5457] = {
 		level = "49 - 50",
 		names = {enUS = "Centipaar Swarmer", deDE = "Schwärmer der Centipaar", esES = "Enjambrista Centipaar", frFR = "Traînard Centipaar", ptBR = "Enxameador Centiparte", ruRU = "Членистоног-сентипаар", koKR = "우두머리 센티파르", zhCN = "森提帕尔群居蝎", zhTW = "森提帕爾群居蠍"},
 		zones = {440, 490},
+	},
+	[5458] = {
+		level = "48 - 49",
+		names = {enUS = "Centipaar Worker", deDE = "Arbeiter der Centipaar", esES = "Trabajador Centipaar", esMX = "Trabajador Centipaar", frFR = "Ouvrier Centipaar", ptBR = "Trabalhador Centiparte", ruRU = "Рабочий-сентипаар", koKR = "일꾼 센티파르", zhCN = "森提帕尔工蝎", zhTW = "森提帕爾工蠍"},
+		zones = {440},
+	},
+	[5459] = {
+		level = "47 - 48",
+		names = {enUS = "Centipaar Tunneler", deDE = "Tunnelgräber der Centipaar", esES = "Tunelador Centipaar", frFR = "Tunnelière centipaar", ptBR = "Escavador Centiparte", ruRU = "Проходчик-сентипаар", koKR = "땅꾼 센티파르", zhCN = "森提帕尔掘洞蝎", zhTW = "森提帕爾掘洞蠍"},
+		zones = {440},
 	},
 	[5461] = {
 		level = "48 - 49",
@@ -10749,7 +11458,7 @@ rm.npcDB = {
 	},
 	[5462] = {
 		level = "47 - 48",
-		names = {enUS = "Sea Spray", deDE = "Meeresschauer", esES = "Rocío del mar", esMX = "Rocío del mar", frFR = "Embruns", ptBR = "Borrifo do Mar", ruRU = "Морской вал", koKR = "바다 물보라 정령", zhCN = "巨型海元素", zhTW = "巨型海元素"},
+		names = {enUS = "Sea Spray", deDE = "Meeresschauer", esES = "Rocío marino", esMX = "Rocío del mar", frFR = "Embruns", ptBR = "Borrifo do Mar", ruRU = "Морской вал", koKR = "바다 물보라 정령", zhCN = "巨型海元素", zhTW = "巨型海元素"},
 		zones = {357},
 	},
 	[5465] = {
@@ -10757,9 +11466,15 @@ rm.npcDB = {
 		names = {enUS = "Land Rager", deDE = "Landwüterich", esES = "Enfurecedor de la tierra", frFR = "Ravageur des landes", ptBR = "Atroa-terra", ruRU = "Земляной яростень", koKR = "대지 정령", zhCN = "陆地暴怒者", zhTW = "陸地暴怒者"},
 		zones = {440},
 	},
+	[5466] = {
+		classification = "Elite",
+		level = "48 - 49",
+		names = {enUS = "Coast Strider", deDE = "Küstenschreiter", esES = "Zancacostas", frFR = "Marcheur des côtes", ptBR = "Andarilho da Costa", ruRU = "Берегоброд", koKR = "성큼걸이 모래거인", zhCN = "海滩巨人", zhTW = "海灘巨人"},
+		zones = {440},
+	},
 	[5471] = {
 		level = "45 - 46",
-		names = {enUS = "Dunemaul Ogre", deDE = "Oger der Dünenbrecher", esES = "Ogro Machacaduna", frFR = "Ogre Cognedune", ptBR = "Ogro Dunamalho", ruRU = "Огр из клана Песчаного Молота", koKR = "모래망치 오우거", zhCN = "砂槌食人魔", zhTW = "砂槌巨魔"},
+		names = {enUS = "Dunemaul Ogre", deDE = "Oger der Dünenbrecher", esES = "Ogro Machacaduna", esMX = "Ogro Machacaduna", frFR = "Ogre Cognedune", ptBR = "Ogro Dunamalho", ruRU = "Огр из клана Песчаного Молота", koKR = "모래망치 오우거", zhCN = "砂槌食人魔", zhTW = "砂槌巨魔"},
 		zones = {440},
 	},
 	[5472] = {
@@ -10889,7 +11604,7 @@ rm.npcDB = {
 	},
 	[5594] = {
 		level = "45",
-		names = {enUS = "Alchemist Pestlezugg", deDE = "Alchimist Pestlezugg", esES = "Alquimista Morterozugg", esMX = "Alquimista Morterozugg", frFR = "Alchimiste Pestlezugg", ptBR = "Alquimista Almofarrista", ruRU = "Алхимик Пестычинс", koKR = "연금술사 페슬저그", zhCN = "炼金师匹斯特苏格", zhTW = "煉金師匹斯特蘇格"},
+		names = {enUS = "Alchemist Pestlezugg", deDE = "Alchimist Pestlezugg", esES = "Alquimista Morterozugg", esMX = "Alquimista Morterozugg", frFR = "Alchimiste Pestlezugg", ptBR = "Alquimista Almofarrista", ruRU = "Алхимик Пестычинс", koKR = "연금술사 페슬저그", zhCN = "炼金师匹斯特苏格", zhTW = "鍊金師匹斯特蘇格"},
 		zones = {440},
 	},
 	[5600] = {
@@ -10900,11 +11615,11 @@ rm.npcDB = {
 	[5601] = {
 		level = "37 - 42",
 		names = {enUS = "Khan Jehn", ruRU = "Вождь Джен", koKR = "칸 젠", zhCN = "杰恩可汗", zhTW = "傑恩可汗"},
-		zones = {405, 16651},
+		zones = {16651, 405},
 	},
 	[5615] = {
 		level = "43 - 44",
-		names = {enUS = "Wastewander Rogue", deDE = "Schurke der Wüstenläufer", esES = "Pícaro Vagayermo", frFR = "Voleur Bat-le-désert", ptBR = "Ladino Errante", ruRU = "Разбойник из шайки Скитальцев Пустыни", koKR = "사막유랑단 도적", zhCN = "废土游荡者", zhTW = "廢土遊蕩者"},
+		names = {enUS = "Wastewander Rogue", deDE = "Schurke der Wüstenläufer", esES = "Pícaro Deambulador", frFR = "Voleur Bat-le-désert", ptBR = "Ladino Errante", ruRU = "Разбойник из шайки Скитальцев Пустыни", koKR = "사막유랑단 도적", zhCN = "废土游荡者", zhTW = "廢土遊蕩者"},
 		zones = {440},
 	},
 	[5616] = {
@@ -10914,7 +11629,7 @@ rm.npcDB = {
 	},
 	[5617] = {
 		level = "42 - 43",
-		names = {enUS = "Wastewander Shadow Mage", deDE = "Schattenmagier der Wüstenläufer", esES = "Mago oscuro Deambulador", frFR = "Mage de l'ombre Bat-le-désert", ptBR = "Mago das Sombras Errante", ruRU = "Темный маг из шайки Скитальцев Пустыни", koKR = "사막유랑단 어둠마법사", zhCN = "废土暗法师", zhTW = "廢土暗法師"},
+		names = {enUS = "Wastewander Shadow Mage", deDE = "Schattenmagier der Wüstenläufer", esES = "Mago oscuro Deambulador", esMX = "Mago oscuro Vagayermo", frFR = "Mage de l'ombre Bat-le-désert", ptBR = "Mago das Sombras Errante", ruRU = "Темный маг из шайки Скитальцев Пустыни", koKR = "사막유랑단 어둠마법사", zhCN = "废土暗法师", zhTW = "廢土暗法師"},
 		zones = {440},
 	},
 	[5618] = {
@@ -10929,7 +11644,7 @@ rm.npcDB = {
 	},
 	[5623] = {
 		level = "44 - 45",
-		names = {enUS = "Wastewander Assassin", deDE = "Auftragsmörder der Wüstenläufer", esES = "Asesino Vagayermo", frFR = "Assassin Bat-le-désert", ptBR = "Assassino Errante", ruRU = "Убийца из шайки Скитальцев Пустыни", koKR = "사막유랑단 암살자", zhCN = "废土刺客", zhTW = "廢土刺客"},
+		names = {enUS = "Wastewander Assassin", deDE = "Auftragsmörder der Wüstenläufer", esES = "Asesino Deambulador", frFR = "Assassin Bat-le-désert", ptBR = "Assassino Errante", ruRU = "Убийца из шайки Скитальцев Пустыни", koKR = "사막유랑단 암살자", zhCN = "废土刺客", zhTW = "廢土刺客"},
 		zones = {440},
 	},
 	[5643] = {
@@ -10947,6 +11662,12 @@ rm.npcDB = {
 		classification = "Elite",
 		level = "42 - 44",
 		names = {enUS = "Sandfury Axe Thrower", deDE = "Axtwerfer der Sandfury", esES = "Lanzahachas Furiarena", esMX = "Lanzahachas Furiarena", frFR = "Lanceur de haches Sandfury", ptBR = "Arremessador de Machados Zangareia", ruRU = "Метатель топоров из племени Песчаной Бури", koKR = "성난모래부족 도끼투척병", zhCN = "沙怒掷斧者", zhTW = "沙怒擲斧者"},
+		zones = {440},
+	},
+	[5647] = {
+		classification = "Elite",
+		level = "43 - 44",
+		names = {enUS = "Sandfury Firecaller", deDE = "Feuerrufer der Sandfury", esES = "Pirotigma Furiarena", esMX = "Clamafuegos Furiarena", frFR = "Flamboyant Sandfury", ptBR = "Arauto das Chamas Zangareia", ruRU = "Призыватель Огня из племени Песчаной Бури", koKR = "성난모래부족 불꽃소환사", zhCN = "沙怒猎头者", zhTW = "沙怒獵頭者"},
 		zones = {440},
 	},
 	[5648] = {
@@ -10967,6 +11688,12 @@ rm.npcDB = {
 		names = {enUS = "Sandfury Witch Doctor", deDE = "Hexendoktor der Sandfury", esES = "Médico brujo Furiarena", esMX = "Médico brujo Furiarena", frFR = "Sorcier-docteur Sandfury", ptBR = "Mandingueiro Zangareia", ruRU = "Знахарь из клана Песчаной Бури", koKR = "성난모래부족 의술사", zhCN = "沙怒巫医", zhTW = "沙怒巫醫"},
 		zones = {1176},
 	},
+	[5682] = {
+		faction = "Alliance",
+		level = "20",
+		names = {enUS = "Dalin Forgewright", esES = "Dalin Forjador", esMX = "Dalin Forjador", ptBR = "Dalin Forjífice", ruRU = "Далин Искусник", koKR = "달린 포지라이트", zhCN = "达林·弗治维特", zhTW = "達林·弗治維特"},
+		zones = {130},
+	},
 	[5690] = {
 		faction = "Horde",
 		level = "16",
@@ -10979,16 +11706,22 @@ rm.npcDB = {
 		names = {enUS = "Vance Undergloom", esES = "Vance Bajopenumbra", esMX = "Vance Bajopenumbra", ptBR = "Vance Merencório", ruRU = "Ванс Мрачнейший", koKR = "밴스 언더글룸", zhCN = "范斯·安德格鲁姆", zhTW = "范斯·安德格魯姆"},
 		zones = {85},
 	},
+	[5708] = {
+		classification = "Elite",
+		level = "50 - 51",
+		names = {enUS = "Spawn of Hakkar", deDE = "Brut von Hakkar", esES = "Alevín de Hakkar", esMX = "Engendro de Hakkar", frFR = "Rejeton d'Hakkar", ptBR = "Rebento de Hakkar", ruRU = "Порождение Хаккара", koKR = "학카르의 피조물", zhCN = "哈卡的后代", zhTW = "哈卡的後代"},
+		zones = {1477},
+	},
 	[5709] = {
 		classification = "Elite",
 		level = "55",
-		names = {enUS = "Shade of Eranikus", deDE = "Eranikus' Schemen", esES = "Sombra de Eranikus", frFR = "Ombre d'Eranikus", ptBR = "Vulto de Erânicos", ruRU = "Тень Эраникуса", koKR = "에라니쿠스의 사령", zhCN = "伊兰尼库斯的阴影", zhTW = "伊蘭尼庫斯的陰影"},
+		names = {enUS = "Shade of Eranikus", deDE = "Eranikus' Schemen", esES = "Sombra de Eranikus", esMX = "Sombra de Eranikus", frFR = "Ombre d'Eranikus", ptBR = "Vulto de Erânicos", ruRU = "Тень Эраникуса", koKR = "에라니쿠스의 사령", zhCN = "伊兰尼库斯的阴影", zhTW = "伊蘭尼庫斯的陰影"},
 		zones = {1477},
 	},
 	[5710] = {
 		classification = "Elite",
 		level = "54",
-		names = {enUS = "Jammal'an the Prophet", deDE = "Jammal'an der Prophet", esES = "Jammal'an el Profeta", frFR = "Jammal'an le prophète", ptBR = "Jammal'an, o Profeta", ruRU = "Джаммал'ан Пророк", koKR = "예언자 잠말란", zhCN = "预言者迦玛兰", zhTW = "預言者迦瑪蘭"},
+		names = {enUS = "Jammal'an the Prophet", deDE = "Jammal'an der Prophet", esES = "Jammal'an el Profeta", esMX = "Jammal'an el Profeta", frFR = "Jammal'an le prophète", ptBR = "Jammal'an, o Profeta", ruRU = "Джаммал'ан Пророк", koKR = "예언자 잠말란", zhCN = "预言者迦玛兰", zhTW = "預言者迦瑪蘭"},
 		zones = {1477},
 	},
 	[5712] = {
@@ -11006,7 +11739,7 @@ rm.npcDB = {
 	[5714] = {
 		classification = "Elite",
 		level = "51",
-		names = {enUS = "Loro", esES = "Loh'ro", ptBR = "Lorro", ruRU = "Лоро", koKR = "로로", zhCN = "洛若尔", zhTW = "洛若爾"},
+		names = {enUS = "Loro", esES = "Loh'ro", esMX = "Loh'ro", ptBR = "Lorro", ruRU = "Лоро", koKR = "로로", zhCN = "洛若尔", zhTW = "洛若爾"},
 		zones = {1477},
 	},
 	[5715] = {
@@ -11021,28 +11754,22 @@ rm.npcDB = {
 		names = {enUS = "Zul'Lor", ruRU = "Зул'Лор", koKR = "줄로", zhCN = "祖罗尔", zhTW = "祖羅爾"},
 		zones = {1477},
 	},
+	[5717] = {
+		classification = "Elite",
+		level = "52",
+		names = {enUS = "Mijan", ptBR = "Mirran", ruRU = "Миджан", koKR = "마이잔", zhCN = "米杉", zhTW = "米杉"},
+		zones = {1477},
+	},
 	[5719] = {
 		classification = "Elite",
 		level = "52",
 		names = {enUS = "Morphaz", ruRU = "Морфаз", koKR = "몰파즈", zhCN = "摩弗拉斯", zhTW = "摩弗拉斯"},
 		zones = {1477},
 	},
-	[5720] = {
-		classification = "Elite",
-		level = "51",
-		names = {enUS = "Weaver", deDE = "Wirker", esES = "Sastrón", frFR = "Tisserand", ptBR = "Tecelão", ruRU = "Ткачик", koKR = "위버", zhCN = "德拉维沃尔", zhTW = "德拉維沃爾"},
-		zones = {1477},
-	},
 	[5721] = {
 		classification = "Elite",
 		level = "53",
 		names = {enUS = "Dreamscythe", deDE = "Traumsense", esES = "Guadañasueños", esMX = "Segasueños", frFR = "Fauche-rêve", ptBR = "Darquimeros", ruRU = "Жнец Снов", koKR = "드림사이드", zhCN = "德姆塞卡尔", zhTW = "德姆塞卡爾"},
-		zones = {1477},
-	},
-	[5722] = {
-		classification = "Elite",
-		level = "53",
-		names = {enUS = "Hazzas", ruRU = "Хаззас", koKR = "하자스", zhCN = "哈扎斯", zhTW = "哈札斯"},
 		zones = {1477},
 	},
 	[5748] = {
@@ -11186,11 +11913,29 @@ rm.npcDB = {
 		names = {enUS = "Brontus", ruRU = "Бронтус", koKR = "브론투스", zhCN = "布隆塔斯", zhTW = "布隆塔斯"},
 		zones = {17},
 	},
+	[5829] = {
+		classification = "Rare",
+		level = "17",
+		names = {enUS = "Snort the Heckler", deDE = "Snort der Spotter", esES = "Bufo el Molesto", esMX = "Bufo el Molesto", frFR = "Snort la Moqueuse", ptBR = "Roncão, o Importuno", ruRU = "Фырк Дразнила", koKR = "칼날발톱 킁킁이", zhCN = "土狼斯诺特", zhTW = "土狼斯諾特"},
+		zones = {17},
+	},
 	[5830] = {
 		classification = "Rare Elite",
 		level = "19",
 		names = {enUS = "Sister Rathtalon", deDE = "Schwester Wildkralle", esES = "Hermana Rathtalon", esMX = "Hermana Rathtalon", frFR = "Sœur Rathtalon", ptBR = "Irmã Rathalon", ruRU = "Сестра Коготь Кургана", koKR = "마녀 라스탈론", zhCN = "莱丝塔伦", zhTW = "萊絲塔倫"},
 		zones = {17},
+	},
+	[5831] = {
+		classification = "Rare Elite",
+		level = "21",
+		names = {enUS = "Swiftmane", deDE = "Flinkmähne", esES = "Velocrín", esMX = "Velocrín", frFR = "Vif-crins", ptBR = "Crinaveloz", ruRU = "Быстрогрив", koKR = "번개갈기", zhCN = "迅鬃斑马", zhTW = "迅鬃斑馬"},
+		zones = {17},
+	},
+	[5833] = {
+		classification = "Elite",
+		level = "48",
+		names = {enUS = "Margol the Rager", deDE = "Margol der Wüterich", esES = "Margol la Furiosa", frFR = "Margol l'Enragée", ptBR = "Margol, a Enfurecida", ruRU = "Маргол Яростень", koKR = "난폭한 마르골", zhCN = "狂暴的玛尔戈", zhTW = "狂暴的瑪爾戈"},
+		zones = {51},
 	},
 	[5835] = {
 		classification = "Rare",
@@ -11218,7 +11963,7 @@ rm.npcDB = {
 	},
 	[5839] = {
 		level = "43 - 44",
-		names = {enUS = "Dark Iron Geologist", deDE = "Geologe der Dunkeleisenzwerge", esES = "Geólogo Hierro Negro", esMX = "Geólogo Hierro Negro", frFR = "Géologue Sombrefer", ptBR = "Geólogo Ferro Negro", ruRU = "Геолог из клана Черного Железа", koKR = "검은무쇠단 지질학자", zhCN = "黑铁地质学家", zhTW = "黑鐵地質學家"},
+		names = {enUS = "Dark Iron Geologist", deDE = "Geologe der Dunkeleisenzwerge", esES = "Geólogo Hierro Negro", esMX = "Geólogo Hierro Negro", frFR = "Géologue Sombrefer", ptBR = "Geólogo Ferro Negro", ruRU = "Геолог из клана Черного Железа", koKR = "검은무쇠 지질학자", zhCN = "黑铁地质学家", zhTW = "黑鐵地質學家"},
 		zones = {51},
 	},
 	[5840] = {
@@ -11253,6 +11998,19 @@ rm.npcDB = {
 		names = {enUS = "Dark Iron Taskmaster", deDE = "Zuchtmeister der Dunkeleisenzwerge", esES = "Capataz Hierro Negro", esMX = "Capataz Hierro Negro", frFR = "Sous-chef Sombrefer", ptBR = "Capataz Ferro Negro", ruRU = "Надсмотрщик из клана Черного Железа", koKR = "검은무쇠 감독관", zhCN = "黑铁工头", zhTW = "黑鐵工頭"},
 		zones = {51},
 	},
+	[5847] = {
+		classification = "Rare",
+		faction = "Alliance",
+		level = "24",
+		names = {enUS = "Heggin Stonewhisker", deDE = "Heggin Steinbart", esES = "Heggin Pelopiedra", esMX = "Heggin Pelopiedra", ptBR = "Heggin Barbapedra", ruRU = "Хеггин Камнеус", koKR = "헤긴 스톤위스커", zhCN = "赫金·石须", zhTW = "赫金·石鬚"},
+		zones = {17},
+	},
+	[5848] = {
+		classification = "Rare",
+		level = "25",
+		names = {enUS = "Malgin Barleybrew", deDE = "Malgin Gerstenbräu", esES = "Malgin Cebadiz", esMX = "Malgin Cebadiz", ptBR = "Malgin Cervevada", ruRU = "Малгин Ячменовар", koKR = "말긴 발리브루", zhCN = "玛尔金·麦酒", zhTW = "瑪爾金·麥酒"},
+		zones = {17},
+	},
 	[5849] = {
 		classification = "Rare",
 		level = "24",
@@ -11263,6 +12021,12 @@ rm.npcDB = {
 		level = "45 - 47",
 		names = {enUS = "Blazing Elemental", deDE = "Lodernder Elementar", esES = "Elemental de fuego", esMX = "Elemental llameante", frFR = "Elémentaire flamboyant", ptBR = "Elemental Fulgurante", ruRU = "Пылающий элементаль", koKR = "이글거리는 정령", zhCN = "炽热元素", zhTW = "熾熱元素"},
 		zones = {51},
+	},
+	[5851] = {
+		classification = "Rare Elite",
+		level = "27",
+		names = {enUS = "Captain Gerogg Hammertoe", deDE = "Captain Gerogg Hammerzeh", esES = "Capitán Gerogg Dedomaza", esMX = "Capitán Gerogg Piemartillo", frFR = "Capitaine Gerogg Hammertoe", ptBR = "Capitão Gerogg Pé-de-malho", ruRU = "Капитан Герогг Тяжелоступ", koKR = "경비대장 지로그 해머토", zhCN = "基洛戈·锤趾队长", zhTW = "基洛戈·錘趾隊長"},
+		zones = {17},
 	},
 	[5852] = {
 		level = "47 - 49",
@@ -11289,20 +12053,31 @@ rm.npcDB = {
 		names = {enUS = "Glassweb Spider", deDE = "Glasnetzspinne", esES = "Araña Cristalderma", esMX = "Araña Cristalderma", frFR = "Araignée verrière", ptBR = "Aranha Teia-de-vidro", ruRU = "Хрустальный паук", koKR = "유리그물거미", zhCN = "晶网蜘蛛", zhTW = "晶網蜘蛛"},
 		zones = {51},
 	},
+	[5857] = {
+		level = "45 - 47",
+		names = {enUS = "Searing Lava Spider", deDE = "Sengende Lavaspinne", esES = "Araña de lava abrasadora", esMX = "Araña de lava abrasadora", frFR = "Araignée de lave incendiaire", ptBR = "Aranha de Lava Causticante", ruRU = "Опаляющий лавовый паук", koKR = "불타는 용암거미", zhCN = "灼热熔岩蜘蛛", zhTW = "灼熱熔岩蜘蛛"},
+		zones = {51},
+	},
 	[5858] = {
 		level = "47 - 49",
-		names = {enUS = "Searing Lava Spider", deDE = "Versengende Lavaspinne", esES = "Araña de lava abrasadora", esMX = "Araña de lava superior", frFR = "Araignée de lave incendiaire", ptBR = "Aranha de Lava Abrasadora", ruRU = "Опаляющий лавовый паук", koKR = "불타는 용암거미", zhCN = "灼热熔岩蜘蛛", zhTW = "灼熱熔岩蜘蛛"},
+		names = {enUS = "Searing Lava Spider", deDE = "Versengende Lavaspinne", esES = "Araña de lava abrasadora", esMX = "Araña de lava abrasadora", frFR = "Araignée de lave incendiaire", ptBR = "Aranha de Lava Abrasadora", ruRU = "Опаляющий лавовый паук", koKR = "불타는 용암거미", zhCN = "灼热熔岩蜘蛛", zhTW = "灼熱熔岩蜘蛛"},
 		zones = {51},
+	},
+	[5859] = {
+		classification = "Rare Elite",
+		level = "26",
+		names = {enUS = "Hagg Taurenbane", esES = "Hagg Taurruina", esMX = "Hagg Taurruina", ptBR = "Hagg Quebra-tauren", ruRU = "Хагг Тауребой", koKR = "하그 타우렌베인", zhCN = "哈格", zhTW = "哈格"},
+		zones = {17},
 	},
 	[5860] = {
 		classification = "Elite",
 		level = "47 - 48",
-		names = {enUS = "Twilight Dark Shaman", deDE = "Twilight-Dunkelschamane", esES = "Chamán Oscuro Crepuscular", frFR = "Chaman noir du crépuscule", ptBR = "Xamã Sombrio do Crepúsculo", ruRU = "Темный шаман из культа Сумеречного Молота", koKR = "황혼의망치단 암흑주술사", zhCN = "暮光黑暗萨满祭司", zhTW = "暮光黑暗薩滿"},
+		names = {enUS = "Twilight Dark Shaman", deDE = "Twilight-Dunkelschamane", esES = "Chamán Oscuro Crepuscular", esMX = "Chamán Oscuro Crepuscular", frFR = "Chaman noir du crépuscule", ptBR = "Xamã Sombrio do Crepúsculo", ruRU = "Темный шаман из культа Сумеречного Молота", koKR = "황혼의망치단 암흑주술사", zhCN = "暮光黑暗萨满祭司", zhTW = "暮光黑暗薩滿"},
 		zones = {51},
 	},
 	[5861] = {
 		classification = "Elite",
-		level = "47 - 49",
+		level = "48 - 49",
 		names = {enUS = "Twilight Fire Guard", deDE = "Twilight-Feuerwache", esES = "Guardia de Fuego Crepuscular", esMX = "Guardia de Fuego Crepuscular", frFR = "Gardefeu du crépuscule", ptBR = "Guarda das Chamas do Crepúsculo", ruRU = "Страж огня из культа Сумеречного Молота", koKR = "황혼의망치단 화염경비병", zhCN = "暮光火焰卫士", zhTW = "暮光火焰衛士"},
 		zones = {51},
 	},
@@ -11324,6 +12099,19 @@ rm.npcDB = {
 		names = {enUS = "Deviate Faerie Dragon", deDE = "Deviatfeendrache", esES = "Dragón férico descarriado", esMX = "Dragón feérico descarriado", frFR = "Dragon féérique déviant", ptBR = "Dragoleta Anormal", ruRU = "Загадочный волшебный дракон", koKR = "돌연변이 요정용", zhCN = "变异精灵龙", zhTW = "變異精靈龍"},
 		zones = {718},
 	},
+	[5915] = {
+		classification = "Rare Elite",
+		faction = "Alliance",
+		level = "29",
+		names = {enUS = "Brother Ravenoak", deDE = "Bruder Ravenoak", esES = "Hermano Corvoroble", esMX = "Hermano Roblecuervo", frFR = "Frère Ravenoak", ptBR = "Irmão Corvalho", ruRU = "Брат Вороний Дуб", koKR = "수사 레이븐오크", zhCN = "拉文诺克修士", zhTW = "拉文諾克修士"},
+		zones = {406},
+	},
+	[5930] = {
+		classification = "Rare Elite",
+		level = "28",
+		names = {enUS = "Sister Riven", deDE = "Schwester Sichelschwinge", esES = "Hermana Riven", esMX = "Hermana Riven", frFR = "Sœur Riven", ptBR = "Irmã Rasga", ruRU = "Сестра Терзающая", koKR = "마녀 리벤", zhCN = "瑞雯", zhTW = "瑞雯"},
+		zones = {406},
+	},
 	[5931] = {
 		classification = "Rare Elite",
 		level = "24",
@@ -11335,6 +12123,12 @@ rm.npcDB = {
 		level = "22",
 		names = {enUS = "Taskmaster Whipfang", deDE = "Zuchtmeister Whipfang", esES = "Capataz Latimillo", esMX = "Capataz Latimillo", frFR = "Sous-chef Fouettecroc", ptBR = "Capataz Presaçoite", ruRU = "Надсмотрщик Хлестоклык", koKR = "행동대장 채찍송곳니", zhCN = "工头维普弗恩", zhTW = "工頭維普弗恩"},
 		zones = {406},
+	},
+	[5935] = {
+		classification = "Rare Elite",
+		level = "37",
+		names = {enUS = "Ironeye the Invincible", deDE = "Eisenauge der Unbesiegbare", esES = "Ojohierro el Invencible", esMX = "Ojohierro el Invencible", frFR = "Ferregard l’Invincible", ptBR = "Olho-de-ferro, o Invencível", ruRU = "Железноглаз Неуязвимый", koKR = "무적의 무쇠눈바실리스크", zhCN = "不可战胜的的铁眼", zhTW = "不可戰勝的的鐵眼"},
+		zones = {400},
 	},
 	[5938] = {
 		faction = "Horde",
@@ -11378,14 +12172,29 @@ rm.npcDB = {
 		names = {enUS = "Yonada", esMX = "Ionada", ruRU = "Йонада", koKR = "요나다", zhCN = "犹纳达", zhTW = "猶納達"},
 		zones = {17},
 	},
+	[5974] = {
+		level = "45 - 46",
+		names = {enUS = "Dreadmaul Ogre", deDE = "Schreckensfelsoger", esES = "Ogro Fauzatroz", frFR = "Ogre Cognepeur", ptBR = "Ogro de Malhorrendo", ruRU = "Огр из клана Молота Ужаса", koKR = "우레망치일족 오우거", zhCN = "巨槌食人魔", zhTW = "巨槌巨魔"},
+		zones = {4},
+	},
 	[5975] = {
 		level = "46 - 47",
 		names = {enUS = "Dreadmaul Ogre Mage", deDE = "Ogermagier der Schreckensfelsoger", esES = "Mago ogro Fauzatroz", frFR = "Ogre-mage Cognepeur", ptBR = "Ogro-mago de Malhorrendo", ruRU = "Огр-маг из клана Молота Ужаса", koKR = "우레망치일족 오우거 마법사", zhCN = "巨槌食人魔法师", zhTW = "巨槌巨魔法師"},
 		zones = {4},
 	},
+	[5976] = {
+		level = "46 - 47",
+		names = {enUS = "Dreadmaul Brute", deDE = "Schläger der Schreckensfelsoger", esES = "Tosco Fauzatroz", frFR = "Brute Cognepeur", ptBR = "Brutamontes de Malhorrendo", ruRU = "Громила из клана Молота Ужаса", koKR = "우레망치일족 투사", zhCN = "巨槌蛮兵", zhTW = "巨槌蠻兵"},
+		zones = {4},
+	},
 	[5977] = {
 		level = "53 - 54",
 		names = {enUS = "Dreadmaul Mauler", deDE = "Raufer der Schreckensfelsoger", esES = "Destructor Fauzatroz", frFR = "Marteleur Cognepeur", ptBR = "Espancador de Malhorrendo", ruRU = "Изверг из клана Молота Ужаса", koKR = "우레망치일족 싸움꾼", zhCN = "巨槌战士", zhTW = "巨槌戰士"},
+		zones = {4},
+	},
+	[5978] = {
+		level = "54 - 55",
+		names = {enUS = "Dreadmaul Warlock", deDE = "Hexenmeister der Schreckensfelsoger", esES = "Brujo Fauzatroz", frFR = "Démoniste Cognepeur", ptBR = "Bruxo de Malhorrendo", ruRU = "Чернокнижник из клана Молота Ужаса", koKR = "우레망치일족 흑마법사", zhCN = "巨槌术士", zhTW = "巨槌術士"},
 		zones = {4},
 	},
 	[5981] = {
@@ -11399,13 +12208,18 @@ rm.npcDB = {
 		zones = {4},
 	},
 	[5984] = {
-		level = "44 - 46",
+		level = "45 - 46",
 		names = {enUS = "Starving Snickerfang", deDE = "Verhungernder Kicherfang", esES = "Hiena risitas hambrienta", frFR = "Raillecroc affamée", ptBR = "Rasgarrindo Faminta", ruRU = "Голодный хохотун", koKR = "굶주린 칼송곳니하이에나", zhCN = "饥饿的弯牙土狼", zhTW = "饑餓的彎牙土狼"},
 		zones = {4},
 	},
+	[5985] = {
+		level = "49 - 50",
+		names = {enUS = "Snickerfang Hyena", deDE = "Kicherfanghyäne", esES = "Hiena risitas", frFR = "Hyène Raillecroc", ptBR = "Hiena Rasgarrindo", ruRU = "Хохочущая гиена", koKR = "칼송곳니하이에나", zhCN = "弯牙土狼", zhTW = "彎牙土狼"},
+		zones = {4},
+	},
 	[5988] = {
-		level = "49 - 51",
-		names = {enUS = "Scorpok Stinger", deDE = "Skorpokstecher", esES = "Aguijonero Scorpok", frFR = "Aiguillonneur scorpok", ptBR = "Aguilhante Escorpóde", ruRU = "Скорпок-острожал", koKR = "스콜포크 독침전갈", zhCN = "厚甲毒刺蝎", zhTW = "厚甲毒刺蠍"},
+		level = "50 - 51",
+		names = {enUS = "Scorpok Stinger", deDE = "Skorpokstecher", esES = "Aguijonero Scorpok", esMX = "Aguijonero Scorpok", frFR = "Aiguillonneur scorpok", ptBR = "Aguilhante Escorpóde", ruRU = "Скорпок-острожал", koKR = "스콜포크 독침전갈", zhCN = "厚甲毒刺蝎", zhTW = "厚甲毒刺蠍"},
 		zones = {4},
 	},
 	[5990] = {
@@ -11434,6 +12248,12 @@ rm.npcDB = {
 		names = {enUS = "Nethergarde Miner", deDE = "Minenarbeiter von Nethergarde", esES = "Minero de Nethergarde", esMX = "Minero de Nethergarde", frFR = "Mineur de Rempart-du-Néant", ptBR = "Minerador de Etergarde", ruRU = "Шахтер из крепости Стражей Пустоты", koKR = "네더가드 광부", zhCN = "守望堡矿工", zhTW = "守望堡礦工"},
 		zones = {4},
 	},
+	[5998] = {
+		faction = "Alliance",
+		level = "46 - 48",
+		names = {enUS = "Nethergarde Foreman", deDE = "Großknecht von Nethergarde", esES = "Supervisor de Nethergarde", esMX = "Supervisor de Nethergarde", frFR = "Contremaître de Rempart-du-Néant", ptBR = "Encarregado de Etergarde", ruRU = "Штейгер из крепости Стражей Пустоты", koKR = "네더가드 현장감독", zhCN = "守望堡工头", zhTW = "守望堡工頭"},
+		zones = {4},
+	},
 	[6004] = {
 		level = "51 - 52",
 		names = {enUS = "Shadowsworn Cultist", deDE = "Kultist der Schattenanbeter", esES = "Fiel Sombraída", frFR = "Sectateur lige d'ombre", ptBR = "Sectário Devoto da Sombra", ruRU = "Сектант Культа Приверженцев Тени", koKR = "어둠의혈맹 이교도", zhCN = "魔誓祭司", zhTW = "魔誓祭司"},
@@ -11447,6 +12267,21 @@ rm.npcDB = {
 	[6006] = {
 		level = "52 - 53",
 		names = {enUS = "Shadowsworn Adept", deDE = "Adept der Schattenanbeter", esES = "Adepto Sombraída", frFR = "Adepte lige d'ombre", ptBR = "Adepto Devoto da Sombra", ruRU = "Адепт Культа Приверженцев Тени", koKR = "어둠의혈맹 숙련사제", zhCN = "魔誓专家", zhTW = "魔誓專家"},
+		zones = {4},
+	},
+	[6007] = {
+		level = "53 - 54",
+		names = {enUS = "Shadowsworn Enforcer", deDE = "Vollstrecker der Schattenanbeter", esES = "Déspota Sombraída", frFR = "Massacreur lige d'ombre", ptBR = "Impositor Devoto da Sombra", ruRU = "Головорез из Культа Приверженцев Тени", koKR = "어둠의혈맹 집행자", zhCN = "魔誓执行者", zhTW = "魔誓執行者"},
+		zones = {4},
+	},
+	[6008] = {
+		level = "53 - 54",
+		names = {enUS = "Shadowsworn Warlock", deDE = "Hexenmeister der Schattenanbeter", esES = "Brujo Sombraída", frFR = "Démoniste lige d'ombre", ptBR = "Bruxo Devoto da Sombra", ruRU = "Чернокнижник Культа Приверженцев Тени", koKR = "어둠의혈맹 흑마법사", zhCN = "魔誓术士", zhTW = "魔誓術士"},
+		zones = {4},
+	},
+	[6009] = {
+		level = "54 - 55",
+		names = {enUS = "Shadowsworn Dreadweaver", deDE = "Schreckenswirker der Schattenanbeter", esES = "Tejedor de Tinieblas Sombraída", frFR = "Lige d'ombre tisseur d’effroi", ptBR = "Tecemedo Devoto da Sombra", ruRU = "Страхопряд Культа Приверженцев Тени", koKR = "어둠의혈맹 공포술사", zhCN = "魔誓恐法师", zhTW = "魔誓恐法師"},
 		zones = {4},
 	},
 	[6010] = {
@@ -11465,6 +12300,11 @@ rm.npcDB = {
 		names = {enUS = "Tormus Deepforge", esES = "Tormus Forjahonda", esMX = "Tormus Forjahonda", ptBR = "Tormus Baixaforja", ruRU = "Тормус Подземная Кузня", koKR = "토르무스 딥포지", zhCN = "托姆斯·深炉", zhTW = "托姆斯·深爐"},
 		zones = {1537},
 	},
+	[6033] = {
+		level = "15 - 16",
+		names = {enUS = "Lake Frenzy", deDE = "Seefrenzy", esES = "Demente del Lago", esMX = "Furia de lago", frFR = "Furie lacustre", ptBR = "Farnesim do Lago", ruRU = "Озерная бешенка", koKR = "호수프렌지", zhCN = "洛丹米尔狂鱼", zhTW = "洛丹米爾狂魚"},
+		zones = {36, 130},
+	},
 	[6034] = {
 		faction = "Alliance",
 		level = "35",
@@ -11474,7 +12314,7 @@ rm.npcDB = {
 	[6035] = {
 		classification = "Elite",
 		level = "28 - 29",
-		names = {enUS = "Razorfen Stalker", deDE = "Pirscher von Razorfen", esES = "Acechador de Rajacieno", esMX = "Acechador de Rajacieno", frFR = "Traqueur  de Tranchebauge", ptBR = "Espreitador do Urzal", ruRU = "Ловчий из племени Иглошкурых", koKR = "가시덩굴일족 추종자", zhCN = "剃刀沼泽捕猎者", zhTW = "剃刀沼澤捕獵者"},
+		names = {enUS = "Razorfen Stalker", deDE = "Pirscher von Razorfen", esES = "Acechador Rajacieno", esMX = "Acechador de Rajacieno", frFR = "Traqueur  de Tranchebauge", ptBR = "Espreitador do Urzal", ruRU = "Ловчий из племени Иглошкурых", koKR = "가시덩굴일족 추종자", zhCN = "剃刀沼泽捕猎者", zhTW = "剃刀沼澤捕獵者"},
 		zones = {491},
 	},
 	[6068] = {
@@ -11487,10 +12327,20 @@ rm.npcDB = {
 		names = {enUS = "Maraudine Khan Guard", deDE = "Khanwache der Maraudine", esES = "Guardia Khan Maraudine", frFR = "Garde du khan maraudine", ptBR = "Guarda do Khan Maraudino", ruRU = "Охранник хана из племени Мародин", koKR = "마라우돈일족 칸 호위병", zhCN = "玛洛迪可汗保镖", zhTW = "瑪洛迪可汗保鏢"},
 		zones = {405},
 	},
+	[6070] = {
+		level = "38 - 39",
+		names = {enUS = "Maraudine Khan Advisor", deDE = "Khanberater der Maraudine", esES = "Consejero Khan Maraudine", frFR = "Conseiller du khan maraudine", ptBR = "Conselheiro do Khan Maraudino", ruRU = "Советник хана из племени Мародин", koKR = "마라우돈일족 칸 조언가", zhCN = "玛洛迪可汗顾问", zhTW = "瑪洛迪可汗顧問"},
+		zones = {405},
+	},
 	[6073] = {
 		level = "29 - 30",
 		names = {enUS = "Searing Infernal", deDE = "Sengende Höllenbestie", esES = "Infernal abrasador", esMX = "Infernal abrasador", frFR = "Infernal incendiaire", ptBR = "Infernal Abrasador", ruRU = "Опаляющий инфернал", koKR = "불타는 지옥불정령", zhCN = "灼热的地狱火", zhTW = "灼熱的地獄火"},
 		zones = {331},
+	},
+	[6093] = {
+		level = "11",
+		names = {enUS = "Dead-Tooth Jack", deDE = "Stumpfzahn Jack", esES = "Jack Dentomuerto", esMX = "Jack Dentomuerto", frFR = "Jack Dent-Morte", ptBR = "Diogo Dente-Podre", ruRU = "Джек Мертвозуб", koKR = "썩은니 잭", zhCN = "蛀牙杰克", zhTW = "蛀牙傑克"},
+		zones = {12},
 	},
 	[6094] = {
 		faction = "Alliance",
@@ -11504,6 +12354,11 @@ rm.npcDB = {
 		names = {enUS = "Azuregos", ruRU = "Азурегос", koKR = "아주어고스", zhCN = "艾索雷葛斯", zhTW = "艾索雷葛斯"},
 		zones = {16, 15532},
 	},
+	[6115] = {
+		level = "29 - 30",
+		names = {enUS = "Felguard", deDE = "Teufelswache", esES = "Guardia maldito", esMX = "Guardia vil", frFR = "Gangregarde", ptBR = "Guarda Vil", ruRU = "Страж Скверны", koKR = "지옥수호병", zhCN = "恶魔守卫", zhTW = "惡魔守衛"},
+		zones = {331},
+	},
 	[6116] = {
 		level = "45 - 46",
 		names = {enUS = "Highborne Apparition", deDE = "Erscheinung einer Hochgeborenen", esES = "Aparición de Altonato", esMX = "Aparecida Altonato", frFR = "Apparition bien-née", ptBR = "Aparição Altaneira", ruRU = "Тень высокорожденной", koKR = "명가의 유령", zhCN = "上层精灵的幻影", zhTW = "精靈貴族的幻影"},
@@ -11512,6 +12367,12 @@ rm.npcDB = {
 	[6117] = {
 		level = "46 - 47",
 		names = {enUS = "Highborne Lichling", deDE = "Lichling eines Hochgeborenen", esES = "Exanimato Altonato", esMX = "Exanimato Altonato", frFR = "Jeune liche bien-née", ptBR = "Sub-lich Altaneiro", ruRU = "Призрак высокорожденного", koKR = "명가의 망령", zhCN = "上层精灵鬼巫", zhTW = "精靈貴族鬼巫"},
+		zones = {16},
+	},
+	[6118] = {
+		classification = "Rare",
+		level = "48",
+		names = {enUS = "Varo'then's Ghost", deDE = "Varo'thens Geist", esES = "Fantasma de Varo'then", esMX = "Fantasma de Varo'then", frFR = "Fantôme de Varo'then", ptBR = "Fantasma de Varo'then", ruRU = "Привидение Варо'тена", koKR = "바로덴의 유령발늑대", zhCN = "瓦罗森的幽灵", zhTW = "瓦羅森的幽靈"},
 		zones = {16},
 	},
 	[6123] = {
@@ -11542,7 +12403,7 @@ rm.npcDB = {
 	[6131] = {
 		classification = "Elite",
 		level = "51 - 52",
-		names = {enUS = "Draconic Mageweaver", deDE = "Drachischer Magiewirker", esES = "Tejemagia dracónico", frFR = "Tisse-magie draconique", ptBR = "Magitramante Dracônico", ruRU = "Драконья чаровязка", koKR = "용혈족 마술사", zhCN = "龙人施法者", zhTW = "龍人施法者"},
+		names = {enUS = "Draconic Mageweaver", deDE = "Drachischer Magiewirker", esES = "Tejemagia dracónico", esMX = "Tejemagia dracónico", frFR = "Tisse-magie draconique", ptBR = "Magitramante Dracônico", ruRU = "Драконья чаровязка", koKR = "용혈족 마술사", zhCN = "龙人施法者", zhTW = "龍人施法者"},
 		zones = {16},
 	},
 	[6132] = {
@@ -11551,11 +12412,39 @@ rm.npcDB = {
 		names = {enUS = "Razorfen Servitor", deDE = "Bediensteter von Razorfen", esES = "Servidor de Rajacieno", esMX = "Servidor de Rajacieno", frFR = "Serviteur de Tranchebauge", ptBR = "Servidor do Urzal", ruRU = "Служитель племени Иглошкурых", koKR = "가시덩굴일족 하수인", zhCN = "剃刀沼泽仆从", zhTW = "剃刀沼澤僕從"},
 		zones = {17},
 	},
+	[6137] = {
+		level = "54 - 55",
+		names = {enUS = "Arkkoran Pincer", deDE = "Arkkoranzange", esES = "Tenazario Arkkoran", frFR = "Pinceur Arkkoran", ptBR = "Tenaz Arkkoran", ruRU = "Аркоранский клешневик", koKR = "뾰족뿔 아크코란마크루라", zhCN = "亚考兰巨钳龙虾人", zhTW = "亞考蘭巨鉗龍蝦人"},
+		zones = {16},
+	},
+	[6138] = {
+		level = "54 - 55",
+		names = {enUS = "Arkkoran Oracle", deDE = "Arkkoranorakel", esES = "Oráculo Arkkoran", frFR = "Oracle Arkkoran", ptBR = "Oráculo Arkkoran", ruRU = "Аркоранский оракул", koKR = "아크코란멀록 점쟁이", zhCN = "亚考兰智者", zhTW = "阿克蘭智者"},
+		zones = {16},
+	},
+	[6144] = {
+		classification = "Elite",
+		level = "54 - 55",
+		names = {enUS = "Son of Arkkoroc", deDE = "Arkkorocs Sohn", esES = "Hijo de Arkkoroc", frFR = "Fils d’Arkkoroc", ptBR = "Filho de Arkkoroc", ruRU = "Сын Арккороса", koKR = "아크코로크의 후예", zhCN = "亚考罗克之子", zhTW = "亞考羅克之子"},
+		zones = {16},
+	},
+	[6146] = {
+		classification = "Elite",
+		level = "54 - 62",
+		names = {enUS = "Cliff Breaker", deDE = "Klippenbrecher", esES = "Rompedor del risco", frFR = "Brise-falaises", ptBR = "Rachador do Penhasco", ruRU = "Скальный разрушитель", koKR = "우레절벽거인", zhCN = "峭壁击碎者", zhTW = "峭壁擊碎者"},
+		zones = {16, 15532},
+	},
 	[6147] = {
 		classification = "Elite",
 		level = "53 - 62",
 		names = {enUS = "Cliff Thunderer", deDE = "Klippendonnerer", esES = "Tronarisco", frFR = "Foudroyeur des falaises", ptBR = "Trovejador do Penhasco", ruRU = "Скальный рокотун", koKR = "천둥절벽거인", zhCN = "峭壁咆哮者", zhTW = "峭壁咆哮者"},
-		zones = {16, 15532},
+		zones = {16},
+	},
+	[6148] = {
+		classification = "Elite",
+		level = "52 - 53",
+		names = {enUS = "Cliff Walker", deDE = "Klippengänger", esES = "Caminarisco", frFR = "Marcheur des falaises", ptBR = "Andarilho do Penhasco", ruRU = "Скалоход", koKR = "절벽거인", zhCN = "峭壁行者", zhTW = "峭壁行者"},
+		zones = {16},
 	},
 	[6168] = {
 		classification = "Elite",
@@ -11565,13 +12454,18 @@ rm.npcDB = {
 	},
 	[6170] = {
 		level = "32",
-		names = {enUS = "Gutspill", frFR = "Videssac", ptBR = "Espirratripa", ruRU = "Кишкодер", koKR = "거트스필", zhCN = "加特斯比尔", zhTW = "加特斯比爾"},
+		names = {enUS = "Gutspill", esMX = "Agallas", frFR = "Videssac", ptBR = "Espirratripa", ruRU = "Кишкодер", koKR = "거트스필", zhCN = "加特斯比尔", zhTW = "加特斯比爾"},
 		zones = {10},
 	},
 	[6180] = {
 		level = "17 - 18",
-		names = {enUS = "Defias Raider", deDE = "Räuber der Defias", esES = "Asaltante Defias", frFR = "Ecumeur défias", ptBR = "Saqueador Défias", ruRU = "Налетчик из Братства Справедливости", koKR = "데피아즈단 공격대원", zhCN = "迪菲亚袭击者", zhTW = "迪菲亞襲擊者"},
+		names = {enUS = "Defias Raider", deDE = "Räuber der Defias", esES = "Asaltante Defias", esMX = "Asaltante Defias", frFR = "Ecumeur défias", ptBR = "Saqueador Défias", ruRU = "Налетчик из Братства Справедливости", koKR = "데피아즈단 공격대원", zhCN = "迪菲亚袭击者", zhTW = "迪菲亞襲擊者"},
 		zones = {40},
+	},
+	[6190] = {
+		level = "46 - 47",
+		names = {enUS = "Spitelash Warrior", deDE = "Krieger der Grollflossen", esES = "Guerrera Látigo de Ira", esMX = "Guerrero Látigo de Ira", frFR = "Guerrier Fouette-bile", ptBR = "Guerreiro Iralisca", ruRU = "Воин из клана Бича Злобы", koKR = "원한의꼬리일족 전사", zhCN = "恶鞭战士", zhTW = "惡鞭戰士"},
+		zones = {16},
 	},
 	[6193] = {
 		level = "47 - 48",
@@ -11610,7 +12504,7 @@ rm.npcDB = {
 	},
 	[6201] = {
 		level = "51 - 53",
-		names = {enUS = "Legashi Rogue", deDE = "Schurke der Legashi", esES = "Pícaro Legashi", frFR = "Voleur Legashi", ptBR = "Ladino Legashi", ruRU = "Разбойник из племени Легаши", koKR = "레가쉬 도적", zhCN = "雷加斯潜行者", zhTW = "雷加斯盜賊"},
+		names = {enUS = "Legashi Rogue", deDE = "Schurke der Legashi", esES = "Pícaro Legashi", esMX = "Pícaro Legashi", frFR = "Voleur Legashi", ptBR = "Ladino Legashi", ruRU = "Разбойник из племени Легаши", koKR = "레가쉬 도적", zhCN = "雷加斯潜行者", zhTW = "雷加斯盜賊"},
 		zones = {16},
 	},
 	[6202] = {
@@ -11621,102 +12515,102 @@ rm.npcDB = {
 	[6206] = {
 		classification = "Elite",
 		level = "25 - 40",
-		names = {enUS = "Caverndeep Burrower", deDE = "Einbuddler der Tiefentroggs", esES = "Hurgador Cueva Honda", frFR = "Creuseur des Basses-cavernes", ptBR = "Entocador de Furnafunda", ruRU = "Землеглот из пещерных глубин", koKR = "깊은굴일족 땅꾼", zhCN = "洞窟穴居者", zhTW = "洞窟穴居者"},
+		names = {enUS = "Caverndeep Burrower", deDE = "Einbuddler der Tiefentroggs", esES = "Hurgador Cueva Honda", esMX = "Perforador Cueva Honda", frFR = "Creuseur des Basses-cavernes", ptBR = "Entocador de Furnafunda", ruRU = "Землеглот из пещерных глубин", koKR = "깊은굴일족 땅꾼", zhCN = "洞窟穴居者", zhTW = "洞窟穴居者"},
 		zones = {721},
 	},
 	[6207] = {
 		level = "25 - 40",
-		names = {enUS = "Caverndeep Ambusher", deDE = "Wegelagerer der Tiefentroggs", esES = "Emboscador Cueva Honda", frFR = "Embusqué des Basses-cavernes", ptBR = "Emboscador de Furnafunda", ruRU = "Душитель из пещерных глубин", koKR = "깊은굴일족 복병", zhCN = "洞窟伏击者", zhTW = "洞窟伏擊者"},
+		names = {enUS = "Caverndeep Ambusher", deDE = "Wegelagerer der Tiefentroggs", esES = "Emboscador Cueva Honda", esMX = "Emboscador Cueva Honda", frFR = "Embusqué des Basses-cavernes", ptBR = "Emboscador de Furnafunda", ruRU = "Душитель из пещерных глубин", koKR = "깊은굴일족 복병", zhCN = "洞窟伏击者", zhTW = "洞窟伏擊者"},
 		zones = {721},
 	},
 	[6208] = {
 		classification = "Elite",
 		level = "25 - 26",
-		names = {enUS = "Caverndeep Invader", deDE = "Eindringling der Tiefentroggs", esES = "Invasor Cueva Honda", frFR = "Envahisseur des Basses-cavernes", ptBR = "Invasor de Furnafunda", ruRU = "Захватчик из пещерных глубин", koKR = "깊은굴일족 침략꾼", zhCN = "洞窟入侵者", zhTW = "洞窟入侵者"},
+		names = {enUS = "Caverndeep Invader", deDE = "Eindringling der Tiefentroggs", esES = "Invasor Cueva Honda", esMX = "Invasor Cueva Honda", frFR = "Envahisseur des Basses-cavernes", ptBR = "Invasor de Furnafunda", ruRU = "Захватчик из пещерных глубин", koKR = "깊은굴일족 침략꾼", zhCN = "洞窟入侵者", zhTW = "洞窟入侵者"},
 	},
 	[6210] = {
 		classification = "Elite",
 		level = "24 - 25",
-		names = {enUS = "Caverndeep Pillager", deDE = "Plünderer der Tiefentroggs", esES = "Saqueador Cueva Honda", frFR = "Pilleur des Basses-cavernes", ptBR = "Pilhador de Furnafunda", ruRU = "Погромщик из племени Пещерных Глубин", koKR = "깊은굴일족 강탈꾼", zhCN = "洞窟抢劫者", zhTW = "洞窟搶劫者"},
+		names = {enUS = "Caverndeep Pillager", deDE = "Plünderer der Tiefentroggs", esES = "Saqueador Cueva Honda", esMX = "Saqueador Cueva Honda", frFR = "Pilleur des Basses-cavernes", ptBR = "Pilhador de Furnafunda", ruRU = "Погромщик из племени Пещерных Глубин", koKR = "깊은굴일족 강탈꾼", zhCN = "洞窟抢劫者", zhTW = "洞窟搶劫者"},
 	},
 	[6211] = {
 		classification = "Elite",
 		level = "27 - 40",
-		names = {enUS = "Caverndeep Reaver", deDE = "Häscher der Tiefentroggs", esES = "Atracador Cueva Honda", frFR = "Ravageur des Basses-cavernes", ptBR = "Aniquilador de Furnafunda", ruRU = "Разоритель из пещерных глубин", koKR = "깊은굴일족 약탈꾼", zhCN = "洞窟劫掠者", zhTW = "洞窟劫掠者"},
+		names = {enUS = "Caverndeep Reaver", deDE = "Häscher der Tiefentroggs", esES = "Atracador Cueva Honda", esMX = "Atracador Cueva Honda", frFR = "Ravageur des Basses-cavernes", ptBR = "Aniquilador de Furnafunda", ruRU = "Разоритель из пещерных глубин", koKR = "깊은굴일족 약탈꾼", zhCN = "洞窟劫掠者", zhTW = "洞窟劫掠者"},
 		zones = {721},
 	},
 	[6212] = {
 		classification = "Elite",
 		level = "32 - 41",
-		names = {enUS = "Dark Iron Agent", deDE = "Agent der Dunkeleisenzwerge", esES = "Agente Hierro Negro", frFR = "Agent Sombrefer", ptBR = "Agente Ferro Negro", ruRU = "Посланник из клана Черного Железа", koKR = "검은무쇠단 첩보원", zhCN = "黑铁密探", zhTW = "黑鐵密探"},
+		names = {enUS = "Dark Iron Agent", deDE = "Agent der Dunkeleisenzwerge", esES = "Agente Hierro Negro", esMX = "Agente Hierro Negro", frFR = "Agent Sombrefer", ptBR = "Agente Ferro Negro", ruRU = "Посланник из клана Черного Железа", koKR = "검은무쇠 첩보원", zhCN = "黑铁密探", zhTW = "黑鐵密探"},
 		zones = {721},
 	},
 	[6213] = {
 		classification = "Elite",
 		level = "24 - 26",
-		names = {enUS = "Irradiated Invader", deDE = "Bestrahlter Eindringling", esES = "Invasor irradiado", frFR = "Envahisseur irradié", ptBR = "Invasor Irradiado", ruRU = "Облученный захватчик", koKR = "오염된 침략꾼", zhCN = "辐射入侵者", zhTW = "輻射入侵者"},
+		names = {enUS = "Irradiated Invader", deDE = "Bestrahlter Eindringling", esES = "Invasor irradiado", esMX = "Invasor irradiado", frFR = "Envahisseur irradié", ptBR = "Invasor Irradiado", ruRU = "Облученный захватчик", koKR = "오염된 침략꾼", zhCN = "辐射入侵者", zhTW = "輻射入侵者"},
 	},
 	[6215] = {
 		classification = "Elite",
 		level = "30",
-		names = {enUS = "Chomper", deDE = "Mümmler", esES = "Mastic", frFR = "Mâchouilleur", ptBR = "Mastigus", ruRU = "Чавккер", koKR = "강철이빨 바실리스크", zhCN = "咀嚼者", zhTW = "咀嚼者"},
+		names = {enUS = "Chomper", deDE = "Mümmler", esES = "Mastic", esMX = "Mastic", frFR = "Mâchouilleur", ptBR = "Mastigus", ruRU = "Чавккер", koKR = "강철이빨", zhCN = "咀嚼者", zhTW = "咀嚼者"},
 		zones = {721},
 	},
 	[6218] = {
 		classification = "Elite",
 		level = "27 - 40",
-		names = {enUS = "Irradiated Slime", deDE = "Bestrahlter Brühschleimer", esES = "Babosa irradiada", frFR = "Gelée irradiée", ptBR = "Visgo Irradiado", ruRU = "Облученная слизь", koKR = "방사능 진흙괴물", zhCN = "辐射泥浆怪", zhTW = "輻射泥漿怪"},
+		names = {enUS = "Irradiated Slime", deDE = "Bestrahlter Brühschleimer", esES = "Babosa irradiada", esMX = "Babosa irradiada", frFR = "Gelée irradiée", ptBR = "Visgo Irradiado", ruRU = "Облученная слизь", koKR = "방사능 진흙괴물", zhCN = "辐射泥浆怪", zhTW = "輻射泥漿怪"},
 		zones = {721},
 	},
 	[6219] = {
 		classification = "Elite",
 		level = "28 - 40",
-		names = {enUS = "Corrosive Lurker", deDE = "Ätzender Lauerer", esES = "Rondador corrosivo", frFR = "Rôdeur corrosif", ptBR = "Tocaieiro Corrosivo", ruRU = "Едкий скрытень", koKR = "부식성 녹괴물", zhCN = "酸性潜伏者", zhTW = "酸性潛伏者"},
+		names = {enUS = "Corrosive Lurker", deDE = "Ätzender Lauerer", esES = "Rondador corrosivo", esMX = "Rondador corrosivo", frFR = "Rôdeur corrosif", ptBR = "Tocaieiro Corrosivo", ruRU = "Едкий скрытень", koKR = "부식성 녹괴물", zhCN = "酸性潜伏者", zhTW = "酸性潛伏者"},
 		zones = {721},
 	},
 	[6220] = {
 		classification = "Elite",
 		level = "28 - 40",
-		names = {enUS = "Irradiated Horror", deDE = "Bestrahlter Schrecken", esES = "Horror irradiado", frFR = "Horreur irradiée", ptBR = "Horror Irradiado", ruRU = "Облученный ужас", koKR = "오염된 폐기물", zhCN = "辐射水元素", zhTW = "輻射水元素"},
+		names = {enUS = "Irradiated Horror", deDE = "Bestrahlter Schrecken", esES = "Horror irradiado", esMX = "Horror irradiado", frFR = "Horreur irradiée", ptBR = "Horror Irradiado", ruRU = "Облученный ужас", koKR = "오염된 폐기물", zhCN = "辐射水元素", zhTW = "輻射水元素"},
 		zones = {721},
 	},
 	[6221] = {
 		level = "24 - 25",
-		names = {enUS = "Addled Leper", deDE = "Verwirrter Aussätziger", esES = "Paria loco", frFR = "Lépreux perturbé", ptBR = "Leproso Atordoado", ruRU = "Злобный лепрогном", koKR = "정신이상의 오염된 노움", zhCN = "混乱的麻疯侏儒", zhTW = "混亂的麻瘋地精"},
+		names = {enUS = "Addled Leper", deDE = "Verwirrter Aussätziger", esES = "Paria loco", esMX = "Paria loco", frFR = "Lépreux perturbé", ptBR = "Leproso Atordoado", ruRU = "Злобный лепрогном", koKR = "정신이상의 오염된 노움", zhCN = "混乱的麻疯侏儒", zhTW = "混亂的麻瘋地精"},
 		zones = {1},
 	},
 	[6222] = {
 		level = "29 - 41",
-		names = {enUS = "Leprous Technician", deDE = "Aussätziger Techniker", esES = "Técnico leproso", frFR = "Technicien lépreux", ptBR = "Técnico Leproso", ruRU = "Прокаженный техник", koKR = "오염된 노움 기술병", zhCN = "麻疯技师", zhTW = "麻瘋技師"},
+		names = {enUS = "Leprous Technician", deDE = "Aussätziger Techniker", esES = "Técnico leproso", esMX = "Técnico leproso", frFR = "Technicien lépreux", ptBR = "Técnico Leproso", ruRU = "Прокаженный техник", koKR = "오염된 노움 기술병", zhCN = "麻疯技师", zhTW = "麻瘋技師"},
 		zones = {721},
 	},
 	[6223] = {
 		classification = "Elite",
 		level = "28 - 40",
-		names = {enUS = "Leprous Defender", deDE = "Aussätziger Verteidiger", esES = "Defensor leproso", frFR = "Défenseur lépreux", ptBR = "Defensor Leproso", ruRU = "Прокаженный защитник", koKR = "오염된 노움 수호병", zhCN = "麻疯防御者", zhTW = "麻瘋防禦者"},
+		names = {enUS = "Leprous Defender", deDE = "Aussätziger Verteidiger", esES = "Defensor leproso", esMX = "Defensor leproso", frFR = "Défenseur lépreux", ptBR = "Defensor Leproso", ruRU = "Прокаженный защитник", koKR = "오염된 노움 수호병", zhCN = "麻疯防御者", zhTW = "麻瘋防衛者"},
 		zones = {721},
 	},
 	[6224] = {
 		level = "29 - 41",
-		names = {enUS = "Leprous Machinesmith", deDE = "Aussätziger Maschinenschmied", esES = "Maquinista leproso", frFR = "Forgeur de machines lépreux", ptBR = "Mecanista Leproso", ruRU = "Прокаженный машиностроитель", koKR = "오염된 노움 기계공", zhCN = "麻疯机械师", zhTW = "麻瘋機械師"},
+		names = {enUS = "Leprous Machinesmith", deDE = "Aussätziger Maschinenschmied", esES = "Maquinista leproso", esMX = "Maquinista leproso", frFR = "Forgeur de machines lépreux", ptBR = "Mecanista Leproso", ruRU = "Прокаженный машиностроитель", koKR = "오염된 노움 기계공", zhCN = "麻疯机械师", zhTW = "麻瘋機械師"},
 		zones = {721},
 	},
 	[6225] = {
 		classification = "Elite",
-		level = "29 - 41",
-		names = {enUS = "Mechano-Tank", deDE = "Mechanopanzer", esES = "Mecanotanque", frFR = "Mécano-Tank", ptBR = "Mecanotanque", ruRU = "Механотанк", koKR = "기계화 보행전차", zhCN = "步行坦克", zhTW = "步行坦克"},
+		level = "29 - 30",
+		names = {enUS = "Mechano-Tank", deDE = "Mechanopanzer", esES = "Mecanotanque", esMX = "Mecanotanque", frFR = "Mécano-Tank", ptBR = "Mecanotanque", ruRU = "Механотанк", koKR = "기계화 보행전차", zhCN = "步行坦克", zhTW = "步行坦克"},
 		zones = {721},
 	},
 	[6226] = {
 		classification = "Elite",
 		level = "30 - 41",
-		names = {enUS = "Mechano-Flamewalker", deDE = "Mechanoflammenwandler", esES = "Caminallamas mecanizado", frFR = "Mécano-Brûleur", ptBR = "Mecano-Fogâmbulo", ruRU = "Механический пламеход", koKR = "기계화 화염보행전차", zhCN = "机械烈焰行者", zhTW = "機械烈焰行者"},
+		names = {enUS = "Mechano-Flamewalker", deDE = "Mechanoflammenwandler", esES = "Caminallamas mecanizado", esMX = "Caminallamas mecanizado", frFR = "Mécano-Brûleur", ptBR = "Mecano-Fogâmbulo", ruRU = "Механический пламеход", koKR = "기계화 화염보행전차", zhCN = "机械烈焰行者", zhTW = "機械烈焰行者"},
 		zones = {721},
 	},
 	[6227] = {
 		classification = "Elite",
 		level = "31 - 41",
-		names = {enUS = "Mechano-Frostwalker", deDE = "Mechanofrostwandler", esES = "Caminaescarcha mecanizado", frFR = "Mécano-Glaceur", ptBR = "Mecano-Gelâmbulo", ruRU = "Механический ледоступ", koKR = "기계화 냉기보행전차", zhCN = "机械冰霜行者", zhTW = "機械冰霜行者"},
+		names = {enUS = "Mechano-Frostwalker", deDE = "Mechanofrostwandler", esES = "Caminaescarcha mecanizado", esMX = "Caminaescarcha mecanizado", frFR = "Mécano-Glaceur", ptBR = "Mecano-Gelâmbulo", ruRU = "Механический ледоступ", koKR = "기계화 냉기보행전차", zhCN = "机械冰霜行者", zhTW = "機械冰霜行者"},
 		zones = {721},
 	},
 	[6228] = {
@@ -11728,42 +12622,42 @@ rm.npcDB = {
 	[6229] = {
 		classification = "Elite",
 		level = "32",
-		names = {enUS = "Crowd Pummeler 9-60", deDE = "Meuteverprügler 9-60", esES = "Gopleamasa 9-60", frFR = "Faucheur de foule 9-60", ptBR = "Espanca-gente 9-60", ruRU = "Толпогон 9-60", koKR = "고철 압축기 9-60", zhCN = "群体打击者9-60", zhTW = "群體打擊者9-60"},
+		names = {enUS = "Crowd Pummeler 9-60", deDE = "Meuteverprügler 9-60", esES = "Golpeamasa 9-60", esMX = "Golpeamasa 9-60", frFR = "Faucheur de foule 9-60", ptBR = "Espanca-gente 9-60", ruRU = "Толпогон 9-60", koKR = "고철 압축기 9-60", zhCN = "群体打击者9-60", zhTW = "群體打擊者9-60"},
 		zones = {721},
 	},
 	[6230] = {
 		classification = "Elite",
 		level = "30 - 41",
-		names = {enUS = "Peacekeeper Security Suit", deDE = "Friedensbewahrer-Sicherheitsanzug", esES = "Traje de seguridad de Pacificador", frFR = "Tenue de maintien de l'ordre", ptBR = "Armadura de Segurança do Pacificador", ruRU = "Защитный скафандр миротворца", koKR = "평화감시단 방사능처리반", zhCN = "动力保安装甲", zhTW = "動力保安裝甲"},
+		names = {enUS = "Peacekeeper Security Suit", deDE = "Friedensbewahrer-Sicherheitsanzug", esES = "Traje de seguridad de Pacificador", esMX = "Traje de seguridad de Pacificador", frFR = "Tenue de maintien de l'ordre", ptBR = "Armadura de Segurança do Pacificador", ruRU = "Защитный скафандр миротворца", koKR = "평화감시단 방사능처리반", zhCN = "动力保安装甲", zhTW = "動力保安裝甲"},
 		zones = {721},
 	},
 	[6231] = {
 		classification = "Elite",
 		level = "26",
-		names = {enUS = "Techbot", esES = "Tecnobot", ptBR = "Tecnobô", ruRU = "Техбот", koKR = "첨단로봇", zhCN = "尖端机器人", zhTW = "尖端機器人"},
+		names = {enUS = "Techbot", esES = "Tecnobot", esMX = "Tecnobot", ptBR = "Tecnobô", ruRU = "Техбот", koKR = "첨단로봇", zhCN = "尖端机器人", zhTW = "尖端機器人"},
 	},
 	[6232] = {
 		classification = "Elite",
 		level = "32 - 41",
-		names = {enUS = "Arcane Nullifier X-21", deDE = "Arkaner Nullifizierer X-21", esES = "Nulificador X21 Arcano", frFR = "Annulateur d’Arcane X-21", ptBR = "Nulificador Arcano X-21", ruRU = "Волшебный обнулятор X-21", koKR = "자동화 마력제거기 X-21", zhCN = "施法者克星X-21", zhTW = "施法者剋星X-21"},
+		names = {enUS = "Arcane Nullifier X-21", deDE = "Arkaner Nullifizierer X-21", esES = "Nulificador X21 Arcano", esMX = "Nulificador Arcano X-21", frFR = "Annulateur d’Arcane X-21", ptBR = "Nulificador Arcano X-21", ruRU = "Волшебный обнулятор X-21", koKR = "자동화 마력제거기 X-21", zhCN = "施法者克星X-21", zhTW = "施法者剋星X-21"},
 		zones = {721},
 	},
 	[6233] = {
 		classification = "Elite",
 		level = "28 - 40",
-		names = {enUS = "Mechanized Sentry", deDE = "Mechanischer Wachposten", esES = "Argos mecanizado", frFR = "Sentinelle mécanique", ptBR = "Sentinela Mecanoide", ruRU = "Механический караульный", koKR = "기계화 보초병", zhCN = "机械哨兵", zhTW = "機械哨兵"},
+		names = {enUS = "Mechanized Sentry", deDE = "Mechanischer Wachposten", esES = "Argos mecanizado", esMX = "Avizor mecanizado", frFR = "Sentinelle mécanique", ptBR = "Sentinela Mecanoide", ruRU = "Механический караульный", koKR = "기계화 보초병", zhCN = "机械哨兵", zhTW = "機械哨兵"},
 		zones = {721},
 	},
 	[6234] = {
 		classification = "Elite",
 		level = "31 - 41",
-		names = {enUS = "Mechanized Guardian", deDE = "Mechanischer Wächter", esES = "Guardián mecanizado", frFR = "Gardien mécanique", ptBR = "Guardião Mecanoide", ruRU = "Механический страж", koKR = "기계화 수호병", zhCN = "机械守护者", zhTW = "機械守護者"},
+		names = {enUS = "Mechanized Guardian", deDE = "Mechanischer Wächter", esES = "Guardián mecanizado", esMX = "Guardián mecanizado", frFR = "Gardien mécanique", ptBR = "Guardião Mecanoide", ruRU = "Механический страж", koKR = "기계화 수호병", zhCN = "机械守护者", zhTW = "機械守護者"},
 		zones = {721},
 	},
 	[6235] = {
 		classification = "Elite",
 		level = "32",
-		names = {enUS = "Electrocutioner 6000", deDE = "Elektrokutor 6000", esES = "Electrocutor 6000", frFR = "Electrocuteur 6000", ptBR = "Eletrocutor 6000", ruRU = "Электрошокер 6000", koKR = "기계화 문지기 6000", zhCN = "电刑器6000型", zhTW = "電刑器6000型"},
+		names = {enUS = "Electrocutioner 6000", deDE = "Elektrokutor 6000", esES = "Electrocutor 6000", esMX = "Electrocutor 6000", frFR = "Electrocuteur 6000", ptBR = "Eletrocutor 6000", ruRU = "Электрошокер 6000", koKR = "기계화 문지기 6000", zhCN = "电刑器6000型", zhTW = "電刑器6000型"},
 		zones = {721},
 	},
 	[6243] = {
@@ -11841,12 +12735,37 @@ rm.npcDB = {
 	[6329] = {
 		classification = "Elite",
 		level = "25 - 40",
-		names = {enUS = "Irradiated Pillager", deDE = "Bestrahlter Plünderer", esES = "Saqueador irradiado", frFR = "Pilleur irradié", ptBR = "Pilhador Irradiado", ruRU = "Облученный погромщик", koKR = "오염된 약탈자", zhCN = "辐射抢劫者", zhTW = "輻射搶劫者"},
+		names = {enUS = "Irradiated Pillager", deDE = "Bestrahlter Plünderer", esES = "Saqueador irradiado", esMX = "Saqueador irradiado", frFR = "Pilleur irradié", ptBR = "Pilhador Irradiado", ruRU = "Облученный погромщик", koKR = "오염된 약탈자", zhCN = "辐射抢劫者", zhTW = "輻射搶劫者"},
 		zones = {721},
+	},
+	[6348] = {
+		level = "52 - 53",
+		names = {enUS = "Wavethrasher", deDE = "Wellenhauer", esES = "Vándalo marino", frFR = "Vandale des flots", ptBR = "Fura-ondas", ruRU = "Волношлеп", koKR = "폭풍히드라", zhCN = "碎浪多头怪", zhTW = "碎浪多頭怪"},
+		zones = {16},
+	},
+	[6350] = {
+		level = "54 - 55",
+		names = {enUS = "Makrinni Razorclaw", deDE = "Makrinniklingenklaue", esES = "Zarpador Makrinni", frFR = "Pince-tranchante Makrinni", ptBR = "Garraguda Makrinni", ruRU = "Макринни-острощип", koKR = "칼날집게 마크리니마크루라", zhCN = "玛科尼锐爪龙虾人", zhTW = "瑪科尼銳爪龍蝦人"},
+		zones = {16},
 	},
 	[6372] = {
 		level = "50 - 51",
 		names = {enUS = "Makrinni Snapclaw", deDE = "Makrinnischnappklaue", esES = "Quebrador Makrinni", esMX = "Quebrador Makrinni", frFR = "Claque-pinces Makrinni", ptBR = "Estalagarra Makrinni", ruRU = "Макринни-клешнехват", koKR = "집게발 마크리니마크루라", zhCN = "玛科尼巨爪龙虾人", zhTW = "瑪科尼巨爪龍蝦人"},
+		zones = {16},
+	},
+	[6375] = {
+		level = "46 - 48",
+		names = {enUS = "Thunderhead Hippogryph", deDE = "Donnerkopfhippogryph", esES = "Hipogrifo Tronatesta", esMX = "Hipogrifo Tronatesta", frFR = "Hippogryphe Tête-tonnerre", ptBR = "Hipogrifo Cabeça-de-trovão", ruRU = "Громоголовый гиппогриф", koKR = "천둥뿔 히포그리프", zhCN = "雷首角鹰兽", zhTW = "雷首角鷹獸"},
+		zones = {16},
+	},
+	[6377] = {
+		level = "48 - 50",
+		names = {enUS = "Thunderhead Stagwing", deDE = "Donnerkopfflügler", esES = "Alacervo Tormentesta", esMX = "Alacervo Tronatesta", frFR = "Cerf ailé Tête-tonnerre", ptBR = "Cervalado Cabeça-de-trovão", ruRU = "Громоголовый крылень", koKR = "날개발굽 천둥뿔 히포그리프", zhCN = "雷首翼鹿", zhTW = "雷首翼鹿"},
+		zones = {16},
+	},
+	[6378] = {
+		level = "50 - 52",
+		names = {enUS = "Thunderhead Skystormer", deDE = "Donnerkopfhimmelsstürmer", esES = "Tormento Tormentesta", esMX = "Asaltacielo Tronatesta", frFR = "Tempêtueux Tête-tonnerre", ptBR = "Atacacéu Cabeça-de-trovão", ruRU = "Громоголовый крыловоин", koKR = "갈퀴발톱 천둥뿔 히포그리프", zhCN = "雷首天鸣者", zhTW = "雷首天鳴者"},
 		zones = {16},
 	},
 	[6387] = {
@@ -11866,19 +12785,26 @@ rm.npcDB = {
 		classification = "Elite",
 		faction = "Alliance",
 		level = "29 - 41",
-		names = {enUS = "Holdout Medic", deDE = "Bastionssanitäter", esES = "Médico Negador", frFR = "Infirmier du Hangar", ptBR = "Médico do Hangar", ruRU = "Медик зоны", koKR = "저항군 의무병", zhCN = "躲起来的医师", zhTW = "躲起來的醫師"},
+		names = {enUS = "Holdout Medic", deDE = "Bastionssanitäter", esES = "Médico Negador", esMX = "Médico resistente", frFR = "Infirmier du Hangar", ptBR = "Médico do Hangar", ruRU = "Медик зоны", koKR = "저항군 의무병", zhCN = "躲起来的医师", zhTW = "躲起來的醫師"},
+		zones = {721},
+	},
+	[6407] = {
+		classification = "Elite",
+		faction = "Alliance",
+		level = "29 - 41",
+		names = {enUS = "Holdout Technician", deDE = "Bastionstechniker", esES = "Técnico Negador", esMX = "Técnico resistente", frFR = "Technicien du Hangar", ptBR = "Técnico do Hangar", ruRU = "Техник зоны", koKR = "저항군 기술병", zhCN = "躲起来的技师", zhTW = "躲起來的技師"},
 		zones = {721},
 	},
 	[6426] = {
 		classification = "Elite",
 		level = "31 - 33",
-		names = {enUS = "Anguished Dead", deDE = "Gequälter Toter", esES = "Muerto angustioso", frFR = "Mort angoissé", ptBR = "Morto Agonizante", ruRU = "Тоскующий мертвец", koKR = "고통받는 망자", zhCN = "痛苦的死者", zhTW = "痛苦的死者"},
+		names = {enUS = "Anguished Dead", deDE = "Gequälter Toter", esES = "Muerto angustioso", esMX = "Muerto angustiado", frFR = "Mort angoissé", ptBR = "Morto Agonizante", ruRU = "Тоскующий мертвец", koKR = "고통받는 망자", zhCN = "痛苦的死者", zhTW = "痛苦的死者"},
 		zones = {796},
 	},
 	[6427] = {
 		classification = "Elite",
 		level = "32 - 33",
-		names = {enUS = "Haunting Phantasm", deDE = "Spuktrugbild", esES = "Fantasma encantado", frFR = "Illusion spectrale", ptBR = "Fantasma Vingador", ruRU = "Блуждающий фантазм", koKR = "절규하는 환영", zhCN = "鬼魅幻影", zhTW = "鬼魅幻影"},
+		names = {enUS = "Haunting Phantasm", deDE = "Spuktrugbild", esES = "Fantasma encantado", esMX = "Fantasma encantado", frFR = "Illusion spectrale", ptBR = "Fantasma Vingador", ruRU = "Блуждающий фантазм", koKR = "절규하는 환영", zhCN = "鬼魅幻影", zhTW = "鬼魅幻影"},
 		zones = {796},
 	},
 	[6466] = {
@@ -11889,7 +12815,7 @@ rm.npcDB = {
 	[6487] = {
 		classification = "Elite",
 		level = "37",
-		names = {enUS = "Arcanist Doan", deDE = "Arkanist Doan", esES = "Arcanista Doan", frFR = "Arcaniste Doan", ptBR = "Arcanista Doan", ruRU = "Чародей Доан", koKR = "신비술사 도안", zhCN = "奥法师杜安", zhTW = "祕法師杜安"},
+		names = {enUS = "Arcanist Doan", deDE = "Arkanist Doan", esES = "Arcanista Doan", esMX = "Arcanista Doan", frFR = "Arcaniste Doan", ptBR = "Arcanista Doan", ruRU = "Чародей Доан", koKR = "신비술사 도안", zhCN = "奥法师杜安", zhTW = "秘法師杜安"},
 		zones = {796},
 	},
 	[6488] = {
@@ -11918,53 +12844,81 @@ rm.npcDB = {
 	[6498] = {
 		classification = "Elite",
 		level = "54 - 55",
-		names = {enUS = "Devilsaur", deDE = "Teufelssaurier", esES = "Devilsaurio", frFR = "Diablosaure", ptBR = "Demossauro", ruRU = "Девизавр", koKR = "데빌사우루스", zhCN = "魔暴龙", zhTW = "魔暴龍"},
+		names = {enUS = "Devilsaur", deDE = "Teufelssaurier", esES = "Devilsaurio", esMX = "Demosaurio", frFR = "Diablosaure", ptBR = "Demossauro", ruRU = "Девизавр", koKR = "데빌사우루스", zhCN = "魔暴龙", zhTW = "魔暴龍"},
 		zones = {490},
 	},
 	[6499] = {
 		classification = "Elite",
 		level = "54 - 56",
-		names = {enUS = "Ironhide Devilsaur", deDE = "Eisenhautteufelssaurier", esES = "Devilsaurio Pielférrea", frFR = "Diablosaure Cuiracier", ptBR = "Demossauro Couroférreo", ruRU = "Железношкурый девизавр", koKR = "무쇠가죽 데빌사우루스", zhCN = "铁皮魔暴龙", zhTW = "鐵皮魔暴龍"},
+		names = {enUS = "Ironhide Devilsaur", deDE = "Eisenhautteufelssaurier", esES = "Devilsaurio Pielférrea", esMX = "Demosaurio Pielférrea", frFR = "Diablosaure Cuiracier", ptBR = "Demossauro Couroférreo", ruRU = "Железношкурый девизавр", koKR = "무쇠가죽 데빌사우루스", zhCN = "铁皮魔暴龙", zhTW = "鐵皮魔暴龍"},
+		zones = {490},
+	},
+	[6500] = {
+		classification = "Elite",
+		level = "54 - 55",
+		names = {enUS = "Tyrant Devilsaur", deDE = "Tyrannoteufelssaurier", esES = "Devilsaurio Tirano", esMX = "Demosaurio Tirano", frFR = "Diablosaure Rex", ptBR = "Demossauro Tirano", ruRU = "Тиранодевизавр", koKR = "폭군 데빌사우루스", zhCN = "霸王魔暴龙", zhTW = "霸王魔暴龍"},
+		zones = {490},
+	},
+	[6501] = {
+		classification = "Elite",
+		level = "52 - 53",
+		names = {enUS = "Stegodon", esMX = "Estegodón", frFR = "Stégodon", ptBR = "Estegodon", ruRU = "Стегодон", koKR = "스테고돈", zhCN = "剑龙", zhTW = "劍龍"},
+		zones = {490},
+	},
+	[6503] = {
+		classification = "Elite",
+		level = "53 - 54",
+		names = {enUS = "Spiked Stegodon", deDE = "Stachelstegodon", esES = "Estegodón de púas", esMX = "Estegodón de púas", frFR = "Stégodon à pointes", ptBR = "Estegodon Farpado", ruRU = "Шипастый стегодон", koKR = "가시 스테고돈", zhCN = "刺尾剑龙", zhTW = "刺尾劍龍"},
 		zones = {490},
 	},
 	[6505] = {
 		level = "48 - 49",
-		names = {enUS = "Ravasaur", deDE = "Ravasaurus", esES = "Ravasaurio", frFR = "Ravasaure", ptBR = "Ravassauro", ruRU = "Равазавр", koKR = "라바사우루스", zhCN = "暴掠龙", zhTW = "暴掠龍"},
+		names = {enUS = "Ravasaur", deDE = "Ravasaurus", esES = "Ravasaurio", esMX = "Ravasaurio", frFR = "Ravasaure", ptBR = "Ravassauro", ruRU = "Равазавр", koKR = "라바사우루스", zhCN = "暴掠龙", zhTW = "暴掠龍"},
 		zones = {490},
 	},
 	[6506] = {
 		level = "49 - 50",
-		names = {enUS = "Ravasaur Runner", deDE = "Ravasaurusläufer", esES = "Corredor Ravasaurio", frFR = "Ravasaure coureur", ptBR = "Ravassauro Corredor", ruRU = "Равазавр-бегун", koKR = "긴다리 라바사우루스", zhCN = "疾奔暴掠龙", zhTW = "疾奔暴掠龍"},
+		names = {enUS = "Ravasaur Runner", deDE = "Ravasaurusläufer", esES = "Corredor Ravasaurio", esMX = "Corredor ravasaurio", frFR = "Ravasaure coureur", ptBR = "Ravassauro Corredor", ruRU = "Равазавр-бегун", koKR = "긴다리 라바사우루스", zhCN = "疾奔暴掠龙", zhTW = "疾奔暴掠龍"},
+		zones = {490},
+	},
+	[6507] = {
+		level = "49 - 50",
+		names = {enUS = "Ravasaur Hunter", deDE = "Ravasaurusjäger", esES = "Cazador Ravasaur", esMX = "Cazador ravasaurio", frFR = "Ravasaure chasseur", ptBR = "Ravassauro Caçador", ruRU = "Равазавр-охотник", koKR = "갈퀴발톱 라바사우루스", zhCN = "狩猎暴掠龙", zhTW = "狩獵暴掠龍"},
 		zones = {490},
 	},
 	[6508] = {
 		level = "50 - 51",
-		names = {enUS = "Venomhide Ravasaur", deDE = "Gifthautravasaurus", esES = "Ravasauro", frFR = "Ravasaure peau-de-venin", ptBR = "Ravassauro Pelenoso", ruRU = "Ядовитый равазавр", koKR = "맹독가죽 라바사우루스", zhCN = "毒皮暴掠龙", zhTW = "毒皮暴掠龍"},
+		names = {enUS = "Venomhide Ravasaur", deDE = "Gifthautravasaurus", esES = "Ravasaurio Pellejo Venenoso", esMX = "Ravasaurio Pellejo Venenoso", frFR = "Ravasaure peau-de-venin", ptBR = "Ravassauro Pelenoso", ruRU = "Ядовитый равазавр", koKR = "맹독가죽 라바사우루스", zhCN = "毒皮暴掠龙", zhTW = "毒皮暴掠龍"},
 		zones = {490},
 	},
 	[6509] = {
 		level = "48 - 49",
-		names = {enUS = "Bloodpetal Lasher", deDE = "Blutblütenpeitscher", esES = "Latigador pétalo de sangre", frFR = "Flagellant Pétale-de-sang", ptBR = "Açoitadeira Pétala Sangrenta", ruRU = "Кровоцвет-хлыстун", koKR = "채찍줄기 붉은꽃잎덩굴손", zhCN = "血瓣花鞭笞者", zhTW = "血瓣花鞭笞者"},
+		names = {enUS = "Bloodpetal Lasher", deDE = "Blutblütenpeitscher", esES = "Latigador pétalo de sangre", esMX = "Azotador Sangrepétalo", frFR = "Flagellant Pétale-de-sang", ptBR = "Açoitadeira Pétala Sangrenta", ruRU = "Кровоцвет-хлыстун", koKR = "채찍줄기 붉은꽃잎덩굴손", zhCN = "血瓣花鞭笞者", zhTW = "血瓣花鞭笞者"},
 		zones = {490},
 	},
 	[6510] = {
 		level = "51 - 52",
-		names = {enUS = "Bloodpetal Flayer", deDE = "Blutblütenschinder", esES = "Despellejador pétalo de sangre", frFR = "Ecorcheur Pétale-de-sang", ptBR = "Esfoladora Pétala Sangrenta", ruRU = "Кровоцвет-живодер", koKR = "칼날가시 붉은꽃잎덩굴손", zhCN = "血瓣花掠夺者", zhTW = "血瓣花掠奪者"},
+		names = {enUS = "Bloodpetal Flayer", deDE = "Blutblütenschinder", esES = "Despellejador pétalo de sangre", esMX = "Despellejador Sangrepétalo", frFR = "Ecorcheur Pétale-de-sang", ptBR = "Esfoladora Pétala Sangrenta", ruRU = "Кровоцвет-живодер", koKR = "칼날가시 붉은꽃잎덩굴손", zhCN = "血瓣花掠夺者", zhTW = "血瓣花掠奪者"},
 		zones = {490},
 	},
 	[6511] = {
 		level = "49 - 50",
-		names = {enUS = "Bloodpetal Thresher", deDE = "Blutblütendrescher", esES = "Trillador pétalo de sangre", frFR = "Batteur Pétale-de-sang", ptBR = "Látega Pétala Sangrenta", ruRU = "Кровоцвет-крепкозуб", koKR = "덩이줄기 붉은꽃잎덩굴손", zhCN = "血瓣花猛击者", zhTW = "血瓣花猛擊者"},
+		names = {enUS = "Bloodpetal Thresher", deDE = "Blutblütendrescher", esES = "Trillador pétalo de sangre", esMX = "Trillador Sangrepétalo", frFR = "Batteur Pétale-de-sang", ptBR = "Látega Pétala Sangrenta", ruRU = "Кровоцвет-крепкозуб", koKR = "덩이줄기 붉은꽃잎덩굴손", zhCN = "血瓣花猛击者", zhTW = "血瓣花猛擊者"},
+		zones = {490},
+	},
+	[6512] = {
+		level = "52 - 53",
+		names = {enUS = "Bloodpetal Trapper", deDE = "Blutblütenfalle", esES = "Trampero pétalo de sangre", esMX = "Trampero Sangrepétalo", frFR = "Trappeur Pétale-de-sang", ptBR = "Laçadora Pétala Sangrenta", ruRU = "Кровоцвет-зверолов", koKR = "질긴뿌리 붉은꽃잎덩굴손", zhCN = "血瓣花捕兽者", zhTW = "血瓣花捕獸者"},
 		zones = {490},
 	},
 	[6513] = {
 		level = "51 - 52",
-		names = {enUS = "Un'Goro Stomper", deDE = "Un'Goro-Stampfer", esES = "Vapuleador de Un'Goro", frFR = "Marteleur d'Un'Goro", ptBR = "Pisoteador de Un'Goro", ruRU = "Ун'Горский топотун", koKR = "운고로 우레고릴라", zhCN = "安戈洛巨猩猩", zhTW = "安戈洛巨猩猩"},
+		names = {enUS = "Un'Goro Stomper", deDE = "Un'Goro-Stampfer", esES = "Vapuleador de Un'Goro", esMX = "Vapuleador de Un'Goro", frFR = "Marteleur d'Un'Goro", ptBR = "Pisoteador de Un'Goro", ruRU = "Ун'Горский топотун", koKR = "운고로 우레고릴라", zhCN = "安戈洛巨猩猩", zhTW = "安戈洛巨猩猩"},
 		zones = {490},
 	},
 	[6514] = {
 		level = "50 - 51",
-		names = {enUS = "Un'Goro Gorilla", deDE = "Un'Goro-Gorilla", esES = "Gorila de Un'Goro", frFR = "Gorille d'Un'Goro", ptBR = "Gorila de Un'Goro", ruRU = "Ун'горская горилла", koKR = "운고로 고릴라", zhCN = "安戈洛猩猩", zhTW = "安戈洛猩猩"},
+		names = {enUS = "Un'Goro Gorilla", deDE = "Un'Goro-Gorilla", esES = "Gorila de Un'Goro", esMX = "Gorila de Un'Goro", frFR = "Gorille d'Un'Goro", ptBR = "Gorila de Un'Goro", ruRU = "Ун'горская горилла", koKR = "운고로 고릴라", zhCN = "安戈洛猩猩", zhTW = "安戈洛猩猩"},
 		zones = {490},
 	},
 	[6516] = {
@@ -11974,27 +12928,27 @@ rm.npcDB = {
 	},
 	[6517] = {
 		level = "50 - 51",
-		names = {enUS = "Tar Beast", deDE = "Teerbestie", esES = "Bestia Tar", frFR = "Bête du goudron", ptBR = "Monstro de Piche", ruRU = "Смоляная тварь", koKR = "송진괴물", zhCN = "焦油兽", zhTW = "焦油獸"},
+		names = {enUS = "Tar Beast", deDE = "Teerbestie", esES = "Bestia Tar", esMX = "Bestia de alquitrán", frFR = "Bête du goudron", ptBR = "Monstro de Piche", ruRU = "Смоляная тварь", koKR = "송진괴물", zhCN = "焦油兽", zhTW = "焦油獸"},
 		zones = {490},
 	},
 	[6518] = {
 		level = "52 - 54",
-		names = {enUS = "Tar Lurker", deDE = "Teerlauerer", esES = "Rondador Tar", frFR = "Rôdeur du goudron", ptBR = "Tocaieiro de Piche", ruRU = "Смоляной скрытень", koKR = "송진껍질괴물", zhCN = "焦油潜伏者", zhTW = "焦油潛伏者"},
+		names = {enUS = "Tar Lurker", deDE = "Teerlauerer", esES = "Rondador Tar", esMX = "Rondador de alquitrán", frFR = "Rôdeur du goudron", ptBR = "Tocaieiro de Piche", ruRU = "Смоляной скрытень", koKR = "송진껍질괴물", zhCN = "焦油潜伏者", zhTW = "焦油潛伏者"},
 		zones = {490},
 	},
 	[6519] = {
 		level = "53 - 54",
-		names = {enUS = "Tar Lord", deDE = "Teerfürst", esES = "Señor Tar", frFR = "Seigneur du goudron", ptBR = "Senhor do Piche", ruRU = "Смоляной господин", koKR = "우두머리 송진괴물", zhCN = "焦油兽王", zhTW = "焦油獸王"},
+		names = {enUS = "Tar Lord", deDE = "Teerfürst", esES = "Señor Tar", esMX = "Señor de alquitrán", frFR = "Seigneur du goudron", ptBR = "Senhor do Piche", ruRU = "Смоляной господин", koKR = "우두머리 송진괴물", zhCN = "焦油兽王", zhTW = "焦油獸王"},
 		zones = {490},
 	},
 	[6520] = {
 		level = "53 - 54",
-		names = {enUS = "Scorching Elemental", deDE = "Versengender Elementar", esES = "Elemental desdeñado", frFR = "Elémentaire de brûlure", ptBR = "Elemental Calcinante", ruRU = "Испепеляющий элементаль", koKR = "타오르는 정령", zhCN = "灼热元素", zhTW = "灼熱元素"},
+		names = {enUS = "Scorching Elemental", deDE = "Versengender Elementar", esES = "Elemental desdeñado", esMX = "Elemental agostador", frFR = "Elémentaire de brûlure", ptBR = "Elemental Calcinante", ruRU = "Испепеляющий элементаль", koKR = "타오르는 정령", zhCN = "灼热元素", zhTW = "灼熱元素"},
 		zones = {490},
 	},
 	[6521] = {
 		level = "54 - 55",
-		names = {enUS = "Living Blaze", deDE = "Lebendiges Feuer", esES = "Fuego viviente", frFR = "Brasier vivant", ptBR = "Chama Viva", ruRU = "Живое пламя", koKR = "살아있는 불길", zhCN = "有生烈焰", zhTW = "有生烈焰"},
+		names = {enUS = "Living Blaze", deDE = "Lebendiges Feuer", esES = "Fuego viviente", esMX = "Llamarada viviente", frFR = "Brasier vivant", ptBR = "Chama Viva", ruRU = "Живое пламя", koKR = "살아있는 불길", zhCN = "有生烈焰", zhTW = "有生烈焰"},
 		zones = {490},
 	},
 	[6523] = {
@@ -12005,7 +12959,7 @@ rm.npcDB = {
 	},
 	[6527] = {
 		level = "51 - 52",
-		names = {enUS = "Tar Creeper", deDE = "Teerkriecher", esES = "Trepador Tar", frFR = "Rampeur du goudron", ptBR = "Rastejante de Piche", ruRU = "Смоляной ползун", koKR = "송진이끼괴물", zhCN = "焦油爬行者", zhTW = "焦油爬行者"},
+		names = {enUS = "Tar Creeper", deDE = "Teerkriecher", esES = "Trepador Tar", esMX = "Trepador de alquitrán", frFR = "Rampeur du goudron", ptBR = "Rastejante de Piche", ruRU = "Смоляной ползун", koKR = "송진이끼괴물", zhCN = "焦油爬行者", zhTW = "焦油爬行者"},
 		zones = {490},
 	},
 	[6547] = {
@@ -12014,29 +12968,50 @@ rm.npcDB = {
 		names = {enUS = "Suffering Victim", deDE = "Leidendes Opfer", esES = "Víctima sufrida", esMX = "Víctima doliente", frFR = "Victime agonisante", ptBR = "Vítima Sofredora", ruRU = "Страдающая жертва", koKR = "괴로워하는 희생자", zhCN = "受难的牺牲者", zhTW = "受難的犧牲者"},
 		zones = {796},
 	},
+	[6551] = {
+		level = "51 - 52",
+		names = {enUS = "Gorishi Wasp", deDE = "Wespe der Gorishi", esES = "Avispa Gorishi", esMX = "Avispa Gorishi", frFR = "Guêpe Gorishi", ptBR = "Vespa Gorishi", ruRU = "Оса из улья Гориши", koKR = "병정 고리쉬", zhCN = "格里什异种蝎", zhTW = "格里什異種蠍"},
+		zones = {490},
+	},
+	[6552] = {
+		level = "51 - 52",
+		names = {enUS = "Gorishi Worker", deDE = "Arbeiter der Gorishi", esES = "Obrero Gorishi", esMX = "Trabajador Gorishi", frFR = "Ouvrier Gorishi", ptBR = "Gorishi Trabalhadora", ruRU = "Рабочий из улья Гориши", koKR = "일꾼 고리쉬", zhCN = "格里什工蝎", zhTW = "格里什工蠍"},
+		zones = {490},
+	},
 	[6553] = {
 		level = "51 - 53",
-		names = {enUS = "Gorishi Reaver", deDE = "Häscher der Gorishi", esES = "Atracador Gorishi", frFR = "Ravageur Gorishi", ptBR = "Gorishi Aniquiladora", ruRU = "Разоритель из улья Гориши", koKR = "갈퀴발톱 고리쉬", zhCN = "格里什劫掠者", zhTW = "格里什劫掠者"},
+		names = {enUS = "Gorishi Reaver", deDE = "Häscher der Gorishi", esES = "Atracador Gorishi", esMX = "Atracador Gorishi", frFR = "Ravageur Gorishi", ptBR = "Gorishi Aniquiladora", ruRU = "Разоритель из улья Гориши", koKR = "갈퀴발톱 고리쉬", zhCN = "格里什劫掠者", zhTW = "格里什劫掠者"},
 		zones = {490},
 	},
 	[6554] = {
 		level = "52 - 53",
-		names = {enUS = "Gorishi Stinger", deDE = "Stecher der Gorishi", esES = "Aguijonero Gorishi", frFR = "Dard Gorishi", ptBR = "Gorishi Aguilhante", ruRU = "Острожал из улья Гориши", koKR = "독침 고리쉬", zhCN = "格里什毒刺蝎", zhTW = "格里什毒刺蠍"},
+		names = {enUS = "Gorishi Stinger", deDE = "Stecher der Gorishi", esES = "Aguijonero Gorishi", esMX = "Aguijonero Gorishi", frFR = "Dard Gorishi", ptBR = "Gorishi Aguilhante", ruRU = "Острожал из улья Гориши", koKR = "독침 고리쉬", zhCN = "格里什毒刺蝎", zhTW = "格里什毒刺蠍"},
+		zones = {490},
+	},
+	[6555] = {
+		level = "52 - 53",
+		names = {enUS = "Gorishi Tunneler", deDE = "Tunnelgräber der Gorishi", esES = "Tunelador Gorishi", esMX = "Tunelador Gorishi", frFR = "Tunnelière Gorishi", ptBR = "Gorishi Escavadora", ruRU = "Проходчик из улья Гориши", koKR = "땅꾼 고리쉬", zhCN = "格里什掘洞蝎", zhTW = "格里什掘洞蠍"},
 		zones = {490},
 	},
 	[6556] = {
 		level = "48 - 50",
-		names = {enUS = "Muculent Ooze", deDE = "Dickflüssiger Brühschlammer", esES = "Moco muculento", frFR = "Limon de mucus", ptBR = "Gosma Muculenta", ruRU = "Скользкий слизнюк", koKR = "눅눅한 수액괴물", zhCN = "胶质软泥怪", zhTW = "膠質軟泥怪"},
+		names = {enUS = "Muculent Ooze", deDE = "Dickflüssiger Brühschlammer", esES = "Moco muculento", esMX = "Moco muculento", frFR = "Limon de mucus", ptBR = "Gosma Muculenta", ruRU = "Скользкий слизнюк", koKR = "눅눅한 수액괴물", zhCN = "胶质软泥怪", zhTW = "膠質軟泥怪"},
 		zones = {490},
 	},
 	[6557] = {
 		level = "50 - 52",
-		names = {enUS = "Primal Ooze", deDE = "Urzeitbrühschlammer", esES = "Moco primario", frFR = "Limon primitif", ptBR = "Gosma Primeva", ruRU = "Первобытный слизнюк", koKR = "원시 수액괴물", zhCN = "原生软泥怪", zhTW = "原生軟泥怪"},
+		names = {enUS = "Primal Ooze", deDE = "Urzeitbrühschlammer", esES = "Moco primario", esMX = "Moco primigenio", frFR = "Limon primitif", ptBR = "Gosma Primeva", ruRU = "Первобытный слизнюк", koKR = "원시 수액괴물", zhCN = "原生软泥怪", zhTW = "原生軟泥怪"},
 		zones = {490},
 	},
 	[6559] = {
 		level = "52 - 54",
-		names = {enUS = "Glutinous Ooze", deDE = "Klebriger Brühschlammer", esES = "Moco pegajoso", frFR = "Limon gluant", ptBR = "Gosma Pegajosa", ruRU = "Липкий слизнюк", koKR = "끈적끈적한 수액괴물", zhCN = "粘稠的软泥怪", zhTW = "粘稠的軟泥怪"},
+		names = {enUS = "Glutinous Ooze", deDE = "Klebriger Brühschlammer", esES = "Moco pegajoso", esMX = "Moco glutinoso", frFR = "Limon gluant", ptBR = "Gosma Pegajosa", ruRU = "Липкий слизнюк", koKR = "끈적끈적한 수액괴물", zhCN = "粘稠的软泥怪", zhTW = "粘稠的軟泥怪"},
+		zones = {490},
+	},
+	[6560] = {
+		classification = "Elite",
+		level = "60 - 61",
+		names = {enUS = "Stone Guardian", deDE = "Steinwächter", esES = "Guardián de piedra", esMX = "Guardián de piedra", frFR = "Garde de pierre", ptBR = "Guardião de Pedra", ruRU = "Каменный страж", koKR = "바위 수호자", zhCN = "石头守护者", zhTW = "石頭守護者"},
 		zones = {490},
 	},
 	[6567] = {
@@ -12050,6 +13025,11 @@ rm.npcDB = {
 		names = {enUS = "Vizzklick", ptBR = "Linhagulha", ruRU = "Визглик", koKR = "비즈클릭", zhCN = "维兹格里克", zhTW = "維茲格里克"},
 		zones = {440},
 	},
+	[6570] = {
+		level = "16",
+		names = {enUS = "Fenwick Thatros", ptBR = "Fernão Thatros", ruRU = "Фенвик Татрос", koKR = "펜윅 타트로스", zhCN = "芬维克·萨托斯", zhTW = "芬維克·薩托斯"},
+		zones = {130},
+	},
 	[6574] = {
 		faction = "Horde",
 		level = "31",
@@ -12058,7 +13038,7 @@ rm.npcDB = {
 	},
 	[6575] = {
 		level = "30",
-		names = {enUS = "Scarlet Trainee", deDE = "Scharlachroter Lehrling", esES = "Practicante Escarlata", frFR = "Jeune recrue écarlate", ptBR = "Aprendiz Escarlate", ruRU = "Новобранец из Алого ордена", koKR = "붉은십자군 신병", zhCN = "血色预备兵", zhTW = "血色預備兵"},
+		names = {enUS = "Scarlet Trainee", deDE = "Scharlachroter Lehrling", esES = "Practicante Escarlata", esMX = "Practicante Escarlata", frFR = "Jeune recrue écarlate", ptBR = "Aprendiz Escarlate", ruRU = "Новобранец из Алого ордена", koKR = "붉은십자군 신병", zhCN = "血色预备兵", zhTW = "血色預備兵"},
 		zones = {796},
 	},
 	[6576] = {
@@ -12071,6 +13051,12 @@ rm.npcDB = {
 		classification = "Rare Elite",
 		level = "57",
 		names = {enUS = "Gruff", ptBR = "Grufo", ruRU = "Графф", koKR = "그러프", zhCN = "格鲁夫", zhTW = "格魯夫"},
+		zones = {490},
+	},
+	[6584] = {
+		classification = "Rare Elite",
+		level = "60",
+		names = {enUS = "King Mosh", deDE = "König Mosh", esES = "Rey Mosh", esMX = "Rey Mosh", frFR = "Roi Mosh", ptBR = "Rei Mosh", ruRU = "Король Мош", koKR = "폭군 모쉬", zhCN = "暴龙之王摩什", zhTW = "暴龍之王摩什"},
 		zones = {490},
 	},
 	[6606] = {
@@ -12152,7 +13138,7 @@ rm.npcDB = {
 		classification = "Elite",
 		faction = "Alliance",
 		level = "40",
-		names = {enUS = "Eric \"The Swift\"", deDE = "Eric \"Der Flinke\"", esES = "Eric \"El Suave\"", frFR = "Eric \"l'Agile\"", ptBR = "Eric, o Veloz", ruRU = "Эрик \"Быстрый\"", koKR = "날쌘돌이 에릭", zhCN = "埃瑞克", zhTW = "埃瑞克"},
+		names = {enUS = "Eric \"The Swift\"", deDE = "Eric \"Der Flinke\"", esES = "Eric \"El Suave\"", esMX = "Eric \"El Veloz\"", frFR = "Eric \"l'Agile\"", ptBR = "Eric, o Veloz", ruRU = "Эрик \"Быстрый\"", koKR = "날쌘돌이 에릭", zhCN = "迅捷的埃瑞克", zhTW = "埃瑞克"},
 		zones = {1337},
 	},
 	[6908] = {
@@ -12170,7 +13156,7 @@ rm.npcDB = {
 	},
 	[6911] = {
 		level = "8 - 10",
-		names = {enUS = "Minion of Sethir", deDE = "Diener von Sethir", esES = "Esbirro de Sethir", frFR = "Serviteur de Sethir", ptBR = "Lacaio de Sethir", ruRU = "Прислужник Сетира", koKR = "세시르의 하수인", zhCN = "塞希尔的爪牙", zhTW = "塞希爾的爪牙"},
+		names = {enUS = "Minion of Sethir", deDE = "Diener von Sethir", esES = "Esbirro de Sethir", esMX = "Esbirro de Sethir", frFR = "Serviteur de Sethir", ptBR = "Lacaio de Sethir", ruRU = "Прислужник Сетира", koKR = "세시르의 하수인", zhCN = "塞希尔的爪牙", zhTW = "塞希爾的爪牙"},
 		zones = {141},
 	},
 	[6927] = {
@@ -12209,22 +13195,32 @@ rm.npcDB = {
 	[7024] = {
 		faction = "Alliance",
 		level = "22",
-		names = {enUS = "Agent Kearnen", deDE = "Agentin Kearnen", esES = "Agente Kearnen", ptBR = "Agente Marta Hari", ruRU = "Посланница Кеарнен", koKR = "첩보원 켈넌", zhCN = "密探吉尔妮", zhTW = "密探吉爾妮"},
+		names = {enUS = "Agent Kearnen", deDE = "Agentin Kearnen", esES = "Agente Kearnen", esMX = "Agente Kearnen", ptBR = "Agente Marta Hari", ruRU = "Посланница Кеарнен", koKR = "첩보원 켈넌", zhCN = "密探吉尔妮", zhTW = "密探吉爾妮"},
 		zones = {40},
 	},
 	[7025] = {
 		level = "55 - 56",
-		names = {enUS = "Blackrock Soldier", deDE = "Soldat der Blackrock", esES = "Soldado Roca Negra", frFR = "Soldat Blackrock", ptBR = "Soldado Rocha Negra", ruRU = "Солдат из клана Черной Горы", koKR = "검은바위부족 병사", zhCN = "黑石士兵", zhTW = "黑石士兵"},
+		names = {enUS = "Blackrock Soldier", deDE = "Soldat der Blackrock", esES = "Soldado Roca Negra", esMX = "Soldado Roca Negra", frFR = "Soldat rochenoire", ptBR = "Soldado Rocha Negra", ruRU = "Солдат из клана Черной Горы", koKR = "검은바위부족 병사", zhCN = "黑石士兵", zhTW = "黑石士兵"},
 		zones = {46},
 	},
 	[7026] = {
 		level = "55 - 56",
-		names = {enUS = "Blackrock Sorcerer", deDE = "Zauberhexer der Blackrock", esES = "Hechicero Roca Negra", frFR = "Sorcier rochenoire", ptBR = "Feiticeiro Rocha Negra", ruRU = "Колдун из клана Черной Горы", koKR = "검은바위부족 마술사", zhCN = "黑石巫师", zhTW = "黑石巫師"},
+		names = {enUS = "Blackrock Sorcerer", deDE = "Zauberhexer der Blackrock", esES = "Hechicero Roca Negra", esMX = "Hechicero Roca Negra", frFR = "Sorcier rochenoire", ptBR = "Feiticeiro Rocha Negra", ruRU = "Колдун из клана Черной Горы", koKR = "검은바위부족 마술사", zhCN = "黑石巫师", zhTW = "黑石巫師"},
 		zones = {46},
 	},
 	[7027] = {
 		level = "56 - 57",
-		names = {enUS = "Blackrock Slayer", deDE = "Töter der Blackrock", esES = "Destripador Roca Negra", frFR = "Pourfendeur rochenoire", ptBR = "Matador Rocha Negra", ruRU = "Душегуб из клана Черной Горы", koKR = "검은바위부족 학살자", zhCN = "黑石杀戮者", zhTW = "黑石殺戮者"},
+		names = {enUS = "Blackrock Slayer", deDE = "Töter der Blackrock", esES = "Destripador Roca Negra", esMX = "Destripador Roca Negra", frFR = "Pourfendeur rochenoire", ptBR = "Matador Rocha Negra", ruRU = "Душегуб из клана Черной Горы", koKR = "검은바위부족 학살자", zhCN = "黑石杀戮者", zhTW = "黑石殺戮者"},
+		zones = {46},
+	},
+	[7028] = {
+		level = "56 - 57",
+		names = {enUS = "Blackrock Warlock", deDE = "Hexenmeister der Blackrock", esES = "Brujo Roca Negra", esMX = "Brujo Roca Negra", frFR = "Démoniste rochenoire", ptBR = "Bruxo Rocha Negra", ruRU = "Чернокнижник клана Черной Горы", koKR = "검은바위부족 흑마법사", zhCN = "黑石术士", zhTW = "黑石術士"},
+		zones = {46},
+	},
+	[7029] = {
+		level = "57 - 58",
+		names = {enUS = "Blackrock Battlemaster", deDE = "Kampfmeister der Blackrock", esES = "Maestro de batalla Roca Negra", esMX = "Maestro de batalla Roca Negra", frFR = "Maître de guerre rochenoire", ptBR = "Mestre de Batalha Rocha Negra", ruRU = "Полководец из клана Черной Горы", koKR = "검은바위부족 지휘관", zhCN = "黑石军官", zhTW = "黑石軍官"},
 		zones = {46},
 	},
 	[7030] = {
@@ -12233,54 +13229,126 @@ rm.npcDB = {
 		names = {enUS = "Shadowforge Geologist", deDE = "Geologe der Schattenschmiede", esES = "Geólogo Forjatiniebla", esMX = "Geólogo de Forjatiniebla", frFR = "Géologue Ombreforge", ptBR = "Geólogo de Umbraforja", ruRU = "Тенегорнский геолог", koKR = "어둠괴철로단 지질학자", zhCN = "暗炉地质学家", zhTW = "暗爐地質學家"},
 		zones = {1337},
 	},
+	[7032] = {
+		level = "55 - 57",
+		names = {enUS = "Greater Obsidian Elemental", deDE = "Großer Obsidianelementar", esES = "Elemental obsidiano mayor", esMX = "Elemental obsidiano superior", frFR = "Grand élémentaire d'obsidienne", ptBR = "Elemental Obsidiano Maior", ruRU = "Большой обсидиановый элементаль", koKR = "상급 흑요석 정령", zhCN = "巨型黑曜石元素", zhTW = "巨型黑曜石元素"},
+		zones = {46},
+	},
 	[7033] = {
 		level = "50 - 51",
-		names = {enUS = "Firegut Ogre", deDE = "Oger der Feuermägen", esES = "Ogro Pirontraña", frFR = "Ogre Brûlentrailles", ptBR = "Ogro Pirobucho", ruRU = "Огр из клана Огненного Чрева", koKR = "불자루 오우거", zhCN = "火腹食人魔", zhTW = "火腹巨魔"},
+		names = {enUS = "Firegut Ogre", deDE = "Oger der Feuermägen", esES = "Ogro Pirontraña", esMX = "Ogro Pirontraña", frFR = "Ogre Brûlentrailles", ptBR = "Ogro Pirobucho", ruRU = "Огр из клана Огненного Чрева", koKR = "불자루 오우거", zhCN = "火腹食人魔", zhTW = "火腹巨魔"},
 		zones = {46},
 	},
 	[7034] = {
 		level = "51 - 52",
-		names = {enUS = "Firegut Ogre Mage", deDE = "Ogermagier der Feuermägen", esES = "Mago ogro Pirontraña", frFR = "Ogre-mage Brûlentrailles", ptBR = "Ogro-mago Pirobucho", ruRU = "Огр-маг из клана Огненного Чрева", koKR = "불자루일족 오우거마법사", zhCN = "火腹食人魔法师", zhTW = "火腹巨魔法師"},
+		names = {enUS = "Firegut Ogre Mage", deDE = "Ogermagier der Feuermägen", esES = "Mago ogro Pirontraña", esMX = "Ogro mago Pirontraña", frFR = "Ogre-mage Brûlentrailles", ptBR = "Ogro-mago Pirobucho", ruRU = "Огр-маг из клана Огненного Чрева", koKR = "불자루일족 오우거마법사", zhCN = "火腹食人魔法师", zhTW = "火腹巨魔法師"},
 		zones = {46},
 	},
 	[7035] = {
 		level = "52 - 53",
-		names = {enUS = "Firegut Brute", deDE = "Schläger der Feuermägen", esES = "Tosco Pirontraña", frFR = "Brute Brûlentrailles", ptBR = "Brutamontes Pirobucho", ruRU = "Громила из клана Огненного Чрева", koKR = "불자루일족 투사", zhCN = "火腹蛮兵", zhTW = "火腹蠻兵"},
+		names = {enUS = "Firegut Brute", deDE = "Schläger der Feuermägen", esES = "Tosco Pirontraña", esMX = "Tosco Pirontraña", frFR = "Brute Brûlentrailles", ptBR = "Brutamontes Pirobucho", ruRU = "Громила из клана Огненного Чрева", koKR = "불자루일족 투사", zhCN = "火腹蛮兵", zhTW = "火腹蠻兵"},
+		zones = {46},
+	},
+	[7036] = {
+		level = "53 - 54",
+		names = {enUS = "Thaurissan Spy", deDE = "Thaurissanischer Spion", esES = "Espía Thaurissan", esMX = "Espía Thaurissan", frFR = "Espion de Thaurissan", ptBR = "Espião de Thaurissan", ruRU = "Шпион Тауриссана", koKR = "타우릿산 비밀요원", zhCN = "索瑞森间谍", zhTW = "索瑞森間諜"},
+		zones = {46},
+	},
+	[7037] = {
+		level = "53 - 55",
+		names = {enUS = "Thaurissan Firewalker", deDE = "Thaurissanischer Feuerwandler", esES = "Caminafuego Thaurissan", esMX = "Caminafuego Thaurissan", frFR = "Marchefeu de Thaurissan", ptBR = "Andachama de Thaurissan", ruRU = "Огнеход Тауриссана", koKR = "타우릿산 조사단원", zhCN = "索瑞森驭火者", zhTW = "索瑞森馭火者"},
+		zones = {46},
+	},
+	[7038] = {
+		level = "54 - 55",
+		names = {enUS = "Thaurissan Agent", deDE = "Thaurissanischer Agent", esES = "Agente Thaurissan", esMX = "Agente Thaurissan", frFR = "Agent de Thaurissan", ptBR = "Agente de Thaurissan", ruRU = "Посланник Тауриссана", koKR = "타우릿산 첩보원", zhCN = "索瑞森密探", zhTW = "索瑞森密探"},
 		zones = {46},
 	},
 	[7039] = {
 		level = "53 - 55",
-		names = {enUS = "War Reaver", deDE = "Kriegshäscher", esES = "Atracador de guerra", frFR = "Ravageur de guerre", ptBR = "Aniquilador de Guerra", ruRU = "Боевой разоритель", koKR = "전투절단기", zhCN = "战争掠夺者", zhTW = "戰爭掠奪者"},
+		names = {enUS = "War Reaver", deDE = "Kriegshäscher", esES = "Atracador de guerra", esMX = "Atracador de guerra", frFR = "Ravageur de guerre", ptBR = "Aniquilador de Guerra", ruRU = "Боевой разоритель", koKR = "전투절단기", zhCN = "战争掠夺者", zhTW = "戰爭掠奪者"},
 		zones = {46},
 	},
 	[7040] = {
 		classification = "Elite",
 		level = "52 - 53",
-		names = {enUS = "Black Dragonspawn", deDE = "Schwarze Großdrachenbrut", esES = "Dragauro negro", frFR = "Draconide noir", ptBR = "Dragomorfo Negro", ruRU = "Черный драконид", koKR = "검은용혈족", zhCN = "黑色龙人", zhTW = "黑色龍人"},
+		names = {enUS = "Black Dragonspawn", deDE = "Schwarze Großdrachenbrut", esES = "Dragauro negro", esMX = "Dragauro negro", frFR = "Draconide noir", ptBR = "Dragomorfo Negro", ruRU = "Черный драконид", koKR = "검은용혈족", zhCN = "黑色龙兽", zhTW = "黑色龍人"},
 		zones = {46},
 	},
 	[7041] = {
 		classification = "Elite",
 		level = "53 - 54",
-		names = {enUS = "Black Wyrmkin", deDE = "Schwarzwyrmkin", esES = "Vermis negro", frFR = "Wyrmide noir", ptBR = "Draconoide Negro", ruRU = "Черная драконида", koKR = "검은고룡족", zhCN = "火鳞龙人", zhTW = "火鱗龍人"},
+		names = {enUS = "Black Wyrmkin", deDE = "Schwarzwyrmkin", esES = "Vermis negro", esMX = "Verminte negro", frFR = "Wyrmide noir", ptBR = "Draconoide Negro", ruRU = "Черная драконида", koKR = "검은고룡족", zhCN = "火鳞龙人", zhTW = "火鱗龍人"},
+		zones = {46},
+	},
+	[7042] = {
+		classification = "Elite",
+		level = "56 - 57",
+		names = {enUS = "Flamescale Dragonspawn", deDE = "Flammenschuppendrachenbrut", esES = "Dragauro flamascala", esMX = "Dragauro Flamaescama", frFR = "Draconide Flammécaille", ptBR = "Dragomorfo Flamescama", ruRU = "Огнечешуйчатый драконид", koKR = "화염비늘용혈족", zhCN = "火鳞龙人", zhTW = "黑色龍族"},
+		zones = {46},
+	},
+	[7043] = {
+		classification = "Elite",
+		level = "57 - 58",
+		names = {enUS = "Flamescale Wyrmkin", deDE = "Flammenschuppenwyrmkin", esES = "Vermis flamascala", esMX = "Verminte Flamaescama", frFR = "Wyrmide Flammécaille", ptBR = "Draconoide Flamescama", ruRU = "Огнекожая драконида", koKR = "화염비늘고룡족", zhCN = "火鳞龙族", zhTW = "火鱗龍族"},
 		zones = {46},
 	},
 	[7044] = {
 		classification = "Elite",
 		level = "50 - 52",
-		names = {enUS = "Black Drake", deDE = "Schwarzdrache", esES = "Draco negro", frFR = "Drake noir", ptBR = "Draco Negro", ruRU = "Черный дракон", koKR = "검은 비룡", zhCN = "黑色幼龙", zhTW = "黑色幼龍"},
+		names = {enUS = "Black Drake", deDE = "Schwarzdrache", esES = "Draco negro", esMX = "Draco negro", frFR = "Drake noir", ptBR = "Draco Negro", ruRU = "Черный дракон", koKR = "검은 비룡", zhCN = "黑色幼龙", zhTW = "黑色幼龍"},
+		zones = {46, 16591},
+	},
+	[7045] = {
+		classification = "Elite",
+		level = "53 - 55",
+		names = {enUS = "Scalding Drake", deDE = "Brühender Drache", esES = "Draco hirviente", esMX = "Draco hirviente", frFR = "Drake brûlant", ptBR = "Draco Escaldante", ruRU = "Опаляющий дракон", koKR = "불타는 비룡", zhCN = "炽热幼龙", zhTW = "熾熱幼龍"},
+		zones = {46},
+	},
+	[7046] = {
+		classification = "Elite",
+		level = "56 - 58",
+		names = {enUS = "Searscale Drake", deDE = "Sengschuppendrache", esES = "Draco llamascama", esMX = "Draco llamascama", frFR = "Drake torride", ptBR = "Draco Escamasseca", ruRU = "Дракон Жгучей Чешуи", koKR = "화염비늘 비룡", zhCN = "焦鳞幼龙", zhTW = "焦鱗幼龍"},
 		zones = {46},
 	},
 	[7047] = {
 		level = "51 - 52",
-		names = {enUS = "Black Broodling", deDE = "Schwarzer Brutling", esES = "Cachorrillo negro", frFR = "Rejeton noir", ptBR = "Filhote Negro", ruRU = "Детеныш черного дракона", koKR = "검은 새끼용", zhCN = "黑色小龙", zhTW = "黑色小龍"},
+		names = {enUS = "Black Broodling", deDE = "Schwarzer Brutling", esES = "Cachorrillo negro", esMX = "Estirpe negra", frFR = "Rejeton noir", ptBR = "Filhote Negro", ruRU = "Детеныш черного дракона", koKR = "검은 새끼용", zhCN = "黑色小龙", zhTW = "黑色小龍"},
 		zones = {46},
+	},
+	[7048] = {
+		level = "53 - 54",
+		names = {enUS = "Scalding Broodling", deDE = "Brühender Brutling", esES = "Cachorrillo hirviente", esMX = "Estirpe hirviente", frFR = "Rejeton brûlant", ptBR = "Ninhada Escaldante", ruRU = "Детеныш Опаляющего дракона", koKR = "어린 화염비늘 새끼용", zhCN = "炽热小龙", zhTW = "熾熱小龍"},
+		zones = {46, 51},
 	},
 	[7053] = {
 		classification = "Elite",
 		level = "23",
-		names = {enUS = "Klaven Mortwake", esES = "Klaven Mortoalerta", ptBR = "Filipe Pinel", ruRU = "Клейвен Мортвейк", koKR = "클라벤 몰트워크", zhCN = "克拉文·摩特维克", zhTW = "克拉文·摩特維克"},
+		names = {enUS = "Klaven Mortwake", esES = "Klaven Mortoalerta", esMX = "Klaven Mortoalerta", ptBR = "Filipe Pinel", ruRU = "Клейвен Мортвейк", koKR = "클라벤 몰트워크", zhCN = "克拉文·摩特维克", zhTW = "克拉文·摩特維克"},
 		zones = {40},
+	},
+	[7055] = {
+		level = "54 - 55",
+		names = {enUS = "Blackrock Worg", deDE = "Worg der Blackrock", esES = "Lupo Roca Negra", esMX = "Huargo Roca Negra", frFR = "Worg rochenoire", ptBR = "Worg Rocha Negra", ruRU = "Ворг из клана Черной Горы", koKR = "검은바위부족 검은늑대", zhCN = "黑石座狼", zhTW = "黑石座狼"},
+		zones = {46},
+	},
+	[7057] = {
+		classification = "Rare Elite",
+		level = "38",
+		names = {enUS = "Digmaster Shovelphlange", deDE = "Grubenmeister Schaufelphlansch", esES = "Maestro de excavación Palatiro", esMX = "Maestro de excavación Palatiro", frFR = "Maître des fouilles Shovelphlange", ptBR = "Mestre Escavador Pá-de-flange", ruRU = "Мастер Лопаторук", koKR = "발굴단장 쇼벨플랜지", zhCN = "挖掘专家舒尔弗拉格", zhTW = "挖掘專家舒爾弗拉格"},
+		zones = {3},
+	},
+	[7069] = {
+		classification = "Elite",
+		level = "58 - 59",
+		names = {enUS = "Condemned Monk", deDE = "Verurteilter Mönch", esES = "Monje condenado", frFR = "Moine condamné", ptBR = "Monge Condenado", ruRU = "Обреченный монах", koKR = "이승을 떠도는 수도사", zhCN = "有罪的僧侣", zhTW = "有罪的僧侶"},
+		zones = {267},
+	},
+	[7071] = {
+		classification = "Elite",
+		level = "57 - 58",
+		names = {enUS = "Cursed Paladin", deDE = "Verfluchter Paladin", esES = "Paladín maldito", frFR = "Paladin maudit", ptBR = "Paladino Amaldiçoado", ruRU = "Проклятый паладин", koKR = "저주받은 성기사", zhCN = "被诅咒的圣骑士", zhTW = "被詛咒的聖騎士"},
+		zones = {267},
 	},
 	[7078] = {
 		level = "35 - 36",
@@ -12290,12 +13358,12 @@ rm.npcDB = {
 	[7079] = {
 		classification = "Elite",
 		level = "30",
-		names = {enUS = "Viscous Fallout", deDE = "Verflüssigte Ablagerung", esES = "Radiactivo viscoso", frFR = "Retombée visqueuse", ptBR = "Precipitação Radioativa Viscosa", ruRU = "Липкая муть", koKR = "방사성 폐기물", zhCN = "粘性辐射尘", zhTW = "粘性輻射塵"},
+		names = {enUS = "Viscous Fallout", deDE = "Verflüssigte Ablagerung", esES = "Radiactivo viscoso", esMX = "Radiactivo viscoso", frFR = "Retombée visqueuse", ptBR = "Precipitação Radioativa Viscosa", ruRU = "Липкая муть", koKR = "방사성 폐기물", zhCN = "粘性辐射尘", zhTW = "粘性輻射塵"},
 		zones = {721},
 	},
 	[7086] = {
 		level = "49 - 50",
-		names = {enUS = "Cursed Ooze", deDE = "Verfluchter Brühschlammer", esES = "Moco maldito", frFR = "Limon maudit", ptBR = "Gosma Amaldiçoada", ruRU = "Проклятый слизнюк", koKR = "저주받은 수액괴물", zhCN = "被诅咒的软泥怪", zhTW = "被詛咒的軟泥怪"},
+		names = {enUS = "Cursed Ooze", deDE = "Verfluchter Brühschlammer", esES = "Moco maldito", esMX = "Moco maldito", frFR = "Limon maudit", ptBR = "Gosma Amaldiçoada", ruRU = "Проклятый слизнюк", koKR = "저주받은 수액괴물", zhCN = "被诅咒的软泥怪", zhTW = "被詛咒的軟泥怪"},
 		zones = {361},
 	},
 	[7087] = {
@@ -12323,17 +13391,32 @@ rm.npcDB = {
 	},
 	[7092] = {
 		level = "51 - 52",
-		names = {enUS = "Tainted Ooze", deDE = "Besudelter Brühschlammer", esES = "Moco corrupto", frFR = "Limon corrompu", ptBR = "Gosma Maculada", ruRU = "Нечистый слизнюк", koKR = "부패한 수액괴물", zhCN = "被污染的软泥怪", zhTW = "被污染的軟泥怪"},
+		names = {enUS = "Tainted Ooze", deDE = "Besudelter Brühschlammer", esES = "Moco corrupto", esMX = "Moco corrupto", frFR = "Limon corrompu", ptBR = "Gosma Maculada", ruRU = "Нечистый слизнюк", koKR = "부패한 수액괴물", zhCN = "被污染的软泥怪", zhTW = "被污染的軟泥怪"},
+		zones = {361},
+	},
+	[7093] = {
+		level = "53",
+		names = {enUS = "Vile Ooze", deDE = "Übler Brühschlammer", esES = "Moco malvado", esMX = "Moco malvado", frFR = "Vil limon", ptBR = "Gosma Torpe", ruRU = "Злобный слизнюк", koKR = "썩은 수액괴물", zhCN = "邪恶的软泥怪", zhTW = "邪惡的軟泥怪"},
+		zones = {361},
+	},
+	[7097] = {
+		level = "48 - 49",
+		names = {enUS = "Ironbeak Owl", deDE = "Eisenschnabeleule", esES = "Lechuza Cortezaférrea", esMX = "Lechuza Cortezaférrea", frFR = "Chouette Bec-de-fer", ptBR = "Coruja Bico-de-ferro", ruRU = "Железноклюв", koKR = "무쇠부리 올빼미", zhCN = "铁喙猫头鹰", zhTW = "鐵喙貓頭鷹"},
+		zones = {361},
+	},
+	[7099] = {
+		level = "50 - 51",
+		names = {enUS = "Ironbeak Hunter", deDE = "Eisenschnabeljäger", esES = "Cazador Cortezaférrea", esMX = "Cazador Cortezaférrea", frFR = "Chasseur Bec-de-fer", ptBR = "Caçador Bico-de-ferro", ruRU = "Железноклюв-охотник", koKR = "사나운 무쇠부리 올빼미", zhCN = "铁喙狩猎者", zhTW = "鐵喙狩獵者"},
 		zones = {361},
 	},
 	[7100] = {
 		level = "52 - 53",
-		names = {enUS = "Warpwood Moss Flayer", deDE = "Wucherborkenschinder", esES = "Arrancamusgo Combadera", frFR = "Ecorcheur Crochebois", ptBR = "Rasgamusgo Lenhatorta", ruRU = "Криводрев-моходер", koKR = "굽이나무 이끼늪괴물", zhCN = "曲木食苔者", zhTW = "曲木食苔者"},
+		names = {enUS = "Warpwood Moss Flayer", deDE = "Wucherborkenschinder", esES = "Arrancamusgo Combadera", esMX = "Arrancamusgo Alabeo", frFR = "Ecorcheur Crochebois", ptBR = "Rasgamusgo Lenhatorta", ruRU = "Криводрев-моходер", koKR = "굽이나무 이끼늪괴물", zhCN = "曲木食苔者", zhTW = "曲木食苔者"},
 		zones = {361},
 	},
 	[7101] = {
 		level = "53 - 54",
-		names = {enUS = "Warpwood Shredder", deDE = "Wucherborkenschredder", esES = "Machacador Combadera", frFR = "Déchireur Crochebois", ptBR = "Retalhador Lenhatorta", ruRU = "Криводрев-живорез", koKR = "굽이나무 갈퀴늪괴물", zhCN = "曲木撕裂者", zhTW = "曲木撕裂者"},
+		names = {enUS = "Warpwood Shredder", deDE = "Wucherborkenschredder", esES = "Machacador Combadera", esMX = "Machacador Alabeo", frFR = "Déchireur Crochebois", ptBR = "Retalhador Lenhatorta", ruRU = "Криводрев-живорез", koKR = "굽이나무 갈퀴늪괴물", zhCN = "曲木撕裂者", zhTW = "曲木撕裂者"},
 		zones = {361},
 	},
 	[7105] = {
@@ -12343,7 +13426,7 @@ rm.npcDB = {
 	},
 	[7106] = {
 		level = "50 - 51",
-		names = {enUS = "Jadefire Rogue", deDE = "Jadefeuerschurke", esES = "Pícaro Fuego de Jade", frFR = "Voleur Jadefeu", ptBR = "Desgarrado Flamejade", ruRU = "Разбойник из племени Нефритового Пламени", koKR = "비취불꽃의 도적", zhCN = "碧火潜行者", zhTW = "碧火盜賊"},
+		names = {enUS = "Jadefire Rogue", deDE = "Jadefeuerschurke", esES = "Pícaro Fuego de Jade", esMX = "Pícaro Fuego de Jade", frFR = "Voleur Jadefeu", ptBR = "Desgarrado Flamejade", ruRU = "Разбойник из племени Нефритового Пламени", koKR = "비취불꽃의 도적", zhCN = "碧火潜行者", zhTW = "碧火盜賊"},
 		zones = {361},
 	},
 	[7107] = {
@@ -12353,12 +13436,12 @@ rm.npcDB = {
 	},
 	[7108] = {
 		level = "52 - 53",
-		names = {enUS = "Jadefire Betrayer", deDE = "Jadefeuerverräter", esES = "Traidor Fuego de Jade", frFR = "Traître Jadefeu", ptBR = "Traidor Flamejade", ruRU = "Предатель из племени Нефритового Пламени", koKR = "비취불꽃의 배반자", zhCN = "碧火背叛者", zhTW = "碧火背叛者"},
+		names = {enUS = "Jadefire Betrayer", deDE = "Jadefeuerverräter", esES = "Traidor Fuego de Jade", esMX = "Traidor Fuego de Jade", frFR = "Traître Jadefeu", ptBR = "Traidor Flamejade", ruRU = "Предатель из племени Нефритового Пламени", koKR = "비취불꽃의 배반자", zhCN = "碧火背叛者", zhTW = "碧火背叛者"},
 		zones = {361},
 	},
 	[7109] = {
 		level = "50 - 51",
-		names = {enUS = "Jadefire Felsworn", deDE = "Jadefeuerteufelsanbeter", esES = "Jurapenas Fuego de Jade", frFR = "Lige de la corruption Jadefeu", ptBR = "Devoto Vil Flamejade", ruRU = "Скверноподданный из племени Нефритового Пламени", koKR = "비취불꽃의 악마추종자", zhCN = "碧火魔仆", zhTW = "碧火魔僕"},
+		names = {enUS = "Jadefire Felsworn", deDE = "Jadefeuerteufelsanbeter", esES = "Jurapenas Fuego de Jade", esMX = "Jurapenas Fuego de Jade", frFR = "Lige de la corruption Jadefeu", ptBR = "Devoto Vil Flamejade", ruRU = "Скверноподданный из племени Нефритового Пламени", koKR = "비취불꽃의 악마추종자", zhCN = "碧火魔仆", zhTW = "碧火魔僕"},
 		zones = {361},
 	},
 	[7110] = {
@@ -12368,47 +13451,47 @@ rm.npcDB = {
 	},
 	[7111] = {
 		level = "53 - 54",
-		names = {enUS = "Jadefire Hellcaller", deDE = "Jadefeuerhöllenrufer", esES = "Clamainferno Fuego de Jade", frFR = "Implorateur de l'enfer Jadefeu", ptBR = "Infernarauto Flamejade", ruRU = "Призыватель огня из племени Нефритового Пламени", koKR = "비취불꽃의 지옥소환사", zhCN = "碧火唤魔者", zhTW = "碧火喚魔者"},
+		names = {enUS = "Jadefire Hellcaller", deDE = "Jadefeuerhöllenrufer", esES = "Clamainferno Fuego de Jade", esMX = "Clamainferno Fuego de Jade", frFR = "Implorateur de l'enfer Jadefeu", ptBR = "Infernarauto Flamejade", ruRU = "Призыватель огня из племени Нефритового Пламени", koKR = "비취불꽃의 지옥소환사", zhCN = "碧火唤魔者", zhTW = "碧火喚魔者"},
 		zones = {361},
 	},
 	[7112] = {
 		level = "51 - 52",
-		names = {enUS = "Jaedenar Cultist", deDE = "Kultist von Jaedenar", esES = "Fiel Jaedenar", frFR = "Sectateur de Jaedenar", ptBR = "Sectário de Jaedenar", ruRU = "Джеденаский сектант", koKR = "자에데나르 이교도", zhCN = "加德纳尔祭司", zhTW = "加德納爾祭司"},
+		names = {enUS = "Jaedenar Cultist", deDE = "Kultist von Jaedenar", esES = "Fiel Jaedenar", esMX = "Cultor Jaedenar", frFR = "Sectateur de Jaedenar", ptBR = "Sectário de Jaedenar", ruRU = "Джеденаский сектант", koKR = "자에데나르 이교도", zhCN = "加德纳尔祭司", zhTW = "加德納爾祭司"},
 		zones = {361},
 	},
 	[7113] = {
 		level = "50 - 51",
-		names = {enUS = "Jaedenar Guardian", deDE = "Wächter von Jaedenar", esES = "Guardián Jaedenar", frFR = "Gardien de Jaedenar", ptBR = "Guardião de Jaedenar", ruRU = "Джеденарский страж", koKR = "자에데나르 수호병", zhCN = "加德纳尔守护者", zhTW = "加德納爾守護者"},
+		names = {enUS = "Jaedenar Guardian", deDE = "Wächter von Jaedenar", esES = "Guardián Jaedenar", esMX = "Guardián Jaedenar", frFR = "Gardien de Jaedenar", ptBR = "Guardião de Jaedenar", ruRU = "Джеденарский страж", koKR = "자에데나르 수호병", zhCN = "加德纳尔守护者", zhTW = "加德納爾守護者"},
 		zones = {361},
 	},
 	[7114] = {
-		level = "52 - 59",
-		names = {enUS = "Jaedenar Enforcer", deDE = "Vollstrecker von Jaedenar", esES = "Déspota Jaedenar", frFR = "Massacreur de Jaedenar", ptBR = "Impositor Jaedenar", ruRU = "Джеденарский головорез", koKR = "자에데나르 집행자", zhCN = "加德纳尔执行者", zhTW = "加德納爾執行者"},
+		level = "52 - 53",
+		names = {enUS = "Jaedenar Enforcer", deDE = "Vollstrecker von Jaedenar", esES = "Déspota Jaedenar", esMX = "Déspota Jaedenar", frFR = "Massacreur de Jaedenar", ptBR = "Impositor Jaedenar", ruRU = "Джеденарский головорез", koKR = "자에데나르 집행자", zhCN = "加德纳尔执行者", zhTW = "加德納爾執行者"},
 		zones = {361},
 	},
 	[7115] = {
 		level = "51 - 52",
-		names = {enUS = "Jaedenar Adept", deDE = "Adept von Jaedenar", esES = "Adepto Jaedenar", frFR = "Adepte de Jaedenar", ptBR = "Adepto de Jaedenar", ruRU = "Джеденарский адепт", koKR = "자에데나르 숙련사제", zhCN = "加德纳尔精兵", zhTW = "加德納爾精兵"},
+		names = {enUS = "Jaedenar Adept", deDE = "Adept von Jaedenar", esES = "Adepto Jaedenar", esMX = "Adepto Jaedenar", frFR = "Adepte de Jaedenar", ptBR = "Adepto de Jaedenar", ruRU = "Джеденарский адепт", koKR = "자에데나르 숙련사제", zhCN = "加德纳尔精兵", zhTW = "加德納爾精兵"},
 		zones = {361},
 	},
 	[7118] = {
-		level = "53 - 59",
-		names = {enUS = "Jaedenar Darkweaver", deDE = "Dunkelwirker von Jaedenar", esES = "Tejeoscuro Jaedenar", frFR = "Tisseur d'ombre de Jaedenar", ptBR = "Tecetrevas de Jaedenar", ruRU = "Джеденар темноплет", koKR = "자에데나르 흑마술사", zhCN = "加德纳尔暗法师", zhTW = "加德納爾暗法師"},
+		level = "53 - 54",
+		names = {enUS = "Jaedenar Darkweaver", deDE = "Dunkelwirker von Jaedenar", esES = "Tejeoscuro Jaedenar", esMX = "Tejeoscuro Jaedenar", frFR = "Tisseur d'ombre de Jaedenar", ptBR = "Tecetrevas de Jaedenar", ruRU = "Джеденар темноплет", koKR = "자에데나르 흑마술사", zhCN = "加德纳尔暗法师", zhTW = "加德納爾暗法師"},
 		zones = {361},
 	},
 	[7120] = {
-		level = "53 - 59",
-		names = {enUS = "Jaedenar Warlock", deDE = "Hexenmeister von Jaedenar", esES = "Brujo Jaedenar", frFR = "Démoniste de Jaedenar", ptBR = "Bruxo de Jaedenar", ruRU = "Джеденарский чернокнижник", koKR = "자에데나르 흑마법사", zhCN = "加德纳尔术士", zhTW = "加德納爾術士"},
+		level = "53 - 54",
+		names = {enUS = "Jaedenar Warlock", deDE = "Hexenmeister von Jaedenar", esES = "Brujo Jaedenar", esMX = "Brujo Jaedenar", frFR = "Démoniste de Jaedenar", ptBR = "Bruxo de Jaedenar", ruRU = "Джеденарский чернокнижник", koKR = "자에데나르 흑마법사", zhCN = "加德纳尔术士", zhTW = "加德納爾術士"},
 		zones = {361},
 	},
 	[7125] = {
 		level = "50 - 51",
-		names = {enUS = "Jaedenar Hound", deDE = "Hund von Jaedenar", esES = "Can de Jaedenar", frFR = "Molosse de Jaedenar", ptBR = "Cão de Jaedenar", ruRU = "Джеденарская гончая", koKR = "자에데나르 사냥개", zhCN = "加德纳尔恶犬", zhTW = "加德納爾惡犬"},
+		names = {enUS = "Jaedenar Hound", deDE = "Hund von Jaedenar", esES = "Can de Jaedenar", esMX = "Can Jaedenar", frFR = "Molosse de Jaedenar", ptBR = "Cão de Jaedenar", ruRU = "Джеденарская гончая", koKR = "자에데나르 사냥개", zhCN = "加德纳尔恶犬", zhTW = "加德納爾惡犬"},
 		zones = {361},
 	},
 	[7126] = {
-		level = "52 - 60",
-		names = {enUS = "Jaedenar Hunter", deDE = "Jäger von Jaedenar", esES = "Cazador Jaedenar", frFR = "Chasseur de Jaedenar", ptBR = "Caçador de Jaedenar", ruRU = "Джеденарский охотник", koKR = "자에데나르 지옥사냥개", zhCN = "加德纳尔猎犬", zhTW = "加德納爾獵犬"},
+		level = "52 - 53",
+		names = {enUS = "Jaedenar Hunter", deDE = "Jäger von Jaedenar", esES = "Cazador Jaedenar", esMX = "Cazador Jaedenar", frFR = "Chasseur de Jaedenar", ptBR = "Caçador de Jaedenar", ruRU = "Джеденарский охотник", koKR = "자에데나르 지옥사냥개", zhCN = "加德纳尔猎犬", zhTW = "加德納爾獵犬"},
 		zones = {361},
 	},
 	[7132] = {
@@ -12416,39 +13499,61 @@ rm.npcDB = {
 		names = {enUS = "Toxic Horror", deDE = "Toxinschrecken", esES = "Horror tóxico", frFR = "Horreur toxique", ptBR = "Horror Tóxico", ruRU = "Ядовитый ужас", koKR = "맹독 정령", zhCN = "剧毒之水", zhTW = "劇毒之水"},
 		zones = {361},
 	},
+	[7135] = {
+		classification = "Elite",
+		level = "53 - 54",
+		names = {enUS = "Infernal Bodyguard", deDE = "Höllenbestienleibwache", esES = "Guardaespaldas Infernal", frFR = "Garde du corps infernal", ptBR = "Guarda-costas Infernal", ruRU = "Инфернал-телохранитель", koKR = "지옥의 호위병", zhCN = "地狱火保镖", zhTW = "地獄火保鏢"},
+		zones = {361},
+	},
+	[7136] = {
+		classification = "Elite",
+		level = "52 - 53",
+		names = {enUS = "Infernal Sentry", deDE = "Höllenbestienwachposten", esES = "Argos Infernal", esMX = "Avizor infernal", frFR = "Infernal Sentinelle", ptBR = "Sentinela Infernal", ruRU = "Караульный-инфернал", koKR = "지옥의 보초병", zhCN = "地狱火哨兵", zhTW = "地獄火哨兵"},
+		zones = {361},
+	},
+	[7138] = {
+		level = "52 - 53",
+		names = {enUS = "Irontree Wanderer", deDE = "Wanderer der Eisenstämme", esES = "Errante Troncoferro", esMX = "Errante Troncoferro", frFR = "Arbrefer errant", ptBR = "Errante de Ferrárbol", ruRU = "Бродяга Железнолесья", koKR = "떠도는 강철나무정령", zhCN = "铁木游荡者", zhTW = "鐵木遊蕩者"},
+		zones = {361},
+	},
 	[7139] = {
 		level = "52 - 53",
-		names = {enUS = "Irontree Stomper", deDE = "Donnerstampfer der Eisenstämme", esES = "Vapuleador Troncoferro", frFR = "Arbrefer marteleur", ptBR = "Pisoteador de Ferrárbol", ruRU = "Топотун Железнолесья", koKR = "천둥 강철나무정령", zhCN = "铁木践踏者", zhTW = "鐵木踐踏者"},
+		names = {enUS = "Irontree Stomper", deDE = "Donnerstampfer der Eisenstämme", esES = "Vapuleador Troncoferro", esMX = "Vapuleador Troncoferro", frFR = "Arbrefer marteleur", ptBR = "Pisoteador de Ferrárbol", ruRU = "Топотун Железнолесья", koKR = "천둥 강철나무정령", zhCN = "铁木践踏者", zhTW = "鐵木踐踏者"},
+		zones = {361},
+	},
+	[7149] = {
+		level = "55 - 56",
+		names = {enUS = "Withered Protector", deDE = "Siechender Beschützer", esES = "Protector marchivo", esMX = "Protector marchito", frFR = "Protecteur flétri", ptBR = "Protetor Dessecado", ruRU = "Высохший заступник", koKR = "시들어버린 보호의 고대정령", zhCN = "枯萎的保护者", zhTW = "枯萎的保護者"},
 		zones = {361},
 	},
 	[7153] = {
 		level = "48 - 49",
-		names = {enUS = "Deadwood Warrior", deDE = "Krieger der Totenwaldfelle", esES = "Guerrero Muertobosque", frFR = "Guerrier Mort-bois", ptBR = "Guerreiro de Lenha Morta", ruRU = "Воин из племени Мертвого Леса", koKR = "마른가지일족 전사", zhCN = "死木战士", zhTW = "死木戰士"},
+		names = {enUS = "Deadwood Warrior", deDE = "Krieger der Totenwaldfelle", esES = "Guerrero Muertobosque", esMX = "Guerrero Muertobosque", frFR = "Guerrier Mort-bois", ptBR = "Guerreiro de Lenha Morta", ruRU = "Воин из племени Мертвого Леса", koKR = "마른가지일족 전사", zhCN = "死木战士", zhTW = "死木戰士"},
 		zones = {361},
 	},
 	[7154] = {
 		level = "48 - 49",
-		names = {enUS = "Deadwood Gardener", deDE = "Gärtner der Totenwaldfelle", esES = "Jardinero Muertobosque", frFR = "Jardinier Mort-bois", ptBR = "Jardineiro de Lenha Morta", ruRU = "Садовник из племени Мертвого Леса", koKR = "마른가지일족 정원사", zhCN = "死木园丁", zhTW = "死木園丁"},
+		names = {enUS = "Deadwood Gardener", deDE = "Gärtner der Totenwaldfelle", esES = "Jardinero Muertobosque", esMX = "Jardinero Muertobosque", frFR = "Jardinier Mort-bois", ptBR = "Jardineiro de Lenha Morta", ruRU = "Садовник из племени Мертвого Леса", koKR = "마른가지일족 정원사", zhCN = "死木园丁", zhTW = "死木園丁"},
 		zones = {361},
 	},
 	[7155] = {
 		level = "49 - 50",
-		names = {enUS = "Deadwood Pathfinder", deDE = "Pfadfinder der Totenwaldfelle", esES = "Abrecaminos Muertobosque", frFR = "Guide Mort-bois", ptBR = "Desbravador de Lenha Morta", ruRU = "Землепроходец из племени Мертвого Леса", koKR = "마른가지일족 길잡이", zhCN = "死木探险者", zhTW = "死木探險者"},
+		names = {enUS = "Deadwood Pathfinder", deDE = "Pfadfinder der Totenwaldfelle", esES = "Abrecaminos Muertobosque", esMX = "Abrecaminos Muertobosque", frFR = "Guide Mort-bois", ptBR = "Desbravador de Lenha Morta", ruRU = "Землепроходец из племени Мертвого Леса", koKR = "마른가지일족 길잡이", zhCN = "死木探险者", zhTW = "死木探險者"},
 		zones = {361},
 	},
 	[7156] = {
 		level = "53 - 54",
-		names = {enUS = "Deadwood Den Watcher", deDE = "Höhlenbehüter der Totenwaldfelle", esES = "Vigilante del cubil Muertobosque", frFR = "Protecteur Mort-bois", ptBR = "Vigia do Covil de Lenha Morta", ruRU = "Дозорный из племени Мертвого Леса", koKR = "마른가지일족 보초", zhCN = "死木守卫", zhTW = "死木守衛"},
+		names = {enUS = "Deadwood Den Watcher", deDE = "Höhlenbehüter der Totenwaldfelle", esES = "Vigilante del cubil Muertobosque", esMX = "Vigía del cubil Muertobosque", frFR = "Protecteur Mort-bois", ptBR = "Vigia do Covil de Lenha Morta", ruRU = "Дозорный из племени Мертвого Леса", koKR = "마른가지일족 보초", zhCN = "死木守卫", zhTW = "死木守衛"},
 		zones = {361},
 	},
 	[7157] = {
 		level = "54 - 55",
-		names = {enUS = "Deadwood Avenger", deDE = "Rächer der Totenwaldfelle", esES = "Vengador Muertobosque", frFR = "Vengeur Mort-bois", ptBR = "Vingador de Lenha Morta", ruRU = "Мститель из племени Мертвого Леса", koKR = "마른가지일족 복수자", zhCN = "死木复仇者", zhTW = "死木復仇者"},
+		names = {enUS = "Deadwood Avenger", deDE = "Rächer der Totenwaldfelle", esES = "Vengador Muertobosque", esMX = "Vengador Muertobosque", frFR = "Vengeur Mort-bois", ptBR = "Vingador de Lenha Morta", ruRU = "Мститель из племени Мертвого Леса", koKR = "마른가지일족 복수자", zhCN = "死木复仇者", zhTW = "死木復仇者"},
 		zones = {361},
 	},
 	[7158] = {
 		level = "53 - 54",
-		names = {enUS = "Deadwood Shaman", deDE = "Schamane der Totenwaldfelle", esES = "Chamán Muertobosque", frFR = "Chaman Mort-bois", ptBR = "Xamã de Lenha Morta", ruRU = "Шаман из племени Мертвого Леса", koKR = "마른가지일족 주술사", zhCN = "死木萨满祭司", zhTW = "死木薩滿"},
+		names = {enUS = "Deadwood Shaman", deDE = "Schamane der Totenwaldfelle", esES = "Chamán Muertobosque", esMX = "Chamán Muertobosque", frFR = "Chaman Mort-bois", ptBR = "Xamã de Lenha Morta", ruRU = "Шаман из племени Мертвого Леса", koKR = "마른가지일족 주술사", zhCN = "死木萨满祭司", zhTW = "死木薩滿"},
 		zones = {361},
 	},
 	[7175] = {
@@ -12459,19 +13564,25 @@ rm.npcDB = {
 	[7206] = {
 		classification = "Elite",
 		level = "44",
-		names = {enUS = "Ancient Stone Keeper", deDE = "Uralter Steinbewahrer", esES = "Vigilante pétreo anciano", frFR = "Ancien Gardien des pierres", ptBR = "Antigo Protetor de Pedra", ruRU = "Древний Хранитель Камня", koKR = "고대 바위 문지기", zhCN = "古代的石头看守者", zhTW = "古代的石頭看守者"},
+		names = {enUS = "Ancient Stone Keeper", deDE = "Uralter Steinbewahrer", esES = "Vigilante pétreo anciano", esMX = "Vigilante de piedra anciano", frFR = "Ancien Gardien des pierres", ptBR = "Antigo Protetor de Pedra", ruRU = "Древний Хранитель Камня", koKR = "고대 바위 문지기", zhCN = "古代的石头看守者", zhTW = "古代的石頭看守者"},
 		zones = {1337},
 	},
 	[7228] = {
 		classification = "Elite",
 		level = "40",
-		names = {enUS = "Ironaya", esES = "Hierraya", ptBR = "Ferronaya", ruRU = "Иронайа", koKR = "아이로나야", zhCN = "艾隆纳亚", zhTW = "艾隆納亞"},
+		names = {enUS = "Ironaya", esES = "Hierraya", esMX = "Hierraya", ptBR = "Ferronaya", ruRU = "Иронайа", koKR = "아이로나야", zhCN = "艾隆纳亚", zhTW = "艾隆納亞"},
 		zones = {1337},
 	},
 	[7230] = {
 		faction = "Horde",
 		level = "60",
 		names = {enUS = "Shayis Steelfury", esES = "Shayis Furiacerada", esMX = "Shayis Furiacerada", ptBR = "Shayis Furiácero", ruRU = "Шайс Холодная Ярость", koKR = "샤이스 스틸퓨리", zhCN = "莎伊斯·钢怒", zhTW = "莎伊斯·鋼怒"},
+		zones = {1637},
+	},
+	[7231] = {
+		faction = "Horde",
+		level = "60",
+		names = {enUS = "Kelgruk Bloodaxe", esES = "Kelgruk Hacha de Sangre", esMX = "Kelgruk Hacha de Sangre", ptBR = "Kelgruk Machado Sangrento", ruRU = "Келгрук Кровавый Топор", koKR = "켈그룩 블러드액스", zhCN = "克尔格鲁克·血斧", zhTW = "克爾格魯克·血斧"},
 		zones = {1637},
 	},
 	[7232] = {
@@ -12511,7 +13622,7 @@ rm.npcDB = {
 	[7267] = {
 		classification = "Elite",
 		level = "48",
-		names = {enUS = "Chief Ukorz Sandscalp", deDE = "Häuptling Ukorz Sandskalp", esES = "Jefe Ukorz Cabellarena", frFR = "Chef Ukorz Scalpessable", ptBR = "Chefe Ukorz Escalpareia", ruRU = "Вождь Укорз Песчаная Плешь", koKR = "족장 우코르즈 샌드스칼프", zhCN = "乌克兹·沙顶", zhTW = "烏克茲·沙頂"},
+		names = {enUS = "Chief Ukorz Sandscalp", deDE = "Häuptling Ukorz Sandskalp", esES = "Jefe Ukorz Cabellarena", esMX = "Jefe Ukorz Cabellarena", frFR = "Chef Ukorz Scalpessable", ptBR = "Chefe Ukorz Escalpareia", ruRU = "Вождь Укорз Песчаная Плешь", koKR = "족장 우코르즈 샌드스칼프", zhCN = "乌克兹·沙顶", zhTW = "烏克茲·沙頂"},
 		zones = {1176},
 	},
 	[7268] = {
@@ -12552,12 +13663,12 @@ rm.npcDB = {
 	[7275] = {
 		classification = "Elite",
 		level = "47",
-		names = {enUS = "Shadowpriest Sezz'ziz", deDE = "Schattenpriester Sezz'ziz", esES = "Sacerdote oscuro Sezz'ziz", frFR = "Prêtre des ombres Sezz'ziz", ptBR = "Sacerdote Sombrio Diz'ieh", ruRU = "Темный жрец Шезз'зиз", koKR = "어둠의사제 세즈지즈", zhCN = "暗影祭司塞瑟斯", zhTW = "暗影祭司塞瑟斯"},
+		names = {enUS = "Shadowpriest Sezz'ziz", deDE = "Schattenpriester Sezz'ziz", esES = "Sacerdote oscuro Sezz'ziz", esMX = "Sacerdote oscuro Sezz'ziz", frFR = "Prêtre des ombres Sezz'ziz", ptBR = "Sacerdote Sombrio Diz'ieh", ruRU = "Темный жрец Шезз'зиз", koKR = "어둠의사제 세즈지즈", zhCN = "暗影祭司塞瑟斯", zhTW = "暗影祭司塞瑟斯"},
 		zones = {1176},
 	},
 	[7276] = {
 		level = "45 - 46",
-		names = {enUS = "Zul'Farrak Dead Hero", deDE = "Toter Held aus Zul'Farrak", esES = "Héroe muerto de Zul'Farrak", esMX = "Héroe muerto de Zul'Farrak", frFR = "Héros mort de Zul'Farrak", ptBR = "Herói Morto de Zul'Farrak", ruRU = "Мертвый герой Зул'Фаррака", koKR = "죽음의 줄파락 영웅", zhCN = "祖尔法拉克阵亡英雄", zhTW = "祖爾法拉克陣亡英雄"},
+		names = {enUS = "Zul'Farrak Dead Hero", deDE = "Toter Held aus Zul'Farrak", esES = "Héroe muerto Zul'Farrak", esMX = "Héroe muerto de Zul'Farrak", frFR = "Héros mort de Zul'Farrak", ptBR = "Herói Morto de Zul'Farrak", ruRU = "Мертвый герой Зул'Фаррака", koKR = "죽음의 줄파락 영웅", zhCN = "祖尔法拉克阵亡英雄", zhTW = "祖爾法拉克陣亡英雄"},
 		zones = {1176},
 	},
 	[7286] = {
@@ -12575,7 +13686,7 @@ rm.npcDB = {
 	[7291] = {
 		classification = "Elite",
 		level = "45",
-		names = {enUS = "Galgann Firehammer", deDE = "Galgann Feuerhammer", esES = "Galgann Flamartillo", ptBR = "Galnann Martelígneo", ruRU = "Галганн Огнемолот", koKR = "갈간 파이어해머", zhCN = "加加恩·火锤", zhTW = "加加恩·火錘"},
+		names = {enUS = "Galgann Firehammer", deDE = "Galgann Feuerhammer", esES = "Galgann Flamartillo", esMX = "Galgann Flamartillo", ptBR = "Galnann Martelígneo", ruRU = "Галганн Огнемолот", koKR = "갈간 파이어해머", zhCN = "加加恩·火锤", zhTW = "加加恩·火錘"},
 		zones = {1337},
 	},
 	[7318] = {
@@ -12603,116 +13714,116 @@ rm.npcDB = {
 	[7327] = {
 		classification = "Elite",
 		level = "34 - 35",
-		names = {enUS = "Withered Warrior", deDE = "Siechender Krieger", esES = "Guerrero marchito", frFR = "Guerrier flétri", ptBR = "Guerreiro Dessecado", ruRU = "Иссохший воин", koKR = "썩어버린 전사", zhCN = "枯萎战士", zhTW = "枯萎戰士"},
+		names = {enUS = "Withered Warrior", deDE = "Siechender Krieger", esES = "Guerrero marchito", esMX = "Guerrero marchito", frFR = "Guerrier flétri", ptBR = "Guerreiro Dessecado", ruRU = "Иссохший воин", koKR = "썩어버린 전사", zhCN = "枯萎战士", zhTW = "枯萎戰士"},
 		zones = {722},
 	},
 	[7328] = {
 		classification = "Elite",
 		level = "35 - 36",
-		names = {enUS = "Withered Reaver", deDE = "Siechender Häscher", esES = "Atracador marchito", frFR = "Ravageur flétri", ptBR = "Ladratusco Dessecado", ruRU = "Иссохший разоритель", koKR = "썩어버린 도끼전투병", zhCN = "枯萎掠夺者", zhTW = "枯萎掠奪者"},
+		names = {enUS = "Withered Reaver", deDE = "Siechender Häscher", esES = "Atracador marchito", esMX = "Atracador marchito", frFR = "Ravageur flétri", ptBR = "Ladratusco Dessecado", ruRU = "Иссохший разоритель", koKR = "썩어버린 도끼전투병", zhCN = "枯萎掠夺者", zhTW = "枯萎掠奪者"},
 		zones = {722},
 	},
 	[7329] = {
 		classification = "Elite",
 		level = "35 - 36",
-		names = {enUS = "Withered Quilguard", deDE = "Siechende Stachelwache", esES = "Jabaguardia marchito", frFR = "Garde-huran flétri", ptBR = "Guardatusco Dessecado", ruRU = "Иссохший свиностраж", koKR = "썩어버린 가시경비병", zhCN = "枯萎野猪人守卫", zhTW = "枯萎野豬人守衛"},
+		names = {enUS = "Withered Quilguard", deDE = "Siechende Stachelwache", esES = "Jabaguardia marchito", esMX = "Jabaguardia marchito", frFR = "Garde-huran flétri", ptBR = "Guardatusco Dessecado", ruRU = "Иссохший свиностраж", koKR = "썩어버린 가시경비병", zhCN = "枯萎野猪人守卫", zhTW = "枯萎野豬人守衛"},
 		zones = {722},
 	},
 	[7332] = {
 		classification = "Elite",
 		level = "34 - 35",
-		names = {enUS = "Withered Spearhide", deDE = "Siechender Speerträger", esES = "Cuerolanza marchito", frFR = "Lanceur flétri", ptBR = "Couriço Dessecado", ruRU = "Иссохший копьешкур", koKR = "썩어버린 가시근위병", zhCN = "枯萎矛鬃野猪人", zhTW = "枯萎矛鬃野豬人"},
+		names = {enUS = "Withered Spearhide", deDE = "Siechender Speerträger", esES = "Cuerolanza marchito", esMX = "Cuerolanza marchito", frFR = "Lanceur flétri", ptBR = "Couriço Dessecado", ruRU = "Иссохший копьешкур", koKR = "썩어버린 가시근위병", zhCN = "枯萎矛鬃野猪人", zhTW = "枯萎矛鬃野豬人"},
 		zones = {722},
 	},
 	[7333] = {
 		level = "34",
-		names = {enUS = "Withered Battle Boar", deDE = "Siechender Kampfeber", esES = "Jabaguerrero marchito", frFR = "Sanglier de guerre corrompu", ptBR = "Javali de Batalha Dessecado", ruRU = "Иссохший боевой кабан", koKR = "썩어버린 전투멧돼지", zhCN = "枯萎战斗野猪", zhTW = "枯萎戰鬥野豬"},
+		names = {enUS = "Withered Battle Boar", deDE = "Siechender Kampfeber", esES = "Jabalí de batalla marchito", esMX = "Jabaguerrero marchito", frFR = "Sanglier de guerre corrompu", ptBR = "Javali de Batalha Dessecado", ruRU = "Иссохший боевой кабан", koKR = "썩어버린 전투멧돼지", zhCN = "枯萎战斗野猪", zhTW = "枯萎戰鬥野豬"},
 		zones = {722},
 	},
 	[7334] = {
 		level = "37",
-		names = {enUS = "Battle Boar Horror", deDE = "Kampfeberschrecken", esES = "Horror jabaguerrero", frFR = "Horreur sanglier de guerre", ptBR = "Javali de Batalha Horrendo", ruRU = "Боевой жутесвин", koKR = "공포의 전투멧돼지", zhCN = "恐怖战斗野猪", zhTW = "恐怖戰鬥野豬"},
+		names = {enUS = "Battle Boar Horror", deDE = "Kampfeberschrecken", esES = "Horror jabalí de batalla", esMX = "Horror jabaguerrero", frFR = "Horreur sanglier de guerre", ptBR = "Javali de Batalha Horrendo", ruRU = "Боевой жутесвин", koKR = "공포의 전투멧돼지", zhCN = "恐怖战斗野猪", zhTW = "恐怖戰鬥野豬"},
 		zones = {722},
 	},
 	[7335] = {
 		classification = "Elite",
 		level = "35 - 36",
-		names = {enUS = "Death's Head Geomancer", deDE = "Geomantin der Totenköpfe", esES = "Geomántica Caramuerte", frFR = "Géomancienne de la Tête de Mort", ptBR = "Geomante da Cabeça da Morte", ruRU = "Геомант из племени Мертвой Головы", koKR = "죽음의 머리교 흙점쟁이", zhCN = "亡首地卜师", zhTW = "亡首地卜師"},
+		names = {enUS = "Death's Head Geomancer", deDE = "Geomantin der Totenköpfe", esES = "Geomántico Caramuerte", esMX = "Geomántica Caramuerte", frFR = "Géomancienne de la Tête de Mort", ptBR = "Geomante da Cabeça da Morte", ruRU = "Геомант из племени Мертвой Головы", koKR = "죽음의 머리교 흙점쟁이", zhCN = "亡首地卜师", zhTW = "亡首地卜師"},
 		zones = {722},
 	},
 	[7337] = {
 		classification = "Elite",
 		level = "36 - 37",
-		names = {enUS = "Death's Head Necromancer", deDE = "Nekromant der Totenköpfe", esES = "Nigromante Caramuerte", frFR = "Nécromancienne de la Tête de Mort", ptBR = "Necromante da Cabeça da Morte", ruRU = "Некромант из племени Мертвой Головы", koKR = "죽음의 머리교 강령술사", zhCN = "亡首通灵师", zhTW = "亡首通靈師"},
+		names = {enUS = "Death's Head Necromancer", deDE = "Nekromantin der Totenköpfe", esES = "Necromántico Caramuerte", esMX = "Nigromante Caramuerte", frFR = "Nécromancienne de la Tête de Mort", ptBR = "Necromante da Cabeça da Morte", ruRU = "Некромант из племени Мертвой Головы", koKR = "죽음의 머리교 강령술사", zhCN = "亡首通灵师", zhTW = "亡首死靈法師"},
 		zones = {722},
 	},
 	[7341] = {
 		classification = "Elite",
 		level = "37 - 38",
-		names = {enUS = "Skeletal Frostweaver", deDE = "Skelettfrostwirker", esES = "Tejescarcha esquelético", frFR = "Tisseur de givre squelettique", ptBR = "Tecegelo Descarnado", ruRU = "Скелет-ледоплет", koKR = "해골 냉기술사", zhCN = "骷髅冰霜法师", zhTW = "骷髏冰霜法師"},
+		names = {enUS = "Skeletal Frostweaver", deDE = "Skelettfrostwirker", esES = "Tejescarcha esquelético", esMX = "Tejescarcha esquelético", frFR = "Tisseur de givre squelettique", ptBR = "Tecegelo Descarnado", ruRU = "Скелет-ледоплет", koKR = "해골 냉기술사", zhCN = "骷髅冰霜法师", zhTW = "骷髏冰霜法師"},
 		zones = {722},
 	},
 	[7342] = {
 		classification = "Elite",
 		level = "39 - 40",
-		names = {enUS = "Skeletal Summoner", deDE = "Skelettbeschwörer", esES = "Invocador esquelético", frFR = "Invocateur squelettique", ptBR = "Evocador Descarnado", ruRU = "Скелет-призыватель", koKR = "해골 소환사", zhCN = "骷髅召唤者", zhTW = "骷髏召喚者"},
+		names = {enUS = "Skeletal Summoner", deDE = "Skelettbeschwörer", esES = "Invocador esquelético", esMX = "Invocador esquelético", frFR = "Invocateur squelettique", ptBR = "Evocador Descarnado", ruRU = "Скелет-призыватель", koKR = "해골 소환사", zhCN = "骷髅召唤者", zhTW = "骷髏召喚者"},
 		zones = {722},
 	},
 	[7344] = {
 		level = "37 - 38",
-		names = {enUS = "Splinterbone Warrior", deDE = "Splitterknochenkrieger", esES = "Guerrero Astillóseo", frFR = "Guerrier Os-brisés", ptBR = "Guerreiro Racha-osso", ruRU = "Воин-костещеп", koKR = "가시해골 전사", zhCN = "碎骨战士", zhTW = "碎骨戰士"},
+		names = {enUS = "Splinterbone Warrior", deDE = "Splitterknochenkrieger", esES = "Guerrero Astillóseo", esMX = "Guerrero Astillóseo", frFR = "Guerrier Os-brisés", ptBR = "Guerreiro Racha-osso", ruRU = "Воин-костещеп", koKR = "가시해골 전사", zhCN = "碎骨战士", zhTW = "碎骨戰士"},
 		zones = {722},
 	},
 	[7345] = {
 		classification = "Elite",
 		level = "39 - 40",
-		names = {enUS = "Splinterbone Captain", deDE = "Splitterknochencaptain", esES = "Capitán Astillóseo", frFR = "Capitaine Os-brisés", ptBR = "Capitão Racha-osso", ruRU = "Капитан-костещеп", koKR = "가시해골 대장", zhCN = "碎骨统帅", zhTW = "碎骨統帥"},
+		names = {enUS = "Splinterbone Captain", deDE = "Splitterknochencaptain", esES = "Capitán Astillóseo", esMX = "Capitán Astillóseo", frFR = "Capitaine Os-brisés", ptBR = "Capitão Racha-osso", ruRU = "Капитан-костещеп", koKR = "가시해골 대장", zhCN = "碎骨统帅", zhTW = "碎骨統帥"},
 		zones = {722},
 	},
 	[7346] = {
 		level = "38 - 39",
-		names = {enUS = "Splinterbone Centurion", deDE = "Splitterknochenzenturio", esES = "Centurión Astillóseo", frFR = "Centurion Os-brisés", ptBR = "Centurião Racha-osso", ruRU = "Центурион-костещеп", koKR = "가시해골 백인대장", zhCN = "碎骨百夫长", zhTW = "碎骨百夫長"},
+		names = {enUS = "Splinterbone Centurion", deDE = "Splitterknochenzenturio", esES = "Centurión Astillóseo", esMX = "Centurión Astillóseo", frFR = "Centurion Os-brisés", ptBR = "Centurião Racha-osso", ruRU = "Центурион-костещеп", koKR = "가시해골 백인대장", zhCN = "碎骨百夫长", zhTW = "碎骨百夫長"},
 		zones = {722},
 	},
 	[7347] = {
 		classification = "Elite",
 		level = "38 - 39",
-		names = {enUS = "Boneflayer Ghoul", deDE = "Knochenschinderghul", esES = "Necrófago Deshuesador", frFR = "Goule Ecorcheuse-d'os", ptBR = "Carniçal Quebrossos", ruRU = "Вурдалак-живодер", koKR = "강철손톱 구울", zhCN = "嚼骨食尸鬼", zhTW = "嚼骨食屍鬼"},
+		names = {enUS = "Boneflayer Ghoul", deDE = "Knochenschinderghul", esES = "Necrófago Deshuesador", esMX = "Necrófago Deshuesador", frFR = "Goule Ecorcheuse-d'os", ptBR = "Carniçal Quebrossos", ruRU = "Вурдалак-живодер", koKR = "강철손톱 구울", zhCN = "嚼骨食尸鬼", zhTW = "嚼骨食屍鬼"},
 		zones = {722},
 	},
 	[7348] = {
 		classification = "Elite",
 		level = "37 - 38",
-		names = {enUS = "Thorn Eater Ghoul", deDE = "Dornenfresserghul", esES = "Necrófago Comespinas", frFR = "Goule des épines", ptBR = "Carniçal Comespinho", ruRU = "Вурдалак-шипоед", koKR = "가시먹이 구울", zhCN = "噬棘食尸鬼", zhTW = "噬棘食屍鬼"},
+		names = {enUS = "Thorn Eater Ghoul", deDE = "Dornenfresserghul", esES = "Necrófago Comespinas", esMX = "Necrófago Comespinas", frFR = "Goule des épines", ptBR = "Carniçal Comespinho", ruRU = "Вурдалак-шипоед", koKR = "가시먹이 구울", zhCN = "噬棘食尸鬼", zhTW = "噬棘食屍鬼"},
 		zones = {722},
 	},
 	[7349] = {
 		level = "35",
-		names = {enUS = "Tomb Fiend", deDE = "Grabmalsatanskreatur", esES = "Maligno de las tumbas", frFR = "Démon des tombes", ptBR = "Carnífice da Tumba", ruRU = "Некрорахнид-гробовщик", koKR = "무덤지하마귀", zhCN = "墓穴魔", zhTW = "墓穴魔"},
+		names = {enUS = "Tomb Fiend", deDE = "Grabmalsatanskreatur", esES = "Mefisto de las tumbas", esMX = "Maligno de las tumbas", frFR = "Démon des tombes", ptBR = "Carnífice da Tumba", ruRU = "Некрорахнид-гробовщик", koKR = "무덤지하마귀", zhCN = "墓穴魔", zhTW = "墓穴魔"},
 		zones = {722},
 	},
 	[7351] = {
 		classification = "Elite",
 		level = "37",
-		names = {enUS = "Tomb Reaver", deDE = "Grabmalhäscher", esES = "Atracador de las tumbas", frFR = "Ravageur des tombes", ptBR = "Pilhatumba", ruRU = "Разоритель могил", koKR = "갈퀴발톱 무덤지하마귀", zhCN = "墓穴劫掠者", zhTW = "墓穴劫掠者"},
+		names = {enUS = "Tomb Reaver", deDE = "Grabmalhäscher", esES = "Atracador de las tumbas", esMX = "Atracador de las tumbas", frFR = "Ravageur des tombes", ptBR = "Pilhatumba", ruRU = "Разоритель могил", koKR = "갈퀴발톱 무덤지하마귀", zhCN = "墓穴劫掠者", zhTW = "墓穴劫掠者"},
 		zones = {722},
 	},
 	[7352] = {
 		classification = "Elite",
 		level = "37 - 38",
-		names = {enUS = "Frozen Soul", deDE = "Eisseele", esES = "Alma gélida", frFR = "Ame glacée", ptBR = "Alma Congelada", ruRU = "Хладная душа", koKR = "얼어붙은 영혼", zhCN = "冰冻之魂", zhTW = "冰凍之魂"},
+		names = {enUS = "Frozen Soul", deDE = "Eisseele", esES = "Alma gélida", esMX = "Alma gélida", frFR = "Ame glacée", ptBR = "Alma Congelada", ruRU = "Хладная душа", koKR = "얼어붙은 영혼", zhCN = "冰冻之魂", zhTW = "冰凍之魂"},
 		zones = {722},
 	},
 	[7353] = {
 		classification = "Elite",
 		level = "39 - 40",
-		names = {enUS = "Freezing Spirit", deDE = "Eisgeist", esES = "Espíritu helado", frFR = "Esprit glacial", ptBR = "Espírito Congelante", ruRU = "Леденящий дух", koKR = "얼어죽은 유령", zhCN = "寒冰之灵", zhTW = "寒冰之靈"},
+		names = {enUS = "Freezing Spirit", deDE = "Eisgeist", esES = "Espíritu gélido", esMX = "Espíritu helado", frFR = "Esprit glacial", ptBR = "Espírito Congelante", ruRU = "Леденящий дух", koKR = "얼어죽은 유령", zhCN = "寒冰之灵", zhTW = "寒冰之靈"},
 		zones = {722},
 	},
 	[7354] = {
 		classification = "Elite",
 		level = "40",
-		names = {enUS = "Ragglesnout", deDE = "Struppmähne", esES = "Morrandrajos", frFR = "Groinfendu", ptBR = "Trombarrão", ruRU = "Круглорыл", koKR = "너덜주둥이", zhCN = "拉戈斯诺特", zhTW = "拉戈斯諾特"},
+		names = {enUS = "Ragglesnout", deDE = "Struppmähne", esES = "Morrandrajos", esMX = "Morrandrajos", frFR = "Groinfendu", ptBR = "Trombarrão", ruRU = "Круглорыл", koKR = "너덜주둥이", zhCN = "拉戈斯诺特", zhTW = "拉戈斯諾特"},
 		zones = {722},
 	},
 	[7355] = {
@@ -12724,19 +13835,19 @@ rm.npcDB = {
 	[7356] = {
 		classification = "Elite",
 		level = "40",
-		names = {enUS = "Plaguemaw the Rotting", deDE = "Plaguemaw der Faulende", esES = "Fauzpeste el Putrefacto", frFR = "Pestegueule le Pourrissant", ptBR = "Pragorja, o Podre", ruRU = "Чумобрюх Гнилой", koKR = "썩어가는 역병아귀", zhCN = "腐烂的普雷莫尔", zhTW = "腐爛的普雷莫爾"},
+		names = {enUS = "Plaguemaw the Rotting", deDE = "Plaguemaw der Faulende", esES = "Fauzpeste el Putrefacto", esMX = "Faucepeste el Podrido", frFR = "Pestegueule le Pourrissant", ptBR = "Pragorja, o Podre", ruRU = "Чумобрюх Гнилой", koKR = "썩어가는 역병아귀", zhCN = "腐烂的普雷莫尔", zhTW = "腐爛的普雷莫爾"},
 		zones = {722},
 	},
 	[7357] = {
 		classification = "Elite",
 		level = "39",
-		names = {enUS = "Mordresh Fire Eye", deDE = "Mordresh Feuerauge", esES = "Mordresh Ojo de Fuego", frFR = "Mordresh Oeil-de-feu", ptBR = "Mordresh Olho-de-Fogo", ruRU = "Мордреш Огненный Глаз", koKR = "불꽃눈 모드레쉬", zhCN = "火眼莫德雷斯", zhTW = "火眼莫德雷斯"},
+		names = {enUS = "Mordresh Fire Eye", deDE = "Mordresh Feuerauge", esES = "Mordresh Ojo de Fuego", esMX = "Mordresh Ojo de Fuego", frFR = "Mordresh Oeil-de-feu", ptBR = "Mordresh Olho-de-Fogo", ruRU = "Мордреш Огненный Глаз", koKR = "불꽃눈 모드레쉬", zhCN = "火眼莫德雷斯", zhTW = "火眼莫德雷斯"},
 		zones = {722},
 	},
 	[7358] = {
 		classification = "Elite",
 		level = "41",
-		names = {enUS = "Amnennar the Coldbringer", deDE = "Amnennar der Kältebringer", esES = "Amnennar el Gélido", esMX = "Amnennar el Gélido", frFR = "Amnennar le Porte-froid", ptBR = "Amnennar, o Frigífero", ruRU = "Амненнар Хладовей", koKR = "혹한의 암네나르", zhCN = "寒冰之王亚门纳尔", zhTW = "寒冰之王亞門納爾"},
+		names = {enUS = "Amnennar the Coldbringer", deDE = "Amnennar der Kältebringer", esES = "Amnennar el Gélido", esMX = "Amnennar el Gélido", frFR = "Amnennar le Porte-froid", ptBR = "Amnennar, o Frigífero", ruRU = "Амненнар Хладовей", koKR = "혹한의 암네나르", zhCN = "寒冰之王亚门纳尔", zhTW = "『寒冰使者』亞門納爾"},
 		zones = {722},
 	},
 	[7361] = {
@@ -12753,6 +13864,11 @@ rm.npcDB = {
 	[7371] = {
 		level = "56 - 57",
 		names = {enUS = "Deadwind Mauler", deDE = "Raufer der Totenwindoger", esES = "Destructor Vientomuerto", frFR = "Marteleur de Deuillevent", ptBR = "Espancador do Vento Morto", ruRU = "Изверг с перевала Мертвого Ветра", koKR = "죽음의고개 싸움꾼", zhCN = "逆风虐待者", zhTW = "逆風虐待者"},
+		zones = {41},
+	},
+	[7372] = {
+		level = "57 - 58",
+		names = {enUS = "Deadwind Warlock", deDE = "Hexenmeister der Totenwindoger", esES = "Brujo Vientomuerto", frFR = "Démoniste de Deuillevent", ptBR = "Bruxo do Vento Morto", ruRU = "Чернокнижник с перевала Мертвого Ветра", koKR = "죽음의고개 흑마법사", zhCN = "逆风术士", zhTW = "逆風術士"},
 		zones = {41},
 	},
 	[7376] = {
@@ -12786,6 +13902,7 @@ rm.npcDB = {
 		zones = {1337},
 	},
 	[7406] = {
+		faction = "Alliance",
 		level = "50",
 		names = {enUS = "Oglethorpe Obnoticus", ptBR = "Olhatorto Obnótico", ruRU = "Карлс Пропеллерз", koKR = "오글소프 오브노티쿠스", zhCN = "奥格索普·奥布诺提斯", zhTW = "奧格索普·奧布諾提斯"},
 		zones = {33},
@@ -12815,6 +13932,11 @@ rm.npcDB = {
 	[7433] = {
 		level = "58 - 59",
 		names = {enUS = "Frostsaber Huntress", deDE = "Frostsäblerjägerin", esES = "Cazadora Sable de Hielo", frFR = "Chasseresse sabre-de-givre", ptBR = "Caçadora Sabre-de-gelo", ruRU = "Ледопард-охотница", koKR = "어미 눈호랑이", zhCN = "霜刃雌豹", zhTW = "霜刃雌豹"},
+		zones = {618},
+	},
+	[7434] = {
+		level = "59 - 60",
+		names = {enUS = "Frostsaber Pride Watcher", deDE = "Rudelbehüterin der Frostsäbler", esES = "Vigilorgullo Sable de Hielo", esMX = "Vigía de la manada sable de hielo", frFR = "Guetteur sabre-de-givre", ptBR = "Vigia Sabre-de-gelo", ruRU = "Дозорный прайда ледопардов", koKR = "우두머리 눈호랑이", zhCN = "霜刃守卫者", zhTW = "霜刃守衛者"},
 		zones = {618},
 	},
 	[7435] = {
@@ -12865,9 +13987,24 @@ rm.npcDB = {
 		names = {enUS = "Shardtooth Mauler", deDE = "Splitterzahnraufer", esES = "Destructor dentoesquirla", esMX = "Aplastador Dentoesquirla", frFR = "Marteleur Crocs acérés", ptBR = "Espancador Dentilhaço", ruRU = "Могучий щербозуб", koKR = "긴발톱 톱니이빨곰", zhCN = "碎齿暴熊", zhTW = "碎齒暴熊"},
 		zones = {618},
 	},
+	[7444] = {
+		level = "53 - 54",
+		names = {enUS = "Shardtooth Bear", deDE = "Splitterzahnbär", esES = "Oso dentoesquirla", esMX = "Oso Dentoesquirla", frFR = "Ours Crocs acérés", ptBR = "Urso Dentilhaço", ruRU = "Медведь-щербозуб", koKR = "톱니이빨곰", zhCN = "碎齿熊", zhTW = "碎齒熊"},
+		zones = {618},
+	},
 	[7445] = {
 		level = "57 - 58",
-		names = {enUS = "Elder Shardtooth", deDE = "Alter Splitterzahn", esES = "Ancestro Dentedazos", frFR = "Ancien Croc acéré", ptBR = "Ancião Dentilhaço", ruRU = "Старый щербозуб", koKR = "덩치큰 톱니이빨곰", zhCN = "老碎齿熊", zhTW = "老碎齒熊"},
+		names = {enUS = "Elder Shardtooth", deDE = "Alter Splitterzahn", esES = "Dentoesquirla anciano", esMX = "Dentoesquirla anciano", frFR = "Ancien Croc acéré", ptBR = "Ancião Dentilhaço", ruRU = "Старый щербозуб", koKR = "덩치 큰 톱니이빨곰", zhCN = "老碎齿熊", zhTW = "老碎齒熊"},
+		zones = {618},
+	},
+	[7446] = {
+		level = "59 - 60",
+		names = {enUS = "Rabid Shardtooth", deDE = "Tollwütiger Splitterzahn", esES = "Dentoesquirla rabioso", esMX = "Dentoesquirla rabioso", frFR = "Croc acéré enragé", ptBR = "Dentilhaço Raivoso", ruRU = "Бешеный щербозуб", koKR = "광포한 톱니이빨곰", zhCN = "疯狂的碎齿熊", zhTW = "瘋狂的碎齒熊"},
+		zones = {618},
+	},
+	[7447] = {
+		level = "53 - 55",
+		names = {enUS = "Fledgling Chillwind", deDE = "Eiswindjunges", esES = "Venfresco Fugalante", esMX = "Volantón Viento Gélido", frFR = "Petite Noroît", ptBR = "Assolador de Ventogelante", ruRU = "Стылодых-слеток", koKR = "어린 서리바람 키메라", zhCN = "冰风奇美拉幼兽", zhTW = "冰風奇美拉幼獸"},
 		zones = {618},
 	},
 	[7448] = {
@@ -12877,7 +14014,7 @@ rm.npcDB = {
 	},
 	[7449] = {
 		level = "57 - 59",
-		names = {enUS = "Chillwind Ravager", deDE = "Eiswindverheerer", esES = "Devastador Venfresco", frFR = "Ravageur Noroît", ptBR = "Assolador de Ventogelante", ruRU = "Хладновей-опустошитель", koKR = "갈퀴발톱 서리바람 키메라", zhCN = "冰风破坏者", zhTW = "冰風破壞者"},
+		names = {enUS = "Chillwind Ravager", deDE = "Eiswindverheerer", esES = "Devastador Venfresco", esMX = "Devastador Viento Gélido", frFR = "Ravageur Noroît", ptBR = "Assolador de Ventogelante", ruRU = "Хладновей-опустошитель", koKR = "갈퀴발톱 서리바람 키메라", zhCN = "冰风破坏者", zhTW = "冰風破壞者"},
 		zones = {618},
 	},
 	[7450] = {
@@ -12887,7 +14024,12 @@ rm.npcDB = {
 	},
 	[7451] = {
 		level = "54 - 56",
-		names = {enUS = "Raging Owlbeast", deDE = "Tobende Eulenbestie", esES = "Lechubestia enfurecida", frFR = "Chouettard enragé", ptBR = "Feruja Furiosa", ruRU = "Бешеный совух", koKR = "흉포한 올빼미야수", zhCN = "狂怒的枭兽", zhTW = "狂怒的梟獸"},
+		names = {enUS = "Raging Owlbeast", deDE = "Tobende Eulenbestie", esES = "Lechubestia enfurecida", esMX = "Lechubestia enfurecida", frFR = "Chouettard enragé", ptBR = "Feruja Furiosa", ruRU = "Бешеный совух", koKR = "흉포한 올빼미야수", zhCN = "狂怒的枭兽", zhTW = "狂怒的梟獸"},
+		zones = {618},
+	},
+	[7452] = {
+		level = "56 - 57",
+		names = {enUS = "Crazed Owlbeast", deDE = "Wahnsinnige Eulenbestie", esES = "Lechubestia enloquecida", esMX = "Lechubestia enloquecida", frFR = "Chouettard affolé", ptBR = "Feruja Enlouquecida", ruRU = "Безумный совух", koKR = "광기어린 올빼미야수", zhCN = "疯狂的枭兽", zhTW = "瘋狂的梟獸"},
 		zones = {618},
 	},
 	[7453] = {
@@ -12905,9 +14047,14 @@ rm.npcDB = {
 		names = {enUS = "Winterspring Owl", deDE = "Winterspringeule", esES = "Lechuza invernal", esMX = "Lechuza de Cuna del Invierno", frFR = "Chouette du Berceau-de-l'Hiver", ptBR = "Coruja de Hibérnia", ruRU = "Сова Зимних Ключей", koKR = "여명의설원 올빼미", zhCN = "冬泉巨枭", zhTW = "冬泉巨梟"},
 		zones = {618},
 	},
+	[7456] = {
+		level = "57 - 59",
+		names = {enUS = "Winterspring Screecher", deDE = "Winterspringkreischer", esES = "Estridador invernal", esMX = "Estridador de Cuna del Invierno", frFR = "Hurleur du Berceau-de-l'Hiver", ptBR = "Guinchadora de Hibérnia", ruRU = "Крикун Зимних Ключей", koKR = "비명소리 여명의설원 올빼미", zhCN = "冬泉鸣枭", zhTW = "冬泉鳴梟"},
+		zones = {618},
+	},
 	[7457] = {
 		level = "53 - 55",
-		names = {enUS = "Rogue Ice Thistle", deDE = "Wilder Eisdistelyeti", esES = "Pícaro Cardo Nevado", frFR = "Chardon de glace insoumis", ptBR = "Ladino Cardo de Gelo", ruRU = "Ледополох-разбойник", koKR = "떠도는 얼음엉겅퀴설인", zhCN = "游荡的冰蓟雪人", zhTW = "遊蕩的冰薊雪人"},
+		names = {enUS = "Rogue Ice Thistle", deDE = "Wilder Eisdistelyeti", esES = "Pícaro Cardo Nevado", esMX = "Cardo Nevado huido", frFR = "Chardon de glace insoumis", ptBR = "Ladino Cardo de Gelo", ruRU = "Ледополох-разбойник", koKR = "떠도는 얼음엉겅퀴설인", zhCN = "游荡的冰蓟雪人", zhTW = "遊蕩的冰薊雪人"},
 		zones = {618},
 	},
 	[7458] = {
@@ -12917,7 +14064,18 @@ rm.npcDB = {
 	},
 	[7459] = {
 		level = "56 - 57",
-		names = {enUS = "Ice Thistle Matriarch", deDE = "Eisdistelmatriarchin", esES = "Matriarca Cardo Nevado", frFR = "Matriarche Chardon de glace", ptBR = "Matriarca Cardo de Gelo", ruRU = "Матриарх ледополохов", koKR = "맹렬한 얼음엉겅퀴설인", zhCN = "冰蓟雪人女王", zhTW = "冰薊雪人女王"},
+		names = {enUS = "Ice Thistle Matriarch", deDE = "Eisdistelmatriarchin", esES = "Matriarca Cardo Nevado", esMX = "Matriarca Cardo Nevado", frFR = "Matriarche Chardon de glace", ptBR = "Matriarca Cardo de Gelo", ruRU = "Матриарх ледополохов", koKR = "맹렬한 얼음엉겅퀴설인", zhCN = "冰蓟雪人女王", zhTW = "冰薊雪人女王"},
+		zones = {618},
+	},
+	[7460] = {
+		level = "57 - 58",
+		names = {enUS = "Ice Thistle Patriarch", deDE = "Eisdistelpatriarch", esES = "Patriarca Cardo Nevado", frFR = "Patriarche Chardon de glace", ptBR = "Patriarca Cardo de Gelo", ruRU = "Патриарх ледополохов", koKR = "덩치큰 얼음엉겅퀴설인", zhCN = "冰蓟雪人王", zhTW = "冰薊雪人王"},
+		zones = {618},
+	},
+	[7461] = {
+		classification = "Elite",
+		level = "59 - 60",
+		names = {enUS = "Hederine Initiate", deDE = "Initiand von Hederine", esES = "Iniciado Hederine", frFR = "Initiée Hederine", ptBR = "Iniciada Hederine", ruRU = "Посвященная Хедерины", koKR = "헤더린의 신도", zhCN = "赫达琳新兵", zhTW = "赫達琳新兵"},
 		zones = {618},
 	},
 	[7462] = {
@@ -12934,7 +14092,7 @@ rm.npcDB = {
 	},
 	[7523] = {
 		level = "54 - 55",
-		names = {enUS = "Suffering Highborne", deDE = "Leidender Hochgeborener", esES = "Altonato sufrido", frFR = "Bien-né souffrant", ptBR = "Altaneiro Sofredor", ruRU = "Страдающий Высокорожденный", koKR = "괴로워하는 명가의 원혼", zhCN = "受难的上层精灵", zhTW = "受難的高等精靈"},
+		names = {enUS = "Suffering Highborne", deDE = "Leidender Hochgeborener", esES = "Altonato sufrido", esMX = "Altonato sufrido", frFR = "Bien-né souffrant", ptBR = "Altaneiro Sofredor", ruRU = "Страдающий Высокорожденный", koKR = "괴로워하는 명가의 원혼", zhCN = "受难的上层精灵", zhTW = "受難的高等精靈"},
 		zones = {618},
 	},
 	[7524] = {
@@ -12949,13 +14107,13 @@ rm.npcDB = {
 	},
 	[7603] = {
 		level = "28 - 40",
-		names = {enUS = "Leprous Assistant", deDE = "Aussätziger Gehilfe", esES = "Asistente leproso", frFR = "Assistant lépreux", ptBR = "Assistente Leproso", ruRU = "Прокаженный ассистент", koKR = "오염된 노움 조수", zhCN = "麻疯助手", zhTW = "麻瘋助手"},
+		names = {enUS = "Leprous Assistant", deDE = "Aussätziger Gehilfe", esES = "Asistente leproso", esMX = "Asistente leproso", frFR = "Assistant lépreux", ptBR = "Assistente Leproso", ruRU = "Прокаженный ассистент", koKR = "오염된 노움 조수", zhCN = "麻疯助手", zhTW = "麻瘋助手"},
 		zones = {721},
 	},
 	[7604] = {
 		classification = "Elite",
 		level = "45",
-		names = {enUS = "Sergeant Bly", esES = "Sargento Bly", frFR = "Sergent Bly", ptBR = "Sargento Bly", ruRU = "Сержант Блай", koKR = "하사관 블라이", zhCN = "布莱中士", zhTW = "布萊中士"},
+		names = {enUS = "Sergeant Bly", esES = "Sargento Bly", esMX = "Sargento Bly", frFR = "Sergent Bly", ptBR = "Sargento Bly", ruRU = "Сержант Блай", koKR = "하사관 블라이", zhCN = "布莱中士", zhTW = "布萊中士"},
 		zones = {1176},
 	},
 	[7605] = {
@@ -12976,6 +14134,21 @@ rm.npcDB = {
 		names = {enUS = "Murta Grimgut", deDE = "Murta Bauchgrimm", esES = "Murta Tripuriosa", ptBR = "Murta Pançabruta", ruRU = "Мурта Мрачнобрюх", koKR = "무르타 그림구트", zhCN = "穆尔塔", zhTW = "莫爾塔"},
 		zones = {1176},
 	},
+	[7668] = {
+		level = "57",
+		names = {enUS = "Servant of Razelikh", deDE = "Diener von Razelikh", esES = "Sirviente de Razelikh", frFR = "Serviteur de Razelikh", ptBR = "Serviçal de Razelikh", ruRU = "Слуга Разелиха", koKR = "라젤리크의 하수인", zhCN = "拉瑟莱克的仆从", zhTW = "拉瑟萊克的僕從"},
+		zones = {4},
+	},
+	[7669] = {
+		level = "53 - 54",
+		names = {enUS = "Servant of Grol", deDE = "Diener von Grol", esES = "Vasallo de Grol", frFR = "Serviteur de Grol", ptBR = "Serviçal de Grol", ruRU = "Слуга Грола", koKR = "그롤의 하수인", zhCN = "戈洛尔的仆从", zhTW = "戈洛爾的僕從"},
+		zones = {4},
+	},
+	[7671] = {
+		level = "55 - 56",
+		names = {enUS = "Servant of Sevine", deDE = "Diener von Sevine", esES = "Vasallo de Sevine", frFR = "Serviteur de Sevine", ptBR = "Serviçal de Sevine", ruRU = "Слуга Севины", koKR = "세바인의 하수인", zhCN = "瑟温妮的仆从", zhTW = "瑟溫妮的僕從"},
+		zones = {4},
+	},
 	[7725] = {
 		level = "42 - 43",
 		names = {enUS = "Grimtotem Raider", deDE = "Räuber der Grimmtotem", esES = "Asaltante Tótem Siniestro", esMX = "Asaltante Tótem Siniestro", frFR = "Ecumeur du Totem sinistre", ptBR = "Saqueador dos Temível Totem", ruRU = "Налетчик из племени Зловещего Тотема", koKR = "그림토템부족 침략자", zhCN = "恐怖图腾袭击者", zhTW = "恐怖圖騰襲擊者"},
@@ -12991,11 +14164,23 @@ rm.npcDB = {
 		names = {enUS = "Grimtotem Shaman", deDE = "Schamane der Grimmtotem", esES = "Chamán Tótem Siniestro", esMX = "Chamán Tótem Siniestro", frFR = "Chaman du Totem sinistre", ptBR = "Xamã Temível Totem", ruRU = "Шаман племени Зловещего Тотема", koKR = "그림토템부족 주술사", zhCN = "恐怖图腾萨满祭司", zhTW = "恐怖圖騰薩滿"},
 		zones = {357},
 	},
+	[7728] = {
+		classification = "Elite",
+		level = "55",
+		names = {enUS = "Kirith the Damned", deDE = "Kirith der Verdammte", esES = "Kirith el Maldito", frFR = "Kirith le Damné", ptBR = "Kirith, o Maldito", ruRU = "Кирит Проклятый", koKR = "저주받은 키리스", zhCN = "被诅咒的基利斯", zhTW = "被詛咒的基利斯"},
+		zones = {4},
+	},
 	[7733] = {
 		faction = "Alliance",
 		level = "30",
 		names = {enUS = "Innkeeper Fizzgrimble", deDE = "Gastwirt Fizzgrimble", esES = "Tabernero Fizzgrimble", esMX = "Tabernero Fizzgrimble", frFR = "Aubergiste Fizzgrimble", ptBR = "Estalajadeiro Gabor Bulho", ruRU = "Хозяин таверны Ворчунелло", koKR = "여관주인 피즈그림블", zhCN = "旅店老板菲兹格瑞博", zhTW = "旅店老闆菲茲格瑞博"},
 		zones = {440},
+	},
+	[7734] = {
+		classification = "Elite",
+		level = "60",
+		names = {enUS = "Ilifar", ruRU = "Илифар", koKR = "일리파르", zhCN = "伊利法尔", zhTW = "伊利法爾"},
+		zones = {4},
 	},
 	[7790] = {
 		faction = "Horde",
@@ -13009,16 +14194,10 @@ rm.npcDB = {
 		names = {enUS = "Aturk the Anvil", deDE = "Aturk der Amboss", esES = "Aturk el Yunque", esMX = "Aturk el Yunque", frFR = "Aturk l'Enclume", ptBR = "Aturk, o Bigorna", ruRU = "Атурк Наковальня", koKR = "무쇠모루 아투르크", zhCN = "铁砧阿图尔克", zhTW = "鐵砧阿圖爾克"},
 		zones = {1637},
 	},
-	[7795] = {
-		classification = "Elite",
-		level = "46",
-		names = {enUS = "Hydromancer Velratha", deDE = "Wasserbeschwörerin Velratha", esES = "Hidromántica Velratha", frFR = "Hydromancienne Velratha", ptBR = "Hidromante Velratha", ruRU = "Гидромант Велрата", koKR = "유체술사 벨라타", zhCN = "水占师维蕾萨", zhTW = "水占師維蕾薩"},
-		zones = {1176},
-	},
 	[7796] = {
 		classification = "Elite",
 		level = "45 - 46",
-		names = {enUS = "Nekrum Gutchewer", deDE = "Nekrum der Ausweider", esES = "Nekrum Cometripas", frFR = "Nekrum Mâchetripes", ptBR = "Nekrum Cometripas", ruRU = "Некрум Кишкожуй", koKR = "네크룸 거트츄어", zhCN = "耐克鲁姆", zhTW = "耐克魯姆"},
+		names = {enUS = "Nekrum Gutchewer", deDE = "Nekrum der Ausweider", esES = "Nekrum Cometripas", esMX = "Nekrum Cometripas", frFR = "Nekrum Mâchetripes", ptBR = "Nekrum Cometripas", ruRU = "Некрум Кишкожуй", koKR = "네크룸 거트츄어", zhCN = "耐克鲁姆", zhTW = "耐克魯姆"},
 		zones = {1176},
 	},
 	[7797] = {
@@ -13036,13 +14215,18 @@ rm.npcDB = {
 	[7800] = {
 		classification = "Elite",
 		level = "34",
-		names = {enUS = "Mekgineer Thermaplugg", deDE = "Robogenieur Thermaplugg", esES = "Mekigeniero Termochufe", esMX = "Mekigeniero Termochufe", frFR = "Mekgénieur Thermaplugg", ptBR = "Mecangenheiro Termaplugue", ruRU = "Мекжинер Термоштепсель", koKR = "기계박사 텔마플러그", zhCN = "机械师瑟玛普拉格", zhTW = "麥克尼爾·瑟瑪普拉格"},
+		names = {enUS = "Mekgineer Thermaplugg", deDE = "Robogenieur Thermaplugg", esES = "Mekigeniero Termochufe", esMX = "Mekigeniero Termochufe", frFR = "Mekgénieur Thermaplugg", ptBR = "Mecangenheiro Termaplugue", ruRU = "Мекжинер Термоштепсель", koKR = "기계박사 텔마플러그", zhCN = "机械师瑟玛普拉格", zhTW = "機電師瑟瑪普拉格"},
 		zones = {721},
 	},
 	[7802] = {
 		level = "60",
-		names = {enUS = "Galvan the Ancient", deDE = "Galvan der Alte", esES = "Galvan el Antiguo", frFR = "Galvan l'Ancien", ptBR = "Galvan, o Antigo", ruRU = "Гальван Древний", koKR = "전설의 대장장이 갈반", zhCN = "加尔文", zhTW = "加爾文"},
+		names = {enUS = "Galvan the Ancient", deDE = "Galvan der Alte", esES = "Galvan the Antiguo", esMX = "Galvan el Antiguo", frFR = "Galvan l'Ancien", ptBR = "Galvan, o Antigo", ruRU = "Гальван Древний", koKR = "전설의 대장장이 갈반", zhCN = "加尔文", zhTW = "加爾文"},
 		zones = {33},
+	},
+	[7803] = {
+		level = "46 - 47",
+		names = {enUS = "Scorpid Duneburrower", deDE = "Dünenbuddlerskorpid", esES = "Hurgadunas escórpido", frFR = "Scorpide fouisseur de dune", ptBR = "Entocador Escorpídeo", ruRU = "Песчаный скорпид", koKR = "모래구덩이전갈", zhCN = "沙漠掘洞蝎", zhTW = "沙漠掘洞蠍"},
+		zones = {440},
 	},
 	[7804] = {
 		level = "55",
@@ -13054,10 +14238,25 @@ rm.npcDB = {
 		names = {enUS = "Wastewander Scofflaw", deDE = "Gesetzloser der Wüstenläufer", esES = "Revuelvebasura Deambulador", frFR = "Hors-la-loi Bat-le-désert", ptBR = "Celerado Errante", ruRU = "Беззаконник из шайки Скитальцев Пустыни", koKR = "사막유랑단 무법자", zhCN = "废土暴徒", zhTW = "廢土暴徒"},
 		zones = {440},
 	},
+	[7808] = {
+		level = "46",
+		names = {enUS = "Marauding Owlbeast", deDE = "Plündernde Eulenbestie", esES = "Lechubestia merodeadora", frFR = "Chouettard maraudeur", ptBR = "Feruja Saqueadora", ruRU = "Хищный совух", koKR = "약탈자 올빼미야수", zhCN = "狂暴的枭兽", zhTW = "狂暴的梟獸"},
+		zones = {47},
+	},
 	[7809] = {
 		level = "47",
 		names = {enUS = "Vilebranch Ambusher", deDE = "Wegelagerer der Vilebranch", esES = "Emboscador Vilrama", frFR = "Embusqué Vilebranch", ptBR = "Emboscador Ramatorpe", ruRU = "Душитель из племени Порочной Ветви", koKR = "썩은가지부족 복병", zhCN = "邪枝伏击者", zhTW = "邪枝伏擊者"},
 		zones = {47},
+	},
+	[7847] = {
+		level = "46",
+		names = {enUS = "Caliph Scorpidsting", deDE = "Kalif Skorpidstich", esES = "Caliph Escorpijón", frFR = "Caliph Dard-de-scorpide", ptBR = "Califa Escorpicada", ruRU = "Калиф Жало Скорпида", koKR = "칼리프 스콜피드스팅", zhCN = "卡利夫·斯科比斯汀", zhTW = "卡利夫·斯科比斯汀"},
+		zones = {440},
+	},
+	[7848] = {
+		level = "46",
+		names = {enUS = "Lurking Feral Scar", deDE = "Lauernder Wildschrammyeti", esES = "Fierescara acechante", esMX = "Cicatriz Feral acechante", frFR = "Griffe farouche patibulaire", ptBR = "Furtivo Abominável", ruRU = "Крадущийся йети со Свирепого Утеса", koKR = "어슬렁거리는 원시설인", zhCN = "潜伏的深痕雪人", zhTW = "潛伏的深痕雪人"},
+		zones = {357},
 	},
 	[7852] = {
 		faction = "Alliance",
@@ -13088,8 +14287,13 @@ rm.npcDB = {
 	},
 	[7858] = {
 		level = "44 - 45",
-		names = {enUS = "Southsea Swashbuckler", deDE = "Schwadroneur der Südmeerfreibeuter", esES = "Aventurero del Mar del Sur", esMX = "Espadachín de los Mares del Sur", frFR = "Bretteur des Mers du sud", ptBR = "Espadachim dos Mares do Sul", ruRU = "Висельник Южных морей", koKR = "남쪽바다해적단 칼잡이", zhCN = "南海流氓", zhTW = "南海流氓"},
+		names = {enUS = "Southsea Swashbuckler", deDE = "Schwadroneur der Südmeerfreibeuter", esES = "Espadachín de los Mares del Sur", esMX = "Espadachín de los Mares del Sur", frFR = "Bretteur des Mers du sud", ptBR = "Espadachim dos Mares do Sul", ruRU = "Висельник Южных морей", koKR = "남쪽바다해적단 칼잡이", zhCN = "南海流氓", zhTW = "南海流氓"},
 		zones = {440},
+	},
+	[7864] = {
+		level = "48 - 50",
+		names = {enUS = "Lingering Highborne", deDE = "Verweilender Hochgeborener", esES = "Altonato persistente", esMX = "Altonato persistente", frFR = "Bien-né survivant", ptBR = "Altaneiro Persistente", ruRU = "Неупокоенный высокорожденный", koKR = "명가의 악령", zhCN = "徘徊的上层精灵", zhTW = "徘徊的高等精靈"},
+		zones = {16},
 	},
 	[7866] = {
 		faction = "Alliance",
@@ -13106,7 +14310,7 @@ rm.npcDB = {
 	[7868] = {
 		faction = "Alliance",
 		level = "50",
-		names = {enUS = "Sarah Tanner", esES = "Sarah Peletero", ptBR = "Sara Correia", ruRU = "Сара Дубильщица", koKR = "사라 터너", zhCN = "萨拉·坦尼", zhTW = "薩拉·坦尼"},
+		names = {enUS = "Sarah Tanner", esES = "Sarah Peletero", esMX = "Sarah Peletera", ptBR = "Sara Correia", ruRU = "Сара Дубильщица", koKR = "사라 터너", zhCN = "萨拉·坦尼", zhTW = "薩拉·坦尼"},
 		zones = {51},
 	},
 	[7869] = {
@@ -13130,7 +14334,7 @@ rm.npcDB = {
 	[7872] = {
 		classification = "Elite",
 		level = "33 - 34",
-		names = {enUS = "Death's Head Cultist", deDE = "Kultistin der Totenköpfe", esES = "Fiel Caramuerte", esMX = "Cultor Caramuerte", frFR = "Sectateur de la Tête de Mort", ptBR = "Sectário da Cabeça da Morte", ruRU = "Сектантка из племени Мертвой Головы", koKR = "죽음의 머리교 신도", zhCN = "亡首教徒", zhTW = "亡首教徒"},
+		names = {enUS = "Death's Head Cultist", deDE = "Kultistin der Totenköpfe", esES = "Cultor Caramuerte", esMX = "Cultor Caramuerte", frFR = "Sectateur de la Tête de Mort", ptBR = "Sectário da Cabeça da Morte", ruRU = "Сектантка из племени Мертвой Головы", koKR = "죽음의 머리교 신도", zhCN = "亡首教徒", zhTW = "亡首教徒"},
 		zones = {17, 400},
 	},
 	[7873] = {
@@ -13186,7 +14390,7 @@ rm.npcDB = {
 	[7948] = {
 		faction = "Alliance",
 		level = "52",
-		names = {enUS = "Kylanna Windwhisper", esES = "Kylanna Vientosusurro", ptBR = "Kylanna Murmúria", ruRU = "Кайланна Шепот Ветра", koKR = "킬란나 윈드위스퍼", zhCN = "凯兰娜·风语", zhTW = "凱蘭娜·風語"},
+		names = {enUS = "Kylanna Windwhisper", esES = "Kylanna Vientosusurro", esMX = "Kylanna Vientosusurro", ptBR = "Kylanna Murmúria", ruRU = "Кайланна Шепот Ветра", koKR = "킬란나 윈드위스퍼", zhCN = "凯兰娜·风语", zhTW = "凱蘭娜·風語"},
 		zones = {357},
 	},
 	[7949] = {
@@ -13195,10 +14399,16 @@ rm.npcDB = {
 		names = {enUS = "Xylinnia Starshine", esES = "Xylinnia Brillestelar", ptBR = "Xylinnia Reluztela", ruRU = "Ксилинния Звездное Сияние", koKR = "실린니아 스타샤인", zhCN = "辛琳妮亚·星光", zhTW = "辛琳妮亞·星光"},
 		zones = {357},
 	},
+	[7977] = {
+		classification = "Elite",
+		level = "48",
+		names = {enUS = "Gammerita", ruRU = "Гаммерита", koKR = "감메리타", zhCN = "加莫里塔", zhTW = "加莫里塔"},
+		zones = {47},
+	},
 	[7995] = {
 		classification = "Elite",
 		level = "51",
-		names = {enUS = "Vile Priestess Hexx", deDE = "Üble Priesterin Hexx", esES = "Sacerdotisa Vil Hexx", frFR = "Vile prêtresse Maléficia", ptBR = "Sacerdotisa Torpe Bagata", ruRU = "Коварная жрица Ведьмиса", koKR = "타락한 여사제 헥스", zhCN = "邪恶祭司海克斯", zhTW = "邪惡祭司海克斯"},
+		names = {enUS = "Vile Priestess Hexx", deDE = "Üble Priesterin Hexx", esES = "Sacerdotisa Vil Hexx", esMX = "Sacerdotisa vil Hexx", frFR = "Vile prêtresse Maléficia", ptBR = "Sacerdotisa Torpe Bagata", ruRU = "Коварная жрица Ведьмиса", koKR = "타락한 여사제 헥스", zhCN = "邪恶祭司海克斯", zhTW = "邪惡祭司海克斯"},
 		zones = {47},
 	},
 	[7996] = {
@@ -13338,6 +14548,12 @@ rm.npcDB = {
 		names = {enUS = "Occulus", ruRU = "Оккулюс", koKR = "오크쿨루스", zhCN = "奥库鲁斯", zhTW = "奧庫魯斯"},
 		zones = {440},
 	},
+	[8197] = {
+		classification = "Elite",
+		level = "61",
+		names = {enUS = "Chronalis", ruRU = "Хроналис", koKR = "크로날리스", zhCN = "克鲁纳里斯", zhTW = "克魯納里斯"},
+		zones = {440},
+	},
 	[8216] = {
 		classification = "Rare",
 		level = "48",
@@ -13349,6 +14565,23 @@ rm.npcDB = {
 		level = "52",
 		names = {enUS = "Mith'rethis the Enchanter", deDE = "Mith'rethis der Verzauberer", esES = "Mith'rethis el Encantador", esMX = "Mith'rethis el Encantador", frFR = "Mith'rethis l'Enchanteur", ptBR = "Mith'rethis, o Encantador", ruRU = "Мит'ретис Зачаровыватель", koKR = "마법부여사 미스레디스", zhCN = "附魔师米瑟雷希斯", zhTW = "附魔師米瑟雷希斯"},
 		zones = {47},
+	},
+	[8219] = {
+		classification = "Rare",
+		level = "43",
+		names = {enUS = "Zul'arek Hatefowler", deDE = "Zul'arek Faulhass", esES = "Matagallinas Zul'arek", esMX = "Matagallinas Zul'arek", frFR = "Zul'arek Volaillaîne", ptBR = "Zul'arek Odiento", ruRU = "Зул'арек Злобный Охотник", koKR = "줄라렉 헤이트파울러", zhCN = "祖拉雷克", zhTW = "祖拉雷克"},
+		zones = {47},
+	},
+	[8236] = {
+		level = "14 - 15",
+		names = {enUS = "Muck Frenzy", deDE = "Schlammfrenzy", esES = "Demente del fango", frFR = "Furie des marais", ptBR = "Farnesim do Lodo", ruRU = "Грязевая бешенка", koKR = "진흙프렌지", zhCN = "泥浆狂鱼", zhTW = "泥漿狂魚"},
+		zones = {17},
+	},
+	[8282] = {
+		classification = "Rare Elite",
+		level = "51",
+		names = {enUS = "Highlord Mastrogonde", deDE = "Hochlord Mastrogonde", esES = "Alto Señor Mastrogonde", esMX = "Alto señor Mastrogonde", frFR = "Généralissime Mastrogonde", ptBR = "Grão-lorde Hastragand", ruRU = "Верховный лорд Мастрогонд", koKR = "대영주 마스트로곤드", zhCN = "玛斯托格", zhTW = "瑪斯托格"},
+		zones = {51},
 	},
 	[8306] = {
 		faction = "Horde",
@@ -13364,17 +14597,17 @@ rm.npcDB = {
 	},
 	[8311] = {
 		level = "45 - 46",
-		names = {enUS = "Slime Maggot", deDE = "Schleimmade", esES = "Cresa de baba", frFR = "Gelée urticante", ptBR = "Verme de Visgo", ruRU = "Склизкая личинка", koKR = "진흙구더기", zhCN = "巨蛆", zhTW = "巨蛆"},
+		names = {enUS = "Slime Maggot", deDE = "Schleimmade", esES = "Cresa de baba", esMX = "Cresa de baba", frFR = "Gelée urticante", ptBR = "Verme de Visgo", ruRU = "Склизкая личинка", koKR = "진흙구더기", zhCN = "巨蛆", zhTW = "巨蛆"},
 		zones = {1477},
 	},
 	[8318] = {
 		level = "46 - 47",
-		names = {enUS = "Atal'ai Slave", deDE = "Sklave der Atal'ai", esES = "Esclavo Atal'ai", frFR = "Esclave atal'ai", ptBR = "Escravo Atal'ai", ruRU = "Раб племени Атал'ай", koKR = "아탈라이부족 노예", zhCN = "阿塔莱奴隶", zhTW = "阿塔萊奴隸"},
+		names = {enUS = "Atal'ai Slave", deDE = "Sklave der Atal'ai", esES = "Esclavo Atal'ai", esMX = "Esclavo Atal'ai", frFR = "Esclave atal'ai", ptBR = "Escravo Atal'ai", ruRU = "Раб племени Атал'ай", koKR = "아탈라이부족 노예", zhCN = "阿塔莱奴隶", zhTW = "阿塔萊奴隸"},
 		zones = {1477},
 	},
 	[8319] = {
 		level = "49 - 50",
-		names = {enUS = "Nightmare Whelp", deDE = "Nachtmahrwelpe", esES = "Cría de la Pesadilla", frFR = "Dragonnet de cauchemar", ptBR = "Dragonete Apavorante", ruRU = "Дракончик кошмара", koKR = "악몽의 새끼용", zhCN = "噩梦雏龙", zhTW = "噩夢雛龍"},
+		names = {enUS = "Nightmare Whelp", deDE = "Nachtmahrwelpe", esES = "Cría de la Pesadilla", esMX = "Vástago pesadilla", frFR = "Dragonnet de cauchemar", ptBR = "Dragonete Apavorante", ruRU = "Дракончик кошмара", koKR = "악몽의 새끼용", zhCN = "噩梦雏龙", zhTW = "噩夢雛龍"},
 		zones = {1477},
 	},
 	[8336] = {
@@ -13391,19 +14624,25 @@ rm.npcDB = {
 	[8384] = {
 		classification = "Elite",
 		level = "47 - 49",
-		names = {enUS = "Deep Lurker", deDE = "Tiefenlauerer", esES = "Rondador de lo profundo", frFR = "Rôdeur des Abysses", ptBR = "Tocaieiro do Abismo", ruRU = "Глубинный скрытень", koKR = "지하껍질괴물", zhCN = "神庙深渊潜伏者", zhTW = "神廟深淵潛伏者"},
+		names = {enUS = "Deep Lurker", deDE = "Tiefenlauerer", esES = "Rondador de lo profundo", esMX = "Rondador de lo profundo", frFR = "Rôdeur des Abysses", ptBR = "Tocaieiro do Abismo", ruRU = "Глубинный скрытень", koKR = "지하껍질괴물", zhCN = "神庙深渊潜伏者", zhTW = "神廟深淵潛伏者"},
 		zones = {1477},
+	},
+	[8391] = {
+		classification = "Elite",
+		level = "52",
+		names = {enUS = "Lathoric the Black", deDE = "Lathoric der Schwarze", esES = "Lathoric el Negro", frFR = "Lathoric le Noir", ptBR = "Latórico, o Negro", ruRU = "Латорик Черный", koKR = "검은 라소릭", zhCN = "黑衣拉索里克", zhTW = "黑衣拉索里克"},
+		zones = {51},
 	},
 	[8419] = {
 		classification = "Elite",
 		level = "49 - 51",
-		names = {enUS = "Twilight Idolater", deDE = "Twilight-Götzendiener", esES = "Idólatro Crepuscular", frFR = "Idolâtre du crépuscule", ptBR = "Idólatra do Crepúsculo", ruRU = "Идолопоклонница из культа Сумеречного Молота", koKR = "황혼의망치단 우상숭배자", zhCN = "暮光崇拜者", zhTW = "暮光崇拜者"},
+		names = {enUS = "Twilight Idolater", deDE = "Twilight-Götzendiener", esES = "Idólatro Crepuscular", esMX = "Idólatra Crepuscular", frFR = "Idolâtre du crépuscule", ptBR = "Idólatra do Crepúsculo", ruRU = "Идолопоклонница из культа Сумеречного Молота", koKR = "황혼의망치단 우상숭배자", zhCN = "暮光崇拜者", zhTW = "暮光崇拜者"},
 		zones = {51},
 	},
 	[8438] = {
 		classification = "Elite",
 		level = "49 - 50",
-		names = {enUS = "Hakkari Bloodkeeper", deDE = "Blutbewahrer der Hakkari", esES = "Vigilasangre Hakkari", frFR = "Garde de sang Hakkar'i", ptBR = "Guardião de Sangue Hakkari", ruRU = "Хранитель крови из племени Хаккари", koKR = "학카르 수호천둥매", zhCN = "哈卡莱护血者", zhTW = "哈卡萊護血者"},
+		names = {enUS = "Hakkari Bloodkeeper", deDE = "Blutbewahrer der Hakkari", esES = "Vigilasangre Hakkari", esMX = "Vigilasangre Hakkari", frFR = "Garde de sang Hakkar'i", ptBR = "Guardião de Sangue Hakkari", ruRU = "Хранитель крови из племени Хаккари", koKR = "학카리 수호천둥매", zhCN = "哈卡莱护血者", zhTW = "哈卡萊護血者"},
 		zones = {1477},
 	},
 	[8439] = {
@@ -13414,13 +14653,24 @@ rm.npcDB = {
 	[8440] = {
 		classification = "Elite",
 		level = "49 - 50",
-		names = {enUS = "Shade of Hakkar", deDE = "Schemen von Hakkar", esES = "Sombra de Hakkar", frFR = "Ombre d'Hakkar", ptBR = "Vulto de Hakkar", ruRU = "Тень Хаккара", koKR = "학카르의 사령", zhCN = "哈卡的阴影", zhTW = "哈卡的陰影"},
+		names = {enUS = "Shade of Hakkar", deDE = "Schemen von Hakkar", esES = "Sombra de Hakkar", esMX = "Sombra de Hakkar", frFR = "Ombre d'Hakkar", ptBR = "Vulto de Hakkar", ruRU = "Тень Хаккара", koKR = "학카르의 사령", zhCN = "哈卡的阴影", zhTW = "哈卡的陰影"},
 		zones = {1477},
+	},
+	[8442] = {
+		level = "47 - 50",
+		names = {enUS = "Shadowsilk Poacher", deDE = "Schattenseidewilderer", esES = "Furtivo Sedaumbría", frFR = "Braconnier Ombresoie", ptBR = "Larápio de Sedanera", ruRU = "Браконьер тенешелка", koKR = "그늘거미 밀렵꾼", zhCN = "暗影蛛丝偷猎者", zhTW = "暗影蛛絲偷獵者"},
+		zones = {51},
+	},
+	[8447] = {
+		classification = "Elite",
+		level = "48",
+		names = {enUS = "Clunk", esES = "Golpín", esMX = "Clonk", frFR = "Clonk", ptBR = "Clanque", ruRU = "Лязгун", koKR = "딸깍이", zhCN = "科朗克", zhTW = "科朗克"},
+		zones = {51},
 	},
 	[8497] = {
 		classification = "Elite",
 		level = "49 - 50",
-		names = {enUS = "Nightmare Suppressor", deDE = "Nachtmahrunterdrücker", esES = "Supresor pesadilla", frFR = "Confineur de cauchemar", ptBR = "Repressor Apavorante", ruRU = "Ночной Подавитель", koKR = "악몽의 문지기", zhCN = "噩梦镇压者", zhTW = "噩夢鎮壓者"},
+		names = {enUS = "Nightmare Suppressor", deDE = "Nachtmahrunterdrücker", esES = "Supresor pesadilla", esMX = "Supresor pesadilla", frFR = "Confineur de cauchemar", ptBR = "Repressor Apavorante", ruRU = "Ночной Подавитель", koKR = "악몽의 문지기", zhCN = "噩梦镇压者", zhTW = "噩夢鎮壓者"},
 		zones = {1477},
 	},
 	[8503] = {
@@ -13431,7 +14681,7 @@ rm.npcDB = {
 	},
 	[8504] = {
 		classification = "Elite",
-		level = "47 - 48",
+		level = "48",
 		names = {enUS = "Dark Iron Sentry", deDE = "Wachposten der Dunkeleisenzwerge", esES = "Argos Hierro Negro", esMX = "Avizor Hierro Negro", frFR = "Sentinelle Sombrefer", ptBR = "Sentinela Ferro Negro", ruRU = "Караульный из клана Черного Железа", koKR = "검은무쇠 경비병", zhCN = "黑铁斥候", zhTW = "黑鐵斥候"},
 		zones = {51},
 	},
@@ -13445,7 +14695,7 @@ rm.npcDB = {
 		classification = "Elite",
 		faction = "Alliance",
 		level = "29",
-		names = {enUS = "Rynthariel the Keymaster", deDE = "Rynthariel die Schlüsselmeisterin", esES = "Rynthariel la Maestra de llaves", esMX = "Rynthariel la Maestra de llaves", frFR = "Rynthariel le Maître des clés", ptBR = "Rynthariel, a Guardiã da Chave", ruRU = "Ринтариэль Хранительница Ключей", koKR = "열쇠지기 린타리엘", zhCN = "琳萨瑞尔", zhTW = "琳薩瑞爾"},
+		names = {enUS = "Rynthariel the Keymaster", deDE = "Rynthariel die Schlüsselmeisterin", esES = "Rynthariel el Llavero", esMX = "Rynthariel la Maestra de llaves", frFR = "Rynthariel le Maître des clés", ptBR = "Rynthariel, a Guardiã da Chave", ruRU = "Ринтариэль Хранительница Ключей", koKR = "열쇠지기 린타리엘", zhCN = "琳萨瑞尔", zhTW = "琳薩瑞爾"},
 		zones = {406},
 	},
 	[8519] = {
@@ -13453,14 +14703,84 @@ rm.npcDB = {
 		names = {enUS = "Blighted Surge", deDE = "Verseuchte Woge", esES = "Marea apestada", esMX = "Marea contagiada", frFR = "Fléau", ptBR = "Elemental Empesteado", ruRU = "Зачумленный волноплеск", koKR = "황폐의 물결", zhCN = "荒芜巨浪", zhTW = "荒蕪巨浪"},
 		zones = {139},
 	},
+	[8520] = {
+		level = "55 - 56",
+		names = {enUS = "Plague Ravager", deDE = "Seuchenverheerer", esES = "Devastador de la Peste", esMX = "Devastador de peste", frFR = "Ravageur de la peste", ptBR = "Assolador da Peste", ruRU = "Чумной опустошитель", koKR = "역병의 재앙", zhCN = "瘟疫破坏者", zhTW = "瘟疫破壞者"},
+		zones = {139},
+	},
+	[8521] = {
+		level = "56 - 57",
+		names = {enUS = "Blighted Horror", deDE = "Verseuchter Schrecken", esES = "Horror apestado", esMX = "Horror contagiado", frFR = "Horreur corrompue", ptBR = "Horror Empesteado", ruRU = "Зачумленный ужас", koKR = "황폐의 그림자", zhCN = "荒芜水元素", zhTW = "荒蕪水元素"},
+		zones = {139},
+	},
+	[8522] = {
+		level = "57 - 58",
+		names = {enUS = "Plague Monstrosity", deDE = "Seuchenmonster", esES = "Monstruosidad de la Peste", frFR = "Monstruosité de la peste", ptBR = "Monstruosidade da Peste", ruRU = "Чумное чудовище", koKR = "역병의 괴수", zhCN = "瘟疫水元素", zhTW = "瘟疫水元素"},
+		zones = {139},
+	},
+	[8523] = {
+		level = "53 - 54",
+		names = {enUS = "Scourge Soldier", deDE = "Soldat der Geißel", esES = "Soldado de la Plaga", frFR = "Soldat du Fléau", ptBR = "Soldado do Flagelo", ruRU = "Солдат Плети", koKR = "스컬지 병사", zhCN = "天灾士兵", zhTW = "天災士兵"},
+		zones = {139},
+	},
+	[8524] = {
+		level = "54 - 55",
+		names = {enUS = "Cursed Mage", deDE = "Verfluchter Magier", esES = "Mago maldito", esMX = "Mago maldito", frFR = "Mage maudit", ptBR = "Mago Amaldiçoado", ruRU = "Проклятый маг", koKR = "저주받은 마법사", zhCN = "诅咒法师", zhTW = "詛咒法師"},
+		zones = {139},
+	},
+	[8525] = {
+		level = "55 - 56",
+		names = {enUS = "Scourge Warder", deDE = "Wärter der Geißel", esES = "Guarda de la Plaga", esMX = "Depositario de la Plaga", frFR = "Gardien du Fléau", ptBR = "Protetor do Flagelo", ruRU = "Хранитель Плети", koKR = "스컬지 보초병", zhCN = "天灾看守", zhTW = "天災看守"},
+		zones = {139},
+	},
+	[8526] = {
+		level = "56 - 57",
+		names = {enUS = "Dark Caster", deDE = "Dunkler Zauberer", esES = "Taumaturgo oscuro", esMX = "Taumaturgo oscuro", frFR = "Magicien noir", ptBR = "Lançador Tenebroso", ruRU = "Темный заклинатель", koKR = "암흑의 마술사", zhCN = "黑暗法师", zhTW = "黑暗法師"},
+		zones = {139},
+	},
+	[8527] = {
+		level = "57 - 58",
+		names = {enUS = "Scourge Guard", deDE = "Wache der Geißel", esES = "Guardia de la Plaga", frFR = "Garde du Fléau", ptBR = "Guarda do Flagelo", ruRU = "Стражник Плети", koKR = "스컬지 경비병", zhCN = "天灾卫兵", zhTW = "天災衛兵"},
+		zones = {139},
+	},
+	[8529] = {
+		level = "59 - 60",
+		names = {enUS = "Scourge Champion", deDE = "Champion der Geißel", esES = "Campeón de la Plaga", esMX = "Campeón de la Plaga", frFR = "Champion du Fléau", ptBR = "Campeão do Flagelo", ruRU = "Воитель Плети", koKR = "스컬지 용사", zhCN = "天灾勇士", zhTW = "天災勇士"},
+		zones = {139},
+	},
+	[8530] = {
+		level = "54 - 55",
+		names = {enUS = "Cannibal Ghoul", deDE = "Menschenfresserghul", esES = "Necrófago caníbal", frFR = "Goule cannibale", ptBR = "Carniçal Canibal", ruRU = "Каннибал-вурдалак", koKR = "식인 구울", zhCN = "吃人的食尸鬼", zhTW = "吃人的食屍鬼"},
+		zones = {139},
+	},
+	[8531] = {
+		level = "56 - 57",
+		names = {enUS = "Gibbering Ghoul", deDE = "Jammernder Ghul", esES = "Necrófago tartamudo", esMX = "Necrófago balbuceante", frFR = "Goule bredouillante", ptBR = "Carniçal Esfarrapado", ruRU = "Бормочущий вурдалак", koKR = "딸깍이 구울", zhCN = "喋喋不休的食尸鬼", zhTW = "喋喋不休的食屍鬼"},
+		zones = {139},
+	},
+	[8532] = {
+		level = "58 - 59",
+		names = {enUS = "Diseased Flayer", deDE = "Kranker Schinder", esES = "Despellejador malsano", esMX = "Despellejador malsano", frFR = "Ecorcheur maladif", ptBR = "Açoitador Doente", ruRU = "Болезненный живодер", koKR = "전염병 구울", zhCN = "生病的剥皮者", zhTW = "生病的剝皮者"},
+		zones = {139},
+	},
 	[8534] = {
 		level = "54 - 56",
 		names = {enUS = "Putrid Gargoyle", deDE = "Eitriger Gargoyle", esES = "Gárgola pútrida", esMX = "Gárgola pútrida", frFR = "Gargouille putride", ptBR = "Gárgula Pútrido", ruRU = "Гнилая горгулья", koKR = "썩은날개 가고일", zhCN = "腐烂的石像鬼", zhTW = "腐爛的石像鬼"},
 		zones = {139},
 	},
+	[8535] = {
+		level = "56 - 58",
+		names = {enUS = "Putrid Shrieker", deDE = "Eitriger Schriller", esES = "Chillador pútrido", frFR = "Hurleuse putride", ptBR = "Guincho Pútrido", ruRU = "Гнилой визгун", koKR = "비명소리 썩은날개 가고일", zhCN = "腐烂的尖啸者", zhTW = "腐爛的尖嘯者"},
+		zones = {139},
+	},
 	[8538] = {
 		level = "55 - 56",
 		names = {enUS = "Unseen Servant", deDE = "Ungesehener Diener", esES = "Sirviente no-visto", esMX = "Sirviente oculto", frFR = "Serviteur invisible", ptBR = "Serviçal Evanescente", ruRU = "Незримый слуга", koKR = "보이지 않는 하수인", zhCN = "无影仆从", zhTW = "無影僕從"},
+		zones = {139},
+	},
+	[8539] = {
+		level = "57 - 58",
+		names = {enUS = "Eyeless Watcher", deDE = "Augenloser Behüter", esES = "Vigilante Sinojos", frFR = "Gardien aveugle", ptBR = "Vigia Sem Olhos", ruRU = "Безглазый дозорный", koKR = "보이지 않는 감시자", zhCN = "无眼观察者", zhTW = "無眼觀察者"},
 		zones = {139},
 	},
 	[8540] = {
@@ -13473,9 +14793,59 @@ rm.npcDB = {
 		names = {enUS = "Hate Shrieker", deDE = "Hassschriller", esES = "Chillador odial", esMX = "Chillona de odio", frFR = "Hurleuse haineuse", ptBR = "Guincha Odiosa", ruRU = "Яростная визгунья", koKR = "원한의 밴시", zhCN = "憎恨吟唱者", zhTW = "憎恨吟唱者"},
 		zones = {139},
 	},
+	[8542] = {
+		level = "57 - 59",
+		names = {enUS = "Death Singer", deDE = "Todessänger", esES = "Cantor de la Muerte", esMX = "Trovamuerte", frFR = "Chante-mort", ptBR = "Solista da Morte", ruRU = "Певица Смерти", koKR = "죽음의 밴시", zhCN = "死亡歌手", zhTW = "死亡歌手"},
+		zones = {139},
+	},
+	[8543] = {
+		level = "57 - 58",
+		names = {enUS = "Stitched Horror", deDE = "Stichelnarbenschrecken", esES = "Horror cosido", esMX = "Horror cosido", frFR = "Horreur raccommodée", ptBR = "Horror Remendado", ruRU = "Лоскутный ужас", koKR = "끔찍한 누더기골렘", zhCN = "缝合憎恶", zhTW = "縫合憎惡"},
+		zones = {139},
+	},
+	[8545] = {
+		level = "59 - 60",
+		names = {enUS = "Abomination", deDE = "Monstrosität", esES = "Abominación", ptBR = "Abominação", ruRU = "Поганище", koKR = "누더기골렘", zhCN = "憎恶", zhTW = "憎惡"},
+		zones = {139},
+	},
+	[8546] = {
+		level = "58 - 59",
+		names = {enUS = "Dark Adept", deDE = "Dunkler Adept", esES = "Adepto oscuro", frFR = "Adepte noir", ptBR = "Adepto das Trevas", ruRU = "Адепт Тьмы", koKR = "암흑의 수행사제", zhCN = "黑暗教徒", zhTW = "黑暗教徒"},
+		zones = {139},
+	},
+	[8550] = {
+		level = "59 - 60",
+		names = {enUS = "Shadowmage", deDE = "Schattenmagier", esES = "Mago oscuro", frFR = "Ombremage", ptBR = "Umbramante", ruRU = "Темный маг", koKR = "어둠마법사", zhCN = "暗影法师", zhTW = "暗影法師"},
+		zones = {139},
+	},
+	[8551] = {
+		level = "55 - 56",
+		names = {enUS = "Dark Summoner", deDE = "Dunkler Beschwörer", esES = "Invocador Oscuro", esMX = "Invocador oscuro", frFR = "Invocateur des ténèbres", ptBR = "Evocador das Trevas", ruRU = "Призыватель Тьмы", koKR = "암흑의 소환사", zhCN = "黑暗召唤师", zhTW = "黑暗召喚師"},
+		zones = {139},
+	},
+	[8555] = {
+		level = "53 - 54",
+		names = {enUS = "Crypt Fiend", deDE = "Gruftsatanskreatur", esES = "Mefisto de la cripta", frFR = "Démon des cryptes", ptBR = "Carnífice da Cripta", ruRU = "Некрорахнид", koKR = "지하마귀", zhCN = "地穴恶魔", zhTW = "地穴惡魔"},
+		zones = {139},
+	},
 	[8556] = {
 		level = "55 - 56",
 		names = {enUS = "Crypt Walker", deDE = "Gruftwandler", esES = "Caminante de la cripta", frFR = "Marcheur des cryptes", ptBR = "Andarilho da Cripta", ruRU = "Некрорахнид-могильщик", koKR = "거미턱 지하마귀", zhCN = "地穴巡逻者", zhTW = "地穴巡邏者"},
+		zones = {139},
+	},
+	[8558] = {
+		level = "58 - 59",
+		names = {enUS = "Crypt Slayer", deDE = "Grufttöter", esES = "Destripador de la cripta", frFR = "Pourfendeur des cryptes", ptBR = "Matador da Cripta", ruRU = "Некрорахнид-душегуб", koKR = "학살자 지하마귀", zhCN = "地穴屠戮者", zhTW = "地穴屠戮者"},
+		zones = {139},
+	},
+	[8561] = {
+		level = "58 - 59",
+		names = {enUS = "Mossflayer Shadowhunter", deDE = "Schattenjäger der Moosschinder", esES = "Cazasombras Fustamusgo", frFR = "Chasseur des ténèbres Mossflayer", ptBR = "Caçador Furtivo Esfolamusgo", ruRU = "Темный охотник из племени Моходеров", koKR = "이끼껍질부족 어둠사냥꾼", zhCN = "烂苔暗影猎手", zhTW = "爛苔暗影獵手"},
+		zones = {139},
+	},
+	[8562] = {
+		level = "57 - 59",
+		names = {enUS = "Mossflayer Cannibal", deDE = "Kannibale der Moosschinder", esES = "Caníbal Fustamusgo", frFR = "Cannibale Mossflayer", ptBR = "Canibal Esfolamusgo", ruRU = "Каннибал из племени Моходеров", koKR = "이끼껍질부족 식인종", zhCN = "烂苔食尸者", zhTW = "爛苔食屍者"},
 		zones = {139},
 	},
 	[8564] = {
@@ -13492,8 +14862,13 @@ rm.npcDB = {
 	[8567] = {
 		classification = "Elite",
 		level = "40",
-		names = {enUS = "Glutton", deDE = "Nimmersatt", esES = "Glotón", frFR = "Glouton", ptBR = "Glutão", ruRU = "Обжора", koKR = "게걸먹보", zhCN = "暴食者", zhTW = "暴食者"},
+		names = {enUS = "Glutton", deDE = "Nimmersatt", esES = "Glotón", esMX = "Glotón", frFR = "Glouton", ptBR = "Glutão", ruRU = "Обжора", koKR = "게걸먹보", zhCN = "暴食者", zhTW = "暴食者"},
 		zones = {722},
+	},
+	[8578] = {
+		level = "55",
+		names = {enUS = "Magus Rimtori", ptBR = "Maga Rimtori", ruRU = "Волхв Римтори", koKR = "학자 림토리", zhCN = "大法师雷姆托里", zhTW = "大法師雷姆托里"},
+		zones = {16},
 	},
 	[8580] = {
 		classification = "Elite",
@@ -13502,7 +14877,7 @@ rm.npcDB = {
 		zones = {1477},
 	},
 	[8581] = {
-		level = "51",
+		level = "51 - 53",
 		names = {enUS = "Blood Elf Defender", deDE = "Blutelfenverteidiger", esES = "Defensor elfo de sangre", frFR = "Défenseur elfe de sang", ptBR = "Defensor Elfo Sangrento", ruRU = "Эльф крови-защитник", koKR = "블러드 엘프 파수병", zhCN = "血精灵防御者", zhTW = "血精靈防禦者"},
 		zones = {16},
 	},
@@ -13516,10 +14891,15 @@ rm.npcDB = {
 		names = {enUS = "Plaguehound", deDE = "Seuchenhund", esES = "Can de la Peste", esMX = "Can de peste", frFR = "Chien pestiféré", ptBR = "Cão Pestilento", ruRU = "Чумной пес", koKR = "역병사냥개", zhCN = "瘟疫犬", zhTW = "瘟疫犬"},
 		zones = {139},
 	},
+	[8598] = {
+		level = "57 - 58",
+		names = {enUS = "Frenzied Plaguehound", deDE = "Rasender Seuchenhund", esES = "Can de la Peste demenciado", esMX = "Can de peste demenciado", frFR = "Chien pestiféré frénétique", ptBR = "Cão Pestilento Frenético", ruRU = "Бесноватый чумной пес", koKR = "광포한 역병사냥개", zhCN = "狂怒的瘟疫犬", zhTW = "狂怒的瘟疫犬"},
+		zones = {139},
+	},
 	[8600] = {
 		level = "53 - 55",
 		names = {enUS = "Plaguebat", deDE = "Seuchenfledermaus", esES = "Murcipeste", esMX = "Murcipeste", frFR = "Chauve-souris pestiférée", ptBR = "Quiróprago", ruRU = "Чумной нетопырь", koKR = "역병박쥐", zhCN = "瘟疫蝙蝠", zhTW = "瘟疫蝙蝠"},
-		zones = {139},
+		zones = {139, 28},
 	},
 	[8601] = {
 		level = "54 - 56",
@@ -13536,9 +14916,30 @@ rm.npcDB = {
 		names = {enUS = "Carrion Grub", deDE = "Aaslarve", esES = "Larva carroñera", esMX = "Larva carroñera", frFR = "Larve putride", ptBR = "Verme Carniceiro", ruRU = "Личинка-падальщик", koKR = "청소부구더기", zhCN = "腐肉虫", zhTW = "腐肉蟲"},
 		zones = {139},
 	},
+	[8605] = {
+		level = "56 - 57",
+		names = {enUS = "Carrion Devourer", deDE = "Aasverschlinger", esES = "Devorador carroñero", esMX = "Devorador carroñero", frFR = "Dévoreur putride", ptBR = "Devorador de Carniça", ruRU = "Падальщик-пожиратель", koKR = "걸신들린 청소부구더기", zhCN = "腐肉吞噬者", zhTW = "腐肉吞噬者"},
+		zones = {139},
+	},
+	[8606] = {
+		level = "55 - 56",
+		names = {enUS = "Living Decay", deDE = "Lebender Verfall", esES = "Pútrido viviente", esMX = "Pútrido viviente", frFR = "Pourriture vivante", ptBR = "Decomposição Viva", ruRU = "Живая гниль", koKR = "움직이는 부패물", zhCN = "腐朽软泥怪", zhTW = "腐朽軟泥怪"},
+		zones = {139},
+	},
+	[8607] = {
+		level = "54 - 55",
+		names = {enUS = "Rotting Sludge", deDE = "Faulender Schlamm", esES = "Barroso putrefacto", esMX = "Lodo en podredumbre", frFR = "Vase pourrissante", ptBR = "Lodo Apodrecido", ruRU = "Гниющий слякоч", koKR = "썩어가는 녹괴물", zhCN = "腐烂淤泥怪", zhTW = "腐爛淤泥怪"},
+		zones = {139},
+	},
+	[8636] = {
+		classification = "Elite",
+		level = "50",
+		names = {enUS = "Morta'gya the Keeper", deDE = "Morta'gya die Bewahrerin", esES = "Morta'gya el Vigilante", frFR = "Morta'gya la Gardienne", ptBR = "Morta'gya, a Guardiã", ruRU = "Морта'гья Хранительница", koKR = "문지기 몰타기아", zhCN = "守护者莫塔加亚", zhTW = "守護者莫塔加亞"},
+		zones = {47},
+	},
 	[8637] = {
 		level = "44 - 45",
-		names = {enUS = "Dark Iron Watchman", deDE = "Wachmann der Dunkeleisenzwerge", esES = "Vigilante Hierro Negro", esMX = "Velador Hierro Negro", frFR = "Garde Sombrefer", ptBR = "Vigia Ferro Negro", ruRU = "Сторож из клана Черного Железа", koKR = "검은무쇠단 보초", zhCN = "黑铁巡逻兵", zhTW = "黑鐵巡邏兵"},
+		names = {enUS = "Dark Iron Watchman", deDE = "Wachmann der Dunkeleisenzwerge", esES = "Vigilante Hierro Negro", esMX = "Velador Hierro Negro", frFR = "Garde Sombrefer", ptBR = "Vigia Ferro Negro", ruRU = "Сторож из клана Черного Железа", koKR = "검은무쇠 보초", zhCN = "黑铁巡逻兵", zhTW = "黑鐵巡邏兵"},
 		zones = {51},
 	},
 	[8667] = {
@@ -13553,7 +14954,7 @@ rm.npcDB = {
 	},
 	[8678] = {
 		level = "55",
-		names = {enUS = "Jubie Gadgetspring", esES = "Jubie Cacharretio", ptBR = "Jubi Apertaporca", ruRU = "Джуби Прибамбас", koKR = "주비 가젯스프링", zhCN = "朱比", zhTW = "朱比"},
+		names = {enUS = "Jubie Gadgetspring", ptBR = "Jubi Apertaporca", ruRU = "Джуби Прибамбас", koKR = "주비 가젯스프링", zhCN = "朱比", zhTW = "朱比"},
 		zones = {16},
 	},
 	[8679] = {
@@ -13578,6 +14979,7 @@ rm.npcDB = {
 		zones = {440},
 	},
 	[8738] = {
+		faction = "Horde",
 		level = "40",
 		names = {enUS = "Vazario Linkgrease", esES = "Vazario Grasenlace", esMX = "Vazario Grasenlace", ptBR = "Tucho Raspagraxa", ruRU = "Вазарио Цепесмаз", koKR = "바자리오 링크그리즈", zhCN = "瓦萨里奥·林克格雷斯", zhTW = "瓦薩里奧·林克格雷斯"},
 		zones = {17},
@@ -13585,7 +14987,32 @@ rm.npcDB = {
 	[8759] = {
 		level = "45 - 47",
 		names = {enUS = "Mosshoof Runner", deDE = "Mooshufläufer", esES = "Corredor Pezuñamusgo", esMX = "Corredor Pezuñamusgo", frFR = "Coureur Sabots-de-mousse", ptBR = "Corredor Cascomusgo", ruRU = "Мохокопытный бегун", koKR = "작은 이끼발굽순록", zhCN = "苔蹄奔跑者", zhTW = "苔蹄奔跑者"},
-		zones = {16, 1637, 331},
+		zones = {16, 331},
+	},
+	[8761] = {
+		level = "52 - 60",
+		names = {enUS = "Mosshoof Courser", deDE = "Mooshufrenner", esES = "Maledictor Pezuñamusgo", frFR = "Coursier Sabots-de-mousse", ptBR = "Ginete Cascomusgo", ruRU = "Мохоногий олень", koKR = "덩치큰 이끼발굽순록", zhCN = "苔蹄快步者", zhTW = "苔蹄快步者"},
+		zones = {16, 15532},
+	},
+	[8762] = {
+		level = "47 - 48",
+		names = {enUS = "Timberweb Recluse", deDE = "Baumspinnereremit", esES = "Ermitaña Telamadera", esMX = "Ermitaña Telamadera", frFR = "Grumetoile solitaire", ptBR = "Reclusa Xilaracna", ruRU = "Древесный отшельник", koKR = "그물나무그늘거미", zhCN = "林木隐匿者", zhTW = "林木隱匿者"},
+		zones = {16},
+	},
+	[8763] = {
+		level = "49 - 50",
+		names = {enUS = "Mistwing Rogue", deDE = "Nebelschwingenwüter", esES = "Pícaro Brumala", frFR = "Brumaile insoumis", ptBR = "Ladino Alanévoa", ruRU = "Мокрокрылый разбойник", koKR = "안개날개 키메라", zhCN = "雾翼游荡者", zhTW = "霧翼遊蕩者"},
+		zones = {16},
+	},
+	[8766] = {
+		level = "52 - 53",
+		names = {enUS = "Forest Ooze", deDE = "Waldbrühschlammer", esES = "Moco del bosque", frFR = "Limon forestier", ptBR = "Gosma Florestal", ruRU = "Лесной слизнюк", koKR = "숲수액괴물", zhCN = "森林软泥怪", zhTW = "森林軟泥怪"},
+		zones = {16},
+	},
+	[8837] = {
+		level = "47 - 49",
+		names = {enUS = "Muck Splash", deDE = "Dreckplatscher", esES = "Salpicadura de mugre", frFR = "Eclabousseur des marais", ptBR = "Borrifo de Lodo", ruRU = "Лужа грязи", koKR = "그을린 오염물", zhCN = "泥浆元素", zhTW = "泥漿元素"},
+		zones = {51},
 	},
 	[8878] = {
 		faction = "Horde",
@@ -13613,13 +15040,13 @@ rm.npcDB = {
 	[8891] = {
 		classification = "Elite",
 		level = "50 - 51",
-		names = {enUS = "Anvilrage Guardsman", deDE = "Gardist der Zorneshämmer", esES = "Custodio de Yunque Colérico", frFR = "Garde Ragenclume", ptBR = "Guarda Furiadastra", ruRU = "Охранник из клана Ярости Горна", koKR = "성난모루단 보초", zhCN = "铁怒卫士", zhTW = "鐵怒衛士"},
+		names = {enUS = "Anvilrage Guardsman", deDE = "Gardist der Zorneshämmer", esES = "Custodio de Yunque Colérico", esMX = "Custodio Yunque Colérico", frFR = "Garde Ragenclume", ptBR = "Guarda Furiadastra", ruRU = "Охранник из клана Ярости Горна", koKR = "성난모루단 보초", zhCN = "铁怒卫士", zhTW = "鐵怒衛士"},
 		zones = {1584},
 	},
 	[8892] = {
 		classification = "Elite",
 		level = "51 - 52",
-		names = {enUS = "Anvilrage Footman", deDE = "Fußsoldat der Zorneshämmer", esES = "Lacayo de Yunque Colérico", frFR = "Fantassin Ragenclume", ptBR = "Soldado Raso Furiadastra", ruRU = "Пехотинец из клана Ярости Горна", koKR = "성난모루단 보병", zhCN = "铁怒步兵", zhTW = "鐵怒步兵"},
+		names = {enUS = "Anvilrage Footman", deDE = "Fußsoldat der Zorneshämmer", esES = "Lacayo de Yunque Colérico", esMX = "Lacayo Yunque Colérico", frFR = "Fantassin Ragenclume", ptBR = "Soldado Raso Furiadastra", ruRU = "Пехотинец из клана Ярости Горна", koKR = "성난모루단 보병", zhCN = "铁怒步兵", zhTW = "鐵怒步兵"},
 		zones = {1584},
 	},
 	[8893] = {
@@ -13642,12 +15069,12 @@ rm.npcDB = {
 	},
 	[8896] = {
 		level = "52 - 54",
-		names = {enUS = "Shadowforge Peasant", deDE = "Arbeiter der Schattenschmiede", esES = "Campesino Forjatiniebla", frFR = "Paysan Ombreforge", ptBR = "Camponês de Umbraforja", ruRU = "Тенегорнский крестьянин", koKR = "어둠괴철로단 일꾼", zhCN = "暗炉农夫", zhTW = "暗爐農夫"},
+		names = {enUS = "Shadowforge Peasant", deDE = "Arbeiter der Schattenschmiede", esES = "Campesino Forjatiniebla", esMX = "Campesino de Forjatiniebla", frFR = "Paysan Ombreforge", ptBR = "Camponês de Umbraforja", ruRU = "Тенегорнский крестьянин", koKR = "어둠괴철로단 일꾼", zhCN = "暗炉农夫", zhTW = "暗爐農夫"},
 		zones = {1584},
 	},
 	[8897] = {
 		level = "52 - 54",
-		names = {enUS = "Doomforge Craftsman", deDE = "Schicksalsträchtiger Handwerker", esES = "Artesano de la Forja Maldita", frFR = "Artisan Forge-ruine", ptBR = "Artesão da Forja da Perdição", ruRU = "Ремесленник из клана Кузни Рока", koKR = "파멸괴철로단 땜장이", zhCN = "厄炉工匠", zhTW = "厄爐工匠"},
+		names = {enUS = "Doomforge Craftsman", deDE = "Schicksalsträchtiger Handwerker", esES = "Artesano de la Forja Maldita", esMX = "Artesano de la Forja Maldita", frFR = "Artisan Forge-ruine", ptBR = "Artesão da Forja da Perdição", ruRU = "Ремесленник из клана Кузни Рока", koKR = "파멸괴철로단 땜장이", zhCN = "厄炉工匠", zhTW = "厄爐工匠"},
 		zones = {1584},
 	},
 	[8898] = {
@@ -13669,7 +15096,7 @@ rm.npcDB = {
 	},
 	[8902] = {
 		level = "54 - 56",
-		names = {enUS = "Shadowforge Citizen", deDE = "Bürger der Schattenschmiede", esES = "Ciudadano Forjatiniebla", frFR = "Citoyen Ombreforge", ptBR = "Cidadão de Umbraforja", ruRU = "Тенегорнский горожанин", koKR = "어둠괴철로단 민간인", zhCN = "暗炉平民", zhTW = "暗爐平民"},
+		names = {enUS = "Shadowforge Citizen", deDE = "Bürger der Schattenschmiede", esES = "Ciudadano Forjatiniebla", esMX = "Ciudadano de Forjatiniebla", frFR = "Citoyen Ombreforge", ptBR = "Cidadão de Umbraforja", ruRU = "Тенегорнский горожанин", koKR = "어둠괴철로단 민간인", zhCN = "暗炉平民", zhTW = "暗爐平民"},
 		zones = {1584},
 	},
 	[8903] = {
@@ -13680,13 +15107,13 @@ rm.npcDB = {
 	},
 	[8904] = {
 		level = "55 - 56",
-		names = {enUS = "Shadowforge Senator", deDE = "Senator der Schattenschmiede", esES = "Senador Forjatiniebla", frFR = "Sénateur Ombreforge", ptBR = "Senador de Umbraforja", ruRU = "Тенегорнский сенатор", koKR = "어둠괴철로단 원로원", zhCN = "暗炉议员", zhTW = "暗爐議員"},
+		names = {enUS = "Shadowforge Senator", deDE = "Senator der Schattenschmiede", esES = "Senador Forjatiniebla", esMX = "Senador de Forjatiniebla", frFR = "Sénateur Ombreforge", ptBR = "Senador de Umbraforja", ruRU = "Тенегорнский сенатор", koKR = "어둠괴철로단 원로원", zhCN = "暗炉议员", zhTW = "暗爐議員"},
 		zones = {1584},
 	},
 	[8905] = {
 		classification = "Elite",
 		level = "53 - 54",
-		names = {enUS = "Warbringer Construct", deDE = "Kriegshetzerkonstrukt", esES = "Constructo Belisario", frFR = "Assemblage porteguerre", ptBR = "Constructo Armipotente", ruRU = "Создание-завоеватель", koKR = "재앙의 피조물", zhCN = "战斗傀儡", zhTW = "戰鬥傀儡"},
+		names = {enUS = "Warbringer Construct", deDE = "Kriegshetzerkonstrukt", esES = "Constructo Belisario", frFR = "Assemblage porteguerre", ptBR = "Constructo Armipotente", ruRU = "Создание-завоеватель", koKR = "전쟁인도자 피조물", zhCN = "战斗傀儡", zhTW = "戰鬥傀儡"},
 		zones = {1584},
 	},
 	[8906] = {
@@ -13710,25 +15137,25 @@ rm.npcDB = {
 	[8909] = {
 		classification = "Elite",
 		level = "50 - 52",
-		names = {enUS = "Fireguard", deDE = "Brandwache", esES = "Piroguardia", frFR = "Garde du feu", ptBR = "Flamiguarda", ruRU = "Огненный страж", koKR = "화염수호정령", zhCN = "火焰卫士", zhTW = "火焰衛士"},
+		names = {enUS = "Fireguard", deDE = "Brandwache", esES = "Piroguardia", esMX = "Guardia de fuego", frFR = "Garde du feu", ptBR = "Flamiguarda", ruRU = "Огненный страж", koKR = "화염수호정령", zhCN = "火焰卫士", zhTW = "火焰衛士"},
 		zones = {1584},
 	},
 	[8910] = {
 		classification = "Elite",
 		level = "52 - 54",
-		names = {enUS = "Blazing Fireguard", deDE = "Lodernde Brandwache", esES = "Bombero de fuego", frFR = "Garde du feu flamboyant", ptBR = "Flamiguarda Fulgurante", ruRU = "Пылающий огнестраж", koKR = "타오르는 화염수호정령", zhCN = "炽热火焰卫士", zhTW = "熾熱火焰衛士"},
+		names = {enUS = "Blazing Fireguard", deDE = "Lodernde Brandwache", esES = "Bombero de fuego", esMX = "Guardia de fuego llameante", frFR = "Garde du feu flamboyant", ptBR = "Flamiguarda Fulgurante", ruRU = "Пылающий огнестраж", koKR = "타오르는 화염수호정령", zhCN = "炽热火焰卫士", zhTW = "熾熱火焰衛士"},
 		zones = {1584},
 	},
 	[8911] = {
 		classification = "Elite",
 		level = "54 - 56",
-		names = {enUS = "Fireguard Destroyer", deDE = "Brandwachenzerstörer", esES = "Destructor piroguardia", frFR = "Destructeur Garde du feu", ptBR = "Flamiguarda Destruidor", ruRU = "Огнестраж-разрушитель", koKR = "파괴의 화염수호정령", zhCN = "火焰驱逐者", zhTW = "火焰驅逐者"},
+		names = {enUS = "Fireguard Destroyer", deDE = "Brandwachenzerstörer", esES = "Destructor piroguardia", esMX = "Destructor guardia de fuego", frFR = "Destructeur Garde du feu", ptBR = "Flamiguarda Destruidor", ruRU = "Огнестраж-разрушитель", koKR = "파괴의 화염수호정령", zhCN = "火焰驱逐者", zhTW = "火焰驅逐者"},
 		zones = {1584},
 	},
 	[8912] = {
 		classification = "Elite",
 		level = "50 - 51",
-		names = {enUS = "Twilight's Hammer Torturer", deDE = "Twilight-Hammer-Folterknecht", esES = "Torturador del Martillo Crepuscular", frFR = "Tortionnaire du Marteau du crépuscule", ptBR = "Torturador do Martelo do Crepúsculo", ruRU = "Истязатель из культа Сумеречного Молота", koKR = "황혼의망치단 고문관", zhCN = "暮光之锤拷问者", zhTW = "暮光之錘拷問者"},
+		names = {enUS = "Twilight's Hammer Torturer", deDE = "Twilight-Hammer-Folterknecht", esES = "Torturador del Martillo Crepuscular", esMX = "Torturador del Martillo Crepuscular", frFR = "Tortionnaire du Marteau du crépuscule", ptBR = "Torturador do Martelo do Crepúsculo", ruRU = "Истязатель из культа Сумеречного Молота", koKR = "황혼의망치단 고문관", zhCN = "暮光之锤拷问者", zhTW = "暮光之錘拷問者"},
 		zones = {1584},
 	},
 	[8913] = {
@@ -13740,13 +15167,23 @@ rm.npcDB = {
 	[8914] = {
 		classification = "Elite",
 		level = "53 - 54",
-		names = {enUS = "Twilight Bodyguard", deDE = "Twilight-Leibwache", esES = "Guardaespaldas Crepuscular", frFR = "Garde du corps du crépuscule", ptBR = "Guarda-costas do Crepúsculo", ruRU = "Телохранитель из культа Сумеречного Молота", koKR = "황혼의망치단 경호원", zhCN = "暮光保镖", zhTW = "暮光保鏢"},
+		names = {enUS = "Twilight Bodyguard", deDE = "Twilight-Leibwache", esES = "Guardaespaldas Crepuscular", esMX = "Guardaespaldas Crepuscular", frFR = "Garde du corps du crépuscule", ptBR = "Guarda-costas do Crepúsculo", ruRU = "Телохранитель из культа Сумеречного Молота", koKR = "황혼의망치단 경호원", zhCN = "暮光保镖", zhTW = "暮光保鏢"},
 		zones = {1584},
 	},
 	[8915] = {
 		level = "54 - 55",
 		names = {enUS = "Twilight's Hammer Ambassador", deDE = "Botschafter der Twilight-Hammer", esES = "Embajador del Martillo Crepuscular", frFR = "Ambassadeur du Marteau du crépuscule", ptBR = "Embaixador do Martelo do Crepúsculo", ruRU = "Посол из культа Сумеречного Молота", koKR = "황혼의망치단 사절", zhCN = "暮光之锤特使", zhTW = "暮光之錘特使"},
 		zones = {1584},
+	},
+	[8916] = {
+		level = "52 - 54",
+		names = {enUS = "Arena Spectator", deDE = "Arenazuschauer", esES = "Espectador de la Arena", esMX = "Espectador de la arena", frFR = "Spectateur de l'arène", ptBR = "Espectador da Arena", ruRU = "Зритель арены", koKR = "원형투기장 관중", zhCN = "竞技场观众", zhTW = "競技場觀眾"},
+		zones = {1584},
+	},
+	[8917] = {
+		level = "46 - 48",
+		names = {enUS = "Quarry Slave", deDE = "Steinbruchsklave", esES = "Esclavo de la cantera", esMX = "Esclavo de la cantera", frFR = "Esclave de la carrière", ptBR = "Escravo da Pedreira", ruRU = "Раб с каменоломни", koKR = "채석장 노예", zhCN = "挖掘场奴隶", zhTW = "挖掘場奴隸"},
+		zones = {51, 46},
 	},
 	[8920] = {
 		level = "54 - 56",
@@ -13755,13 +15192,25 @@ rm.npcDB = {
 	},
 	[8921] = {
 		level = "49 - 50",
-		names = {enUS = "Bloodhound", deDE = "Bluthund", esES = "Canisangre", frFR = "Limier", ptBR = "Canissangue", ruRU = "Гончий пес", koKR = "핏빛사냥개", zhCN = "血犬", zhTW = "血犬"},
+		names = {enUS = "Bloodhound", deDE = "Bluthund", esES = "Canisangre", esMX = "Cánido", frFR = "Limier", ptBR = "Canissangue", ruRU = "Гончий пес", koKR = "핏빛사냥개", zhCN = "血犬", zhTW = "血犬"},
 		zones = {1584},
 	},
 	[8922] = {
 		level = "54 - 55",
-		names = {enUS = "Bloodhound Mastiff", deDE = "Aggressiver Bluthund", esES = "Masadura Canisangre", frFR = "Limier mastiff", ptBR = "Mastim Canissangue", ruRU = "Гончий мастиф", koKR = "덩치큰 핏빛사냥개", zhCN = "巨型血犬", zhTW = "巨型血犬"},
+		names = {enUS = "Bloodhound Mastiff", deDE = "Aggressiver Bluthund", esES = "Masadura Canisangre", esMX = "Mastín cánido", frFR = "Limier mastiff", ptBR = "Mastim Canissangue", ruRU = "Гончий мастиф", koKR = "덩치큰 핏빛사냥개", zhCN = "巨型血犬", zhTW = "巨型血犬"},
 		zones = {1584},
+	},
+	[8923] = {
+		classification = "Rare Elite",
+		level = "57",
+		names = {enUS = "Panzor the Invincible", deDE = "Panzor der Unbesiegbare", esES = "Panzor el Invencible", esMX = "Panzor el Invencible", frFR = "Panzor l'Invincible", ptBR = "Panzor, o Invencível", ruRU = "Панцер Непобедимый", koKR = "무적의 판저", zhCN = "无敌的潘佐尔", zhTW = "無敵的潘佐爾"},
+		zones = {1584},
+	},
+	[8924] = {
+		classification = "Rare Elite",
+		level = "50",
+		names = {enUS = "The Behemoth", deDE = "Das Ungetüm", esES = "El Behemoth", esMX = "El Behemoth", frFR = "Le Béhémoth", ptBR = "O Beemote", ruRU = "Чудище", koKR = "거수", zhCN = "贝哈默斯", zhTW = "貝哈默斯"},
+		zones = {46, 51},
 	},
 	[8925] = {
 		level = "50 - 52",
@@ -13795,8 +15244,8 @@ rm.npcDB = {
 	},
 	[8956] = {
 		level = "47 - 48",
-		names = {enUS = "Angerclaw Bear", deDE = "Wutklauenbär", esES = "Oso Zarpira", frFR = "Ours de la griffe colérique", ptBR = "Urso Garraivoso", ruRU = "Медведь злобных когтей", koKR = "성난발톱곰", zhCN = "怒爪熊", zhTW = "怒爪熊"},
-		zones = {361},
+		names = {enUS = "Angerclaw Bear", deDE = "Wutklauenbär", esES = "Oso Zarpira", esMX = "Oso Zarpira", frFR = "Ours de la griffe colérique", ptBR = "Urso Garraivoso", ruRU = "Медведь злобных когтей", koKR = "성난발톱곰", zhCN = "怒爪熊", zhTW = "怒爪熊"},
+		zones = {361, 331},
 	},
 	[8957] = {
 		level = "51 - 52",
@@ -13805,7 +15254,7 @@ rm.npcDB = {
 	},
 	[8958] = {
 		level = "49 - 50",
-		names = {enUS = "Angerclaw Mauler", deDE = "Wutklauenraufer", esES = "Destructor Zarpira", frFR = "Mutilateur de la griffe colérique", ptBR = "Espancador Garraivoso", ruRU = "Злобнопалый изверг", koKR = "덩치큰 성난발톱곰", zhCN = "怒爪巨熊", zhTW = "怒爪巨熊"},
+		names = {enUS = "Angerclaw Mauler", deDE = "Wutklauenraufer", esES = "Destructor Zarpira", esMX = "Aplastador Zarpira", frFR = "Mutilateur de la griffe colérique", ptBR = "Espancador Garraivoso", ruRU = "Злобнопалый изверг", koKR = "덩치큰 성난발톱곰", zhCN = "怒爪巨熊", zhTW = "怒爪巨熊"},
 		zones = {361},
 	},
 	[8959] = {
@@ -13823,16 +15272,15 @@ rm.npcDB = {
 		names = {enUS = "Felpaw Ravager", deDE = "Teufelspfotenverheerer", esES = "Devastador Zarpayel", esMX = "Devastador Zarpayel", frFR = "Ravageur Gangrepatte", ptBR = "Assolador Patavil", ruRU = "Опустошитель-сквернолап", koKR = "갈퀴발톱 악령발늑대", zhCN = "魔爪掠夺者", zhTW = "魔爪掠奪者"},
 		zones = {361},
 	},
+	[8977] = {
+		level = "54",
+		names = {enUS = "Krom'Grul", ruRU = "Кром'Грул", koKR = "크롬그룰", zhCN = "克罗格鲁尔", zhTW = "克羅格盧爾"},
+		zones = {46},
+	},
 	[8983] = {
 		classification = "Elite",
 		level = "57",
-		names = {enUS = "Golem Lord Argelmach", deDE = "Golemlord Argelmach", esES = "Señor Gólem Argelmach", frFR = "Seigneur golem Argelmach", ptBR = "Lorde Golem Argelmach", ruRU = "Повелитель големов Аргелмах", koKR = "골렘 군주 아젤마크", zhCN = "傀儡统帅阿格曼奇", zhTW = "傀儡統帥阿格曼奇"},
-		zones = {1584},
-	},
-	[9016] = {
-		classification = "Elite",
-		level = "54",
-		names = {enUS = "Bael'Gar", ptBR = "Bael'gar", ruRU = "Бейл'Гор", koKR = "밸가르", zhCN = "贝尔加", zhTW = "貝爾加"},
+		names = {enUS = "Golem Lord Argelmach", deDE = "Golemlord Argelmach", esES = "Señor gólem Argelmach", esMX = "Señor Gólem Argelmach", frFR = "Seigneur golem Argelmach", ptBR = "Lorde Golem Argelmach", ruRU = "Повелитель големов Аргелмах", koKR = "골렘 군주 아젤마크", zhCN = "傀儡统帅阿格曼奇", zhTW = "傀儡統帥阿格曼奇"},
 		zones = {1584},
 	},
 	[9017] = {
@@ -13844,7 +15292,7 @@ rm.npcDB = {
 	[9018] = {
 		classification = "Elite",
 		level = "52",
-		names = {enUS = "High Interrogator Gerstahn", deDE = "Verhörmeisterin Gerstahn", esES = "Alto Interrogador Gerstahn", frFR = "Grand Interrogateur Gerstahn", ptBR = "Suprema Interrogadora Gerstahn", ruRU = "Верховный дознаватель Герштан", koKR = "대심문관 게르스탄", zhCN = "审讯官格斯塔恩", zhTW = "審訊官格斯塔恩"},
+		names = {enUS = "High Interrogator Gerstahn", deDE = "Verhörmeisterin Gerstahn", esES = "Alta interrogadora Gerstahn", esMX = "Alta interrogadora Gerstahn", frFR = "Grand Interrogateur Gerstahn", ptBR = "Suprema Interrogadora Gerstahn", ruRU = "Верховный дознаватель Герштан", koKR = "대심문관 게르스탄", zhCN = "审讯官格斯塔恩", zhTW = "審訊官格斯塔恩"},
 		zones = {1584},
 	},
 	[9024] = {
@@ -13862,13 +15310,32 @@ rm.npcDB = {
 	[9026] = {
 		classification = "Elite",
 		level = "52",
-		names = {enUS = "Overmaster Pyron", deDE = "Übermeister Pyron", esES = "Gran Maestro Pyron", frFR = "Grand seigneur Pyron", ptBR = "Mestre Supremo Piro", ruRU = "Подчинитель Пирон", koKR = "멸망의 파이론", zhCN = "征服者派隆", zhTW = "征服者派隆"},
-		zones = {51},
+		names = {enUS = "Overmaster Pyron", deDE = "Übermeister Pyron", esES = "Gran Maestro Pyron", esMX = "Maestro Supremo Pyron", frFR = "Grand seigneur Pyron", ptBR = "Mestre Supremo Piro", ruRU = "Подчинитель Пирон", koKR = "멸망의 파이론", zhCN = "征服者派隆", zhTW = "征服者派隆"},
+		zones = {51, 46},
+	},
+	[9027] = {
+		classification = "Elite",
+		faction = "Alliance",
+		level = "56",
+		names = {enUS = "Gorosh the Dervish", deDE = "Gorosh der Derwisch", esES = "Gorosh el Endemoniado", esMX = "Gorosh el Endemoniado", frFR = "Gorosh le Derviche", ptBR = "Gorosh, o Dervixe", ruRU = "Горош Дервиш", koKR = "광신자 고로쉬", zhCN = "修行者高罗什", zhTW = "修行者高羅什"},
+		zones = {1584},
 	},
 	[9028] = {
 		classification = "Elite",
 		level = "54",
 		names = {enUS = "Grizzle", esES = "Grisez", esMX = "Grisez", frFR = "Grison", ptBR = "Resmungo", ruRU = "Гриззл", koKR = "그리즐", zhCN = "格里兹尔", zhTW = "格里茲爾"},
+		zones = {1584},
+	},
+	[9029] = {
+		classification = "Elite",
+		level = "54",
+		names = {enUS = "Eviscerator", deDE = "Ausweider", esES = "Eviscerador", esMX = "Eviscerador", frFR = "Eviscérateur", ptBR = "Eviscerador", ruRU = "Потрошитель", koKR = "적출자", zhCN = "剜眼者", zhTW = "剜眼者"},
+		zones = {1584},
+	},
+	[9031] = {
+		classification = "Elite",
+		level = "54",
+		names = {enUS = "Anub'shiah", ruRU = "Ануб'шиа", koKR = "아눕쉬아", zhCN = "阿努希尔", zhTW = "阿努希爾"},
 		zones = {1584},
 	},
 	[9037] = {
@@ -13881,7 +15348,7 @@ rm.npcDB = {
 		classification = "Elite",
 		level = "53 - 54",
 		names = {enUS = "Scarshield Grunt", deDE = "Grunzer der Schmetterschilde", esES = "Bruto Escudo del Estigma", esMX = "Bruto del Escudo del Estigma", frFR = "Grunt du Bouclier balafré", ptBR = "Bruto do Escudo Marcado", ruRU = "Рубака из легиона Изрубленного Щита", koKR = "방패부대 그런트", zhCN = "裂盾步兵", zhTW = "裂盾步兵"},
-		zones = {46, 51},
+		zones = {46},
 	},
 	[9044] = {
 		classification = "Elite",
@@ -13892,24 +15359,24 @@ rm.npcDB = {
 	[9045] = {
 		classification = "Elite",
 		level = "54 - 55",
-		names = {enUS = "Scarshield Acolyte", deDE = "Akolyt der Schmetterschilde", esES = "Acólito Escudo del Estigma", esMX = "Acólito del Escudo del Estigma", frFR = "Acolyte du Bouclier balafré", ptBR = "Acólito do Escudo Marcado", ruRU = "Послушник из легиона Изрубленного Щита", koKR = "방패부대 수행사제", zhCN = "裂盾侍僧", zhTW = "裂盾侍僧"},
+		names = {enUS = "Scarshield Acolyte", deDE = "Akolyth der Schmetterschilde", esES = "Acólito Escudo del Estigma", esMX = "Acólito del Escudo del Estigma", frFR = "Acolyte du Bouclier balafré", ptBR = "Acólito do Escudo Marcado", ruRU = "Послушник из легиона Изрубленного Щита", koKR = "방패부대 수행사제", zhCN = "裂盾侍僧", zhTW = "裂盾侍僧"},
 		zones = {1583},
 	},
 	[9056] = {
 		classification = "Elite",
 		level = "54",
-		names = {enUS = "Fineous Darkvire", esES = "Finoso Virunegro", ptBR = "Fineous Forçanegra", ruRU = "Точень Темнострой", koKR = "파이너스 다크바이어", zhCN = "弗诺斯·达克维尔", zhTW = "弗諾斯·達克維爾"},
+		names = {enUS = "Fineous Darkvire", esES = "Finoso Virunegro", esMX = "Finoso Virunegro", ptBR = "Fineous Forçanegra", ruRU = "Точень Темнострой", koKR = "파이너스 다크바이어", zhCN = "弗诺斯·达克维尔", zhTW = "弗諾斯·達克維爾"},
 		zones = {1584},
 	},
 	[9096] = {
 		classification = "Elite",
-		level = "57 - 59",
+		level = "58 - 59",
 		names = {enUS = "Rage Talon Dragonspawn", deDE = "Drachenbrut der Zornkrallen", esES = "Dragauro Garra de Furia", esMX = "Dragauro Garra de Furia", frFR = "Draconide de la Griffe enragée", ptBR = "Dragomorfo Garra Furiosa", ruRU = "Драконид Яростного Когтя", koKR = "성난발톱용혈족", zhCN = "狂爪龙人", zhTW = "狂爪龍人"},
 		zones = {1583},
 	},
 	[9097] = {
 		classification = "Elite",
-		level = "53 - 55",
+		level = "54 - 55",
 		names = {enUS = "Scarshield Legionnaire", deDE = "Legionär der Schmetterschilde", esES = "Legionario Escudo del Estigma", esMX = "Legionario del Escudo del Estigma", frFR = "Légionnaire du Bouclier balafré", ptBR = "Legionário do Escudo Marcado", ruRU = "Легионер из легиона Изрубленного Щита", koKR = "방패부대 부대원", zhCN = "裂盾军团战士", zhTW = "裂盾軍團戰士"},
 		zones = {1583},
 	},
@@ -13923,37 +15390,37 @@ rm.npcDB = {
 		classification = "Elite",
 		faction = "Alliance",
 		level = "57",
-		names = {enUS = "Ambassador Flamelash", deDE = "Botschafter Flammenschlag", esES = "Embajador Latifuego", frFR = "Ambassadeur Cinglefouet", ptBR = "Embaixador Fogaçoite", ruRU = "Посол Огнехлыст", koKR = "사자 화염채찍", zhCN = "弗莱拉斯大使", zhTW = "弗萊拉斯大使"},
+		names = {enUS = "Ambassador Flamelash", deDE = "Botschafter Flammenschlag", esES = "Embajador Latifuego", esMX = "Embajador Latifuego", frFR = "Ambassadeur Cinglefouet", ptBR = "Embaixador Fogaçoite", ruRU = "Посол Огнехлыст", koKR = "사자 화염채찍", zhCN = "弗莱拉斯大使", zhTW = "弗萊拉斯大使"},
 		zones = {1584},
 	},
 	[9162] = {
-		level = "49 - 59",
-		names = {enUS = "Young Diemetradon", deDE = "Junger Dimetrodon", esES = "Diemetradón joven", frFR = "Jeune dimeurtrodon", ptBR = "Dimetrodonte Jovem", ruRU = "Молодой деметродон", koKR = "새끼 디메트로돈", zhCN = "幼双帆龙", zhTW = "幼雙帆龍"},
+		level = "49 - 50",
+		names = {enUS = "Young Diemetradon", deDE = "Junger Dimetrodon", esES = "Diemetradón joven", esMX = "Diemetradón joven", frFR = "Jeune dimeurtrodon", ptBR = "Dimetrodonte Jovem", ruRU = "Молодой деметродон", koKR = "새끼 디메트로돈", zhCN = "幼双帆龙", zhTW = "幼雙帆龍"},
 		zones = {490},
 	},
 	[9163] = {
 		level = "51 - 52",
-		names = {enUS = "Diemetradon", deDE = "Dimetrodon", esES = "Diemetradón", frFR = "Dimeurtrodon", ptBR = "Dimetrodonte", ruRU = "Деметродон", koKR = "디메트로돈", zhCN = "双帆龙", zhTW = "雙帆龍"},
+		names = {enUS = "Diemetradon", deDE = "Dimetrodon", esES = "Diemetradón", esMX = "Diemetradón", frFR = "Dimeurtrodon", ptBR = "Dimetrodonte", ruRU = "Деметродон", koKR = "디메트로돈", zhCN = "双帆龙", zhTW = "雙帆龍"},
 		zones = {490},
 	},
 	[9164] = {
 		level = "54 - 55",
-		names = {enUS = "Elder Diemetradon", deDE = "Alter Dimetrodon", esES = "Diemetradón viejo", frFR = "Ancien dimeurtrodon", ptBR = "Dimetrodonte Ancião", ruRU = "Старый деметродон", koKR = "덩치큰 디메트로돈", zhCN = "老双帆龙", zhTW = "老雙帆龍"},
+		names = {enUS = "Elder Diemetradon", deDE = "Alter Dimetrodon", esES = "Diemetradón viejo", esMX = "Diemetradón viejo", frFR = "Ancien dimeurtrodon", ptBR = "Dimetrodonte Ancião", ruRU = "Старый деметродон", koKR = "덩치큰 디메트로돈", zhCN = "老双帆龙", zhTW = "老雙帆龍"},
 		zones = {490},
 	},
 	[9165] = {
 		level = "48 - 50",
-		names = {enUS = "Fledgling Pterrordax", deDE = "Pterrordaxjunges", esES = "Pterrordaxo Fugalante", frFR = "Petit pterreurdactyle", ptBR = "Pterrordax Jovem", ruRU = "Птенец жутедактиля", koKR = "새끼 테러닥스", zhCN = "小翼手龙", zhTW = "小翼手龍"},
+		names = {enUS = "Fledgling Pterrordax", deDE = "Pterrordaxjunges", esES = "Pterrordaxo Fugalante", esMX = "Pterrordáctilo volantón", frFR = "Petit pterreurdactyle", ptBR = "Pterrordax Jovem", ruRU = "Птенец жутедактиля", koKR = "새끼 테러닥스", zhCN = "小翼手龙", zhTW = "小翼手龍"},
 		zones = {490},
 	},
 	[9166] = {
 		level = "50 - 52",
-		names = {enUS = "Pterrordax", esES = "Pterrordáctilo", frFR = "Pterreurdactyle", ruRU = "Жутедактиль", koKR = "테러닥스", zhCN = "翼手龙", zhTW = "翼手龍"},
+		names = {enUS = "Pterrordax", esES = "Pterrordáctilo", esMX = "Pterrordáctilo", frFR = "Pterreurdactyle", ruRU = "Жутедактиль", koKR = "테러닥스", zhCN = "翼手龙", zhTW = "翼手龍"},
 		zones = {490},
 	},
 	[9167] = {
 		level = "52 - 54",
-		names = {enUS = "Frenzied Pterrordax", deDE = "Rasender Pterrordax", esES = "Pterrordáctilo demente", frFR = "Pterreurdactyle frénétique", ptBR = "Pterrordax Frenético", ruRU = "Бесноватый жутедактиль", koKR = "광포한 테러닥스", zhCN = "狂怒的翼手龙", zhTW = "狂怒的翼手龍"},
+		names = {enUS = "Frenzied Pterrordax", deDE = "Rasender Pterrordax", esES = "Pterrordáctilo demente", esMX = "Pterrordáctilo demenciado", frFR = "Pterreurdactyle frénétique", ptBR = "Pterrordax Frenético", ruRU = "Бесноватый жутедактиль", koKR = "광포한 테러닥스", zhCN = "狂怒的翼手龙", zhTW = "狂怒的翼手龍"},
 		zones = {490},
 	},
 	[9179] = {
@@ -13961,6 +15428,12 @@ rm.npcDB = {
 		level = "38",
 		names = {enUS = "Jazzrik", ruRU = "Джаззрик", koKR = "자즈릭", zhCN = "加兹里克", zhTW = "加茲里克"},
 		zones = {3},
+	},
+	[9197] = {
+		classification = "Elite",
+		level = "57 - 58",
+		names = {enUS = "Spirestone Battle Mage", deDE = "Kampfmagier der Felsspitzoger", esES = "Mago de batalla Cumbrerroca", esMX = "Mago de batalla Cumbrerroca", frFR = "Mage de bataille Pierre-du-pic", ptBR = "Mago de Batalha Agulhapétrea", ruRU = "Боевой маг из клана Черной Вершины", koKR = "뾰족바위일족 전투마법사", zhCN = "尖石战斗法师", zhTW = "尖石戰鬥法師"},
+		zones = {1583},
 	},
 	[9198] = {
 		classification = "Elite",
@@ -13992,10 +15465,28 @@ rm.npcDB = {
 		names = {enUS = "Spirestone Warlord", deDE = "Kriegsherr der Felsspitzoger", esES = "Señor de la Guerra Cumbrerroca", esMX = "Señor de la guerra Cumbrerroca", frFR = "Chef de guerre Pierre-du-pic", ptBR = "Senhor da Guerra Agulhapétrea", ruRU = "Полководец из клана Черной Вершины", koKR = "뾰족바위일족 투사", zhCN = "尖石军阀", zhTW = "尖石軍閥"},
 		zones = {1583},
 	},
+	[9217] = {
+		classification = "Rare Elite",
+		level = "58",
+		names = {enUS = "Spirestone Lord Magus", deDE = "Maguslord der Felsspitzoger", esES = "Señor Magus Cumbrerroca", esMX = "Señor Magus Cumbrerroca", frFR = "Seigneur magus Pierre-du-pic", ptBR = "Mestre Mago Agulhapétrea", ruRU = "Лорд-волхв из клана Черной Вершины", koKR = "뾰족바위일족 마법사장", zhCN = "尖石首席法师", zhTW = "尖石首席法師"},
+		zones = {1583},
+	},
+	[9218] = {
+		classification = "Rare Elite",
+		level = "58",
+		names = {enUS = "Spirestone Battle Lord", deDE = "Kampflord der Felsspitzoger", esES = "Señor de batalla Cumbrerroca", esMX = "Señor de batalla Cumbrerroca", frFR = "Seigneur de guerre Pierre-du-pic", ptBR = "Senhor da Batalha Agulhapétrea", ruRU = "Полководец из клана Черной Вершины", koKR = "뾰족바위일족 전투대장", zhCN = "尖石统帅", zhTW = "尖石統帥"},
+		zones = {1583},
+	},
+	[9219] = {
+		classification = "Rare Elite",
+		level = "57",
+		names = {enUS = "Spirestone Butcher", deDE = "Metzger der Felsspitzoger", esES = "Carnicero Cumbrerroca", esMX = "Carnicero Cumbrerroca", frFR = "Boucher Pierre-du-pic", ptBR = "Carniceiro Agulhapétrea", ruRU = "Мясник из клана Черной Вершины", koKR = "뾰족바위일족 학살자", zhCN = "尖石屠夫", zhTW = "尖石屠夫"},
+		zones = {1583},
+	},
 	[9236] = {
 		classification = "Elite",
 		level = "58",
-		names = {enUS = "Shadow Hunter Vosh'gajin", deDE = "Schattenjägerin Vosh'gajin", esES = "Cazador de las Sombras Vosh'gajin", frFR = "Chasseresse des ombres Vosh'gajin", ptBR = "Caçadora Sombria Vosh'gajin", ruRU = "Темная охотница Вос'гаджин", koKR = "어둠사냥꾼 보쉬가진", zhCN = "暗影猎手沃什加斯", zhTW = "暗影獵手沃許加斯"},
+		names = {enUS = "Shadow Hunter Vosh'gajin", deDE = "Schattenjägerin Vosh'gajin", esES = "Cazador de las Sombras Vosh'gajin", esMX = "Cazadora de las Sombras Vosh'gajin", frFR = "Chasseresse des ombres Vosh'gajin", ptBR = "Caçadora Sombria Vosh'gajin", ruRU = "Темная охотница Вос'гаджин", koKR = "어둠사냥꾼 보쉬가진", zhCN = "暗影猎手沃什加斯", zhTW = "暗影獵手沃許加斯"},
 		zones = {1583},
 	},
 	[9239] = {
@@ -14020,6 +15511,12 @@ rm.npcDB = {
 		classification = "Elite",
 		level = "54 - 55",
 		names = {enUS = "Scarshield Warlock", deDE = "Hexenmeister der Schmetterschilde", esES = "Brujo Escudo del Estigma", esMX = "Brujo del Escudo del Estigma", frFR = "Démoniste du Bouclier balafré", ptBR = "Bruxo do Escudo Marcado", ruRU = "Чернокнижник из легиона Изрубленного Щита", koKR = "방패부대 흑마법사", zhCN = "裂盾术士", zhTW = "裂盾術士"},
+		zones = {1583},
+	},
+	[9258] = {
+		classification = "Elite",
+		level = "55 - 56",
+		names = {enUS = "Scarshield Raider", deDE = "Räuber der Schmetterschilde", esES = "Asaltante Escudo del Estigma", esMX = "Asaltante del Escudo del Estigma", frFR = "Ecumeur du Bouclier balafré", ptBR = "Saqueador do Escudo Marcado", ruRU = "Налетчик из легиона Изрубленного Щита", koKR = "방패부대 공격대원", zhCN = "裂盾袭击者", zhTW = "裂盾襲擊者"},
 		zones = {1583},
 	},
 	[9259] = {
@@ -14056,6 +15553,12 @@ rm.npcDB = {
 		classification = "Elite",
 		level = "57 - 58",
 		names = {enUS = "Firebrand Pyromancer", deDE = "Pyromant der Feuerbrand", esES = "Pirómano Pirotigma", frFR = "Pyromancien de Brandefeu", ptBR = "Piromante Temerário", ruRU = "Пиромант из легиона Огненного Клейма", koKR = "횃불부대 화염술사", zhCN = "火印炎术师", zhTW = "火印炎術師"},
+		zones = {1583},
+	},
+	[9265] = {
+		classification = "Elite",
+		level = "56 - 57",
+		names = {enUS = "Smolderthorn Shadow Hunter", deDE = "Schattenjäger der Gluthauer", esES = "Cazador de las Sombras Espina Ahumada", frFR = "Chasseur d'ombre Smolderthorn", ptBR = "Caçador Sombrio Fumocardo", ruRU = "Темный охотник из племени Тлеющего Терновника", koKR = "가시불꽃부족 어둠사냥꾼", zhCN = "燃棘暗影猎手", zhTW = "燃棘暗影獵手"},
 		zones = {1583},
 	},
 	[9266] = {
@@ -14105,13 +15608,13 @@ rm.npcDB = {
 	},
 	[9396] = {
 		level = "41 - 43",
-		names = {enUS = "Ground Pounder", deDE = "Bodentrommler", esES = "Aporreador de tierra", frFR = "Marteleur terrestre", ptBR = "Soca-terra", ruRU = "Землебой", koKR = "땅울림 정령", zhCN = "震地者", zhTW = "震地者"},
+		names = {enUS = "Ground Pounder", deDE = "Bodentrommler", esES = "Aporreador de tierra", esMX = "Aporreador de tierra", frFR = "Marteleur terrestre", ptBR = "Soca-terra", ruRU = "Землебой", koKR = "땅울림 정령", zhCN = "震地者", zhTW = "震地者"},
 		zones = {440},
 	},
 	[9398] = {
 		classification = "Elite",
 		level = "55 - 56",
-		names = {enUS = "Twilight's Hammer Executioner", deDE = "Henker der Twilight-Hammer", esES = "Ejecutor del Martillo Crepuscular", frFR = "Bourreau du Marteau du crépuscule", ptBR = "Carrasco do Martelo do Crepúsculo", ruRU = "Палач из культа Сумеречного Молота", koKR = "환혼의망치단 집행자", zhCN = "暮光之锤刽子手", zhTW = "暮光之錘劊子手"},
+		names = {enUS = "Twilight's Hammer Executioner", deDE = "Henker der Twilight-Hammer", esES = "Ejecutor del Martillo Crepuscular", esMX = "Verdugo del Martillo Crepuscular", frFR = "Bourreau du Marteau du crépuscule", ptBR = "Carrasco do Martelo do Crepúsculo", ruRU = "Палач из культа Сумеречного Молота", koKR = "환혼의망치단 집행자", zhCN = "暮光之锤刽子手", zhTW = "暮光之錘劊子手"},
 		zones = {1584},
 	},
 	[9416] = {
@@ -14123,6 +15626,18 @@ rm.npcDB = {
 		classification = "Elite",
 		level = "55",
 		names = {enUS = "Dark Keeper Bethek", deDE = "Dunkelbewahrer Bethek", esES = "Guarda oscuro Bethek", frFR = "Gardien noir Bethek", ptBR = "Guardião Sombrio Bethekk", ruRU = "Темный хранитель Бетек", koKR = "암흑의 문지기 베테크", zhCN = "黑暗守护者比塞克", zhTW = "黑暗守護者比塞克"},
+		zones = {1584},
+	},
+	[9439] = {
+		classification = "Elite",
+		level = "55",
+		names = {enUS = "Dark Keeper Uggel", deDE = "Dunkelbewahrer Uggel", esES = "Guarda oscuro Uggel", frFR = "Gardien noir Uggel", ptBR = "Guardião Sombrio Uggel", ruRU = "Темный хранитель Уггель", koKR = "암흑의 문지기 우그젤", zhCN = "黑暗守护者尤格尔", zhTW = "黑暗守護者尤格爾"},
+		zones = {1584},
+	},
+	[9441] = {
+		classification = "Elite",
+		level = "55",
+		names = {enUS = "Dark Keeper Zimrel", deDE = "Dunkelbewahrer Zimrel", esES = "Guarda oscuro Zimrel", frFR = "Gardien noir Zimrel", ptBR = "Guardião Sombrio Zimrel", ruRU = "Темный хранитель Зимрел", koKR = "암흑의 문지기 짐렐", zhCN = "黑暗守护者希姆雷尔", zhTW = "黑暗守護者希姆雷爾"},
 		zones = {1584},
 	},
 	[9445] = {
@@ -14137,10 +15652,22 @@ rm.npcDB = {
 		names = {enUS = "Scarlet Warder", deDE = "Scharlachroter Wärter", esES = "Guarda Escarlata", esMX = "Depositario Escarlata", frFR = "Gardien écarlate", ptBR = "Guardião Escarlate", ruRU = "Тюремщик из Алого ордена", koKR = "붉은십자군 문지기", zhCN = "血色典狱官", zhTW = "血色典獄官"},
 		zones = {139},
 	},
+	[9448] = {
+		classification = "Elite",
+		level = "56 - 57",
+		names = {enUS = "Scarlet Praetorian", deDE = "Scharlachroter Prätorianer", esES = "Pretoriano Escarlata", esMX = "Pretoriano Escarlata", frFR = "Prétorien écarlate", ptBR = "Pretoriano Escarlate", ruRU = "Претор из Алого ордена", koKR = "붉은십자군 근위병", zhCN = "血色禁卫队", zhTW = "血色禁衛隊"},
+		zones = {139},
+	},
 	[9449] = {
 		classification = "Elite",
 		level = "54 - 55",
 		names = {enUS = "Scarlet Cleric", deDE = "Scharlachroter Kleriker", esES = "Clérico Escarlata", esMX = "Clérigo Escarlata", frFR = "Clerc écarlate", ptBR = "Clérigo Escarlate", ruRU = "Священник из Алого ордена", koKR = "붉은십자군 성직자", zhCN = "血色宣教士", zhTW = "血色宣教士"},
+		zones = {139},
+	},
+	[9450] = {
+		classification = "Elite",
+		level = "55 - 56",
+		names = {enUS = "Scarlet Curate", deDE = "Scharlachroter Kurat", esES = "Coadjutor Escarlata", esMX = "Coadjutor Escarlata", frFR = "Vicaire écarlate", ptBR = "Curador Escarlate", ruRU = "Викарий из Алого ордена", koKR = "붉은십자군 목사", zhCN = "血色助理牧师", zhTW = "血色助理牧師"},
 		zones = {139},
 	},
 	[9451] = {
@@ -14161,22 +15688,49 @@ rm.npcDB = {
 		names = {enUS = "Warlord Krom'zar", deDE = "Kriegsherr Krom'zar", esES = "Señor de la Guerra Krom'zar", esMX = "Señor de la guerra Krom'zar", frFR = "Chef de guerre Krom'zar", ptBR = "Senhor da Guerra Krom'zar", ruRU = "Полководец Кром'зар", koKR = "장군 크롬자르", zhCN = "督军克罗姆扎", zhTW = "督軍克羅姆札"},
 		zones = {17},
 	},
+	[9462] = {
+		level = "55 - 56",
+		names = {enUS = "Chieftain Bloodmaw", deDE = "Häuptling Blutmagen", esES = "Jefe Sangrefauce", frFR = "Chef de clan Saignegueule", ptBR = "Chefe Gorjassangue", ruRU = "Вождь Кровавая Утроба", koKR = "대족장 블러드모우", zhCN = "血喉酋长", zhTW = "血喉酋長"},
+		zones = {361},
+	},
+	[9464] = {
+		level = "51",
+		names = {enUS = "Overlord Ror", deDE = "Oberanführer Ror", esES = "Señor Supremo Ror", frFR = "Seigneur Ror", ptBR = "Suserano Ror", ruRU = "Властитель Рор", koKR = "대군주 로르", zhCN = "主宰洛尔", zhTW = "主宰洛爾"},
+		zones = {361},
+	},
+	[9476] = {
+		classification = "Elite",
+		level = "55",
+		names = {enUS = "Watchman Doomgrip", deDE = "Wachmann Stahlgriff", esES = "Vigía Presaletal", frFR = "Sentinelle Doomgrip", ptBR = "Vigia Gadanho", ruRU = "Сторож Хватка Смерти", koKR = "보초 둠그립", zhCN = "卫兵杜格瑞普", zhTW = "衛兵杜格瑞普"},
+		zones = {1584},
+	},
 	[9477] = {
 		level = "50 - 52",
-		names = {enUS = "Cloned Ooze", deDE = "Geklonter Brühschlammer", esES = "Moco clonado", frFR = "Limon cloné", ptBR = "Gosma Clonada", ruRU = "Отделившийся слизнюк", koKR = "분열된 수액괴물", zhCN = "克隆软泥怪", zhTW = "克隆軟泥怪"},
+		names = {enUS = "Cloned Ooze", deDE = "Geklonter Brühschlammer", esES = "Moco clonado", esMX = "Moco clonado", frFR = "Limon cloné", ptBR = "Gosma Clonada", ruRU = "Отделившийся слизнюк", koKR = "분열된 수액괴물", zhCN = "克隆软泥怪", zhTW = "克隆軟泥怪"},
 		zones = {490},
 	},
 	[9499] = {
 		classification = "Elite",
 		level = "55",
-		names = {enUS = "Plugger Spazzring", esES = "Plugger Aropatoso", ptBR = "Birra Guardachave", ruRU = "Штоппор Наливалс", koKR = "플러거 스파즈링", zhCN = "普拉格", zhTW = "普拉格"},
+		names = {enUS = "Plugger Spazzring", esES = "Plugger Aropatoso", esMX = "Plugger Aropatoso", ptBR = "Birra Guardachave", ruRU = "Штоппор Наливалс", koKR = "플러거 스파즈링", zhCN = "普拉格", zhTW = "普拉格"},
 		zones = {1584},
 	},
 	[9502] = {
 		classification = "Elite",
 		level = "55",
-		names = {enUS = "Phalanx", esES = "Falange", frFR = "Phalange", ptBR = "Falange", ruRU = "Фаланкс", koKR = "팔란스", zhCN = "法拉克斯", zhTW = "法拉克斯"},
+		names = {enUS = "Phalanx", esES = "Falange", esMX = "Falange", frFR = "Phalange", ptBR = "Falange", ruRU = "Фаланкс", koKR = "팔란스", zhCN = "法拉克斯", zhTW = "法拉克斯"},
 		zones = {1584},
+	},
+	[9517] = {
+		level = "57",
+		names = {enUS = "Shadow Lord Fel'dan", deDE = "Schattenlord Fel'dan", esES = "Señor de las Sombras Fel'dan", esMX = "Señor de las Sombras Fel'dan", frFR = "Seigneur des ténèbres Fel'dan", ptBR = "Senhor das Sombras Fel'dan", ruRU = "Владыка теней Скверн'дан", koKR = "어둠의 군주 펠단", zhCN = "暗影领主费尔丹", zhTW = "暗影領主費爾丹"},
+		zones = {361},
+	},
+	[9522] = {
+		classification = "Elite",
+		level = "54 - 55",
+		names = {enUS = "Blackrock Ambusher", deDE = "Wegelagerer der Blackrock", esES = "Emboscador Roca Negra", frFR = "Embusqué rochenoire", ptBR = "Emboscador Rocha Negra", ruRU = "Душитель из клана Черной Горы", koKR = "검은바위부족 복병", zhCN = "黑石伏击者", zhTW = "黑石伏擊者"},
+		zones = {46},
 	},
 	[9523] = {
 		level = "15 - 16",
@@ -14191,7 +15745,7 @@ rm.npcDB = {
 	[9537] = {
 		classification = "Elite",
 		level = "55",
-		names = {enUS = "Hurley Blackbreath", deDE = "Hurley Pestatem", esES = "Hurley Negrálito", ptBR = "Hurley Bafonegro", ruRU = "Харли Пьянодых", koKR = "헐레이 블랙브레스", zhCN = "霍尔雷·黑须", zhTW = "霍爾雷·黑鬚"},
+		names = {enUS = "Hurley Blackbreath", deDE = "Hurley Pestatem", esES = "Hurley Negrálito", esMX = "Hurley Negrálito", ptBR = "Hurley Bafonegro", ruRU = "Харли Пьянодых", koKR = "헐레이 블랙브레스", zhCN = "霍尔雷·黑须", zhTW = "霍爾雷·黑鬚"},
 		zones = {1584},
 	},
 	[9541] = {
@@ -14203,7 +15757,7 @@ rm.npcDB = {
 	[9543] = {
 		classification = "Elite",
 		level = "53",
-		names = {enUS = "Ribbly Screwspigot", esES = "Ribbly Llavenrosca", ptBR = "Ribas Parafuseta", ruRU = "Риббли Крутипроб", koKR = "리블리 스크류스피곳", zhCN = "雷布里·斯库比格特", zhTW = "雷布里·斯庫比格特"},
+		names = {enUS = "Ribbly Screwspigot", esES = "Ribbly Llavenrosca", esMX = "Ribbly Llavenrosca", ptBR = "Ribas Parafuseta", ruRU = "Риббли Крутипроб", koKR = "리블리 스크류스피곳", zhCN = "雷布里·斯库比格特", zhTW = "雷布里·斯庫比格特"},
 		zones = {1584},
 	},
 	[9544] = {
@@ -14240,11 +15794,69 @@ rm.npcDB = {
 		names = {enUS = "Jalane Ayrole", ptBR = "Lena Franz", ruRU = "Джелейна Айроль", koKR = "잘레인 에이롤", zhCN = "嘉莱恩·艾罗", zhTW = "嘉萊恩·艾羅"},
 		zones = {1519},
 	},
+	[9596] = {
+		classification = "Rare Elite",
+		level = "59",
+		names = {enUS = "Bannok Grimaxe", deDE = "Bannok Grimmaxt", esES = "Bannok Hachamacabra", esMX = "Bannok Hacha Macabra", ptBR = "Bannok Sinistracha", ruRU = "Баннок Люторез", koKR = "반노크 그림액스", zhCN = "班诺克·巨斧", zhTW = "班諾克·巨斧"},
+		zones = {1583},
+	},
+	[9601] = {
+		faction = "Alliance",
+		level = "52 - 53",
+		names = {enUS = "Treant Spirit", deDE = "Treantgeist", esES = "Espíritu Antárbol", frFR = "Esprit de tréant", ptBR = "Espírito de Arvoroso", ruRU = "Дух древня", koKR = "나무정령의 혼", zhCN = "树人的灵魂", zhTW = "樹人的靈魂"},
+		zones = {361},
+	},
+	[9622] = {
+		level = "55",
+		names = {enUS = "U'cha", ruRU = "У'ча", koKR = "우차", zhCN = "尤尔查", zhTW = "尤爾查"},
+		zones = {490},
+	},
 	[9636] = {
 		faction = "Horde",
 		level = "41",
 		names = {enUS = "Kireena", ruRU = "Киреена", koKR = "키리나", zhCN = "基瑞娜", zhTW = "基瑞娜"},
 		zones = {405},
+	},
+	[9677] = {
+		classification = "Elite",
+		level = "55",
+		names = {enUS = "Ograbisi", ruRU = "Ограбиси", koKR = "오그라비시", zhCN = "奥格拉比斯", zhTW = "奧格拉比斯"},
+		zones = {1584},
+	},
+	[9678] = {
+		classification = "Elite",
+		faction = "Horde",
+		level = "56",
+		names = {enUS = "Shill Dinger", ptBR = "Ronçalo Gamires", ruRU = "Шилл Динджер", koKR = "쉴 딩거", zhCN = "希尔·丁格", zhTW = "希爾·丁格"},
+		zones = {1584},
+	},
+	[9680] = {
+		classification = "Elite",
+		level = "54",
+		names = {enUS = "Crest Killer", deDE = "Wappentöter", esES = "Asesino de la cresta", esMX = "Asesino de la cresta", frFR = "Tueur des sommets", ptBR = "Zak Arias", ruRU = "Крест Убийца", koKR = "가문의 암살자", zhCN = "火浪杀手", zhTW = "火浪殺手"},
+		zones = {1584},
+	},
+	[9681] = {
+		classification = "Elite",
+		level = "53",
+		names = {enUS = "Jaz", ruRU = "Джез", koKR = "재즈", zhCN = "贾兹", zhTW = "賈茲"},
+		zones = {1584},
+	},
+	[9683] = {
+		level = "49 - 50",
+		names = {enUS = "Lar'korwi Mate", deDE = "Lar'korwi-Weibchen", esES = "Amigo de Lar'korwi", esMX = "Compañera de Lar'korwi", frFR = "Compagne de Lar'korwi", ptBR = "Lar'korwi Fêmea", ruRU = "Самка Лар'корви", koKR = "라르코르위의 짝", zhCN = "拉克维的配偶", zhTW = "拉克維的配偶"},
+		zones = {490},
+	},
+	[9690] = {
+		level = "51 - 52",
+		names = {enUS = "Ember Worg", deDE = "Glutworg", esES = "Lupo Brasal", esMX = "Huargo brasal", frFR = "Worg de braise", ptBR = "Worg Incandescente", ruRU = "Пепельный ворг", koKR = "검은불늑대", zhCN = "灰烬座狼", zhTW = "灰燼座狼"},
+		zones = {46},
+	},
+	[9692] = {
+		classification = "Elite",
+		level = "57 - 58",
+		names = {enUS = "Bloodaxe Raider", deDE = "Räuber der Blutäxte", esES = "Asaltante Hacha de Sangre", esMX = "Asaltante Hacha de Sangre", frFR = "Ecumeur Bloodaxe", ptBR = "Saqueador do Machado Sangrento", ruRU = "Налетчик из легиона Кровавого Топора", koKR = "도끼부대 공격대원", zhCN = "血斧袭击者", zhTW = "血斧襲擊者"},
+		zones = {1583},
 	},
 	[9693] = {
 		classification = "Elite",
@@ -14252,8 +15864,18 @@ rm.npcDB = {
 		names = {enUS = "Bloodaxe Evoker", deDE = "Rufer der Blutäxte", esES = "Evocador Hacha de Sangre", esMX = "Evocador Hacha de Sangre", frFR = "Evocateur Bloodaxe", ptBR = "Conjurador do Machado Sangrento", ruRU = "Вызыватель из легиона Кровавого Топора", koKR = "도끼부대 기원사", zhCN = "血斧招魂师", zhTW = "血斧招魂師"},
 		zones = {1583},
 	},
+	[9694] = {
+		level = "53 - 54",
+		names = {enUS = "Slavering Ember Worg", deDE = "Sabbernder Glutworg", esES = "Lupo Exclavaliza", esMX = "Huargo brasal babeante", frFR = "Worg de braise écumant", ptBR = "Worg Incandescente Salivante", ruRU = "Слюнявый пепельный ворг", koKR = "굶주린 검은불늑대", zhCN = "流涎的灰烬座狼", zhTW = "流涎的灰燼座狼"},
+		zones = {46},
+	},
+	[9695] = {
+		level = "54 - 55",
+		names = {enUS = "Deathlash Scorpid", deDE = "Todespeitschenskorpid", esES = "Escórpido Latimorte", esMX = "Escórpido Latimorte", frFR = "Scorpide fouet-mortel", ptBR = "Escorpídeo Letalátego", ruRU = "Скорпид-смертехлест", koKR = "화염집게전갈", zhCN = "死鞭蝎", zhTW = "死鞭蠍"},
+		zones = {46},
+	},
 	[9696] = {
-		level = "56 - 60",
+		level = "56 - 57",
 		names = {enUS = "Bloodaxe Worg", deDE = "Worg der Blutäxte", esES = "Lupo Hacha de Sangre", esMX = "Huargo Hacha de Sangre", frFR = "Worg Bloodaxe", ptBR = "Worg Machado Sangrento", ruRU = "Ворг легиона Кровавого Топора", koKR = "도끼부대 검은늑대", zhCN = "血斧座狼", zhTW = "血斧座狼"},
 		zones = {1583},
 	},
@@ -14286,6 +15908,16 @@ rm.npcDB = {
 		names = {enUS = "Quartermaster Zigris", deDE = "Rüstmeister Zigris", esES = "Intendente Zigris", esMX = "Intendente Zigris", frFR = "Intendant Zigris", ptBR = "Intendente Zigris", ruRU = "Интендант Зигрис", koKR = "병참장교 지그리스", zhCN = "军需官兹格雷斯", zhTW = "軍需官茲格雷斯"},
 		zones = {1583},
 	},
+	[9777] = {
+		level = "51 - 53",
+		names = {enUS = "Flamekin Sprite", deDE = "Flammkingrimmling", esES = "Duende Flamekin", esMX = "Duente flamante", frFR = "Fée Flammide", ptBR = "Duende Lumenoide", ruRU = "Огненный грелль", koKR = "화염족 마귀", zhCN = "灵焰小鬼", zhTW = "靈焰小鬼"},
+		zones = {46},
+	},
+	[9778] = {
+		level = "54 - 56",
+		names = {enUS = "Flamekin Torcher", deDE = "Flammkinfackler", esES = "Incendiario flamante", esMX = "Incendiario flamante", frFR = "Flammide incendiaire", ptBR = "Incendiário Lumenoide", ruRU = "Огненный факельщик", koKR = "화염족 불마귀", zhCN = "火炬小鬼", zhTW = "火炬小鬼"},
+		zones = {46},
+	},
 	[9816] = {
 		classification = "Boss",
 		level = "??",
@@ -14300,30 +15932,50 @@ rm.npcDB = {
 	},
 	[9818] = {
 		classification = "Elite",
-		level = "58 - 60",
+		level = "59 - 60",
 		names = {enUS = "Blackhand Summoner", deDE = "Blackhand-Beschwörer", esES = "Invocador Puño Negro", esMX = "Invocadora Puño Negro", frFR = "Invocateur Blackhand", ptBR = "Evocador da Mão Negra", ruRU = "Призыватель из легиона Чернорука", koKR = "검은손부대 소환사", zhCN = "黑手召唤师", zhTW = "黑手召喚師"},
 		zones = {1583},
 	},
 	[9819] = {
 		classification = "Elite",
-		level = "58 - 60",
+		level = "59 - 60",
 		names = {enUS = "Blackhand Veteran", deDE = "Blackhand-Veteran", esES = "Veterano Puño Negro", esMX = "Veterano Puño Negro", frFR = "Vétéran Blackhand", ptBR = "Veterano da Mão Negra", ruRU = "Ветеран легиона Чернорука", koKR = "검은손부대 고참병", zhCN = "黑手老兵", zhTW = "黑手老兵"},
 		zones = {1583},
 	},
+	[9860] = {
+		level = "54",
+		names = {enUS = "Salia", ruRU = "Салия", koKR = "살리라", zhCN = "萨莉亚", zhTW = "薩莉亞"},
+		zones = {361},
+	},
+	[9861] = {
+		level = "52",
+		names = {enUS = "Moora", ruRU = "Моора", koKR = "무라", zhCN = "米莱恩", zhTW = "米萊恩"},
+		zones = {361},
+	},
 	[9862] = {
-		level = "55 - 60",
-		names = {enUS = "Jaedenar Legionnaire", deDE = "Legionär von Jaedenar", esES = "Legionario Jaedenar", frFR = "Légionnaire de Jaedenar", ptBR = "Legionário de Jaedenar", ruRU = "Джеденарский легионер", koKR = "자에데나르 부대원", zhCN = "加德纳尔军团士兵", zhTW = "加德納爾軍團士兵"},
+		level = "55",
+		names = {enUS = "Jaedenar Legionnaire", deDE = "Legionär von Jaedenar", esES = "Legionario Jaedenar", esMX = "Legionario Jaedenar", frFR = "Légionnaire de Jaedenar", ptBR = "Legionário de Jaedenar", ruRU = "Джеденарский легионер", koKR = "자에데나르 부대원", zhCN = "加德纳尔军团士兵", zhTW = "加德納爾軍團士兵"},
 		zones = {361},
 	},
 	[9878] = {
 		level = "51 - 52",
-		names = {enUS = "Entropic Beast", deDE = "Entropische Bestie", esES = "Bestia entrópica", frFR = "Bête d'entropie", ptBR = "Fera Entrópica", ruRU = "Энтропический зверь", koKR = "혼돈의 불길", zhCN = "热能野兽", zhTW = "熱能野獸"},
+		names = {enUS = "Entropic Beast", deDE = "Entropische Bestie", esES = "Bestia entrópica", esMX = "Bestia entrópica", frFR = "Bête d'entropie", ptBR = "Fera Entrópica", ruRU = "Энтропический зверь", koKR = "혼돈의 불길", zhCN = "热能野兽", zhTW = "熱能野獸"},
 		zones = {361},
 	},
 	[9879] = {
 		level = "53 - 54",
-		names = {enUS = "Entropic Horror", deDE = "Entropischer Schrecken", esES = "Horror entrópico", frFR = "Horreur d'entropie", ptBR = "Horror Entrópico", ruRU = "Энтропический ужас", koKR = "혼돈의 소산물", zhCN = "热能恐兽", zhTW = "熱能恐獸"},
+		names = {enUS = "Entropic Horror", deDE = "Entropischer Schrecken", esES = "Horror entrópico", esMX = "Horror entrópico", frFR = "Horreur d'entropie", ptBR = "Horror Entrópico", ruRU = "Энтропический ужас", koKR = "혼돈의 소산물", zhCN = "热能恐兽", zhTW = "熱能恐獸"},
 		zones = {361},
+	},
+	[9916] = {
+		level = "46",
+		names = {enUS = "Jarquia", ruRU = "Жарквия", koKR = "자르퀴아", zhCN = "加奎亚", zhTW = "加奎亞"},
+		zones = {8},
+	},
+	[10040] = {
+		level = "54",
+		names = {enUS = "Gorishi Hive Guard", deDE = "Schwarmwache der Gorishi", esES = "Guardián de la colmena Gorishi", frFR = "Garde Gorishi", ptBR = "Guarda da Colmeia Gorishi", ruRU = "Стражник улья Гориши", koKR = "파수꾼 고리쉬", zhCN = "格里什虫巢卫士", zhTW = "格里什蟲巢衛士"},
+		zones = {490},
 	},
 	[10043] = {
 		classification = "Elite",
@@ -14367,6 +16019,12 @@ rm.npcDB = {
 		names = {enUS = "Volchan", ruRU = "Волхан", koKR = "볼찬", zhCN = "沃尔查", zhTW = "沃爾查"},
 		zones = {46, 44},
 	},
+	[10120] = {
+		classification = "Elite",
+		level = "45",
+		names = {enUS = "Vault Warder", deDE = "Gewölbewärter", esES = "Guarda de la cámara acorazada", frFR = "Garde de la Banque", ptBR = "Protetor da Abóbada", ruRU = "Тюремщик подземелья", koKR = "석실 관리인", zhCN = "宝库护卫者", zhTW = "寶庫護衛者"},
+		zones = {1337},
+	},
 	[10157] = {
 		level = "13 - 14",
 		names = {enUS = "Moonkin Oracle", deDE = "Moonkinorakel", esES = "Oráculo lechúcico lunar", esMX = "Oráculo lechúcico lunar", frFR = "Oracle sélénien", ptBR = "Luniscante Oráculo", ruRU = "Лунный совух-оракул", koKR = "달빛야수 현자", zhCN = "月夜枭兽圣者", zhTW = "月夜梟獸聖者"},
@@ -14397,16 +16055,21 @@ rm.npcDB = {
 		level = "??",
 		names = {enUS = "Onyxia", ruRU = "Ониксия", koKR = "오닉시아", zhCN = "奥妮克希亚", zhTW = "奧妮克希亞"},
 	},
-	[10220] = {
+	[10221] = {
+		level = "52 - 53",
+		names = {enUS = "Bloodaxe Worg Pup", deDE = "Worgwelpe der Blutäxte", esES = "Mascolupo Hacha de Sangre", esMX = "Cachorro de huargo Hacha de Sangre", frFR = "Jeune worgen Bloodaxe", ptBR = "Filhote de Worg Machado Sangrento", ruRU = "Щенок ворга легиона Кровавого Топора", koKR = "도끼부대 새끼 검은늑대", zhCN = "血斧座狼幼崽", zhTW = "小血斧座狼"},
+		zones = {1583},
+	},
+	[10258] = {
 		classification = "Elite",
-		level = "59",
-		names = {enUS = "Halycon", ruRU = "Халикон", koKR = "할리콘", zhCN = "哈雷肯", zhTW = "哈雷肯"},
+		level = "58 - 59",
+		names = {enUS = "Rookery Guardian", deDE = "Krähenhorstwächter", esES = "Guardián de la Torre", frFR = "Gardien de la colonie", ptBR = "Guardião de Viveiro", ruRU = "Страж Гнездовья", koKR = "부화장 수호병", zhCN = "群居守卫者", zhTW = "群居守衛者"},
 		zones = {1583},
 	},
 	[10264] = {
 		classification = "Elite",
 		level = "60",
-		names = {enUS = "Solakar Flamewreath", deDE = "Solakar Feuerkrone", esES = "Solakar Corona de Fuego", frFR = "Solakar Voluteflamme", ptBR = "Solakar Chamarco", ruRU = "Солакарский огнечервь", koKR = "화염고리 솔라카르", zhCN = "索拉卡·火冠", zhTW = "索拉卡·火冠"},
+		names = {enUS = "Solakar Flamewreath", deDE = "Solakar Feuerkrone", esES = "Solakar Corona de Fuego", esMX = "Solakar Corona de Fuego", frFR = "Solakar Voluteflamme", ptBR = "Solakar Chamarco", ruRU = "Солакарский огнечервь", koKR = "화염고리 솔라카르", zhCN = "索拉卡·火冠", zhTW = "索拉卡·火冠"},
 		zones = {1583},
 	},
 	[10266] = {
@@ -14519,32 +16182,50 @@ rm.npcDB = {
 		names = {enUS = "Spire Spiderling", deDE = "Spitzenspinnling", esES = "Arañita de la cumbre", frFR = "Jeune araignée du pic", ptBR = "Filhote de Aranha do Pináculo", ruRU = "Скальный паучонок", koKR = "새끼 첨탑거미", zhCN = "尖塔小蜘蛛", zhTW = "尖塔小蜘蛛"},
 		zones = {1583},
 	},
+	[10376] = {
+		classification = "Rare Elite",
+		level = "60",
+		names = {enUS = "Crystal Fang", deDE = "Kristallfangzahn", esES = "Colmillor de cristal", esMX = "Colmillo de cristal", frFR = "Croc cristallin", ptBR = "Presa de Cristal", ruRU = "Хрустальный Клык", koKR = "수정 맹독거미", zhCN = "水晶之牙", zhTW = "水晶之牙"},
+		zones = {1583},
+	},
 	[10381] = {
 		classification = "Elite",
-		level = "55 - 57",
+		level = "56 - 57",
 		names = {enUS = "Ravaged Cadaver", deDE = "Verheerter Kadaver", esES = "Cadáver devastado", frFR = "Cadavre en décomposition", ptBR = "Cadaver Assolado", ruRU = "Уничтоженный кадавр", koKR = "파헤쳐진 송장", zhCN = "被毁坏的死尸", zhTW = "被毀壞的死屍"},
 		zones = {2017},
 	},
 	[10382] = {
 		classification = "Elite",
-		level = "54 - 56",
+		level = "55 - 56",
 		names = {enUS = "Mangled Cadaver", deDE = "Geschundener Kadaver", esES = "Cadáver destrozado", frFR = "Cadavre mutilé", ptBR = "Cadáver Mutilado", ruRU = "Изуродованный кадавр", koKR = "짓이겨진 송장", zhCN = "被撕裂的死尸", zhTW = "被撕裂的死屍"},
 		zones = {2017},
 	},
 	[10384] = {
 		classification = "Elite",
 		level = "55 - 56",
-		names = {enUS = "Spectral Citizen", deDE = "Spektraler Bürger", esES = "Ciudadano espectral", frFR = "Citoyen spectral", ptBR = "Cidadão Espectral", ruRU = "Призрачный горожанин", koKR = "시민의 유령", zhCN = "鬼魂市民", zhTW = "鬼魂市民"},
+		names = {enUS = "Spectral Citizen", deDE = "Spektraler Bürger", esES = "Ciudadano espectral", esMX = "Ciudadano espectral", frFR = "Citoyen spectral", ptBR = "Cidadão Espectral", ruRU = "Призрачный горожанин", koKR = "시민의 유령", zhCN = "鬼魂市民", zhTW = "鬼魂市民"},
+		zones = {2017},
+	},
+	[10385] = {
+		classification = "Elite",
+		level = "56 - 57",
+		names = {enUS = "Ghostly Citizen", deDE = "Geisterhafter Bürger", esES = "Ciudadano fantasmal", frFR = "Citoyen fantomatique", ptBR = "Cidadão Fantasmagórico", ruRU = "Фантомный горожанин", koKR = "시민의 영혼", zhCN = "幽灵市民", zhTW = "幽靈市民"},
 		zones = {2017},
 	},
 	[10390] = {
-		level = "54 - 56",
+		level = "55 - 56",
 		names = {enUS = "Skeletal Guardian", deDE = "Skelettwächter", esES = "Guardián esquelético", frFR = "Gardien squelettique", ptBR = "Guardião Descarnado", ruRU = "Скелет-страж", koKR = "해골 수사", zhCN = "骷髅守护者", zhTW = "骷髏守護者"},
 		zones = {2017},
 	},
 	[10391] = {
-		level = "55 - 57",
+		level = "56 - 57",
 		names = {enUS = "Skeletal Berserker", deDE = "Skelettberserker", esES = "Rabioso esquelético", frFR = "Berserker squelettique", ptBR = "Berserker Descarnado", ruRU = "Скелет-берсерк", koKR = "해골 광전사", zhCN = "骷髅狂战士", zhTW = "骷髏狂戰士"},
+		zones = {2017},
+	},
+	[10393] = {
+		classification = "Rare Elite",
+		level = "58",
+		names = {enUS = "Skul", frFR = "Krân", ptBR = "Kranio", ruRU = "Череп", koKR = "스컬", zhCN = "斯库尔", zhTW = "斯庫爾"},
 		zones = {2017},
 	},
 	[10394] = {
@@ -14561,13 +16242,13 @@ rm.npcDB = {
 	},
 	[10399] = {
 		level = "59 - 60",
-		names = {enUS = "Thuzadin Acolyte", deDE = "Thuzadinakolyt", esES = "Acólito Thuzadin", frFR = "Acolyte Thuzadin", ptBR = "Acólito Thuzadin", ruRU = "Тузадинский послушник", koKR = "투자딘 수행사제", zhCN = "图萨丁侍僧", zhTW = "圖薩丁侍僧"},
+		names = {enUS = "Thuzadin Acolyte", deDE = "Thuzadinakolyth", esES = "Acólito Thuzadin", frFR = "Acolyte Thuzadin", ptBR = "Acólito Thuzadin", ruRU = "Тузадинский послушник", koKR = "투자딘 수행사제", zhCN = "图萨丁侍僧", zhTW = "圖薩丁侍僧"},
 		zones = {2017},
 	},
 	[10400] = {
 		classification = "Elite",
 		level = "60 - 61",
-		names = {enUS = "Thuzadin Necromancer", deDE = "Thuzadintotenbeschwörer", esES = "Necromántico Thuzadin", frFR = "Nécromancien Thuzadin", ptBR = "Necromante Thuzadin", ruRU = "Тузадинский некромант", koKR = "투자딘 강령술사", zhCN = "图萨丁亡灵法师", zhTW = "圖薩丁死靈法師"},
+		names = {enUS = "Thuzadin Necromancer", deDE = "Thuzadintotenbeschwörer", esES = "Necromántico Thuzadin", esMX = "Nigromante Thuzadin", frFR = "Nécromancien Thuzadin", ptBR = "Necromante Thuzadin", ruRU = "Тузадинский некромант", koKR = "투자딘 강령술사", zhCN = "图萨丁亡灵法师", zhTW = "圖薩丁死靈法師"},
 		zones = {2017},
 	},
 	[10405] = {
@@ -14579,25 +16260,25 @@ rm.npcDB = {
 	[10406] = {
 		classification = "Elite",
 		level = "58 - 59",
-		names = {enUS = "Ghoul Ravener", deDE = "Tobsüchtiger Ghul", esES = "Cuervoso necrófago", frFR = "Goule vorace", ptBR = "Carniçal Voraz", ruRU = "Вурдалак-стервятник", koKR = "게걸스러운 구울", zhCN = "食尸抢夺者", zhTW = "食屍搶奪者"},
+		names = {enUS = "Ghoul Ravener", deDE = "Tobsüchtiger Ghul", esES = "Cuervoso necrófago", esMX = "Cuervoso necrófago", frFR = "Goule vorace", ptBR = "Carniçal Voraz", ruRU = "Вурдалак-стервятник", koKR = "게걸스러운 구울", zhCN = "食尸抢夺者", zhTW = "食屍搶奪者"},
 		zones = {2017},
 	},
 	[10407] = {
 		classification = "Elite",
 		level = "59 - 60",
-		names = {enUS = "Fleshflayer Ghoul", deDE = "Fleischschinderghul", esES = "Necrófago desgarracarne", frFR = "Goule écorcheuse", ptBR = "Carniçal Rancarne", ruRU = "Плотоядный живодер", koKR = "시체먹는 구울", zhCN = "鲜肉食尸鬼", zhTW = "鮮肉食屍鬼"},
+		names = {enUS = "Fleshflayer Ghoul", deDE = "Fleischschinderghul", esES = "Necrófago desgarracarne", esMX = "Necrófago desgarracarne", frFR = "Goule écorcheuse", ptBR = "Carniçal Rancarne", ruRU = "Плотоядный живодер", koKR = "시체먹는 구울", zhCN = "鲜肉食尸鬼", zhTW = "鮮肉食屍鬼"},
 		zones = {2017},
 	},
 	[10408] = {
 		classification = "Elite",
 		level = "57 - 58",
-		names = {enUS = "Rockwing Gargoyle", deDE = "Steinschwingengargoyle", esES = "Gárgola Ventorroca", frFR = "Gargouille Aile-de-roc", ptBR = "Gárgula Petrasa", ruRU = "Горгулья Крыла Скалы", koKR = "바위날개 가고일", zhCN = "石翼石像鬼", zhTW = "石翼石像鬼"},
+		names = {enUS = "Rockwing Gargoyle", deDE = "Steinschwingengargoyle", esES = "Gárgola Ventorroca", esMX = "Gárgola Ventorroca", frFR = "Gargouille Aile-de-roc", ptBR = "Gárgula Petrasa", ruRU = "Горгулья Крыла Скалы", koKR = "바위날개 가고일", zhCN = "石翼石像鬼", zhTW = "石翼石像鬼"},
 		zones = {2017},
 	},
 	[10409] = {
 		classification = "Elite",
 		level = "58 - 59",
-		names = {enUS = "Rockwing Screecher", deDE = "Steinschwingenkreischer", esES = "Estridador Alaroca", frFR = "Hurleuse Aile-de-roc", ptBR = "Guinchador Petrasa", ruRU = "Скалокрыл-крикун", koKR = "비명소리 바위날개 가고일", zhCN = "石翼尖啸者", zhTW = "石翼尖嘯者"},
+		names = {enUS = "Rockwing Screecher", deDE = "Steinschwingenkreischer", esES = "Estridador Alaroca", esMX = "Estridador Alaroca", frFR = "Hurleuse Aile-de-roc", ptBR = "Guinchador Petrasa", ruRU = "Скалокрыл-крикун", koKR = "비명소리 바위날개 가고일", zhCN = "石翼尖啸者", zhTW = "石翼尖嘯者"},
 		zones = {2017},
 	},
 	[10411] = {
@@ -14608,61 +16289,67 @@ rm.npcDB = {
 	[10412] = {
 		classification = "Elite",
 		level = "58 - 59",
-		names = {enUS = "Crypt Crawler", deDE = "Gruftkriecher", esES = "Reptador de la cripta", frFR = "Rampant des cryptes", ptBR = "Rastejante da Cripta", ruRU = "Некрорахнид-ползун", koKR = "갈퀴발 지하마귀", zhCN = "地穴爬行者", zhTW = "地穴爬行者"},
+		names = {enUS = "Crypt Crawler", deDE = "Gruftkriecher", esES = "Reptador de la cripta", esMX = "Reptador de la cripta", frFR = "Rampant des cryptes", ptBR = "Rastejante da Cripta", ruRU = "Некрорахнид-ползун", koKR = "갈퀴발 지하마귀", zhCN = "地穴爬行者", zhTW = "地穴爬行者"},
 		zones = {2017},
 	},
 	[10413] = {
 		classification = "Elite",
 		level = "59 - 60",
-		names = {enUS = "Crypt Beast", deDE = "Gruftbestie", esES = "Bestia de la cripta", frFR = "Bête des cryptes", ptBR = "Fera da Cripta", ruRU = "Некрорахнид-живоглот", koKR = "흉포한 지하마귀", zhCN = "地穴兽", zhTW = "地穴獸"},
+		names = {enUS = "Crypt Beast", deDE = "Gruftbestie", esES = "Bestia de la cripta", esMX = "Bestia de la cripta", frFR = "Bête des cryptes", ptBR = "Fera da Cripta", ruRU = "Некрорахнид-живоглот", koKR = "흉포한 지하마귀", zhCN = "地穴兽", zhTW = "地穴獸"},
+		zones = {2017},
+	},
+	[10414] = {
+		classification = "Elite",
+		level = "57 - 58",
+		names = {enUS = "Patchwork Horror", deDE = "Flickwerkschrecken", esES = "Horror retacero", esMX = "Horror de retazos", frFR = "Horreur régénérée", ptBR = "Horror Remendado", ruRU = "Лоскутный ужас", koKR = "기워붙인 누더기골렘", zhCN = "缝补憎恶", zhTW = "縫補憎惡"},
 		zones = {2017},
 	},
 	[10416] = {
 		classification = "Elite",
 		level = "59 - 60",
-		names = {enUS = "Bile Spewer", deDE = "Gallspucker", esES = "Vomitón bílico", frFR = "Cracheur de bile", ptBR = "Cospebile", ruRU = "Желчеплюй", koKR = "썩은담즙 누더기골렘", zhCN = "喷胆者", zhTW = "噴膽者"},
+		names = {enUS = "Bile Spewer", deDE = "Gallspucker", esES = "Vomitón bílico", esMX = "Vomitón bílico", frFR = "Cracheur de bile", ptBR = "Cospebile", ruRU = "Желчеплюй", koKR = "썩은담즙 누더기골렘", zhCN = "喷胆者", zhTW = "噴膽者"},
 		zones = {2017},
 	},
 	[10417] = {
 		classification = "Elite",
 		level = "60 - 61",
-		names = {enUS = "Venom Belcher", deDE = "Giftrülpser", esES = "Eructaveneno", frFR = "Crache venin", ptBR = "Arrota-peçonha", ruRU = "Изрыгатель яда", koKR = "독고름 누더기골렘", zhCN = "泼毒者", zhTW = "潑毒者"},
+		names = {enUS = "Venom Belcher", deDE = "Giftrülpser", esES = "Eructaveneno", esMX = "Eructaveneno", frFR = "Crache venin", ptBR = "Arrota-peçonha", ruRU = "Изрыгатель яда", koKR = "독고름 누더기골렘", zhCN = "泼毒者", zhTW = "潑毒者"},
 		zones = {2017},
 	},
 	[10418] = {
 		classification = "Elite",
 		level = "57 - 58",
-		names = {enUS = "Crimson Guardsman", deDE = "Purpurroter Gardist", esES = "Custodio Carmesí", frFR = "Gardien cramoisi", ptBR = "Guarda Carmesim", ruRU = "Кровавый охранник", koKR = "진홍십자군 보초", zhCN = "红衣卫兵", zhTW = "紅衣衛兵"},
+		names = {enUS = "Crimson Guardsman", deDE = "Purpurroter Gardist", esES = "Custodio Carmesí", esMX = "Custodio carmesí", frFR = "Gardien cramoisi", ptBR = "Guarda Carmesim", ruRU = "Кровавый охранник", koKR = "진홍십자군 보초", zhCN = "红衣卫兵", zhTW = "紅衣衛兵"},
 		zones = {2017},
 	},
 	[10419] = {
 		classification = "Elite",
 		level = "57 - 58",
-		names = {enUS = "Crimson Conjuror", deDE = "Purpurroter Herbeizauberer", esES = "Conjurador Carmesí", frFR = "Conjurateur cramoisi", ptBR = "Conjurador Carmesim", ruRU = "Окудник из Багрового Легиона", koKR = "진홍십자군 요술사", zhCN = "红衣魔术师", zhTW = "紅衣魔術師"},
+		names = {enUS = "Crimson Conjuror", deDE = "Purpurroter Herbeizauberer", esES = "Conjurador Carmesí", esMX = "Conjurador carmesí", frFR = "Conjurateur cramoisi", ptBR = "Conjurador Carmesim", ruRU = "Окудник из Багрового Легиона", koKR = "진홍십자군 요술사", zhCN = "红衣魔术师", zhTW = "紅衣魔術師"},
 		zones = {2017},
 	},
 	[10420] = {
 		classification = "Elite",
 		level = "57 - 58",
-		names = {enUS = "Crimson Initiate", deDE = "Purpurroter Initiand", esES = "Iniciado Carmesí", frFR = "Initié cramoisi", ptBR = "Iniciado Carmesim", ruRU = "Посвященный из Багрового Легиона", koKR = "진홍십자군 신입회원", zhCN = "红衣新兵", zhTW = "紅衣新兵"},
+		names = {enUS = "Crimson Initiate", deDE = "Purpurroter Initiand", esES = "Iniciado Carmesí", esMX = "Iniciado carmesí", frFR = "Initié cramoisi", ptBR = "Iniciado Carmesim", ruRU = "Посвященный из Багрового Легиона", koKR = "진홍십자군 신입회원", zhCN = "红衣新兵", zhTW = "紅衣新兵"},
 		zones = {2017},
 	},
 	[10421] = {
 		classification = "Elite",
 		level = "58 - 59",
-		names = {enUS = "Crimson Defender", deDE = "Purpurroter Verteidiger", esES = "Defensor Carmesí", frFR = "Défenseur cramoisi", ptBR = "Defensor Carmesim", ruRU = "Защитник из Багрового Легиона", koKR = "진홍십자군 파수병", zhCN = "红衣防御者", zhTW = "紅衣防禦者"},
+		names = {enUS = "Crimson Defender", deDE = "Purpurroter Verteidiger", esES = "Defensor Carmesí", esMX = "Defensor carmesí", frFR = "Défenseur cramoisi", ptBR = "Defensor Carmesim", ruRU = "Защитник из Багрового Легиона", koKR = "진홍십자군 파수병", zhCN = "红衣防御者", zhTW = "紅衣防禦者"},
 		zones = {2017},
 	},
 	[10422] = {
 		classification = "Elite",
 		level = "58 - 59",
-		names = {enUS = "Crimson Sorcerer", deDE = "Purpurroter Zauberhexer", esES = "Hechicero Carmesí", frFR = "Ensorceleur cramoisi", ptBR = "Feiticeiro Carmesim", ruRU = "Багровый колдун", koKR = "진홍십자군 사술사", zhCN = "红衣法术师", zhTW = "紅衣法術師"},
+		names = {enUS = "Crimson Sorcerer", deDE = "Purpurroter Zauberhexer", esES = "Hechicero Carmesí", esMX = "Hechicero carmesí", frFR = "Ensorceleur cramoisi", ptBR = "Feiticeiro Carmesim", ruRU = "Багровый колдун", koKR = "진홍십자군 사술사", zhCN = "红衣法术师", zhTW = "紅衣法術師"},
 		zones = {2017},
 	},
 	[10423] = {
 		classification = "Elite",
 		level = "58 - 59",
-		names = {enUS = "Crimson Priest", deDE = "Purpurroter Priester", esES = "Sacerdote Carmesí", frFR = "Prêtre cramoisi", ptBR = "Sacerdote Carmesim", ruRU = "Жрец из Багрового Легиона", koKR = "진홍십자군 사제", zhCN = "红衣牧师", zhTW = "紅衣牧師"},
+		names = {enUS = "Crimson Priest", deDE = "Purpurroter Priester", esES = "Sacerdote Carmesí", esMX = "Sacerdote carmesí", frFR = "Prêtre cramoisi", ptBR = "Sacerdote Carmesim", ruRU = "Жрец из Багрового Легиона", koKR = "진홍십자군 사제", zhCN = "红衣牧师", zhTW = "紅衣牧師"},
 		zones = {2017},
 	},
 	[10424] = {
@@ -14680,8 +16367,14 @@ rm.npcDB = {
 	[10426] = {
 		classification = "Elite",
 		level = "59 - 60",
-		names = {enUS = "Crimson Inquisitor", deDE = "Purpurroter Inquisitor", esES = "Inquisidor Carmesí", frFR = "Inquisiteur cramoisi", ptBR = "Inquisidor Carmesim", ruRU = "Инквизитор из Багрового Легиона", koKR = "진홍십자군 종교재판관", zhCN = "红衣审查者", zhTW = "紅衣審查者"},
+		names = {enUS = "Crimson Inquisitor", deDE = "Purpurroter Inquisitor", esES = "Inquisidor Carmesí", esMX = "Inquisidor carmesí", frFR = "Inquisiteur cramoisi", ptBR = "Inquisidor Carmesim", ruRU = "Инквизитор из Багрового Легиона", koKR = "진홍십자군 종교재판관", zhCN = "红衣审查者", zhTW = "紅衣審查者"},
 		zones = {2017},
+	},
+	[10429] = {
+		classification = "Boss",
+		level = "??",
+		names = {enUS = "Warchief Rend Blackhand", deDE = "Kriegshäuptling Rend Blackhand", esES = "Jefe de Guerra Desgarro Puño Negro", esMX = "Jefe de Guerra Rend Puño Negro", frFR = "Chef de guerre Rend Blackhand", ptBR = "Chefe Guerreiro Laceral Mão Negra", ruRU = "Вождь Ренд Чернорук", koKR = "대족장 렌드 블랙핸드", zhCN = "大酋长雷德·黑手", zhTW = "大酋長雷德·黑手"},
+		zones = {1583},
 	},
 	[10430] = {
 		classification = "Boss",
@@ -14689,22 +16382,52 @@ rm.npcDB = {
 		names = {enUS = "The Beast", deDE = "Die Bestie", esES = "La Bestia", esMX = "La Bestia", frFR = "La Bête", ptBR = "A Fera", ruRU = "Зверь", koKR = "괴수", zhCN = "比斯巨兽", zhTW = "比斯巨獸"},
 		zones = {1583},
 	},
+	[10432] = {
+		classification = "Elite",
+		level = "60",
+		names = {enUS = "Vectus", ruRU = "Вектус", koKR = "벡투스", zhCN = "维克图斯", zhTW = "維克圖斯"},
+		zones = {2057},
+	},
+	[10433] = {
+		classification = "Elite",
+		level = "58",
+		names = {enUS = "Marduk Blackpool", esES = "Marduz Pozonegro", esMX = "Marduk Pozonegro", frFR = "Marduk Noirétang", ptBR = "Marduque Lagonero", ruRU = "Мардук Блэкпул", koKR = "마르두크 블랙풀", zhCN = "马杜克·布莱克波尔", zhTW = "馬杜克·布萊克波爾"},
+		zones = {2057},
+	},
+	[10435] = {
+		classification = "Elite",
+		level = "58",
+		names = {enUS = "Magistrate Barthilas", deDE = "Magistrat Barthilas", esES = "Magistrado Barthilas", esMX = "Magistrado Barthilas", frFR = "Magistrat Barthilas", ptBR = "Magistrado Barthilas", ruRU = "Мировой судья Бартилас", koKR = "집정관 발실라스", zhCN = "巴瑟拉斯镇长", zhTW = "巴瑟拉斯鎮長"},
+		zones = {2017},
+	},
 	[10436] = {
 		classification = "Elite",
 		level = "59",
-		names = {enUS = "Baroness Anastari", esES = "Baronesa Anastari", frFR = "Baronne Anastari", ptBR = "Baronesa Anastari", ruRU = "Баронесса Анастари", koKR = "남작부인 아나스타리", zhCN = "安娜丝塔丽男爵夫人", zhTW = "安娜絲塔麗男爵夫人"},
+		names = {enUS = "Baroness Anastari", esES = "Baronesa Anastari", esMX = "Baronesa Anastari", frFR = "Baronne Anastari", ptBR = "Baronesa Anastari", ruRU = "Баронесса Анастари", koKR = "남작부인 아나스타리", zhCN = "安娜丝塔丽男爵夫人", zhTW = "安娜絲塔麗男爵夫人"},
+		zones = {2017},
+	},
+	[10437] = {
+		classification = "Elite",
+		level = "60",
+		names = {enUS = "Nerub'enkan", ruRU = "Неруб'энкан", koKR = "네룹엔칸", zhCN = "奈鲁布恩坎", zhTW = "奈幽布恩坎"},
 		zones = {2017},
 	},
 	[10438] = {
 		classification = "Elite",
 		level = "61",
-		names = {enUS = "Maleki the Pallid", deDE = "Maleki der Leichenblasse", esES = "Maleki el Pálido", frFR = "Maleki le Blafard", ptBR = "Malaki, o Pálido", ruRU = "Малекай Бледный", koKR = "냉혈한 말레키", zhCN = "苍白的玛勒基", zhTW = "蒼白的瑪勒基"},
+		names = {enUS = "Maleki the Pallid", deDE = "Maleki der Leichenblasse", esES = "Maleki el Pálido", esMX = "Maleki el Pálido", frFR = "Maleki le Blafard", ptBR = "Malaki, o Pálido", ruRU = "Малекай Бледный", koKR = "냉혈한 말레키", zhCN = "苍白的玛勒基", zhTW = "蒼白的瑪勒基"},
 		zones = {2017},
 	},
 	[10439] = {
 		classification = "Elite",
 		level = "61",
-		names = {enUS = "Ramstein the Gorger", deDE = "Ramstein der Verschlinger", esES = "Ramstein el Empachador", frFR = "Ramstein Grandgosier", ptBR = "Ramstein, o Devorador", ruRU = "Рамштайн Ненасытный", koKR = "먹보 람스타인", zhCN = "吞咽者拉姆斯登", zhTW = "吞嚥者拉姆斯登"},
+		names = {enUS = "Ramstein the Gorger", deDE = "Ramstein der Verschlinger", esES = "Ramstein el Empachador", esMX = "Ramstein el Empachador", frFR = "Ramstein Grandgosier", ptBR = "Ramstein, o Devorador", ruRU = "Рамштайн Ненасытный", koKR = "먹보 람스타인", zhCN = "吞咽者拉姆斯登", zhTW = "吞嚥者拉姆斯登"},
+		zones = {2017},
+	},
+	[10440] = {
+		classification = "Elite",
+		level = "62",
+		names = {enUS = "Baron Rivendare", esES = "Barón Osahendido", esMX = "Barón Osahendido", ptBR = "Barão Rivendare", ruRU = "Барон Ривендер", koKR = "남작 리븐데어", zhCN = "瑞文戴尔男爵", zhTW = "瑞文戴爾男爵"},
 		zones = {2017},
 	},
 	[10442] = {
@@ -14727,13 +16450,13 @@ rm.npcDB = {
 	[10464] = {
 		classification = "Elite",
 		level = "58 - 59",
-		names = {enUS = "Wailing Banshee", deDE = "Heulende Banshee", esES = "Alma en pena de los Lamentos", frFR = "Banshee gémissante", ptBR = "Banshee Ululante", ruRU = "Завывающая банши", koKR = "울부짖는 밴시", zhCN = "哀嚎的女妖", zhTW = "哀嚎的女妖"},
+		names = {enUS = "Wailing Banshee", deDE = "Heulende Banshee", esES = "Alma en pena gemebunda", esMX = "Alma en pena gemebunda", frFR = "Banshee gémissante", ptBR = "Banshee Ululante", ruRU = "Завывающая банши", koKR = "울부짖는 밴시", zhCN = "哀嚎的女妖", zhTW = "哀嚎的女妖"},
 		zones = {2017},
 	},
 	[10469] = {
 		classification = "Elite",
 		level = "58 - 59",
-		names = {enUS = "Scholomance Adept", deDE = "Adept aus Scholomance", esES = "Adepto de Scholomance", frFR = "Adepte Scholomance", ptBR = "Adepto de Scolomântia", ruRU = "Адепт Некроситета", koKR = "스칼로맨스 숙련사제", zhCN = "通灵学院专家", zhTW = "通靈學院專家"},
+		names = {enUS = "Scholomance Adept", deDE = "Adept aus Scholomance", esES = "Adepto de Scholomance", esMX = "Adepto de Scholomance", frFR = "Adepte Scholomance", ptBR = "Adepto de Scolomântia", ruRU = "Адепт Некроситета", koKR = "스칼로맨스 숙련사제", zhCN = "通灵学院专家", zhTW = "通靈學院專家"},
 		zones = {2057},
 	},
 	[10470] = {
@@ -14745,13 +16468,13 @@ rm.npcDB = {
 	[10471] = {
 		classification = "Elite",
 		level = "57 - 58",
-		names = {enUS = "Scholomance Acolyte", deDE = "Akolyt aus Scholomance", esES = "Acólito de Scholomance", frFR = "Acolyte Scholomance", ptBR = "Acólito de Scolomântia", ruRU = "Послушник из Некроситета", koKR = "스칼로맨스 수행사제", zhCN = "通灵学院侍僧", zhTW = "通靈學院侍僧"},
+		names = {enUS = "Scholomance Acolyte", deDE = "Akolyth aus Scholomance", esES = "Acólito de Scholomance", frFR = "Acolyte Scholomance", ptBR = "Acólito de Scolomântia", ruRU = "Послушник из Некроситета", koKR = "스칼로맨스 수행사제", zhCN = "通灵学院侍僧", zhTW = "通靈學院侍僧"},
 		zones = {2057},
 	},
 	[10472] = {
 		classification = "Elite",
 		level = "58 - 59",
-		names = {enUS = "Scholomance Occultist", deDE = "Okkultist aus Scholomance", esES = "Ocultista de Scholomance", frFR = "Occultiste Scholomance", ptBR = "Ocultista de Scolomântia", ruRU = "Оккультист Некроситета", koKR = "스칼로맨스 사술사", zhCN = "通灵学院神秘学者", zhTW = "通靈學院神秘學者"},
+		names = {enUS = "Scholomance Occultist", deDE = "Okkultist aus Scholomance", esES = "Ocultista de Scholomance", esMX = "Ocultista de Scholomance", frFR = "Occultiste Scholomance", ptBR = "Ocultista de Scolomântia", ruRU = "Оккультист Некроситета", koKR = "스칼로맨스 사술사", zhCN = "通灵学院神秘学者", zhTW = "通靈學院神秘學者"},
 		zones = {2057},
 	},
 	[10476] = {
@@ -14763,13 +16486,13 @@ rm.npcDB = {
 	[10477] = {
 		classification = "Elite",
 		level = "58 - 59",
-		names = {enUS = "Scholomance Necromancer", deDE = "Totenbeschwörer aus Scholomance", esES = "Necromántico de Scholomance", frFR = "Nécromancien Scholomance", ptBR = "Necromante de Scolomântia", ruRU = "Некромант Некроситета", koKR = "스칼로맨스 강령술사", zhCN = "通灵学院亡灵法师", zhTW = "通靈學院死靈法師"},
+		names = {enUS = "Scholomance Necromancer", deDE = "Totenbeschwörer aus Scholomance", esES = "Necromántico de Scholomance", esMX = "Nigromante de Scholomance", frFR = "Nécromancien Scholomance", ptBR = "Necromante de Scolomântia", ruRU = "Некромант Некроситета", koKR = "스칼로맨스 강령술사", zhCN = "通灵学院亡灵法师", zhTW = "通靈學院死靈法師"},
 		zones = {2057},
 	},
 	[10478] = {
 		classification = "Elite",
 		level = "59 - 60",
-		names = {enUS = "Splintered Skeleton", deDE = "Abgesplittertes Skelett", esES = "Esqueleto astillado", frFR = "Squelette brisé", ptBR = "Esqueleto Rachado", ruRU = "Раздробленный скелет", koKR = "조각난 해골", zhCN = "碎裂的骷髅", zhTW = "碎裂的骷髏"},
+		names = {enUS = "Splintered Skeleton", deDE = "Abgesplittertes Skelett", esES = "Esqueleto astillado", esMX = "Esqueleto astillado", frFR = "Squelette brisé", ptBR = "Esqueleto Rachado", ruRU = "Раздробленный скелет", koKR = "조각난 해골", zhCN = "碎裂的骷髅", zhTW = "碎裂的骷髏"},
 		zones = {2057},
 	},
 	[10480] = {
@@ -14777,21 +16500,32 @@ rm.npcDB = {
 		names = {enUS = "Unstable Corpse", deDE = "Faulender Leichnam", esES = "Cuerpo inestable", frFR = "Corps instable", ptBR = "Cadáver Instável", ruRU = "Нестабильный труп", koKR = "비틀거리는 시체", zhCN = "虚弱的尸体", zhTW = "虛弱的屍體"},
 		zones = {2057},
 	},
+	[10481] = {
+		level = "58 - 59",
+		names = {enUS = "Reanimated Corpse", deDE = "Reanimierter Kadaver", esES = "Cadáver reanimado", frFR = "Cadavre réanimé", ptBR = "Cadáver Reanimado", ruRU = "Оживленный труп", koKR = "되살아난 시체", zhCN = "复生的尸体", zhTW = "複生的屍體"},
+		zones = {2057},
+	},
 	[10485] = {
 		level = "57 - 58",
 		names = {enUS = "Risen Aberration", deDE = "Auferstandene Entartung", esES = "Aberración resucitada", frFR = "Aberration ressuscitée", ptBR = "Aberração Reanimada", ruRU = "Восставшая аберрация", koKR = "되살아난 돌연변이", zhCN = "复活的畸形骷髅", zhTW = "復活的畸形骷髏"},
 		zones = {2057},
 	},
+	[10486] = {
+		classification = "Elite",
+		level = "59 - 61",
+		names = {enUS = "Risen Warrior", deDE = "Auferstandener Krieger", esES = "Guerrero resucitado", esMX = "Guerrero resucitado", frFR = "Guerrier ressuscité", ptBR = "Guerreiro Reanimado", ruRU = "Восставший воин", koKR = "되살아난 전사", zhCN = "复活的战士", zhTW = "復活的戰士"},
+		zones = {2057},
+	},
 	[10487] = {
 		classification = "Elite",
 		level = "58 - 60",
-		names = {enUS = "Risen Protector", deDE = "Auferstandener Beschützer", esES = "Protector resucitado", frFR = "Protecteur ressuscité", ptBR = "Protetor Reanimado", ruRU = "Восставший заступник", koKR = "되살아난 민병대원", zhCN = "复活的保卫者", zhTW = "復活的保衛者"},
+		names = {enUS = "Risen Protector", deDE = "Auferstandener Beschützer", esES = "Protector resucitado", esMX = "Protector resucitado", frFR = "Protecteur ressuscité", ptBR = "Protetor Reanimado", ruRU = "Восставший заступник", koKR = "되살아난 민병대원", zhCN = "复活的保卫者", zhTW = "復活的保衛者"},
 		zones = {2057},
 	},
 	[10488] = {
 		classification = "Elite",
 		level = "58 - 61",
-		names = {enUS = "Risen Construct", deDE = "Auferstandenes Konstrukt", esES = "Constructo resucitado", frFR = "Assemblage ressuscité", ptBR = "Constructo Animado", ruRU = "Восставшее создание", koKR = "되살아난 피조물", zhCN = "复活的构造体", zhTW = "復活的構造體"},
+		names = {enUS = "Risen Construct", deDE = "Auferstandenes Konstrukt", esES = "Constructo resucitado", esMX = "Ensamblaje resucitado", frFR = "Assemblage ressuscité", ptBR = "Constructo Animado", ruRU = "Восставшее создание", koKR = "되살아난 피조물", zhCN = "复活的构造体", zhTW = "復活的構造體"},
 		zones = {2057},
 	},
 	[10489] = {
@@ -14803,13 +16537,13 @@ rm.npcDB = {
 	[10491] = {
 		classification = "Elite",
 		level = "58 - 59",
-		names = {enUS = "Risen Bonewarder", deDE = "Auferstandener Knochenwärter", esES = "Guardahuesos resucitado", frFR = "Gardien d'os ressuscité", ptBR = "Carcereiro Reanimado", ruRU = "Восставший костостраж", koKR = "되살아난 해골문지기", zhCN = "复活的骷髅守卫", zhTW = "復活的骷髏守衛"},
+		names = {enUS = "Risen Bonewarder", deDE = "Auferstandener Knochenwärter", esES = "Guardahuesos resucitado", esMX = "Guardahuesos resucitado", frFR = "Gardien d'os ressuscité", ptBR = "Carcereiro Reanimado", ruRU = "Восставший костостраж", koKR = "되살아난 해골문지기", zhCN = "复活的骷髅守卫", zhTW = "復活的骷髏守衛"},
 		zones = {2057},
 	},
 	[10495] = {
 		classification = "Elite",
 		level = "58 - 59",
-		names = {enUS = "Diseased Ghoul", deDE = "Kranker Ghul", esES = "Necrófago malsano", frFR = "Goule infectée", ptBR = "Carniçal Doente", ruRU = "Болезненный вурдалак", koKR = "역병 걸린 구울", zhCN = "生病的食尸鬼", zhTW = "生病的食屍鬼"},
+		names = {enUS = "Diseased Ghoul", deDE = "Kranker Ghul", esES = "Necrófago malsano", esMX = "Necrófago malsano", frFR = "Goule infectée", ptBR = "Carniçal Doente", ruRU = "Болезненный вурдалак", koKR = "역병 걸린 구울", zhCN = "生病的食尸鬼", zhTW = "生病的食屍鬼"},
 		zones = {2057},
 	},
 	[10498] = {
@@ -14821,7 +16555,19 @@ rm.npcDB = {
 	[10499] = {
 		classification = "Elite",
 		level = "58 - 60",
-		names = {enUS = "Spectral Researcher", deDE = "Spektraler Forscher", esES = "Investigador espectral", frFR = "Chercheur spectral", ptBR = "Pesquisador Espectral", ruRU = "Призрачный ученый", koKR = "연구원 유령", zhCN = "鬼灵研究员", zhTW = "鬼靈研究員"},
+		names = {enUS = "Spectral Researcher", deDE = "Spektraler Forscher", esES = "Investigador espectral", esMX = "Investigador espectral", frFR = "Chercheur spectral", ptBR = "Pesquisador Espectral", ruRU = "Призрачный ученый", koKR = "연구원 유령", zhCN = "鬼灵研究员", zhTW = "鬼靈研究員"},
+		zones = {2057},
+	},
+	[10500] = {
+		classification = "Elite",
+		level = "58 - 61",
+		names = {enUS = "Spectral Teacher", deDE = "Spektraler Lehrmeister", esES = "Maestro espectral", esMX = "Maestro espectral", frFR = "Professeur spectral", ptBR = "Professor Espectral", ruRU = "Призрачный учитель", koKR = "교사 유령", zhCN = "鬼灵教师", zhTW = "鬼靈教師"},
+		zones = {2057},
+	},
+	[10502] = {
+		classification = "Elite",
+		level = "60",
+		names = {enUS = "Lady Illucia Barov", frFR = "Dame Illucia Barov", ptBR = "Lady Ilúcia Barov", ruRU = "Леди Иллюсия Баров", koKR = "여군주 일루시아 바로브", zhCN = "伊露希亚·巴罗夫", zhTW = "伊露希亞·巴羅夫"},
 		zones = {2057},
 	},
 	[10503] = {
@@ -14830,16 +16576,28 @@ rm.npcDB = {
 		names = {enUS = "Jandice Barov", ptBR = "Janice Barov", ruRU = "Джандис Баров", koKR = "잔다이스 바로브", zhCN = "詹迪斯·巴罗夫", zhTW = "詹迪斯·巴羅夫"},
 		zones = {2057},
 	},
+	[10504] = {
+		classification = "Elite",
+		level = "60",
+		names = {enUS = "Lord Alexei Barov", frFR = "Seigneur Alexei Barov", ptBR = "Lorde Alexei Barov", ruRU = "Лорд Алексей Баров", koKR = "군주 알렉세이 바로브", zhCN = "阿雷克斯·巴罗夫", zhTW = "阿萊克斯·巴羅夫"},
+		zones = {2057},
+	},
 	[10505] = {
 		classification = "Elite",
 		level = "60",
-		names = {enUS = "Instructor Malicia", deDE = "Instrukteurin Malicia", frFR = "Instructeur Malicia", ptBR = "Instrutora Malícia", ruRU = "Инструктор Коварница", koKR = "조교 말리시아", zhCN = "讲师玛丽希亚", zhTW = "講師瑪麗希亞"},
+		names = {enUS = "Instructor Malicia", deDE = "Instrukteurin Malicia", esMX = "Instructora Malicia", frFR = "Instructeur Malicia", ptBR = "Instrutora Malícia", ruRU = "Инструктор Коварница", koKR = "조교 말리시아", zhCN = "讲师玛丽希亚", zhTW = "講師瑪麗希亞"},
 		zones = {2057},
 	},
 	[10506] = {
 		classification = "Elite",
 		level = "60",
-		names = {enUS = "Kirtonos the Herald", deDE = "Kirtonos der Herold", esES = "Kirtonos el Heraldo", frFR = "Kirtonos le Héraut", ptBR = "Kirtonos, o Arauto", ruRU = "Киртонос Глашатай", koKR = "사자 키르토노스", zhCN = "传令官基尔图诺斯", zhTW = "傳令官基爾圖諾斯"},
+		names = {enUS = "Kirtonos the Herald", deDE = "Kirtonos der Herold", esES = "Kirtonos el Heraldo", esMX = "Kirtonos el Heraldo", frFR = "Kirtonos le Héraut", ptBR = "Kirtonos, o Arauto", ruRU = "Киртонос Глашатай", koKR = "사자 키르토노스", zhCN = "传令官基尔图诺斯", zhTW = "傳令官基爾圖諾斯"},
+		zones = {2057},
+	},
+	[10507] = {
+		classification = "Elite",
+		level = "60",
+		names = {enUS = "The Ravenian", deDE = "Der Ravenier", esES = "El Devorador", esMX = "El Devorador", frFR = "Le Voracien", ptBR = "O Corvino", ruRU = "Равениан", koKR = "라베니안", zhCN = "拉文尼亚", zhTW = "拉文尼亞"},
 		zones = {2057},
 	},
 	[10508] = {
@@ -14848,11 +16606,27 @@ rm.npcDB = {
 		names = {enUS = "Ras Frostwhisper", deDE = "Ras Frostraunen", esES = "Ras Levescarcha", esMX = "Ras Murmuhielo", frFR = "Ras Murmegivre", ptBR = "Ras Friomúrmuro", ruRU = "Рас Снегошепот", koKR = "라스 프로스트위스퍼", zhCN = "莱斯·霜语", zhTW = "萊斯·霜語"},
 		zones = {2057},
 	},
+	[10509] = {
+		classification = "Rare Elite",
+		level = "59",
+		names = {enUS = "Jed Runewatcher", deDE = "Jed Runenblick", esES = "Jed Observarrunas", esMX = "Jed Vigía de las Runas", ptBR = "Jed Mirarruna", ruRU = "Джед Руновед", koKR = "제드 룬와처", zhCN = "杰德", zhTW = "傑德"},
+		zones = {1583},
+	},
+	[10580] = {
+		level = "54 - 56",
+		names = {enUS = "Fetid Zombie", deDE = "Stinkender Zombie", esES = "Zombi fétido", esMX = "Zombi fétido", frFR = "Zombie fétide", ptBR = "Zumbi Fétido", ruRU = "Зловонный зомби", koKR = "악취나는 좀비", zhCN = "恶臭僵尸", zhTW = "惡臭殭屍"},
+		zones = {28},
+	},
 	[10596] = {
 		classification = "Elite",
 		level = "59",
-		names = {enUS = "Mother Smolderweb", deDE = "Mutter Glimmernetz", esES = "Madre Telabrasada", frFR = "Matriarche Couveuse", ptBR = "Mãe Queimateia", ruRU = "Мать Дымная Паутина", koKR = "여왕 불그물거미", zhCN = "烟网蛛后", zhTW = "煙網蛛后"},
+		names = {enUS = "Mother Smolderweb", deDE = "Mutter Glimmernetz", esES = "Madre Telabrasada", esMX = "Madre Telabrasada", frFR = "Matriarche Couveuse", ptBR = "Mãe Queimateia", ruRU = "Мать Дымная Паутина", koKR = "여왕 불그물거미", zhCN = "烟网蛛后", zhTW = "煙網蛛后"},
 		zones = {1583},
+	},
+	[10605] = {
+		level = "52 - 54",
+		names = {enUS = "Scarlet Medic", deDE = "Scharlachroter Sanitäter", esES = "Médico Escarlata", esMX = "Médico Escarlata", frFR = "Médecin écarlate", ptBR = "Socorrista Escarlate", ruRU = "Медик из Алого ордена", koKR = "붉은십자군 의무병", zhCN = "血色医护员", zhTW = "血色醫護員"},
+		zones = {28},
 	},
 	[10617] = {
 		level = "26",
@@ -14876,15 +16650,37 @@ rm.npcDB = {
 		names = {enUS = "Prince Raze", deDE = "Prinz Schleifer", esES = "Príncipe Raze", esMX = "Príncipe Raze", ptBR = "Príncipe Arrazear", ruRU = "Принц Рейз", koKR = "왕자 라제", zhCN = "拉兹王子", zhTW = "拉茲王子"},
 		zones = {331},
 	},
+	[10659] = {
+		level = "54 - 55",
+		names = {enUS = "Cobalt Whelp", deDE = "Kobaltblauer Welpe", esES = "Cría de cobalto", frFR = "Dragonnet cobalt", ptBR = "Dragonete Cobalto", ruRU = "Кобальтовый дракончик", koKR = "작은 푸른비늘 새끼용", zhCN = "深蓝雏龙", zhTW = "深藍雛龍"},
+		zones = {618},
+	},
 	[10660] = {
 		level = "55 - 56",
 		names = {enUS = "Cobalt Broodling", deDE = "Kobaltblauer Brutling", esES = "Cachorrillo de cobalto", frFR = "Rejeton de cobalt", ptBR = "Cria de Dragão de Cobalto", ruRU = "Детеныш кобальтового дракона", koKR = "푸른비늘 새끼용", zhCN = "深蓝龙崽", zhTW = "深藍小龍"},
+		zones = {618},
+	},
+	[10661] = {
+		level = "54 - 56",
+		names = {enUS = "Spell Eater", deDE = "Zauberfresser", esES = "Zampaconjuros", frFR = "Dévoreur de sorts", ptBR = "Comedor de Feitiços", ruRU = "Чароед", koKR = "마나먹는 푸른비늘 새끼용", zhCN = "噬魔龙崽", zhTW = "噬魔幼龍"},
+		zones = {618},
+	},
+	[10663] = {
+		classification = "Elite",
+		level = "58",
+		names = {enUS = "Manaclaw", deDE = "Manaklaue", esES = "Zarpamaná", frFR = "Griffemana", ptBR = "Patamana", ruRU = "Коготь Маны", koKR = "마나발톱", zhCN = "魔法利爪", zhTW = "魔法利爪"},
 		zones = {618},
 	},
 	[10678] = {
 		level = "57 - 59",
 		names = {enUS = "Plagued Hatchling", deDE = "Verseuchtes Jungtier", esES = "Trampedor infestado", frFR = "Jeune pestiféré", ptBR = "Filhote Pestilento", ruRU = "Зачумленный детеныш дракона", koKR = "역병 걸린 작은 새끼용", zhCN = "瘟疫龙崽", zhTW = "瘟疫幼龍"},
 		zones = {2057},
+	},
+	[10683] = {
+		classification = "Elite",
+		level = "58 - 59",
+		names = {enUS = "Rookery Hatcher", deDE = "Krähenhorstbrutwächter", esES = "Criador de la Torre", frFR = "Démolisseur de la colonie", ptBR = "Fecundador de Viveiro", ruRU = "Наседка из Питомника", koKR = "부화장 관리자", zhCN = "群居孵化者", zhTW = "群居孵化者"},
+		zones = {1583},
 	},
 	[10717] = {
 		level = "55 - 57",
@@ -14897,10 +16693,22 @@ rm.npcDB = {
 		names = {enUS = "Shy-Rotam", esES = "Vergonzoso-Rotam", esMX = "Shi-Rotam", ruRU = "Ши-Ротам", koKR = "샤이로탐", zhCN = "希洛塔姆", zhTW = "希洛塔姆"},
 		zones = {618},
 	},
+	[10738] = {
+		classification = "Elite",
+		level = "59",
+		names = {enUS = "High Chief Winterfall", deDE = "Oberhäuptling der Winterfelle", esES = "Gran Jefe Nevada", frFR = "Grand chef Tombe-hiver", ptBR = "Chefe Supremo Invernoso", ruRU = "Верховный вождь племени Зимней Спячки", koKR = "대부족장 눈사태", zhCN = "冬泉酋长", zhTW = "冬泉酋長"},
+		zones = {618},
+	},
+	[10741] = {
+		classification = "Elite",
+		level = "60",
+		names = {enUS = "Sian-Rotam", ruRU = "Сиан-Ротам", koKR = "시안로탐", zhCN = "赛洛塔姆", zhTW = "賽洛塔姆"},
+		zones = {618},
+	},
 	[10742] = {
 		classification = "Elite",
 		level = "59 - 60",
-		names = {enUS = "Blackhand Dragon Handler", deDE = "Blackhand-Großdrachenführer", esES = "Domadragones Puño Negro", esMX = "Domadragones Puño Negro", frFR = "Dresseur de dragons Blackhand", ptBR = "Domador de Dragão da Mão Negra", ruRU = "Укротитель драконов легиона Чернорука", koKR = "검은손부대 용조련사", zhCN = "黑手驭龙者", zhTW = "黑手馭龍者"},
+		names = {enUS = "Blackhand Dragon Handler", deDE = "Blackhand-Großdrachenführer", esES = "Domadragones Puño Negro", esMX = "Domadragones Puño Negro", frFR = "Dresseur de dragons Blackhand", ptBR = "Domador de Dragão da Mão Negra", ruRU = "Укротитель драконов из легиона Чернорука", koKR = "검은손부대 용조련사", zhCN = "黑手驭龙者", zhTW = "黑手馭龍者"},
 		zones = {1583},
 	},
 	[10756] = {
@@ -14933,16 +16741,40 @@ rm.npcDB = {
 		names = {enUS = "Grimtotem Reaver", deDE = "Häscher der Grimmtotem", esES = "Atracador Tótem Siniestro", esMX = "Atracador Tótem Siniestro", frFR = "Ravageur du Totem sinistre", ptBR = "Aniquiladora Temível Totem", ruRU = "Разоритель из племени Зловещего Тотема", koKR = "그림토템부족 학살자", zhCN = "恐怖图腾抢夺者", zhTW = "恐怖圖騰搶奪者"},
 		zones = {400},
 	},
+	[10762] = {
+		classification = "Elite",
+		level = "60",
+		names = {enUS = "Blackhand Thug", deDE = "Blackhand-Rohling", esES = "Matón Puño Negro", esMX = "Matón Puño Negro", frFR = "Nervi Blackhand", ptBR = "Capanga da Mão Negra", ruRU = "Лиходей из легиона Чернорука", koKR = "검은손부대 암살단원", zhCN = "黑手暴徒", zhTW = "黑手暴徒"},
+		zones = {1583},
+	},
 	[10802] = {
 		classification = "Elite",
 		level = "51",
-		names = {enUS = "Hitah'ya the Keeper", deDE = "Hitah'ya die Bewahrerin", esES = "Hitah'ya la Guardiana", frFR = "Hitah'ya la Gardienne", ptBR = "Hitah'ya, a Guardiã", ruRU = "Хита'йа Хранительница", koKR = "수호자 히타야", zhCN = "守护者希坦亚", zhTW = "守護者希坦亞"},
+		names = {enUS = "Hitah'ya the Keeper", deDE = "Hitah'ya die Bewahrerin", esES = "Hitah'ya la Guardiana", esMX = "Hitah'ya la Guardiana", frFR = "Hitah'ya la Gardienne", ptBR = "Hitah'ya, a Guardiã", ruRU = "Хита'йа Хранительница", koKR = "수호자 히타야", zhCN = "守护者希坦亚", zhTW = "守護者希坦亞"},
 		zones = {47},
+	},
+	[10806] = {
+		classification = "Elite",
+		level = "56",
+		names = {enUS = "Ursius", ptBR = "Úrsius", ruRU = "Урсиус", koKR = "우르시우스", zhCN = "尤西乌斯", zhTW = "尤西烏斯"},
+		zones = {618},
+	},
+	[10807] = {
+		classification = "Elite",
+		level = "58",
+		names = {enUS = "Brumeran", esES = "Brumerán", esMX = "Brumerán", ruRU = "Брумеран", koKR = "브룸랜", zhCN = "布鲁米兰", zhTW = "布魯米蘭"},
+		zones = {618},
+	},
+	[10809] = {
+		classification = "Rare Elite",
+		level = "60",
+		names = {enUS = "Stonespine", deDE = "Steinbuckel", esES = "Pidrespina", esMX = "Pidrespina", frFR = "Echine-de-pierre", ptBR = "Petrespáduas", ruRU = "Каменный Гребень", koKR = "뾰족바위", zhCN = "石脊", zhTW = "石脊"},
+		zones = {2017},
 	},
 	[10812] = {
 		classification = "Elite",
 		level = "62",
-		names = {enUS = "Grand Crusader Dathrohan", deDE = "Oberster Kreuzzügler Dathrohan", esES = "Gran Cruzado Dathrohan", frFR = "Grand croisé Dathrohan", ptBR = "Grão-Cruzado Dathrohan", ruRU = "Верховный рыцарь Датрохан", koKR = "십자군사령관 다스로한", zhCN = "大十字军战士达索汉", zhTW = "大十字軍戰士達索漢"},
+		names = {enUS = "Grand Crusader Dathrohan", deDE = "Oberster Kreuzzügler Dathrohan", esES = "Gran Cruzado Dathrohan", esMX = "Gran Cruzado Dathrohan", frFR = "Grand croisé Dathrohan", ptBR = "Grão-Cruzado Dathrohan", ruRU = "Верховный рыцарь Датрохан", koKR = "십자군사령관 다스로한", zhCN = "大十字军战士达索汉", zhTW = "大十字軍戰士達索漢"},
 		zones = {2017},
 	},
 	[10813] = {
@@ -14956,6 +16788,11 @@ rm.npcDB = {
 		names = {enUS = "Chromatic Elite Guard", deDE = "Chromatische Elitewache", esES = "Guardia de élite cromático", esMX = "Guardia de élite cromático", frFR = "Garde d'élite chromatique", ptBR = "Guarda de Elite Cromático", ruRU = "Хроматический элитный страж", koKR = "오색용혈족 정예병", zhCN = "多彩精英卫士", zhTW = "多彩精英衛士"},
 		zones = {1583},
 	},
+	[10816] = {
+		level = "55",
+		names = {enUS = "Wandering Skeleton", deDE = "Wanderndes Skelett", esES = "Esqueleto deambulante", esMX = "Esqueleto deambulante", frFR = "Squelette errant", ptBR = "Esqueleto Errante", ruRU = "Бродячий скелет", koKR = "떠도는 해골", zhCN = "游荡的骷髅", zhTW = "遊蕩的骷髏"},
+		zones = {28},
+	},
 	[10856] = {
 		level = "58",
 		names = {enUS = "Argent Quartermaster Hasana", deDE = "Argentumrüstmeister Hasana", esES = "Intendente Argenta Hasana", esMX = "Intendente Argenta Hasana", frFR = "Intendante de l'Aube d'argent Hasana", ptBR = "Intendente Argêntea Hasana", ruRU = "Интендант Хасна из ордена Серебряного Рассвета", koKR = "은빛병참장교 하사나", zhCN = "银色黎明军需官哈萨娜", zhTW = "銀色黎明軍需官哈薩娜"},
@@ -14966,6 +16803,12 @@ rm.npcDB = {
 		level = "58",
 		names = {enUS = "Argent Quartermaster Lightspark", deDE = "Argentumrüstmeister Lightspark", esES = "Intendente Argenta Destelllo de Luz", esMX = "Intendente Argenta Chispillo", frFR = "Intendant de l'Aube d'argent Lightspark", ptBR = "Intendente Argênteo Centelhuz", ruRU = "Интендант Искромет из ордена Серебряного Рассвета", koKR = "은빛병참장교 라이트스파크", zhCN = "银色黎明军需官莱斯巴克", zhTW = "銀色黎明軍需官萊斯巴克"},
 		zones = {28},
+	},
+	[10882] = {
+		classification = "Elite",
+		level = "28",
+		names = {enUS = "Arikara", ruRU = "Арикара", koKR = "아리카라", zhCN = "阿利卡拉", zhTW = "阿利卡拉"},
+		zones = {400},
 	},
 	[10896] = {
 		level = "29",
@@ -14978,9 +16821,15 @@ rm.npcDB = {
 		names = {enUS = "Goraluk Anvilcrack", deDE = "Goraluk Hammerbruch", esES = "Goraluk Yunquegrieta", esMX = "Goraluk Yunquegrieta", ptBR = "Goraluk Rachadastra", ruRU = "Горалук Треснувшая Наковальня", koKR = "고랄루크 앤빌크랙", zhCN = "古拉鲁克", zhTW = "古拉魯克"},
 		zones = {1583},
 	},
+	[10901] = {
+		classification = "Elite",
+		level = "60",
+		names = {enUS = "Lorekeeper Polkelt", deDE = "Hüter des Wissens Polkelt", esES = "Tradicionalista Polkelt", esMX = "Tradicionalista Polkelt", frFR = "Gardien du savoir Polkelt", ptBR = "Erudito Pulquério", ruRU = "Сказитель Полкелт", koKR = "현자 폴켈트", zhCN = "博学者普克尔特", zhTW = "博學者普克爾特"},
+		zones = {2057},
+	},
 	[10916] = {
 		level = "57",
-		names = {enUS = "Winterfall Runner", deDE = "Läufer der Winterfelle", esES = "Corredor Nevada", frFR = "Messager Tombe-hiver", ptBR = "Mensageiro Invernoso", ruRU = "Гонец из племени Зимней Спячки", koKR = "눈사태일족 정찰꾼", zhCN = "冬泉信使", zhTW = "冬泉信差"},
+		names = {enUS = "Winterfall Runner", deDE = "Läufer der Winterfelle", esES = "Corredor Nevada", esMX = "Corredor Nevada", frFR = "Messager Tombe-hiver", ptBR = "Mensageiro Invernoso", ruRU = "Гонец из племени Зимней Спячки", koKR = "눈사태일족 정찰꾼", zhCN = "冬泉信使", zhTW = "冬泉信差"},
 		zones = {618, 361},
 	},
 	[10918] = {
@@ -15001,15 +16850,20 @@ rm.npcDB = {
 		zones = {400},
 	},
 	[10993] = {
-		faction = "Horde",
 		level = "25",
-		names = {enUS = "Twizwick Sprocketgrind", esES = "Tuizgüik Muelodentado", ptBR = "Chacota Trincatreco", ruRU = "Твизвик Пружинаждак", koKR = "트위직 스프로켓그라인드", zhCN = "图兹维克·斯普格林", zhTW = "圖茲維克·斯普格林"},
+		names = {enUS = "Twizwick Sprocketgrind", esES = "Tuizgüik Muelodentado", esMX = "Tuizgüik Muelodentado", ptBR = "Chacota Trincatreco", ruRU = "Твизвик Пружинаждак", koKR = "트위직 스프로켓그라인드", zhCN = "图兹维克·斯普格林", zhTW = "圖茲維克·斯普格林"},
 		zones = {215},
+	},
+	[10996] = {
+		classification = "Elite",
+		level = "58 - 60",
+		names = {enUS = "Fallen Hero", deDE = "Gefallener Held", esES = "Heroína caída", esMX = "Héroe caído", frFR = "Héros déchu", ptBR = "Herói Caído", ruRU = "Павший герой", koKR = "영웅의 넋", zhCN = "英雄之魂", zhTW = "英雄之魂"},
+		zones = {139, 28, 85},
 	},
 	[10997] = {
 		classification = "Elite",
 		level = "60",
-		names = {enUS = "Cannon Master Willey", deDE = "Kanonenmeister Willey", esES = "Maestro cañonero Willey", esMX = "Maestro cañonero Willey", frFR = "Maître canonnier Willey", ptBR = "Mestre de Canhões Gualter", ruRU = "Мастер-канонир Вилли", koKR = "포병대장 윌리", zhCN = "炮手威利", zhTW = "炮手威利"},
+		names = {enUS = "Cannon Master Willey", deDE = "Kanonenmeister Willey", esES = "Cañonero Jefe Willey", esMX = "Maestro cañonero Willey", frFR = "Maître canonnier Willey", ptBR = "Mestre de Canhões Gualter", ruRU = "Мастер-канонир Вилли", koKR = "포병대장 윌리", zhCN = "炮手威利", zhTW = "炮手威利"},
 		zones = {2017},
 	},
 	[11017] = {
@@ -15069,7 +16923,7 @@ rm.npcDB = {
 	[11043] = {
 		classification = "Elite",
 		level = "58 - 60",
-		names = {enUS = "Crimson Monk", deDE = "Purpurroter Mönch", esES = "Monje Carmesí", frFR = "Moine cramoisi", ptBR = "Monge Carmesim", ruRU = "Монах из Багрового Легиона", koKR = "진홍십자군 수도사", zhCN = "红衣僧侣", zhTW = "紅衣僧侶"},
+		names = {enUS = "Crimson Monk", deDE = "Purpurroter Mönch", esES = "Monje Carmesí", esMX = "Monje carmesí", frFR = "Moine cramoisi", ptBR = "Monge Carmesim", ruRU = "Монах из Багрового Легиона", koKR = "진홍십자군 수도사", zhCN = "红衣僧侣", zhTW = "紅衣僧侶"},
 		zones = {2017},
 	},
 	[11044] = {
@@ -15117,13 +16971,13 @@ rm.npcDB = {
 	[11052] = {
 		faction = "Alliance",
 		level = "51",
-		names = {enUS = "Timothy Worthington", esES = "Timoteo Valión", ptBR = "Vítor Valenton", ruRU = "Тимоти Уортингтон", koKR = "티모시 워싱턴", zhCN = "提莫斯·沃森特", zhTW = "提莫斯·沃森特"},
+		names = {enUS = "Timothy Worthington", esES = "Timoteo Valión", esMX = "Timoteo Valión", ptBR = "Vítor Valenton", ruRU = "Тимоти Уортингтон", koKR = "티모시 워싱턴", zhCN = "提莫斯·沃森特", zhTW = "提莫斯·沃森特"},
 		zones = {15},
 	},
 	[11058] = {
 		classification = "Elite",
 		level = "61",
-		names = {enUS = "Ezra Grimm", esES = "Fras Siabi", frFR = "Fras Siabi", ptBR = "Fras Siabi", ruRU = "Фрас Сиаби", koKR = "프라스 샤비", zhCN = "弗拉斯·希亚比", zhTW = "弗拉斯·希亞比"},
+		names = {enUS = "Ezra Grimm", ptBR = "Ezra Carranca", ruRU = "Эзра Гримм", koKR = "에즈라 그림", zhCN = "艾兹拉·格里姆", zhTW = "艾茲拉‧格里姆"},
 		zones = {2017},
 	},
 	[11065] = {
@@ -15185,6 +17039,12 @@ rm.npcDB = {
 		names = {enUS = "Faldron", ruRU = "Фальдрон", koKR = "팔드론", zhCN = "法多恩", zhTW = "法多恩"},
 		zones = {1657},
 	},
+	[11082] = {
+		classification = "Elite",
+		level = "57",
+		names = {enUS = "Stratholme Courier", deDE = "Kurier von Stratholme", esES = "Mensajero de Stratholme", frFR = "Messager de Stratholme", ptBR = "Mensageiro de Stratholme", ruRU = "Стратхольмский курьер", koKR = "스트라솔름 급사", zhCN = "斯坦索姆信使", zhTW = "斯坦索姆信差"},
+		zones = {2017},
+	},
 	[11083] = {
 		faction = "Alliance",
 		level = "24",
@@ -15206,7 +17066,7 @@ rm.npcDB = {
 	[11097] = {
 		faction = "Alliance",
 		level = "55",
-		names = {enUS = "Drakk Stonehand", esES = "Drakk Petramano", ptBR = "Drakk Manopedra", ruRU = "Дракк Крепкорук", koKR = "드라크 스톤핸드", zhCN = "德拉克·石拳", zhTW = "德拉克·石拳"},
+		names = {enUS = "Drakk Stonehand", esES = "Drakk Petramano", ptBR = "Drakk Manopedra", ruRU = "Дракк Крепкорук", koKR = "드라크 스톤핸드", zhCN = "德拉克·石手", zhTW = "德拉克·石拳"},
 		zones = {47},
 	},
 	[11098] = {
@@ -15266,7 +17126,7 @@ rm.npcDB = {
 	[11257] = {
 		classification = "Elite",
 		level = "59 - 60",
-		names = {enUS = "Scholomance Handler", deDE = "Tierführer aus Scholomance", esES = "Controlador de Scholomance", frFR = "Eleveur de Scholomance", ptBR = "Tratador de Scolomântia", ruRU = "Укротитель Некроситета", koKR = "스칼로맨스 조련사", zhCN = "通灵学院管理者", zhTW = "通靈學院管理者"},
+		names = {enUS = "Scholomance Handler", deDE = "Tierführer aus Scholomance", esES = "Controlador de Scholomance", esMX = "Controlador de Scholomance", frFR = "Eleveur de Scholomance", ptBR = "Tratador de Scolomântia", ruRU = "Укротитель Некроситета", koKR = "스칼로맨스 조련사", zhCN = "通灵学院管理者", zhTW = "通靈學院管理者"},
 		zones = {2057},
 	},
 	[11261] = {
@@ -15279,6 +17139,11 @@ rm.npcDB = {
 		level = "50",
 		names = {enUS = "Magnus Frostwake", esES = "Magnus Vespescarcha", ptBR = "Magnus Rastrogélido", ruRU = "Магнус Хладоступ", koKR = "마그누스 프로스트웨이크", zhCN = "玛格努斯·霜鸣", zhTW = "瑪格努斯·霜鳴"},
 		zones = {28},
+	},
+	[11290] = {
+		level = "53 - 54",
+		names = {enUS = "Mossflayer Zombie", deDE = "Zombie der Moosschinder", esES = "Zombi Fustamusgo", esMX = "Zombi Fustamusgo", frFR = "Zombie Mossflayer", ptBR = "Zumbi Esfolamusgo", ruRU = "Зомби из племени Моходеров", koKR = "이끼껍질부족 좀비", zhCN = "烂苔僵尸", zhTW = "爛苔殭屍"},
+		zones = {139},
 	},
 	[11291] = {
 		level = "54 - 55",
@@ -15327,9 +17192,15 @@ rm.npcDB = {
 		names = {enUS = "Searing Blade Warlock", deDE = "Searingblade-Hexenmeister", esES = "Brujo abrasador", esMX = "Brujo Hoja Abrasadora", frFR = "Démoniste de la Lame brûlante", ptBR = "Bruxo da Lâmina Calcinante", ruRU = "Чернокнижник из клана Огненного Клинка", koKR = "이글거리는 칼날단 흑마법사", zhCN = "燃刃术士", zhTW = "燃刃術士"},
 		zones = {2437},
 	},
+	[11338] = {
+		classification = "Elite",
+		level = "61",
+		names = {enUS = "Hakkari Shadowcaster", deDE = "Schattenzauberer der Hakkari", esES = "Nigromante Hakkari", frFR = "Exhalombre Hakkari", ptBR = "Lança-sombras Hakkari", ruRU = "Темный чародей из племени Хаккари", koKR = "학카르부족 흑마술사", zhCN = "哈卡暗影法师", zhTW = "哈卡萊暗影法師"},
+		zones = {1977},
+	},
 	[11339] = {
 		classification = "Elite",
-		level = "57 - 61",
+		level = "61",
 		names = {enUS = "Hakkari Shadow Hunter", deDE = "Schattenjäger der Hakkari", esES = "Cazador de las Sombras Hakkari", frFR = "Chasseur des ombres Hakkari", ptBR = "Caçador Sombrio Hakkari", ruRU = "Темный охотник из племени Хаккари", koKR = "학카르부족 어둠사냥꾼", zhCN = "哈卡暗影猎手", zhTW = "哈卡萊暗影獵手"},
 		zones = {1977},
 	},
@@ -15339,39 +17210,45 @@ rm.npcDB = {
 		names = {enUS = "Hakkari Blood Priest", deDE = "Blutpriester der Hakkari", esES = "Sacerdote de sangre Hakkari", frFR = "Grand prêtre Hakkari", ptBR = "Sacerdote Sangrento Hakkari", ruRU = "Жрец крови из племени Хаккари", koKR = "학카르부족 혈사제", zhCN = "哈卡高阶祭司", zhTW = "哈卡萊高階祭司"},
 		zones = {1977},
 	},
+	[11346] = {
+		classification = "Elite",
+		level = "55 - 56",
+		names = {enUS = "Hakkari Oracle", deDE = "Orakel der Hakkari", esES = "Oráculo Hakkari", esMX = "Oráculo Hakkari", frFR = "Oracle Hakkari", ptBR = "Oráculo Hakkari", ruRU = "Оракул из племени Хаккари", koKR = "학카르부족 현자", zhCN = "哈卡莱神谕者", zhTW = "哈卡萊神諭者"},
+		zones = {33},
+	},
 	[11350] = {
 		classification = "Elite",
-		level = "56 - 60",
+		level = "60",
 		names = {enUS = "Gurubashi Axe Thrower", deDE = "Axtwerfer der Gurubashi", esES = "Lanzahachas Gurubashi", frFR = "Lanceur de haches Gurubashi", ptBR = "Arremessador Gurubashi", ruRU = "Метатель топоров из племени Гурубаши", koKR = "구루바시부족 도끼투척병", zhCN = "古拉巴什掷斧者", zhTW = "古拉巴什擲斧者"},
 		zones = {1977},
 	},
 	[11351] = {
 		classification = "Elite",
-		level = "59 - 60",
+		level = "60",
 		names = {enUS = "Gurubashi Headhunter", deDE = "Kopfjäger der Gurubashi", esES = "Rebanacabezas Gurubashi", frFR = "Chasseur de têtes Gurubashi", ptBR = "Caçador de Cabeças Gurubashi", ruRU = "Охотник за головами из племени Гурубаши", koKR = "구루바시부족 인간사냥꾼", zhCN = "古拉巴什猎头者", zhTW = "古拉巴什獵頭者"},
 		zones = {1977},
 	},
 	[11352] = {
 		classification = "Elite",
-		level = "58 - 62",
+		level = "62",
 		names = {enUS = "Gurubashi Berserker", deDE = "Berserker der Gurubashi", esES = "Rabioso Gurubashi", frFR = "Berserker gurubashi", ptBR = "Berserker Gurubashi", ruRU = "Берсерк из племени Гурубаши", koKR = "구루바시부족 광전사", zhCN = "古拉巴什狂暴者", zhTW = "古拉巴什狂暴者"},
 		zones = {1977},
 	},
 	[11353] = {
 		classification = "Elite",
-		level = "57 - 60",
+		level = "60",
 		names = {enUS = "Gurubashi Blood Drinker", deDE = "Bluttrinker der Gurubashi", esES = "Bebesangre Gurubashi", frFR = "Buveur de sang Gurubashi", ptBR = "Bebe-sangue Gurubashi", ruRU = "Кровопийца из племени Гурубаши", koKR = "구루바시부족 혈투사", zhCN = "古拉巴什饮血者", zhTW = "古拉巴什飲血者"},
 		zones = {1977},
 	},
 	[11355] = {
 		classification = "Elite",
 		level = "54 - 55",
-		names = {enUS = "Gurubashi Warrior", deDE = "Krieger der Gurubashi", esES = "Guerrero Gurubashi", frFR = "Guerrier Gurubashi", ptBR = "Guerreiro Gurubashi", ruRU = "Воин из племени Гурубаши", koKR = "구루바시부족 전사", zhCN = "古拉巴什战士", zhTW = "古拉巴什戰士"},
+		names = {enUS = "Gurubashi Warrior", deDE = "Krieger der Gurubashi", esES = "Guerrero Gurubashi", esMX = "Guerrero Gurubashi", frFR = "Guerrier Gurubashi", ptBR = "Guerreiro Gurubashi", ruRU = "Воин из племени Гурубаши", koKR = "구루바시부족 전사", zhCN = "古拉巴什战士", zhTW = "古拉巴什戰士"},
 		zones = {33},
 	},
 	[11356] = {
 		classification = "Elite",
-		level = "59 - 61",
+		level = "61",
 		names = {enUS = "Gurubashi Champion", deDE = "Champion der Gurubashi", esES = "Campeón Gurubashi", frFR = "Champion Gurubashi", ptBR = "Campeão de Gurubashi", ruRU = "Воитель из племени Гурубаши", koKR = "구루바시부족 용사", zhCN = "古拉巴什勇士", zhTW = "古拉巴什勇士"},
 		zones = {1977},
 	},
@@ -15394,38 +17271,61 @@ rm.npcDB = {
 	},
 	[11361] = {
 		classification = "Elite",
-		level = "59 - 60",
+		level = "60",
 		names = {enUS = "Zulian Tiger", deDE = "Zulianischer Tiger", esES = "Tigre Zulian", frFR = "Tigre zulien", ptBR = "Tigre Zulian", ruRU = "Зулианский тигр", koKR = "줄리안 호랑이", zhCN = "祖利安猛虎", zhTW = "祖利安猛虎"},
 		zones = {1977},
 	},
 	[11365] = {
 		classification = "Elite",
-		level = "56 - 60",
+		level = "60",
 		names = {enUS = "Zulian Panther", deDE = "Zulianischer Panther", esES = "Pantera Zulian", esMX = "Pantera Zulian", frFR = "Panthère zulienne", ptBR = "Pantera Zulian", ruRU = "Зулианская пантера", koKR = "줄리안 표범", zhCN = "祖利安雌猎虎", zhTW = "祖利安雌獵虎"},
 		zones = {1977},
 	},
 	[11368] = {
-		level = "59 - 60",
+		level = "60",
 		names = {enUS = "Bloodseeker Bat", deDE = "Blutsucherfledermaus", esES = "Murciélago procurasangre", esMX = "Murciélago buscasangre", frFR = "Chauve-souris sanguinaire", ptBR = "Morcego Sanguinário", ruRU = "Кровососущий нетопырь", koKR = "흡혈박쥐", zhCN = "觅血蝙蝠", zhTW = "覓血蝙蝠"},
+		zones = {1977},
+	},
+	[11370] = {
+		classification = "Elite",
+		level = "61",
+		names = {enUS = "Razzashi Broodwidow", deDE = "Razzashibrutwitwe", esES = "Proleviuda Razzashi", frFR = "Sombre-veuve Razzashi", ptBR = "Proleviúva Razzashi", ruRU = "Черная вдова Раззаши", koKR = "래즈자쉬 과부거미", zhCN = "拉扎什寡妇蛛", zhTW = "拉札希寡婦蜘蛛"},
 		zones = {1977},
 	},
 	[11371] = {
 		classification = "Elite",
-		level = "59 - 60",
+		level = "60",
 		names = {enUS = "Razzashi Serpent", deDE = "Razzashischlange", esES = "Serpiente Razzashi", frFR = "Serpent Razzashi", ptBR = "Serpente Razzashi", ruRU = "Змей Раззаши", koKR = "래즈자쉬 독사", zhCN = "拉扎什毒蛇", zhTW = "拉沙希毒蛇"},
 		zones = {1977},
 	},
 	[11372] = {
 		classification = "Elite",
-		level = "56 - 60",
+		level = "60",
 		names = {enUS = "Razzashi Adder", deDE = "Razzashiotter", esES = "Agregador Razzashi", frFR = "Vipère Razzashi", ptBR = "Áspide Razzashi", ruRU = "Аспид Раззаши", koKR = "래즈자쉬 살무사", zhCN = "拉扎什蝰蛇", zhTW = "拉札希奎蛇"},
 		zones = {1977},
 	},
+	[11387] = {
+		level = "61",
+		names = {enUS = "Sandfury Speaker", deDE = "Sprecher der Sandfury", esES = "Portavoz Furiarena", frFR = "Porte-parole Sandfury", ptBR = "Orador dos Zangareia", ruRU = "Проповедник из племени Песчаной Бури", koKR = "성난모래부족 전령", zhCN = "沙怒部族演讲者", zhTW = "沙怒部族演講者"},
+		zones = {1977},
+	},
+	[11440] = {
+		classification = "Elite",
+		level = "53 - 54",
+		names = {enUS = "Gordok Enforcer", deDE = "Vollstrecker der Gordok", esES = "Déspota Gordok", frFR = "Massacreur Gordok", ptBR = "Impositor Gordok", ruRU = "Головорез из клана Гордок", koKR = "고르독일족 집행자", zhCN = "戈多克执行者", zhTW = "戈多克執行者"},
+		zones = {357},
+	},
 	[11441] = {
 		classification = "Elite",
-		level = "55 - 58",
+		level = "57 - 58",
 		names = {enUS = "Gordok Brute", deDE = "Schläger der Gordok", esES = "Tosco Gordok", frFR = "Brute Gordok", ptBR = "Brutamontes Gordok", ruRU = "Громила из клана Гордок", koKR = "고르독일족 투사", zhCN = "戈多克蛮兵", zhTW = "戈多克蠻兵"},
 		zones = {2557},
+	},
+	[11442] = {
+		classification = "Elite",
+		level = "53 - 54",
+		names = {enUS = "Gordok Mauler", deDE = "Raufer der Gordok", esES = "Destructor Gordok", frFR = "Marteleur Gordok", ptBR = "Espancador Gordok", ruRU = "Изверг из клана Гордок", koKR = "고르독일족 싸움꾼", zhCN = "戈多克虐待者", zhTW = "戈多克虐待者"},
+		zones = {357},
 	},
 	[11443] = {
 		classification = "Elite",
@@ -15435,19 +17335,25 @@ rm.npcDB = {
 	},
 	[11444] = {
 		classification = "Elite",
-		level = "55 - 58",
-		names = {enUS = "Gordok Mage-Lord", deDE = "Magierlord der Gordok", esES = "Señor de la Magia Gordok", frFR = "Seigneur-mage Gordok", ptBR = "Lorde-mago Gordok", ruRU = "Маг-лорд из клана Гордок", koKR = "고르독일족 대마법사", zhCN = "戈多克大法师", zhTW = "戈多克大法師"},
+		level = "57 - 58",
+		names = {enUS = "Gordok Mage-Lord", deDE = "Magierlord der Gordok", esES = "Señor de la Magia Gordok", frFR = "Seigneur-mage Gordok", ptBR = "Lorde-mago Gordok", ruRU = "Верховный маг клана Гордок", koKR = "고르독일족 대마법사", zhCN = "戈多克大法师", zhTW = "戈多克大法師"},
+		zones = {2557},
+	},
+	[11445] = {
+		classification = "Elite",
+		level = "59 - 60",
+		names = {enUS = "Gordok Captain", deDE = "Captain der Gordok", esES = "Capitán Gordok", frFR = "Capitaine Gordok", ptBR = "Capitão Gordok", ruRU = "Капитан из клана Гордок", koKR = "고르독일족 전투대장", zhCN = "戈多克领主", zhTW = "戈多克領主"},
 		zones = {2557},
 	},
 	[11448] = {
 		classification = "Elite",
-		level = "58 - 60",
+		level = "59 - 60",
 		names = {enUS = "Gordok Warlock", deDE = "Hexenmeister der Gordok", esES = "Brujo Gordok", frFR = "Démoniste Gordok", ptBR = "Bruxo Gordok", ruRU = "Чернокнижник из клана Гордок", koKR = "고르독일족 흑마법사", zhCN = "戈多克术士", zhTW = "戈多克術士"},
 		zones = {2557},
 	},
 	[11450] = {
 		classification = "Elite",
-		level = "57 - 61",
+		level = "58 - 61",
 		names = {enUS = "Gordok Reaver", deDE = "Häscher der Gordok", esES = "Atracador Gordok", frFR = "Ravageur Gordok", ptBR = "Aniquilador Gordok", ruRU = "Разоритель из клана Гордок", koKR = "고르독일족 약탈자", zhCN = "戈多克掠夺者", zhTW = "戈多克掠奪者"},
 		zones = {2557},
 	},
@@ -15461,6 +17367,12 @@ rm.npcDB = {
 		classification = "Elite",
 		level = "56 - 57",
 		names = {enUS = "Wildspawn Rogue", deDE = "Schurke der Wildhufe", esES = "Pícaro Mala Hierba", frFR = "Voleur Follengeance", ptBR = "Ladino Criasselvagem", ruRU = "Разбойник из племени Исчадий Природы", koKR = "야생혈족 도적", zhCN = "荒野游荡者", zhTW = "荒野遊蕩者"},
+		zones = {2557},
+	},
+	[11453] = {
+		classification = "Elite",
+		level = "56 - 57",
+		names = {enUS = "Wildspawn Trickster", deDE = "Schwindler der Wildhufe", esES = "Timador Mala Hierba", esMX = "Tramposo Mala Hierba", frFR = "Entourloupeur Follengeance", ptBR = "Trapaceiro Criasselvagem", ruRU = "Плут из племени Исчадий Природы", koKR = "야생혈족 요술사", zhCN = "荒野欺诈者", zhTW = "荒野欺詐者"},
 		zones = {2557},
 	},
 	[11454] = {
@@ -15487,6 +17399,12 @@ rm.npcDB = {
 		names = {enUS = "Wildspawn Hellcaller", deDE = "Höllenrufer der Wildhufe", esES = "Clamainferno Mala Hierba", frFR = "Invocateur infernal Follengeance", ptBR = "Infernarauto Criasselvagem", ruRU = "Призыватель огня из племени Исчадий Природы", koKR = "야생혈족 지옥소환사", zhCN = "荒野唤魔者", zhTW = "荒野喚魔者"},
 		zones = {2557},
 	},
+	[11458] = {
+		classification = "Elite",
+		level = "57 - 59",
+		names = {enUS = "Petrified Treant", deDE = "Versteinerter Treant", esES = "Antárbol petrificado", frFR = "Tréant pétrifié", ptBR = "Arvoroso Petrificado", ruRU = "Одеревеневший древень", koKR = "무쇠껍질 나무정령", zhCN = "僵化的树人", zhTW = "僵化的樹人"},
+		zones = {2557},
+	},
 	[11459] = {
 		classification = "Elite",
 		level = "57 - 59",
@@ -15505,10 +17423,28 @@ rm.npcDB = {
 		names = {enUS = "Warpwood Treant", deDE = "Wucherborkentreant", esES = "Antárbol Combadera", frFR = "Tréant Crochebois", ptBR = "Arvoroso Lenhatorta", ruRU = "Древень-криводрев", koKR = "굽이나무정령", zhCN = "扭木树人", zhTW = "扭木樹人"},
 		zones = {2557},
 	},
+	[11464] = {
+		classification = "Elite",
+		level = "55 - 56",
+		names = {enUS = "Warpwood Tangler", deDE = "Wucherborkengreifer", esES = "Enmarañador Combadera", frFR = "Noueur Crochebois", ptBR = "Emaranhador Lenhatorta", ruRU = "Криводрев-ветвеплет", koKR = "뿌리의 굽이나무정령", zhCN = "扭木纠缠者", zhTW = "扭木糾纏者"},
+		zones = {2557},
+	},
 	[11465] = {
 		classification = "Elite",
 		level = "57 - 58",
 		names = {enUS = "Warpwood Stomper", deDE = "Wucherborkenstampfer", esES = "Vapuleador Combadera", frFR = "Ecraseur Crochebois", ptBR = "Pisoteador Lenhatorta", ruRU = "Криводрев-топотун", koKR = "우레의 굽이나무정령", zhCN = "扭木践踏者", zhTW = "扭木踐踏者"},
+		zones = {2557},
+	},
+	[11467] = {
+		classification = "Elite",
+		level = "59",
+		names = {enUS = "Tsu'zee", ruRU = "Цу'зи", koKR = "츄지", zhCN = "苏斯", zhTW = "蘇斯"},
+		zones = {2557},
+	},
+	[11469] = {
+		classification = "Elite",
+		level = "58 - 59",
+		names = {enUS = "Eldreth Seether", deDE = "Schnauber der Eldreth", esES = "Bullidor Eldreth", frFR = "Rongé Eldreth", ptBR = "Furiário Eldretiano", ruRU = "Огнечар Элдрета", koKR = "엘드레스 군중", zhCN = "艾德雷斯怨魂", zhTW = "艾德雷斯怨魂"},
 		zones = {2557},
 	},
 	[11470] = {
@@ -15523,6 +17459,12 @@ rm.npcDB = {
 		names = {enUS = "Eldreth Apparition", deDE = "Erscheinung der Eldreth", esES = "Aparición Eldreth", frFR = "Fantôme Eldreth", ptBR = "Aparição Eldretiana", ruRU = "Элдретарская тень", koKR = "엘드레스 유령", zhCN = "艾德雷斯鬼怪", zhTW = "艾德雷斯鬼怪"},
 		zones = {2557},
 	},
+	[11472] = {
+		classification = "Elite",
+		level = "57 - 58",
+		names = {enUS = "Eldreth Spirit", deDE = "Geist der Eldreth", esES = "Espíritu Eldreth", frFR = "Esprit Eldreth", ptBR = "Espírito Eldretiano", ruRU = "Элдретарский дух", koKR = "엘드레스 영혼", zhCN = "艾德雷斯鬼巫", zhTW = "艾德雷斯鬼巫"},
+		zones = {2557},
+	},
 	[11473] = {
 		classification = "Elite",
 		level = "58 - 59",
@@ -15533,6 +17475,16 @@ rm.npcDB = {
 		classification = "Elite",
 		level = "58 - 59",
 		names = {enUS = "Eldreth Phantasm", deDE = "Trugbild der Eldreth", esES = "Fantasma Eldreth", frFR = "Fantasme Eldreth", ptBR = "Fantasma Eldretiano", ruRU = "Элдретарский фантазм", koKR = "엘드레스 환영", zhCN = "艾德雷斯幻像", zhTW = "艾德雷斯幻象"},
+		zones = {2557},
+	},
+	[11476] = {
+		level = "57 - 58",
+		names = {enUS = "Skeletal Highborne", deDE = "Skeletthochgeborener", esES = "Altonato esquelético", frFR = "Bien-né squelette", ptBR = "Altaneiro Descarnado", ruRU = "Скелет высокорожденного", koKR = "해골이 된 귀족", zhCN = "上层精灵骷髅", zhTW = "高等精靈骷髏"},
+		zones = {2557},
+	},
+	[11477] = {
+		level = "58 - 59",
+		names = {enUS = "Rotting Highborne", deDE = "Faulender Hochgeborener", esES = "Altonato putrefacto", frFR = "Bien-né pourrissant", ptBR = "Altaneiro em Decomposição", ruRU = "Гниющий Высокорожденный", koKR = "썩어가는 귀족", zhCN = "腐烂的上层精灵", zhTW = "腐爛的高等精靈"},
 		zones = {2557},
 	},
 	[11480] = {
@@ -15547,16 +17499,40 @@ rm.npcDB = {
 		names = {enUS = "Mana Remnant", deDE = "Manarest", esES = "Despojos de maná", frFR = "Restes de mana", ptBR = "Vestígio de Mana", ruRU = "Клочок маны", koKR = "마나 파편", zhCN = "法力残渣", zhTW = "法力殘渣"},
 		zones = {2557},
 	},
+	[11484] = {
+		classification = "Elite",
+		level = "59 - 60",
+		names = {enUS = "Residual Monstrosity", deDE = "Verbleibender Monsterrest", esES = "Monstruosidad residual", frFR = "Monstruosité résiduelle", ptBR = "Monstruosidade Residual", ruRU = "Рудиментное чудовище", koKR = "불가사의한 마력의 소용돌이", zhCN = "畸形残渣", zhTW = "畸形殘渣"},
+		zones = {2557},
+	},
 	[11487] = {
 		classification = "Elite",
 		level = "60",
-		names = {enUS = "Magister Kalendris", frFR = "Magistère Kalendris", ptBR = "Magíster Kalendris", ruRU = "Магистр Календрис", koKR = "마술사 칼렌드리스", zhCN = "卡雷迪斯镇长", zhTW = "卡雷迪斯鎮長"},
+		names = {enUS = "Magister Kalendris", frFR = "Magistère Kalendris", ptBR = "Magíster Kalendris", ruRU = "Магистр Календрис", koKR = "마법학자 칼렌드리스", zhCN = "卡雷迪斯镇长", zhTW = "卡雷迪斯鎮長"},
 		zones = {2557},
 	},
 	[11489] = {
 		classification = "Elite",
 		level = "60",
-		names = {enUS = "Tendris Warpwood", deDE = "Tendris Wucherborke", esES = "Tendris Madeguerra", frFR = "Tendris Crochebois", ptBR = "Gavíneo Lenhatorta", ruRU = "Тендрис Криводрев", koKR = "굽이나무 텐드리스", zhCN = "特迪斯·扭木", zhTW = "特迪斯·扭木"},
+		names = {enUS = "Tendris Warpwood", deDE = "Tendris Wucherborke", esES = "Tendris Madeguerra", esMX = "Tendris Alabeo", frFR = "Tendris Crochebois", ptBR = "Gavíneo Lenhatorta", ruRU = "Тендрис Криводрев", koKR = "굽이나무 텐드리스", zhCN = "特迪斯·扭木", zhTW = "特迪斯·扭木"},
+		zones = {2557},
+	},
+	[11490] = {
+		classification = "Elite",
+		level = "57",
+		names = {enUS = "Zevrim Thornhoof", deDE = "Zevrim Dornhuf", esES = "Zevrim Pezuñahendida", esMX = "Zevrim Pezuñahendida", ptBR = "Zevrim Cascardo", ruRU = "Зеврим Терновое Копыто", koKR = "제브림 쏜후프", zhCN = "瑟雷姆·刺蹄", zhTW = "瑟雷姆·刺蹄"},
+		zones = {2557},
+	},
+	[11492] = {
+		classification = "Elite",
+		level = "58",
+		names = {enUS = "Alzzin the Wildshaper", deDE = "Alzzin der Wildformer", esES = "Alzzin el Formaferal", esMX = "Alzzin el Formaferal", frFR = "Alzzin le Modeleur", ptBR = "Azzin, o Selvamorfo", ruRU = "Алззин Перевертень", koKR = "칼날바람 알진", zhCN = "奥兹恩", zhTW = "奧茲恩"},
+		zones = {2557},
+	},
+	[11496] = {
+		classification = "Elite",
+		level = "61",
+		names = {enUS = "Immol'thar", ruRU = "Бессмер'тер", koKR = "이몰타르", zhCN = "伊莫塔尔", zhTW = "伊莫塔爾"},
 		zones = {2557},
 	},
 	[11517] = {
@@ -15595,6 +17571,11 @@ rm.npcDB = {
 		names = {enUS = "Necrofiend", deDE = "Nekrobestie", esES = "Necromefisto", frFR = "Nécrofiel", ptBR = "Necroteias", ruRU = "Злобный некрорахнид", koKR = "소생한 지하마귀", zhCN = "通灵魔", zhTW = "通靈魔"},
 		zones = {2057},
 	},
+	[11555] = {
+		level = "55",
+		names = {enUS = "Gorn One Eye", deDE = "Gorn Einauge", esES = "Gorn Monóculo", esMX = "Monóculo de Gorn", frFR = "Gorn le Borgne", ptBR = "Gorn Caolho", ruRU = "Горн Одноглаз", koKR = "외눈 고른", zhCN = "独眼高恩", zhTW = "獨眼高恩"},
+		zones = {361},
+	},
 	[11557] = {
 		level = "55",
 		names = {enUS = "Meilosh", ruRU = "Мелиош", koKR = "메일로쉬", zhCN = "梅罗什", zhTW = "梅羅什"},
@@ -15602,12 +17583,12 @@ rm.npcDB = {
 	},
 	[11559] = {
 		level = "39 - 40",
-		names = {enUS = "Outcast Necromancer", deDE = "Ausgestoßener Totenbeschwörer", esES = "Necromántico paria", frFR = "Nécromancien renégat", ptBR = "Necromante Proscrito", ruRU = "Изгнанная некромантка", koKR = "추방된 강령술사", zhCN = "玛格拉姆通灵师", zhTW = "瑪格拉姆通靈師"},
+		names = {enUS = "Outcast Necromancer", deDE = "Ausgestoßener Totenbeschwörer", esES = "Nigromante desterrado", esMX = "Nigromante marginada", frFR = "Nécromancien renégat", ptBR = "Necromante Proscrito", ruRU = "Изгнанная некромантка", koKR = "추방된 강령술사", zhCN = "流放者通灵师", zhTW = "瑪格拉姆通靈師"},
 		zones = {16651, 405},
 	},
 	[11561] = {
-		level = "37 - 45",
-		names = {enUS = "Undead Ravager", deDE = "Untoter Verheerer", esES = "Devastador no-muerto", frFR = "Ravageur mort-vivant", ptBR = "Assolador Morto-vivo", ruRU = "Опустошитель-отрекшийся", koKR = "언데드 약탈자", zhCN = "亡灵劫掠者", zhTW = "亡靈劫掠者"},
+		level = "37 - 43",
+		names = {enUS = "Undead Ravager", deDE = "Untoter Verheerer", esES = "Devastador no-muerto", esMX = "Devastador no-muerto", frFR = "Ravageur mort-vivant", ptBR = "Assolador Morto-vivo", ruRU = "Опустошитель-отрекшийся", koKR = "언데드 약탈자", zhCN = "亡灵劫掠者", zhTW = "不死族劫掠者"},
 		zones = {16651, 405},
 	},
 	[11562] = {
@@ -15625,6 +17606,11 @@ rm.npcDB = {
 		names = {enUS = "Whirlwind Ripper", deDE = "Wirbelzerfetzer", esES = "Desgarrador espirálico", esMX = "Desgarrador espirálico", frFR = "Tourbillon éventreur", ptBR = "Redemoinho Estripador", ruRU = "Вихревой потрошитель", koKR = "굽이치는 회오리", zhCN = "旋风撕裂者", zhTW = "旋風撕裂者"},
 		zones = {405},
 	},
+	[11577] = {
+		level = "35 - 37",
+		names = {enUS = "Whirlwind Stormwalker", deDE = "Wirbelsturmgänger", esES = "Caminatormentas espirálico", esMX = "Caminatormentas espirálico", frFR = "Tourbillon Marchetempête", ptBR = "Redemoinho Andarilho", ruRU = "Вихревой штормоход", koKR = "휘몰아치는 회오리", zhCN = "旋风雷暴行者", zhTW = "旋風雷暴行者"},
+		zones = {405},
+	},
 	[11578] = {
 		level = "32 - 34",
 		names = {enUS = "Whirlwind Shredder", deDE = "Wirbelschredder", esES = "Machacador espirálico", esMX = "Machacador espirálico", frFR = "Déchireur de tourbillon", ptBR = "Redemoinho Retalhador", ruRU = "Вихревой живорез", koKR = "칼날의 회오리", zhCN = "旋风切割者", zhTW = "旋風切割者"},
@@ -15633,7 +17619,7 @@ rm.npcDB = {
 	[11582] = {
 		classification = "Elite",
 		level = "58 - 59",
-		names = {enUS = "Scholomance Dark Summoner", deDE = "Dunkler Beschwörer aus Scholomance", esES = "Invocador Oscuro de Scholomance", frFR = "Invocateur des ténèbres de Scholomance", ptBR = "Evocador das Trevas de Scolomântia", ruRU = "Призыватель Тьмы Некроситета", koKR = "스칼로맨스 암흑소환사", zhCN = "通灵学院黑暗召唤师", zhTW = "通靈學院黑暗召喚師"},
+		names = {enUS = "Scholomance Dark Summoner", deDE = "Dunkler Beschwörer aus Scholomance", esES = "Invocador Oscuro de Scholomance", esMX = "Invocador Oscuro de Scholomance", frFR = "Invocateur des ténèbres de Scholomance", ptBR = "Evocador das Trevas de Scolomântia", ruRU = "Призыватель Тьмы Некроситета", koKR = "스칼로맨스 암흑소환사", zhCN = "通灵学院黑暗召唤师", zhTW = "通靈學院黑暗召喚師"},
 		zones = {2057},
 	},
 	[11583] = {
@@ -15642,45 +17628,61 @@ rm.npcDB = {
 		names = {enUS = "Nefarian", ruRU = "Нефариан", koKR = "네파리안", zhCN = "奈法利安", zhTW = "奈法利安"},
 		zones = {2677},
 	},
+	[11598] = {
+		level = "59 - 61",
+		names = {enUS = "Risen Guardian", deDE = "Auferstandener Wächter", esES = "Guardián resucitado", esMX = "Guardián resucitado", frFR = "Gardien ressuscité", ptBR = "Guardião Reanimado", ruRU = "Восставший страж", koKR = "되살아난 수호자", zhCN = "复活的守护者", zhTW = "復活的守護者"},
+		zones = {2057},
+	},
+	[11611] = {
+		level = "57",
+		names = {enUS = "Cavalier Durgen", deDE = "Chevalier Durgen", esES = "Hidalgo Durgen", esMX = "Hidalgo Durgen", ptBR = "Fidalgo Durgen", ruRU = "Кавалерист Дарген", koKR = "기병 드루겐", zhCN = "骑士杜尔根", zhTW = "騎士杜爾根"},
+		zones = {28},
+	},
+	[11622] = {
+		classification = "Elite",
+		level = "61",
+		names = {enUS = "Rattlegore", deDE = "Blutrippe", esES = "Traquesangre", esMX = "Traquesangre", frFR = "Cliquettripes", ptBR = "Ossorrange", ruRU = "Громоклин", koKR = "들창어금니", zhCN = "血骨傀儡", zhTW = "血骨傀儡"},
+		zones = {2057},
+	},
 	[11658] = {
 		classification = "Elite",
-		level = "60 - 62",
+		level = "62",
 		names = {enUS = "Molten Giant", deDE = "Geschmolzener Riese", esES = "Gigante fundido", esMX = "Gigante fundido", frFR = "Géant de lave", ptBR = "Gigante Derretido", ruRU = "Оплавленный великан", koKR = "용암거인", zhCN = "熔核巨人", zhTW = "熔核巨人"},
 		zones = {2717},
 	},
 	[11659] = {
 		classification = "Elite",
-		level = "62 - 63",
+		level = "63",
 		names = {enUS = "Molten Destroyer", deDE = "Geschmolzener Zerstörer", esES = "Destructor fundido", esMX = "Destructor de magma", frFR = "Destructeur de lave", ptBR = "Destruidor Derretido", ruRU = "Разрушитель из недр", koKR = "파괴의 용암거인", zhCN = "熔核摧毁者", zhTW = "熔核摧毀者"},
 		zones = {2717},
 	},
 	[11661] = {
 		classification = "Elite",
-		level = "61 - 62",
+		level = "62",
 		names = {enUS = "Flamewaker", deDE = "Feuerschuppe", esES = "Caminallamas", esMX = "Despiertallamas", frFR = "Attise-flammes", ptBR = "Ardilante", ruRU = "Поджигатель", koKR = "불꽃꼬리일족 전사", zhCN = "烈焰行者", zhTW = "烈焰行者"},
 		zones = {2717},
 	},
 	[11662] = {
 		classification = "Elite",
-		level = "61 - 62",
+		level = "62",
 		names = {enUS = "Flamewaker Priest", deDE = "Feuerschuppenpriester", esES = "Sacerdote despiertallamas", esMX = "Sacerdote despiertallamas", frFR = "Prêtre Attise-flammes", ptBR = "Sacerdote Ardilante", ruRU = "Поджигатель-жрец", koKR = "불꽃꼬리일족 사제", zhCN = "烈焰行者祭司", zhTW = "烈焰行者祭司"},
 		zones = {2717},
 	},
 	[11663] = {
 		classification = "Elite",
-		level = "59 - 60",
+		level = "60",
 		names = {enUS = "Flamewaker Healer", deDE = "Feuerschuppenheiler", esES = "Sanador despiertallamas", esMX = "Sanador despiertallamas", frFR = "Soigneur Attise-flammes", ptBR = "Curandeiro Ardilante", ruRU = "Поджигатель-целитель", koKR = "불꽃꼬리일족 치유사", zhCN = "烈焰行者医师", zhTW = "烈焰行者醫師"},
 		zones = {2717},
 	},
 	[11664] = {
 		classification = "Elite",
-		level = "61 - 62",
+		level = "62",
 		names = {enUS = "Flamewaker Elite", deDE = "Feuerschuppenelite", esES = "Élite despiertallamas", esMX = "Élite despiertallamas", frFR = "Elite Attise-flammes", ptBR = "Elite Ardilante", ruRU = "Поджигатель-гвардеец", koKR = "불꽃꼬리일족 정예병", zhCN = "烈焰行者精英", zhTW = "烈焰行者精英"},
 		zones = {2717},
 	},
 	[11665] = {
 		classification = "Elite",
-		level = "60 - 62",
+		level = "61 - 62",
 		names = {enUS = "Lava Annihilator", deDE = "Lavavernichter", esES = "Aniquilador de lava", esMX = "Aniquilador de lava", frFR = "Annihilateur de lave", ptBR = "Extirpador de Lava", ruRU = "Лавовый уничтожитель", koKR = "용암의 파괴자", zhCN = "熔岩歼灭者", zhTW = "熔岩殲滅者"},
 		zones = {2717},
 	},
@@ -15698,15 +17700,21 @@ rm.npcDB = {
 	},
 	[11668] = {
 		classification = "Elite",
-		level = "60 - 62",
+		level = "61 - 62",
 		names = {enUS = "Firelord", deDE = "Feuerlord", esES = "Señor del fuego", esMX = "Señor del Fuego", frFR = "Seigneur du feu", ptBR = "Senhor do Fogo", ruRU = "Повелитель огня", koKR = "불의군주", zhCN = "火焰之王", zhTW = "火焰之王"},
 		zones = {2717},
 	},
 	[11673] = {
 		classification = "Elite",
-		level = "61 - 62",
+		level = "62",
 		names = {enUS = "Ancient Core Hound", deDE = "Uralter Kernhund", esES = "Can del Núcleo anciano", esMX = "Can del Núcleo anciano", frFR = "Ancien chien du Magma", ptBR = "Cão-magma Ancião", ruRU = "Древняя гончая бездны", koKR = "고대의 심장부 사냥개", zhCN = "上古熔火恶犬", zhTW = "上古熔火惡犬"},
 		zones = {2717},
+	},
+	[11680] = {
+		faction = "Horde",
+		level = "26 - 28",
+		names = {enUS = "Horde Scout", deDE = "Späher der Horde", esES = "Explorador de la Horda", esMX = "Explorador de la Horda", frFR = "Eclaireur de la Horde", ptBR = "Batedor da Horda", ruRU = "Ордынский разведчик", koKR = "호드 정찰병", zhCN = "部落斥候", zhTW = "部落斥候"},
+		zones = {331},
 	},
 	[11682] = {
 		faction = "Horde",
@@ -15735,6 +17743,17 @@ rm.npcDB = {
 		names = {enUS = "Ghostly Marauder", deDE = "Geisterhafter Marodeur", esES = "Maleante fantasmal", esMX = "Maleante fantasmal", frFR = "Maraudeur fantomatique", ptBR = "Espoliador Fantasma", ruRU = "Фантомный мародер", koKR = "유령 약탈자", zhCN = "鬼魅袭击者", zhTW = "鬼魅襲擊者"},
 		zones = {405},
 	},
+	[11697] = {
+		level = "29 - 30",
+		names = {enUS = "Mannoroc Lasher", deDE = "Mannorocpeitscherin", esES = "Azotador Mannoroc", esMX = "Azotadora Mannoroc", frFR = "Flagellante de Mannoroc", ptBR = "Açoitadeira Mannoroc", ruRU = "Бичевательница Маннорока", koKR = "만노로크 채찍마녀", zhCN = "玛诺洛克鞭笞者", zhTW = "瑪諾洛克鞭笞者"},
+		zones = {331},
+	},
+	[11698] = {
+		classification = "Elite",
+		level = "57 - 58",
+		names = {enUS = "Hive'Ashi Stinger", deDE = "Stecher des Ashischwarms", esES = "Aguijonero Colmen'Ashi", esMX = "Aguijonero Colmen'Ashi", frFR = "Aiguillonneur de la Ruche'Ashi", ptBR = "Aguilhante da Colme'Ashi", ruRU = "Острожал из улья Аши", koKR = "독침 하이브아쉬", zhCN = "亚什毒蝎", zhTW = "亞什毒蠍"},
+		zones = {1377},
+	},
 	[11714] = {
 		level = "16",
 		names = {enUS = "Marosh the Devious", deDE = "Marosh der Verschlagene", esES = "Marosh el Taimado", esMX = "Marosh el Taimado", frFR = "Marosh le Sournois", ptBR = "Marosh, o Tortuoso", ruRU = "Марош Бесчестный", koKR = "험상궂은 마로쉬", zhCN = "玛洛什", zhTW = "瑪洛什"},
@@ -15750,6 +17769,12 @@ rm.npcDB = {
 		classification = "Elite",
 		level = "58 - 59",
 		names = {enUS = "Hive'Ashi Defender", deDE = "Verteidiger des Ashischwarms", esES = "Defensor Colmen'Ashi", esMX = "Defensor Colmen'Ashi", frFR = "Défenseur de la Ruche'Ashi", ptBR = "Defensor da Colme'Ashi", ruRU = "Защитник из улья Аши", koKR = "병정 하이브아쉬", zhCN = "亚什防御者", zhTW = "亞什防禦者"},
+		zones = {1377},
+	},
+	[11723] = {
+		classification = "Elite",
+		level = "58 - 59",
+		names = {enUS = "Hive'Ashi Sandstalker", deDE = "Sandpirscher des Ashischwarms", esES = "Acecharenas Colmen'Ashi", esMX = "Acecharenas Colmen'Ashi", frFR = "Traqueuse des sables de la Ruche'Ashi", ptBR = "Espreitareia Colme'Ashi", ruRU = "Пескоброд из улья Аши", koKR = "모래무지 하이브아쉬", zhCN = "亚什沙行者", zhTW = "亞什沙行者"},
 		zones = {1377},
 	},
 	[11724] = {
@@ -15822,9 +17847,24 @@ rm.npcDB = {
 		names = {enUS = "Stonelash Scorpid", deDE = "Steinpanzerskorpid", esES = "Escórpido Latigosólido", esMX = "Escórpido Latipiedra", frFR = "Scorpide Cinglepierre", ptBR = "Escorpídeo Petraçoite", ruRU = "Камнехвостый скорпид", koKR = "돌꼬리전갈", zhCN = "石鞭蝎", zhTW = "石鞭蠍"},
 		zones = {1377},
 	},
+	[11736] = {
+		level = "56",
+		names = {enUS = "Stonelash Pincer", deDE = "Steinpanzerzange", esES = "Tnazario Latigosólido", esMX = "Tenazario Latipiedra", frFR = "Pinceur Cinglepierre", ptBR = "Tenaz Petraçoite", ruRU = "Камнехвостый клешневик", koKR = "돌꼬리집게전갈", zhCN = "石鞭巨钳蝎", zhTW = "石鞭巨鉗蠍"},
+		zones = {1377},
+	},
+	[11737] = {
+		level = "57 - 58",
+		names = {enUS = "Stonelash Flayer", deDE = "Steinpanzerschinder", esES = "Cazador Latigosólido", esMX = "Despellejador Latipiedra", frFR = "Ecorcheur Cinglepierre", ptBR = "Esfolador Petraçoite", ruRU = "Камнехвостый живодер", koKR = "돌꼬리채찍전갈", zhCN = "石鞭掠夺者", zhTW = "石鞭掠奪者"},
+		zones = {1377},
+	},
 	[11738] = {
 		level = "55 - 56",
 		names = {enUS = "Sand Skitterer", deDE = "Sandhuscher", esES = "Arácnido de arena", esMX = "Arácnido de arena", frFR = "Glisseuse du sable", ptBR = "Rastejante da Areia", ruRU = "Песчаный паук-быстроног", koKR = "모래그물 바위거미", zhCN = "掠沙蜘蛛", zhTW = "掠沙蜘蛛"},
+		zones = {1377},
+	},
+	[11739] = {
+		level = "57 - 58",
+		names = {enUS = "Rock Stalker", deDE = "Felspirscher", esES = "Acechador de piedra", esMX = "Acecharrocas", frFR = "Traqueuse des rochers", ptBR = "Espreitadora de Rocha", ruRU = "Скальный паук-скакун", koKR = "긴다리 바위거미", zhCN = "石行蜘蛛", zhTW = "石行蜘蛛"},
 		zones = {1377},
 	},
 	[11740] = {
@@ -15842,9 +17882,19 @@ rm.npcDB = {
 		names = {enUS = "Dust Stormer", deDE = "Staubstürmer", esES = "Sirocoso", esMX = "Agitador sirocoso", frFR = "Tempétueux de poussière", ptBR = "Tempestade de Poeira", ruRU = "Пылевихрь", koKR = "먼지 폭풍", zhCN = "灰尘风暴", zhTW = "灰塵風暴"},
 		zones = {1377},
 	},
+	[11745] = {
+		level = "57 - 59",
+		names = {enUS = "Cyclone Warrior", deDE = "Wirbelsturmkrieger", esES = "Guerrero ciclónico", esMX = "Guerrero ciclónico", frFR = "Guerrier cyclone", ptBR = "Guerreiro Ciclone", ruRU = "Воин циклона", koKR = "소용돌이 전사", zhCN = "飓风战士", zhTW = "颶風戰士"},
+		zones = {1377},
+	},
 	[11746] = {
 		level = "56 - 58",
 		names = {enUS = "Desert Rumbler", deDE = "Wüstenrumpler", esES = "Estruendor del desierto", esMX = "Estruendor del desierto", frFR = "Grondeur du désert", ptBR = "Estrondor do Deserto", ruRU = "Пустынный грохотун", koKR = "우레의 모래정령", zhCN = "沙漠奔行者", zhTW = "沙漠奔行者"},
+		zones = {1377},
+	},
+	[11747] = {
+		level = "58 - 59",
+		names = {enUS = "Desert Rager", deDE = "Wüstenwüterich", esES = "Enfurecedor del desierto", esMX = "Furibundo del desierto", frFR = "Enragé du désert", ptBR = "Fúria do Deserto", ruRU = "Пустынный яростень", koKR = "분노의 모래정령", zhCN = "沙漠狂暴者", zhTW = "沙漠狂暴者"},
 		zones = {1377},
 	},
 	[11777] = {
@@ -15873,13 +17923,13 @@ rm.npcDB = {
 	},
 	[11783] = {
 		level = "46",
-		names = {enUS = "Theradrim Shardling", deDE = "Theradrimsteinling", esES = "Fragmentizo Theradrim", frFR = "Eclaté Theradrim", ptBR = "Estilha Theradrim", ruRU = "Терадримский осколыш", koKR = "테라드림 파편", zhCN = "瑟莱德丝碎片", zhTW = "瑟萊德絲碎片"},
+		names = {enUS = "Theradrim Shardling", deDE = "Theradrimsteinling", esES = "Fragmentizo Theradrim", esMX = "Fragmentizo Theradrim", frFR = "Eclaté Theradrim", ptBR = "Estilha Theradrim", ruRU = "Терадримский осколыш", koKR = "테라드림 파편", zhCN = "瑟莱德丝碎片", zhTW = "瑟萊德絲碎片"},
 		zones = {2100},
 	},
 	[11784] = {
 		classification = "Elite",
 		level = "47 - 48",
-		names = {enUS = "Theradrim Guardian", deDE = "Theradrimwächter", esES = "Guardián Theradrim", frFR = "Gardien Theradrim", ptBR = "Guardião Theradrim", ruRU = "Терадримский страж", koKR = "테라드림 수호자", zhCN = "瑟莱德丝卫士", zhTW = "瑟萊德絲衛士"},
+		names = {enUS = "Theradrim Guardian", deDE = "Theradrimwächter", esES = "Guardián Theradrim", esMX = "Guardián Theradrim", frFR = "Gardien Theradrim", ptBR = "Guardião Theradrim", ruRU = "Терадримский страж", koKR = "테라드림 수호자", zhCN = "瑟莱德丝卫士", zhTW = "瑟萊德絲衛士"},
 		zones = {2100},
 	},
 	[11785] = {
@@ -15943,7 +17993,7 @@ rm.npcDB = {
 	},
 	[11830] = {
 		classification = "Elite",
-		level = "59 - 60",
+		level = "60",
 		names = {enUS = "Hakkari Priest", deDE = "Priester der Hakkari", esES = "Sacerdote Hakkari", frFR = "Prêtre Hakkari", ptBR = "Sacerdote Hakkari", ruRU = "Жрец из племени Хаккари", koKR = "학카르부족 사제", zhCN = "哈卡祭司", zhTW = "哈卡萊祭司"},
 		zones = {1977},
 	},
@@ -15988,6 +18038,24 @@ rm.npcDB = {
 		names = {enUS = "Twilight Master", deDE = "Meister der Twilight", esES = "Maestro Crepuscular", esMX = "Maestro Crepuscular", frFR = "Maître du crépuscule", ptBR = "Mestre do Crepúsculo", ruRU = "Мастер из культа Сумеречного Молота", koKR = "황혼의 장로", zhCN = "暮光主宰", zhTW = "暮光主宰"},
 		zones = {1377},
 	},
+	[11885] = {
+		classification = "Elite",
+		faction = "Horde",
+		level = "58 - 59",
+		names = {enUS = "Blighthound", deDE = "Pesthund", esES = "Infescan", esMX = "Can de añublo", frFR = "Chien chancreux", ptBR = "Mangracão", ruRU = "Зачумленная гончая", koKR = "황폐의사냥개", zhCN = "荒芜犬", zhTW = "荒蕪犬"},
+		zones = {139},
+	},
+	[11887] = {
+		level = "54 - 55",
+		names = {enUS = "Crypt Robber", deDE = "Grufträuber", esES = "Ladrón de la cripta", frFR = "Pilleur de crypte", ptBR = "Ladrão de Cripta", ruRU = "Некрорахнид-грабитель", koKR = "납골당 도굴꾼", zhCN = "地穴抢劫者", zhTW = "地穴搶劫者"},
+		zones = {139},
+	},
+	[11896] = {
+		classification = "Elite",
+		level = "61",
+		names = {enUS = "Borelgore", deDE = "Blutschlinger", frFR = "Creusechair", ptBR = "Brocassangre", ruRU = "Мерзкослиз", koKR = "피고름구더기", zhCN = "淤血虫", zhTW = "淤血蟲"},
+		zones = {139},
+	},
 	[11910] = {
 		level = "14 - 15",
 		names = {enUS = "Grimtotem Ruffian", deDE = "Grobian der Grimmtotem", esES = "Rufián Tótem Siniestro", esMX = "Rufián Tótem Siniestro", frFR = "Forban du Totem sinistre", ptBR = "Rufião do Temível Totem", ruRU = "Бузотер из племени Зловещего Тотема", koKR = "그림토템부족 약탈자", zhCN = "恐怖图腾恶徒", zhTW = "恐怖圖騰惡徒"},
@@ -16016,7 +18084,7 @@ rm.npcDB = {
 	[11917] = {
 		level = "16 - 17",
 		names = {enUS = "Gogger Geomancer", deDE = "Geomant der Gogger", esES = "Geomántico Gogger", esMX = "Geomántico Gogger", frFR = "Géomancien de Gogger", ptBR = "Geomante Gogueiro", ruRU = "Геомант из стаи Гоггер", koKR = "고우저일족 흙점쟁이", zhCN = "高戈地卜师", zhTW = "高戈地卜師"},
-		zones = {406},
+		zones = {406, 215},
 	},
 	[11918] = {
 		level = "17 - 18",
@@ -16033,6 +18101,32 @@ rm.npcDB = {
 		level = "38",
 		names = {enUS = "Demon Portal Guardian", deDE = "Dämonenportalwächter", esES = "Guardia del portal demoníaco", esMX = "Guardián del portal de demonios", frFR = "Gardien du Portail démoniaque", ptBR = "Guardião do Portal Demoníaco", ruRU = "Страж портала демонов", koKR = "악마의 차원문 수호병", zhCN = "恶魔之门的卫士", zhTW = "惡魔之門的衛士"},
 		zones = {405},
+	},
+	[11947] = {
+		classification = "Elite",
+		faction = "Horde",
+		level = "61",
+		names = {enUS = "Captain Galvangar", esES = "Capitán Galvangar", frFR = "Capitaine Galvangar", ptBR = "Capitão Galvangar", ruRU = "Капитан Гальвангар", koKR = "부대장 갈반가르", zhCN = "加尔范上尉", zhTW = "加爾范上尉"},
+		zones = {2597},
+	},
+	[11949] = {
+		classification = "Elite",
+		faction = "Alliance",
+		level = "61",
+		names = {enUS = "Captain Balinda Stonehearth", esES = "Capitán Balinda Corapernal", frFR = "Capitaine Balinda Gîtepierre", ptBR = "Capitão Balinda Larpétreo", ruRU = "Капитан Балинда Каменный Очаг", koKR = "부대장 발린다 스톤하스", zhCN = "巴琳达·斯通赫尔斯", zhTW = "巴琳達·斯通赫爾斯"},
+		zones = {2597},
+	},
+	[11982] = {
+		classification = "Boss",
+		level = "??",
+		names = {enUS = "Magmadar", ruRU = "Магмадар", koKR = "마그마다르", zhCN = "玛格曼达", zhTW = "瑪格曼達"},
+		zones = {2717},
+	},
+	[11988] = {
+		classification = "Boss",
+		level = "??",
+		names = {enUS = "Golemagg the Incinerator", deDE = "Golemagg der Verbrenner", esES = "Golemagg el Incinerador", esMX = "Golemagg el Incinerador", frFR = "Golemagg l'Incinérateur", ptBR = "Golemagg, o Incinerador", ruRU = "Големагг Испепелитель", koKR = "초열의 골레마그", zhCN = "焚化者古雷曼格", zhTW = "焚化者古雷曼格"},
+		zones = {2717},
 	},
 	[12022] = {
 		level = "51",
@@ -16068,6 +18162,41 @@ rm.npcDB = {
 		names = {enUS = "Kulwia", ptBR = "Kalwia", ruRU = "Кульвия", koKR = "쿨위아", zhCN = "库尔维亚", zhTW = "庫爾維亞"},
 		zones = {406},
 	},
+	[12046] = {
+		level = "49",
+		names = {enUS = "Gor'marok the Ravager", deDE = "Gor'marok der Verheerer", esES = "Gor'marok el Devastador", frFR = "Gor'marok le Ravageur", ptBR = "Gor'marok, o Assolador", ruRU = "Гор'марок Опустошитель", koKR = "파괴자 고르마로크", zhCN = "掠夺者格玛洛克", zhTW = "掠奪者格瑪洛克"},
+		zones = {440},
+	},
+	[12050] = {
+		faction = "Alliance",
+		level = "58",
+		names = {enUS = "Stormpike Defender", deDE = "Stormpike-Verteidiger", esES = "Defensor de Pico Tormenta", frFR = "Défenseur foudrepique", ptBR = "Defensor Lançatroz", ruRU = "Защитник из клана Грозовой Вершины", koKR = "스톰파이크 수호병", zhCN = "雷矛防御者", zhTW = "雷矛防禦者"},
+		zones = {2597},
+	},
+	[12051] = {
+		faction = "Horde",
+		level = "57",
+		names = {enUS = "Frostwolf Legionnaire", deDE = "Legionär der Frostwolf", esES = "Legionario Lobo Gélido", frFR = "Légionnaire loup-de-givre", ptBR = "Legionário dos Lobo do Gelo", ruRU = "Легионер Северного Волка", koKR = "서리늑대 용사", zhCN = "霜狼军团士兵", zhTW = "霜狼軍團士兵"},
+		zones = {2597},
+	},
+	[12053] = {
+		faction = "Horde",
+		level = "58",
+		names = {enUS = "Frostwolf Guardian", deDE = "Gardist der Frostwolf", esES = "Guardián Lobo Gélido", frFR = "Gardien loup-de-givre", ptBR = "Guardião dos Lobo do Gelo", ruRU = "Страж Северного Волка", koKR = "서리늑대 수호병", zhCN = "霜狼守卫者", zhTW = "霜狼守衛者"},
+		zones = {2597},
+	},
+	[12056] = {
+		classification = "Boss",
+		level = "??",
+		names = {enUS = "Baron Geddon", esES = "Barón Geddon", esMX = "Barón Geddon", ptBR = "Barão Geddon", ruRU = "Барон Геддон", koKR = "남작 게돈", zhCN = "迦顿男爵", zhTW = "迦頓男爵"},
+		zones = {2717},
+	},
+	[12057] = {
+		classification = "Boss",
+		level = "??",
+		names = {enUS = "Garr", ruRU = "Гарр", koKR = "가르", zhCN = "加尔", zhTW = "加爾"},
+		zones = {2717},
+	},
 	[12076] = {
 		classification = "Elite",
 		level = "61 - 62",
@@ -16082,8 +18211,14 @@ rm.npcDB = {
 	},
 	[12101] = {
 		classification = "Elite",
-		level = "60 - 62",
+		level = "61 - 62",
 		names = {enUS = "Lava Surger", deDE = "Lavawoger", esES = "Marea de lava", esMX = "Marea de lava", frFR = "Surgisseur de lave", ptBR = "Irrompedor de Lava", ruRU = "Лавовый волноплеск", koKR = "굽이치는 용암 정령", zhCN = "熔岩奔腾者", zhTW = "熔岩奔騰者"},
+		zones = {2717},
+	},
+	[12118] = {
+		classification = "Boss",
+		level = "??",
+		names = {enUS = "Lucifron", ptBR = "Lúcifron", ruRU = "Люцифрон", koKR = "루시프론", zhCN = "鲁西弗隆", zhTW = "魯西弗隆"},
 		zones = {2717},
 	},
 	[12119] = {
@@ -16092,9 +18227,41 @@ rm.npcDB = {
 		names = {enUS = "Flamewaker Protector", deDE = "Feuerschuppenbeschützer", esES = "Protector Caminallamas", esMX = "Protector despiertallamas", frFR = "Protecteur Attise-flammes", ptBR = "Protetor Ardilante", ruRU = "Заступник-поджигатель", koKR = "불꽃꼬리일족 수호병", zhCN = "烈焰行者护卫", zhTW = "烈焰行者護衛"},
 		zones = {2717},
 	},
+	[12121] = {
+		classification = "Elite",
+		faction = "Horde",
+		level = "60",
+		names = {enUS = "Draka", ruRU = "Дрека", koKR = "드라카", zhCN = "德拉卡", zhTW = "德拉卡"},
+		zones = {2597},
+	},
+	[12122] = {
+		classification = "Elite",
+		faction = "Horde",
+		level = "60",
+		names = {enUS = "Duros", ptBR = "Dauros", ruRU = "Дарос", koKR = "듀로스", zhCN = "杜洛斯", zhTW = "杜洛斯"},
+		zones = {2597},
+	},
+	[12125] = {
+		classification = "Elite",
+		level = "56",
+		names = {enUS = "Mammoth Shark", deDE = "Mammuthai", esES = "Tiburón mamut", frFR = "Requin mammouth", ptBR = "Tubarão Mamute", ruRU = "Рыба-молот", koKR = "맘모스 상어", zhCN = "巨型鲨鱼", zhTW = "巨型鯊魚"},
+		zones = {16},
+	},
+	[12127] = {
+		faction = "Alliance",
+		level = "57",
+		names = {enUS = "Stormpike Guardsman", deDE = "Stormpike-Gardist", esES = "Custodio de Pico Tormenta", frFR = "Garde foudrepique", ptBR = "Guarda de Lançatroz", ruRU = "Охранник из клана Грозовой Вершины", koKR = "스톰파이크 보초병", zhCN = "雷矛卫兵", zhTW = "雷矛衛兵"},
+		zones = {2597},
+	},
+	[12128] = {
+		classification = "Elite",
+		level = "60",
+		names = {enUS = "Crimson Elite", deDE = "Purpurrote Elite", esES = "Élite Carmesí", esMX = "Élite Carmesí", frFR = "Elite cramoisie", ptBR = "Elite Carmesim", ruRU = "Гвардеец из Багрового Легиона", koKR = "진홍십자군 정예병", zhCN = "红衣精英", zhTW = "紅衣精英"},
+		zones = {28},
+	},
 	[12129] = {
 		classification = "Elite",
-		level = "59 - 63",
+		level = "60 - 63",
 		names = {enUS = "Onyxian Warder", deDE = "Onyxias Wärter", esES = "Depositario de Onyxia", frFR = "Gardien onyxien", ptBR = "Guardador Onyxiano", ruRU = "Хранитель Ониксии", koKR = "오닉시아의 수호병", zhCN = "奥妮克希亚守卫", zhTW = "奧妮克希亞守衛"},
 	},
 	[12138] = {
@@ -16107,6 +18274,16 @@ rm.npcDB = {
 		names = {enUS = "Tortured Druid", deDE = "Gequälter Druide", esES = "Druida torturado", esMX = "Druida torturado", frFR = "Druide torturé", ptBR = "Druida Torturado", ruRU = "Истерзанный друид", koKR = "고통받는 드루이드", zhCN = "被折磨的德鲁伊", zhTW = "被折磨的德魯伊"},
 		zones = {1377},
 	},
+	[12179] = {
+		level = "56 - 57",
+		names = {enUS = "Tortured Sentinel", deDE = "Gequälte Schildwache", esES = "Centinela torturado", esMX = "Centinela torturada", frFR = "Sentinelle torturée", ptBR = "Sentinela Torturada", ruRU = "Истерзанный часовой", koKR = "고통받는 파수꾼", zhCN = "被折磨的哨兵", zhTW = "被折磨的哨兵"},
+		zones = {1377},
+	},
+	[12199] = {
+		level = "58",
+		names = {enUS = "Shade of Ambermoon", deDE = "Schemen von Mondglanz", esES = "Sombra de Lunámbar", esMX = "Sombra de Lunámbar", frFR = "Ombre d'Ambermoon", ptBR = "Vulto de Lunâmbar", ruRU = "Тень Янтарной Луны", koKR = "앰버문의 유령", zhCN = "珀月的阴影", zhTW = "珀月的陰影"},
+		zones = {1377},
+	},
 	[12201] = {
 		classification = "Elite",
 		level = "51",
@@ -16116,7 +18293,7 @@ rm.npcDB = {
 	[12203] = {
 		classification = "Elite",
 		level = "50",
-		names = {enUS = "Landslide", deDE = "Erdrutsch", esES = "Derrumblo", frFR = "Glissement de terrain", ptBR = "Soterrador", ruRU = "Сель", koKR = "산사태", zhCN = "兰斯利德", zhTW = "蘭斯利德"},
+		names = {enUS = "Landslide", deDE = "Erdrutsch", esES = "Derrumblo", esMX = "Derrumblo", frFR = "Glissement de terrain", ptBR = "Soterrador", ruRU = "Сель", koKR = "산사태", zhCN = "兰斯利德", zhTW = "蘭斯利德"},
 		zones = {2100},
 	},
 	[12206] = {
@@ -16128,7 +18305,7 @@ rm.npcDB = {
 	[12207] = {
 		classification = "Elite",
 		level = "46 - 47",
-		names = {enUS = "Thessala Hydra", deDE = "Thessalahydra", esES = "Hidra Thessala", esMX = "Hidra Thessala", frFR = "Hydre de Thessala", ptBR = "Hidra Thessala", ruRU = "Тессалийская гидра", koKR = "텟살라 히드라", zhCN = "塞萨拉多头怪", zhTW = "塞薩拉多頭怪"},
+		names = {enUS = "Thessala Hydra", deDE = "Thessalahydra", esMX = "Hidra Thessala", frFR = "Hydre de Thessala", ptBR = "Hidra Thessala", ruRU = "Тессалийская гидра", koKR = "텟살라 히드라", zhCN = "塞萨拉多头怪", zhTW = "塞薩拉多頭怪"},
 		zones = {2100},
 	},
 	[12216] = {
@@ -16210,11 +18387,19 @@ rm.npcDB = {
 		classification = "Elite",
 		level = "43",
 		names = {enUS = "Spirit of Kolk", deDE = "Geist von Kolk", esES = "Espíritu de Kolk", esMX = "Espíritu de Kolk", frFR = "Esprit de Kolk", ptBR = "Espírito de Kolk", ruRU = "Дух Колка", koKR = "콜크의 영혼", zhCN = "考尔克之魂", zhTW = "考爾克之魂"},
+		zones = {405},
 	},
 	[12241] = {
 		classification = "Elite",
 		level = "43",
 		names = {enUS = "Spirit of Magra", deDE = "Geist von Magra", esES = "Espíritu de Magra", esMX = "Espíritu de Magra", frFR = "Esprit de Magra", ptBR = "Espírito de Macra", ruRU = "Дух Магры", koKR = "마그라의 영혼", zhCN = "玛格拉之魂", zhTW = "瑪格拉之魂"},
+		zones = {405},
+	},
+	[12242] = {
+		classification = "Elite",
+		level = "46",
+		names = {enUS = "Spirit of Maraudos", deDE = "Geist von Maraudos", esES = "Espíritu de Maraudos", esMX = "Espíritu de Maraudos", frFR = "Esprit de Maraudos", ptBR = "Espírito de Maraudos", ruRU = "Дух Мародоса", koKR = "마라우도스의 영혼", zhCN = "玛劳杜斯之魂", zhTW = "瑪勞杜斯之魂"},
+		zones = {2100},
 	},
 	[12243] = {
 		classification = "Elite",
@@ -16232,21 +18417,70 @@ rm.npcDB = {
 		names = {enUS = "Super-Seller 680", deDE = "Superverkaufomat 680", esES = "Supervendedor 680", esMX = "Supervendedor 680", frFR = "Super-Vendeur 680", ptBR = "Super-Loja 680", ruRU = "Робо-торговец 680", koKR = "슈퍼 판매기 680", zhCN = "超级商人680型", zhTW = "超級商人680型"},
 		zones = {405},
 	},
+	[12248] = {
+		level = "60",
+		names = {enUS = "Infiltrator Hameya", deDE = "Spitzel Hameya", esES = "Infiltrador Hameya", frFR = "Infiltrateur Hameya", ptBR = "Infiltrador Hameya", ruRU = "Секретный агент Хамейя", koKR = "첩보원 하메야", zhCN = "渗透者哈米亚", zhTW = "滲透者哈米亞"},
+		zones = {139},
+	},
+	[12250] = {
+		level = "55",
+		names = {enUS = "Zaeldarr the Outcast", deDE = "Zaeldarr der Ausgestoßene", esES = "Zaeldarr el Marginado", esMX = "Zaeldarr el Marginado", frFR = "Zaeldarr le Banni", ptBR = "Zaeldarr, o Proscrito", ruRU = "Зельдарр Изгой", koKR = "추방자 잴다르", zhCN = "流亡者塞达尔", zhTW = "流亡者塞達爾"},
+		zones = {139},
+	},
 	[12258] = {
 		classification = "Elite",
 		level = "48",
-		names = {enUS = "Razorlash", deDE = "Schlingwurzler", esES = "Latisable", frFR = "Tranchefouet", ptBR = "Azorrague", ruRU = "Бритвохлест", koKR = "칼날채찍", zhCN = "锐刺鞭笞者", zhTW = "銳刺鞭笞者"},
+		names = {enUS = "Razorlash", deDE = "Schlingwurzler", esES = "Latisable", esMX = "Latisable", frFR = "Tranchefouet", ptBR = "Azorrague", ruRU = "Бритвохлест", koKR = "칼날채찍", zhCN = "锐刺鞭笞者", zhTW = "銳刺鞭笞者"},
 		zones = {2100},
+	},
+	[12259] = {
+		classification = "Boss",
+		level = "??",
+		names = {enUS = "Gehennas", ptBR = "Geena", ruRU = "Гееннас", koKR = "게헨나스", zhCN = "基赫纳斯", zhTW = "基赫納斯"},
+		zones = {2717},
+	},
+	[12264] = {
+		classification = "Boss",
+		level = "??",
+		names = {enUS = "Shazzrah", ruRU = "Шаззрах", koKR = "샤즈라", zhCN = "沙斯拉尔", zhTW = "沙斯拉爾"},
+		zones = {2717},
+	},
+	[12319] = {
+		level = "14",
+		names = {enUS = "Burning Blade Toxicologist", deDE = "Toxikologe der Burning Blade", esES = "Toxicólogo Filo Ardiente", esMX = "Toxicólogo Filo Ardiente", frFR = "Toxicologue de la Lame ardente", ptBR = "Toxicologista da Lâmina Ardente", ruRU = "Токсиколог из клана Пылающего Клинка", koKR = "불타는 칼날단 독술사", zhCN = "火刃毒药师", zhTW = "燃刃毒藥師"},
+		zones = {17},
 	},
 	[12320] = {
 		level = "13",
 		names = {enUS = "Burning Blade Crusher", deDE = "Zermalmer der Burning Blade", esES = "Triturador Filo Ardiente", esMX = "Triturador Filo Ardiente", frFR = "Ecraseur de la Lame ardente", ptBR = "Esmagador da Lâmina Ardente", ruRU = "Сокрушитель из клана Пылающего Клинка", koKR = "불타는 칼날단 전사", zhCN = "火刃镇压者", zhTW = "燃刃鎮壓者"},
 		zones = {17},
 	},
+	[12322] = {
+		faction = "Alliance",
+		level = "60",
+		names = {enUS = "Quel'Lithien Protector", deDE = "Beschützer von Quel'Lithien", esES = "Protector Quel'Lithien", frFR = "Protecteur Quel'Lithien", ptBR = "Protetor de Quel'Lithien", ruRU = "Заступник  Кель'Литиен", koKR = "쿠엘리시엔 수호병", zhCN = "奎尔林斯保卫者", zhTW = "奎爾林斯保衛者"},
+		zones = {139},
+	},
+	[12337] = {
+		classification = "Elite",
+		level = "60",
+		names = {enUS = "Crimson Courier", deDE = "Purpurroter Kurier", esES = "Mensajero Carmesí", esMX = "Mensajera Carmesí", frFR = "Messager cramoisi", ptBR = "Mensageiro Carmesim", ruRU = "Курьер из Багрового Легиона", koKR = "진홍십자군 급사", zhCN = "红衣信使", zhTW = "紅衣信差"},
+		zones = {139},
+	},
 	[12347] = {
 		level = "30 - 32",
-		names = {enUS = "Enraged Reef Crawler", deDE = "Wütender Riffkriecher", esES = "Reptador Correarrecifes iracundo", frFR = "Clampant des récifs enragé", ptBR = "Tiscoral Enfurecido", ruRU = "Разъяренный рифовый краб", koKR = "사나운 모래톱게", zhCN = "狂怒的暗礁蟹", zhTW = "狂怒的暗礁蟹"},
+		names = {enUS = "Enraged Reef Crawler", deDE = "Wütender Riffkriecher", esES = "Reptador Correarrecifes iracundo", esMX = "Reptador de arrecife iracundo", frFR = "Clampant des récifs enragé", ptBR = "Tiscoral Enfurecido", ruRU = "Разъяренный рифовый краб", koKR = "사나운 모래톱게", zhCN = "狂怒的暗礁蟹", zhTW = "狂怒的暗礁蟹"},
 		zones = {405},
+	},
+	[12369] = {
+		level = "38",
+		names = {enUS = "Lord Kragaru", frFR = "Seigneur Kragaru", ptBR = "Lorde Kragero", ruRU = "Лорд Крагару", koKR = "군주 크라가루", zhCN = "科拉加鲁", zhTW = "柯拉加魯"},
+		zones = {405},
+	},
+	[12380] = {
+		level = "59 - 60",
+		names = {enUS = "Unliving Resident", deDE = "Untoter Einwohner", esES = "Residente sin vida", frFR = "Résident non vivant", ptBR = "Residente Vivo-morto", ruRU = "Неживой обитатель", koKR = "죽지 못하는 주민", zhCN = "不死的居民", zhTW = "不死的居民"},
+		zones = {41},
 	},
 	[12397] = {
 		classification = "Boss",
@@ -16254,27 +18488,44 @@ rm.npcDB = {
 		names = {enUS = "Lord Kazzak", frFR = "Seigneur Kazzak", ptBR = "Lorde Kazzak", ruRU = "Владыка Каззак", koKR = "군주 카자크", zhCN = "卡扎克", zhTW = "卡札克"},
 		zones = {4},
 	},
+	[12418] = {
+		level = "52 - 54",
+		names = {enUS = "Gordok Hyena", deDE = "Hyäne der Gordok", esES = "Hiena Gordok", frFR = "Hyène Gordok", ptBR = "Hiena Gordok", ruRU = "Гиена клана Гордок", koKR = "고르독일족 하이에나", zhCN = "戈多克土狼", zhTW = "戈多克土狼"},
+		zones = {357},
+	},
+	[12432] = {
+		classification = "Rare",
+		level = "14",
+		names = {enUS = "Old Vicejaw", deDE = "Zwingenkiefer", esES = "Viejo mentovilo", esMX = "Viejo Malafauce", frFR = "Vieux Vile mâchoire", ptBR = "Velho Tenaz", ruRU = "Старый Губач", koKR = "늙은곰 톱니이빨", zhCN = "维斯迦尔", zhTW = "維斯迦爾"},
+		zones = {130},
+	},
+	[12433] = {
+		classification = "Rare",
+		level = "15",
+		names = {enUS = "Krethis Shadowspinner", esES = "Krethis Sombravolta", esMX = "Krethis Tejeumbra", ptBR = "Krethis Umbrateia", ruRU = "Кретис Тенеткач", koKR = "크레시스 섀도스피너", zhCN = "克雷希斯", zhTW = "克雷希斯"},
+		zones = {130},
+	},
 	[12457] = {
 		classification = "Elite",
-		level = "61 - 62",
+		level = "62",
 		names = {enUS = "Blackwing Spellbinder", deDE = "Zauberbinder der Pechschwingen", esES = "Vinculador de hechizos Alanegra", frFR = "Lieur de sort de l'Aile noire", ptBR = "Mesmerizador Asa Negra", ruRU = "Чароплет Крыла Тьмы", koKR = "검은날개 역술사", zhCN = "黑翼缚法者", zhTW = "黑翼縛法者"},
 		zones = {2677},
 	},
 	[12459] = {
 		classification = "Elite",
-		level = "60 - 61",
+		level = "61",
 		names = {enUS = "Blackwing Warlock", deDE = "Hexenmeister der Pechschwingen", esES = "Brujo Alanegra", frFR = "Démoniste de l'Aile noire", ptBR = "Bruxo Asa Negra", ruRU = "Чернокнижник Крыла Тьмы", koKR = "검은날개 흑마법사", zhCN = "黑翼管理者", zhTW = "黑翼術士"},
 		zones = {2677},
 	},
 	[12460] = {
 		classification = "Elite",
-		level = "62 - 63",
+		level = "63",
 		names = {enUS = "Death Talon Wyrmguard", deDE = "Wyrmwache der Todeskrallen", esES = "Vermiguardia Garramortal", frFR = "Garde wyrm Griffemort", ptBR = "Serpeguarda Garra da Morte", ruRU = "Змеестраж Когтя Смерти", koKR = "죽음의발톱 고룡수호병", zhCN = "黑翼龙人护卫", zhTW = "黑翼龍人護衛"},
 		zones = {2677},
 	},
 	[12461] = {
 		classification = "Elite",
-		level = "61 - 62",
+		level = "62",
 		names = {enUS = "Death Talon Overseer", deDE = "Aufseher der Todeskrallen", esES = "Sobrestante Garramortal", frFR = "Surveillant Griffemort", ptBR = "Feitor Garra da Morte", ruRU = "Надзиратель Когтя Смерти", koKR = "죽음의발톱 감독관", zhCN = "黑翼监工", zhTW = "黑翼監工"},
 		zones = {2677},
 	},
@@ -16308,16 +18559,40 @@ rm.npcDB = {
 		names = {enUS = "Death Talon Hatcher", deDE = "Brutwächter der Todeskrallen", esES = "Criador Garramortal", frFR = "Eveilleur Griffemort", ptBR = "Fecundador Garra da Morte", ruRU = "Гнездовая Когтя Смерти", koKR = "죽음의발톱 알지기", zhCN = "死爪地卜师", zhTW = "死爪地卜師"},
 		zones = {2677},
 	},
+	[12474] = {
+		classification = "Elite",
+		level = "62",
+		names = {enUS = "Emeraldon Boughguard", deDE = "Smaragdonastwache", esES = "Guardarrama Emeraldón", esMX = "Guardarrama Emeraldón", frFR = "Gardien Emeraldon", ptBR = "Ramaguarda Esmeraldônico", ruRU = "Изумрудон-страж ветвей", koKR = "에메랄돈 가지경비병", zhCN = "翡翠树林卫兵", zhTW = "翡翠樹林衛兵"},
+		zones = {1637, 331, 16169},
+	},
+	[12475] = {
+		classification = "Elite",
+		level = "60",
+		names = {enUS = "Emeraldon Tree Warder", deDE = "Smaragdonbaumwärter", esES = "Pastor de árbol Emeraldon", frFR = "Gardien sylvestre Emeraldon", ptBR = "Guardárvore Esmeraldônico", ruRU = "Изумрудон-хранитель деревьев", koKR = "에메랄돈 나무지기", zhCN = "翡翠树林看守", zhTW = "翡翠樹林看守"},
+		zones = {331, 1637, 16169},
+	},
+	[12476] = {
+		classification = "Elite",
+		level = "61",
+		names = {enUS = "Emeraldon Oracle", deDE = "Smaragdonorakel", esES = "Oráculo Emeraldon", frFR = "Oracle Emeraldon", ptBR = "Oráculo Esmeraldônico", ruRU = "Изумрудон-оракул", koKR = "에메랄돈 예언자", zhCN = "翡翠圣贤", zhTW = "翡翠聖賢"},
+		zones = {1637, 331, 16169},
+	},
 	[12579] = {
 		classification = "Elite",
 		level = "26",
-		names = {enUS = "Bloodfury Ripper", deDE = "Zerfetzerin der Blutfurien", esES = "Desgarradora Furia Sangrienta", esMX = "Desgarradora Furia Sangrienta", frFR = "Déchiqueteuse Rougefurie", ptBR = "Estripadora Furissangue", ruRU = "Потрошительница из стаи Кровавой Ярости", koKR = "혈폭풍일족 갈퀴발톱", zhCN = "血怒撕裂者", zhTW = "血怒撕裂者"},
+		names = {enUS = "Bloodfury Ripper", deDE = "Zerfetzerin der Blutfurien", esES = "Desgarrador Furia Sangrienta", esMX = "Desgarradora Furia Sangrienta", frFR = "Déchiqueteuse Rougefurie", ptBR = "Estripadora Furissangue", ruRU = "Потрошительница из стаи Кровавой Ярости", koKR = "혈폭풍일족 갈퀴발톱", zhCN = "血怒撕裂者", zhTW = "血怒撕裂者"},
 		zones = {406},
 	},
 	[12676] = {
 		faction = "Alliance",
 		level = "31",
 		names = {enUS = "Sharptalon", deDE = "Scharfkralle", esES = "Garrafilada", esMX = "Garfafilada", frFR = "Serres-tranchantes", ptBR = "Garraguda", ruRU = "Острокоготь", koKR = "뾰족발톱", zhCN = "沙普塔隆", zhTW = "沙普塔隆"},
+		zones = {331},
+	},
+	[12677] = {
+		faction = "Alliance",
+		level = "28",
+		names = {enUS = "Shadumbra", deDE = "Schattumbra", ruRU = "Тенумбра", koKR = "샤둠브라", zhCN = "萨杜布拉", zhTW = "薩杜布拉"},
 		zones = {331},
 	},
 	[12678] = {
@@ -16331,10 +18606,28 @@ rm.npcDB = {
 		names = {enUS = "Tideress", esMX = "Marearess", frFR = "Maréen", ptBR = "Mareante", ruRU = "Приливница", koKR = "타이더레스", zhCN = "泰德雷斯", zhTW = "泰德雷斯"},
 		zones = {331},
 	},
+	[12800] = {
+		classification = "Elite",
+		level = "60 - 61",
+		names = {enUS = "Chimaerok", esES = "Quimerok", ptBR = "Quiméroco", ruRU = "Химерок", koKR = "키메로크", zhCN = "奇美洛克", zhTW = "奇美洛克"},
+		zones = {357},
+	},
+	[12801] = {
+		classification = "Elite",
+		level = "60 - 62",
+		names = {enUS = "Arcane Chimaerok", deDE = "Arkaner Chimaerok", esES = "Quimera Arcana", esMX = "Quimerok Arcano", frFR = "Chimaerok des arcanes", ptBR = "Quiméroco Arcano", ruRU = "Волшебный химерок", koKR = "불가사의한 키메로크", zhCN = "魔法奇美洛克", zhTW = "秘法奇美洛克"},
+		zones = {357},
+	},
+	[12802] = {
+		classification = "Elite",
+		level = "61 - 62",
+		names = {enUS = "Chimaerok Devourer", deDE = "Chimaerok-Verschlinger", esES = "Devorador quimerok", frFR = "Dévoreur Chimaerok", ptBR = "Devorador Quiméroco", ruRU = "Химерок-пожиратель", koKR = "굶주린 키메로크", zhCN = "奇美洛克吞噬者", zhTW = "奇美洛克吞噬者"},
+		zones = {357},
+	},
 	[12856] = {
 		faction = "Alliance",
 		level = "23 - 24",
-		names = {enUS = "Ashenvale Outrunner", deDE = "Kundschafter von Ashenvale", esES = "Avanzado de Vallefresno", esMX = "Avanzada de Vallefresno", frFR = "Estafette d'Ashenvale", ptBR = "Vanguardeiro do Vale Gris", ruRU = "Вестница Ясеневого леса", koKR = "잿빛골짜기 정찰꾼", zhCN = "灰谷先驱者", zhTW = "梣谷先驅者"},
+		names = {enUS = "Ashenvale Outrunner", deDE = "Kundschafter von Ashenvale", esES = "Avanzado de Vallefresno", esMX = "Avanzada de Vallefresno", frFR = "Estafette d'Ashenvale", ptBR = "Vanguardeiro do Vale Gris", ruRU = "Вестница Ясеневого леса", koKR = "잿빛 골짜기 정찰꾼", zhCN = "灰谷先驱者", zhTW = "梣谷先驅者"},
 		zones = {331},
 	},
 	[12860] = {
@@ -16367,6 +18660,18 @@ rm.npcDB = {
 		names = {enUS = "Silverwing Warrior", deDE = "Krieger der Silverwing", esES = "Guerrero Ala de Plata", esMX = "Guerrera Ala de Plata", frFR = "Guerrier d'Aile-argent", ptBR = "Guerreira da Asa de Prata", ruRU = "Воительница клана Среброкрылых", koKR = "은빛날개 전사", zhCN = "银翼战士", zhTW = "銀翼戰士"},
 		zones = {331},
 	},
+	[12899] = {
+		classification = "Elite",
+		level = "62",
+		names = {enUS = "Axtroz", ruRU = "Акстроз", koKR = "악트로즈", zhCN = "埃克托兹", zhTW = "埃克托茲"},
+		zones = {11},
+	},
+	[12900] = {
+		classification = "Elite",
+		level = "62",
+		names = {enUS = "Somnus", ruRU = "Сомнус", koKR = "솜누스", zhCN = "索姆努斯", zhTW = "索姆努斯"},
+		zones = {8},
+	},
 	[12902] = {
 		classification = "Elite",
 		level = "26",
@@ -16379,7 +18684,6 @@ rm.npcDB = {
 		zones = {15},
 	},
 	[12920] = {
-		faction = "Horde",
 		level = "48",
 		names = {enUS = "Doctor Gregory Victor", deDE = "Doktor Gregory Victor", esES = "Doctor Gregory Víctor", frFR = "Docteur Gregory Victor", ptBR = "Doutor Victor Zerbini", ruRU = "Доктор Грегори Виктор", koKR = "의사 그레고리 빅터", zhCN = "格里高利·维克托医生", zhTW = "格里高利·維克托醫生"},
 		zones = {45},
@@ -16419,7 +18723,7 @@ rm.npcDB = {
 	},
 	[12956] = {
 		level = "59",
-		names = {enUS = "Zannok Hidepiercer", esES = "Zannok Perforapieles", ptBR = "Zannok Furacouro", ruRU = "Заннок Проткни-Шкуру", koKR = "잔노크 하이드피어서", zhCN = "扎诺克", zhTW = "札諾克"},
+		names = {enUS = "Zannok Hidepiercer", esES = "Zannok Perforapieles", esMX = "Zannok Perforapieles", ptBR = "Zannok Furacouro", ruRU = "Заннок Проткни-Шкуру", koKR = "잔노크 하이드피어서", zhCN = "扎诺克", zhTW = "札諾克"},
 		zones = {1377},
 	},
 	[12957] = {
@@ -16461,7 +18765,7 @@ rm.npcDB = {
 	},
 	[13019] = {
 		level = "33",
-		names = {enUS = "Burning Blade Seer", deDE = "Seher der Burning Blade", esES = "Vidente Filo Ardiente", esMX = "Vidente Filo Ardiente", frFR = "Prophète de la Lame ardente", ptBR = "Vidente da Lâmina Ardente", ruRU = "Ясновидец из клана Пылающего Клинка", koKR = "불타는칼날단 현자", zhCN = "火刃先知", zhTW = "火刃先知"},
+		names = {enUS = "Burning Blade Seer", deDE = "Seher der Burning Blade", esES = "Profeta Filo Ardiente", esMX = "Vidente Filo Ardiente", frFR = "Prophète de la Lame ardente", ptBR = "Vidente da Lâmina Ardente", ruRU = "Ясновидец из клана Пылающего Клинка", koKR = "불타는 칼날단 현자", zhCN = "火刃先知", zhTW = "燃刃先知"},
 		zones = {405},
 	},
 	[13021] = {
@@ -16470,8 +18774,13 @@ rm.npcDB = {
 		names = {enUS = "Warpwood Crusher", deDE = "Wucherborkenzermalmer", esES = "Triturador Combadera", frFR = "Cogneur Crochebois", ptBR = "Esmagador Lenhatorta", ruRU = "Криводрев Сокрушитель", koKR = "분쇄의 굽이나무정령", zhCN = "扭木摧毁者", zhTW = "扭木摧毀者"},
 		zones = {2557},
 	},
+	[13022] = {
+		level = "54",
+		names = {enUS = "Whip Lasher", deDE = "Dornenpeitscher", esES = "Fustigador", frFR = "Claque-fouet", ptBR = "Chicoteiro", ruRU = "Кнутохлест", koKR = "채찍덩굴손", zhCN = "抽笞者", zhTW = "抽笞者"},
+		zones = {2557},
+	},
 	[13036] = {
-		level = "55 - 59",
+		level = "57 - 59",
 		names = {enUS = "Gordok Mastiff", deDE = "Mastiff der Gordok", esES = "Masadura Gordok", frFR = "Mastiff Gordok", ptBR = "Mastim Gordok", ruRU = "Мастифф клана Гордок", koKR = "덩치큰 고르독일족 하이에나", zhCN = "戈多克驯狼", zhTW = "戈多克馴狼"},
 		zones = {2557},
 	},
@@ -16479,6 +18788,34 @@ rm.npcDB = {
 		level = "57 - 58",
 		names = {enUS = "Hive'Ashi Drone", deDE = "Drohne des Ashischwarms", esES = "Zángano Colmen'Ashi", esMX = "Zángano Colmen'Ashi", frFR = "Bourdon de la Ruche'Ashi", ptBR = "Zangão da Colme'Ashi", ruRU = "Трутень из улья Аши", koKR = "탐색꾼 하이브아쉬", zhCN = "亚什雄蝎", zhTW = "亞什雄蠍"},
 		zones = {1377},
+	},
+	[13137] = {
+		classification = "Elite",
+		faction = "Horde",
+		level = "59",
+		names = {enUS = "Lieutenant Rugba", esES = "Teniente Rugba", ptBR = "Tenente Rugba", ruRU = "Лейтенант Ругба", koKR = "부관 루그바", zhCN = "鲁格巴中尉", zhTW = "魯格巴中尉"},
+		zones = {2597},
+	},
+	[13138] = {
+		classification = "Elite",
+		faction = "Alliance",
+		level = "59",
+		names = {enUS = "Lieutenant Spencer", esES = "Teniente Spencer", ptBR = "Tenente Spencer", ruRU = "Лейтенант Спенсер", koKR = "부관 스펜서", zhCN = "斯本瑟尔中尉", zhTW = "斯本瑟爾中尉"},
+		zones = {2597},
+	},
+	[13139] = {
+		classification = "Elite",
+		faction = "Alliance",
+		level = "61",
+		names = {enUS = "Commander Randolph", deDE = "Kommandant Randolph", esES = "Comandante Randolf", frFR = "Commandant Randolph", ptBR = "Comandante Randolfo", ruRU = "Командир Рандольф", koKR = "지휘관 란돌프", zhCN = "指挥官拉多夫", zhTW = "指揮官拉多夫"},
+		zones = {2597},
+	},
+	[13140] = {
+		classification = "Elite",
+		faction = "Horde",
+		level = "61",
+		names = {enUS = "Commander Dardosh", deDE = "Kommandant Dardosh", esES = "Comandante Dardosh", frFR = "Commandant Dardosh", ptBR = "Comandante Dardosh", ruRU = "Командир Дардош", koKR = "지휘관 다르도쉬", zhCN = "指挥官达多什", zhTW = "指揮官達多許"},
+		zones = {2597},
 	},
 	[13141] = {
 		classification = "Elite",
@@ -16492,6 +18829,13 @@ rm.npcDB = {
 		names = {enUS = "Deeprot Tangler", deDE = "Rottwurzelgreifer", esES = "Enmarañador Raizonda", esMX = "Enmarañador Raizonda", frFR = "Noueur Sève-putride", ptBR = "Emaranhador Putrefundo", ruRU = "Загнивший плетун", koKR = "올가미의 깊은뿌리정령", zhCN = "深腐纠缠者", zhTW = "深腐糾纏者"},
 		zones = {2100},
 	},
+	[13144] = {
+		classification = "Elite",
+		faction = "Horde",
+		level = "59",
+		names = {enUS = "Lieutenant Vol'talar", esES = "Teniente Vol'talar", ptBR = "Tenente Vol'talar", ruRU = "Лейтенант Воль'талар", koKR = "부관 볼탈라", zhCN = "沃塔拉尔中尉", zhTW = "沃塔拉爾中尉"},
+		zones = {2597},
+	},
 	[13145] = {
 		classification = "Elite",
 		faction = "Horde",
@@ -16499,10 +18843,52 @@ rm.npcDB = {
 		names = {enUS = "Lieutenant Grummus", esES = "Teniente Grummus", ptBR = "Tenente Grummus", ruRU = "Лейтенант Грумм", koKR = "부관 그룸무스", zhCN = "格鲁姆斯中尉", zhTW = "格魯姆斯中尉"},
 		zones = {2597},
 	},
+	[13146] = {
+		classification = "Elite",
+		faction = "Horde",
+		level = "59",
+		names = {enUS = "Lieutenant Murp", esES = "Teniente Murp", ptBR = "Tenente Murp", ruRU = "Лейтенант Мурп", koKR = "부관 머프", zhCN = "莫普中尉", zhTW = "莫普中尉"},
+		zones = {2597},
+	},
+	[13147] = {
+		classification = "Elite",
+		faction = "Horde",
+		level = "59",
+		names = {enUS = "Lieutenant Lewis", esES = "Teniente Lewis", ptBR = "Tenente Lewis", ruRU = "Лейтенант Льюис", koKR = "부관 류이스", zhCN = "刘易斯中尉", zhTW = "路易斯中尉"},
+		zones = {2597},
+	},
+	[13152] = {
+		classification = "Elite",
+		faction = "Horde",
+		level = "61",
+		names = {enUS = "Commander Malgor", deDE = "Kommandant Malgor", esES = "Comandante Malgor", frFR = "Commandant Malgor", ptBR = "Comandante Malgor", ruRU = "Командир Малгор", koKR = "지휘관 말고르", zhCN = "指挥官玛戈尔", zhTW = "指揮官瑪戈爾"},
+		zones = {2597},
+	},
+	[13153] = {
+		classification = "Elite",
+		faction = "Horde",
+		level = "61",
+		names = {enUS = "Commander Mulfort", deDE = "Kommandant Mulfort", esES = "Comandante Mulfort", frFR = "Commandant Mulfort", ptBR = "Comandante Mulfort", ruRU = "Командир Мулфорт", koKR = "지휘관 멀포트", zhCN = "指挥官穆法特", zhTW = "指揮官穆法特"},
+		zones = {2597},
+	},
 	[13160] = {
-		level = "56 - 58",
+		level = "57 - 58",
 		names = {enUS = "Carrion Swarmer", deDE = "Aasschwärmer", esES = "Enjambrista carroñero", frFR = "Grouillant putride", ptBR = "Artrópode Carniceiro", ruRU = "Паук-падальщик", koKR = "청소부딱정벌레", zhCN = "腐蚀群居虫", zhTW = "腐蝕群居蟲"},
 		zones = {2557},
+	},
+	[13179] = {
+		classification = "Elite",
+		faction = "Horde",
+		level = "59",
+		names = {enUS = "Wing Commander Guse", deDE = "Schwadronskommandant Guse", esES = "Comandante del aire Guse", frFR = "Chef d'escadrille Guse", ptBR = "Comandante de Ala Guze", ruRU = "Командир звена Смуггл", koKR = "편대사령관 구스", zhCN = "空军指挥官古斯", zhTW = "空軍指揮官古斯"},
+		zones = {2597},
+	},
+	[13181] = {
+		classification = "Elite",
+		faction = "Horde",
+		level = "60",
+		names = {enUS = "Wing Commander Mulverick", deDE = "Schwadronskommandant Mulverick", esES = "Comandante del aire Mulverick", frFR = "Chef d'escadrille Mulverick", ptBR = "Comandante de Ala Mulverick", ruRU = "Командир звена Малверик", koKR = "편대사령관 멀베릭", zhCN = "空军指挥官穆维里克", zhTW = "空軍指揮官穆維里克"},
+		zones = {2597},
 	},
 	[13196] = {
 		classification = "Elite",
@@ -16516,6 +18902,13 @@ rm.npcDB = {
 		names = {enUS = "Fel Lash", deDE = "Teufelspeitscher", esES = "Latinefasto", frFR = "Gangrefouet", ptBR = "Açoitador Vil", ruRU = "Плетник Скверны", koKR = "악마의 덩굴손", zhCN = "魔鞭抽笞者", zhTW = "魔鞭抽笞者"},
 		zones = {2557},
 	},
+	[13216] = {
+		classification = "Elite",
+		faction = "Alliance",
+		level = "58",
+		names = {enUS = "Gaelden Hammersmith", esES = "Gaelden Martillero", esMX = "Gaelden Martillero", ptBR = "Gaelden Marteleiro", ruRU = "Гаелден Кузнечный Молот", koKR = "가엘덴 해머스미스", zhCN = "盖尔丁", zhTW = "蓋爾丁"},
+		zones = {2597},
+	},
 	[13276] = {
 		level = "56",
 		names = {enUS = "Wildspawn Imp", deDE = "Wichtel der Wildhufe", esES = "Diablillo Mala Hierba", frFR = "Diablotin Follengeance", ptBR = "Diabrete Criasselvagem", ruRU = "Дикий бес из племени Исчадий Природы", koKR = "야생혈족 임프", zhCN = "荒野小鬼", zhTW = "荒野小鬼"},
@@ -16524,7 +18917,7 @@ rm.npcDB = {
 	[13280] = {
 		classification = "Elite",
 		level = "57",
-		names = {enUS = "Hydrospawn", deDE = "Hydrobrut", esES = "Hidromilecio", frFR = "Hydrogénos", ptBR = "Rebentágua", ruRU = "Гидротварь", koKR = "히드로스폰", zhCN = "海多斯博恩", zhTW = "海多斯博恩"},
+		names = {enUS = "Hydrospawn", deDE = "Hydrobrut", esES = "Hidromilecio", esMX = "Hidromilecio", frFR = "Hydrogénos", ptBR = "Rebentágua", ruRU = "Гидротварь", koKR = "히드로스폰", zhCN = "海多斯博恩", zhTW = "海多斯博恩"},
 		zones = {2557},
 	},
 	[13282] = {
@@ -16545,11 +18938,64 @@ rm.npcDB = {
 		names = {enUS = "Death Lash", deDE = "Todespeitsche", esES = "Látigo de la Muerte", frFR = "Fouet-mortel", ptBR = "Açoita-morte", ruRU = "Смертельный плетник", koKR = "죽음의 덩굴손", zhCN = "死亡鞭笞者", zhTW = "死亡鞭笞者"},
 		zones = {2557},
 	},
+	[13296] = {
+		classification = "Elite",
+		faction = "Alliance",
+		level = "59",
+		names = {enUS = "Lieutenant Largent", esES = "Teniente Largent", ptBR = "Tenente Largent", ruRU = "Лейтенант Ларжент", koKR = "부관 라전트", zhCN = "拉基特中尉", zhTW = "拉基特中尉"},
+		zones = {2597},
+	},
+	[13297] = {
+		classification = "Elite",
+		faction = "Alliance",
+		level = "59",
+		names = {enUS = "Lieutenant Stouthandle", esES = "Teniente Durasa", ptBR = "Tenente Cabofirme", ruRU = "Лейтенант Крепкохват", koKR = "부관 스타우트핸들", zhCN = "斯托哈德中尉", zhTW = "斯托哈德中尉"},
+		zones = {2597},
+	},
+	[13299] = {
+		classification = "Elite",
+		faction = "Alliance",
+		level = "59",
+		names = {enUS = "Lieutenant Lonadin", esES = "Teniente Lonadin", ptBR = "Tenente Sóladin", ruRU = "Лейтенант Лонадин", koKR = "부관 로나딘", zhCN = "鲁纳丁中尉", zhTW = "魯納丁中尉"},
+		zones = {2597},
+	},
+	[13318] = {
+		classification = "Elite",
+		faction = "Alliance",
+		level = "61",
+		names = {enUS = "Commander Mortimer", deDE = "Kommandant Mortimer", esES = "Comandante Mortimer", frFR = "Commandant Mortimer", ptBR = "Comandante Mortimer", ruRU = "Командир Мортимер", koKR = "지휘관 몰티머", zhCN = "指挥官莫塔米尔", zhTW = "指揮官莫泰咪爾"},
+		zones = {2597},
+	},
+	[13319] = {
+		classification = "Elite",
+		faction = "Alliance",
+		level = "61",
+		names = {enUS = "Commander Duffy", deDE = "Kommandant Duffy", esES = "Comandante Duffy", frFR = "Commandant Duffy", ptBR = "Comandante Duffy", ruRU = "Командир Даффи", koKR = "지휘관 더피", zhCN = "指挥官杜菲", zhTW = "指揮官達菲"},
+		zones = {2597},
+	},
 	[13323] = {
 		classification = "Elite",
 		level = "46 - 48",
 		names = {enUS = "Subterranean Diemetradon", deDE = "Unterirdisches Dimetrodon", esES = "Diemetradón subterráneo", esMX = "Diemetradón subterráneo", frFR = "Dimeurtrodon souterrain", ptBR = "Dimetrodonte Subterrâneo", ruRU = "Подземный деметродон", koKR = "지하 디메트로돈", zhCN = "地下双帆龙", zhTW = "地下雙帆龍"},
 		zones = {2100},
+	},
+	[13331] = {
+		faction = "Alliance",
+		level = "60",
+		names = {enUS = "Veteran Defender", deDE = "Verteidigerveteran", esES = "Defensor veterano", frFR = "Défenseur vétéran", ptBR = "Defensor Veterano", ruRU = "Бывалый защитник", koKR = "정예 수호병", zhCN = "精练的防御者", zhTW = "精練的防禦者"},
+		zones = {2597},
+	},
+	[13358] = {
+		faction = "Alliance",
+		level = "59 - 60",
+		names = {enUS = "Stormpike Bowman", deDE = "Stormpike-Bogenschütze", esES = "Arquero de Pico Tormenta", frFR = "Archer foudrepique", ptBR = "Arqueiro Lançatroz", ruRU = "Снайпер из клана Грозовой Вершины", koKR = "스톰파이크 궁병", zhCN = "联盟弓箭手", zhTW = "聯盟弓箭手"},
+		zones = {2597},
+	},
+	[13359] = {
+		faction = "Horde",
+		level = "59 - 60",
+		names = {enUS = "Frostwolf Bowman", deDE = "Bogenschütze der Frostwolf", esES = "Arquero Lobo Gélido", frFR = "Archer loup-de-givre", ptBR = "Arqueiro dos Lobo do Gelo", ruRU = "Снайпер из клана Северного Волка", koKR = "서리늑대 궁병", zhCN = "霜狼弓箭手", zhTW = "霜狼弓箭手"},
+		zones = {2597},
 	},
 	[13420] = {
 		faction = "Horde",
@@ -16578,8 +19024,21 @@ rm.npcDB = {
 	[13435] = {
 		faction = "Alliance",
 		level = "30",
-		names = {enUS = "Khole Jinglepocket", esES = "Khole Calderilla", ptBR = "Seyah \"Dindim\" Goubel", ruRU = "Деор Деньгозвон", koKR = "크홀 징글포켓", zhCN = "霍勒", zhTW = "霍勒"},
+		names = {enUS = "Khole Jinglepocket", esES = "Khole Calderilla", esMX = "Khole Calderilla", ptBR = "Seyah \"Dindim\" Goubel", ruRU = "Деор Деньгозвон", koKR = "크홀 징글포켓", zhCN = "霍勒", zhTW = "霍勒"},
 		zones = {1519},
+	},
+	[13447] = {
+		classification = "Elite",
+		faction = "Alliance",
+		level = "58 - 59",
+		names = {enUS = "Corporal Noreg Stormpike", esES = "Cabo Noreg Pico Tormenta", frFR = "Caporal Noreg Foudrepique", ptBR = "Cabo Noreg Lançatroz", ruRU = "Капрал Норг Грозовая Вершина", koKR = "하사관 노레그 스톰파이크", zhCN = "诺雷格·雷矛中尉", zhTW = "諾雷格·雷矛中尉"},
+		zones = {2597},
+	},
+	[13448] = {
+		faction = "Horde",
+		level = "56 - 57",
+		names = {enUS = "Sergeant Yazra Bloodsnarl", esES = "Sargento Yazra Gruñidosangriento", frFR = "Sergent Yazra Bloodsnarl", ptBR = "Sargento Yazra Rosnassangue", ruRU = "Сержант Язра Кровавый Рык", koKR = "하사관 야즈라 블러드스날", zhCN = "亚斯拉·血矛", zhTW = "亞斯拉·血矛"},
+		zones = {2597},
 	},
 	[13476] = {
 		faction = "Horde",
@@ -16590,7 +19049,7 @@ rm.npcDB = {
 	[13596] = {
 		classification = "Elite",
 		level = "50",
-		names = {enUS = "Rotgrip", deDE = "Faulschnapper", esES = "Escamapodrida", frFR = "Grippe-charogne", ptBR = "Putrigarra", ruRU = "Гнилопасть", koKR = "썩은아귀", zhCN = "洛特格里普", zhTW = "洛特格里普"},
+		names = {enUS = "Rotgrip", deDE = "Faulschnapper", esES = "Escamapodrida", esMX = "Escamapodrida", frFR = "Grippe-charogne", ptBR = "Putrigarra", ruRU = "Гнилопасть", koKR = "썩은아귀", zhCN = "洛特格里普", zhTW = "洛特格里普"},
 		zones = {2100},
 	},
 	[13599] = {
@@ -16601,17 +19060,30 @@ rm.npcDB = {
 	[13601] = {
 		classification = "Elite",
 		level = "50",
-		names = {enUS = "Tinkerer Gizlock", deDE = "Tüftler Gizlock", esES = "Manitas Gizlock", frFR = "Artisan Gizlock", ptBR = "Engenhoqueiro Bugitranca", ruRU = "Ремонтник Гизлок", koKR = "땜장이 기즐록", zhCN = "工匠吉兹洛克", zhTW = "工匠吉茲洛克"},
+		names = {enUS = "Tinkerer Gizlock", deDE = "Tüftler Gizlock", esES = "Manitas Gizlock", esMX = "Manitas Gizlock", frFR = "Artisan Gizlock", ptBR = "Engenhoqueiro Bugitranca", ruRU = "Ремонтник Гизлок", koKR = "땜장이 기즐록", zhCN = "工匠吉兹洛克", zhTW = "工匠吉茲洛克"},
 		zones = {2100},
 	},
 	[13696] = {
 		level = "46",
-		names = {enUS = "Noxxious Scion", deDE = "Noxxious-Spross", esES = "Vástago tóxico", frFR = "Engeance de Noxxious", ptBR = "Rebento Tóxxico", ruRU = "Ядовитая лоза", koKR = "녹시온의 후예", zhCN = "诺克赛恩幼体", zhTW = "諾克賽恩幼體"},
+		names = {enUS = "Noxxious Scion", deDE = "Noxxious-Spross", esES = "Vástago tóxico", esMX = "Sucesor tóxico", frFR = "Engeance de Noxxious", ptBR = "Rebento Tóxxico", ruRU = "Ядовитая лоза", koKR = "녹시온의 후예", zhCN = "诺克赛恩幼体", zhTW = "諾克賽恩幼體"},
 		zones = {2100},
+	},
+	[13718] = {
+		classification = "Elite",
+		level = "41",
+		names = {enUS = "The Nameless Prophet", deDE = "Der namenlose Prophet", esES = "El profeta sin nombre", esMX = "El profeta sin nombre", frFR = "Le Prophète sans nom", ptBR = "O Profeta Sem Nome", ruRU = "Безымянный пророк", koKR = "이름 없는 예언자", zhCN = "无名预言者", zhTW = "無名預言者"},
+		zones = {405},
+	},
+	[13797] = {
+		classification = "Elite",
+		faction = "Alliance",
+		level = "60 - 61",
+		names = {enUS = "Mountaineer Boombellow", deDE = "Gebirgsjäger Boombellow", esES = "Montaraz Bramibum", frFR = "Montagnard Boombellow", ptBR = "Montanhista Tony Troante", ruRU = "Горный пехотинец Гулкий Крик", koKR = "산악경비대 붐벨로", zhCN = "巡山人布比罗", zhTW = "巡山人布比羅"},
+		zones = {2597},
 	},
 	[13996] = {
 		classification = "Elite",
-		level = "59 - 60",
+		level = "60",
 		names = {enUS = "Blackwing Technician", deDE = "Techniker der Pechschwingen", esES = "Técnico Alanegra", frFR = "Technicien de l'Aile noire", ptBR = "Técnico Asa Negra", ruRU = "Техник Крыла Тьмы", koKR = "검은날개 기술병", zhCN = "黑翼技师", zhTW = "黑翼技師"},
 		zones = {2677},
 	},
@@ -16620,10 +19092,22 @@ rm.npcDB = {
 		names = {enUS = "Steeljaw Snapper", deDE = "Stahlkieferschnapper", esES = "Sacudidor Mandiacero", esMX = "Sacudidor Quijacero", frFR = "Mordeuse mâchoire d'acier", ptBR = "Tartalisca Maxilaço", ruRU = "Стальноклювый крепкохват", koKR = "강철 무쇠턱거북", zhCN = "钢腭钳嘴龟", zhTW = "鋼齶鉗嘴龜"},
 		zones = {440},
 	},
+	[14187] = {
+		faction = "Alliance",
+		level = "60",
+		names = {enUS = "Athramanis", ruRU = "Атраманис", koKR = "아스라마니스", zhCN = "亚斯拉玛尼斯", zhTW = "亞斯拉瑪尼斯"},
+		zones = {2597},
+	},
 	[14226] = {
 		classification = "Rare",
 		level = "40",
 		names = {enUS = "Kaskk", ruRU = "Каскк", koKR = "카스크", zhCN = "卡斯克", zhTW = "卡斯克"},
+		zones = {405},
+	},
+	[14229] = {
+		classification = "Rare",
+		level = "35",
+		names = {enUS = "Accursed Slitherblade", deDE = "Verfluchter der Zackenkämme", esES = "Deslizáfilo detestable", esMX = "Filozante detestable", frFR = "Ondulame maudit", ptBR = "Maledicente Lâmina Fugídia", ruRU = "Проклятый Скользящий Плавник", koKR = "저주 받은 뱀갈퀴일족 나가", zhCN = "可憎的滑刃纳迦", zhTW = "可憎的滑刃納迦"},
 		zones = {405},
 	},
 	[14267] = {
@@ -16638,6 +19122,12 @@ rm.npcDB = {
 		names = {enUS = "Lord Condar", frFR = "Seigneur Condar", ptBR = "Lorde Condar", ruRU = "Лорд Кондар", koKR = "독수리왕 콘다르", zhCN = "康达尔", zhTW = "康達爾"},
 		zones = {38},
 	},
+	[14272] = {
+		classification = "Rare",
+		level = "18",
+		names = {enUS = "Snarlflare", deDE = "Fletschzahn", esES = "Llamagruños", esMX = "Llamagruños", frFR = "Grondefuse", ptBR = "Rosnaflama", ruRU = "Огнемордик", koKR = "불꽃용", zhCN = "斯纳弗莱尔", zhTW = "斯納弗賴爾"},
+		zones = {44},
+	},
 	[14276] = {
 		classification = "Rare",
 		level = "30",
@@ -16650,16 +19140,58 @@ rm.npcDB = {
 		names = {enUS = "Ro'Bark", ptBR = "Do'Late", ruRU = "Ро'Барк", koKR = "로바크", zhCN = "洛巴尔克", zhTW = "洛巴爾克"},
 		zones = {267},
 	},
+	[14282] = {
+		faction = "Horde",
+		level = "53 - 54",
+		names = {enUS = "Frostwolf Bloodhound", deDE = "Bluthund der Frostwolf", esES = "Canisangre Lobo Gélido", frFR = "Limier loup-de-givre", ptBR = "Canissangue dos Lobo do Gelo", ruRU = "Гончий волк", koKR = "전투 서리늑대", zhCN = "霜狼血犬", zhTW = "霜狼血犬"},
+		zones = {2597},
+	},
+	[14308] = {
+		classification = "Elite",
+		level = "60",
+		names = {enUS = "Ferra", ptBR = "Fera", ruRU = "Ферра", koKR = "페라", zhCN = "费拉", zhTW = "費拉"},
+		zones = {2557},
+	},
 	[14321] = {
 		classification = "Elite",
-		level = "58 - 59",
+		level = "59",
 		names = {enUS = "Guard Fengus", deDE = "Wache Fengus", esES = "Guardia Fengus", esMX = "Guardia Fengus", frFR = "Garde Fengus", ptBR = "Guarda Fengus", ruRU = "Стражник Фенгус", koKR = "경비병 펜구스", zhCN = "卫兵芬古斯", zhTW = "衛兵芬古斯"},
+		zones = {2557},
+	},
+	[14322] = {
+		classification = "Elite",
+		level = "59",
+		names = {enUS = "Stomper Kreeg", deDE = "Stampfer Kreeg", esES = "Vapuleador Kreeg", esMX = "Vapuleador Kreeg", frFR = "Kreeg le Marteleur", ptBR = "Pisoteador Kreeg", ruRU = "Топотун Криг", koKR = "천둥발 크리그", zhCN = "践踏者克雷格", zhTW = "踐踏者克雷格"},
+		zones = {2557},
+	},
+	[14325] = {
+		classification = "Elite",
+		level = "61",
+		names = {enUS = "Captain Kromcrush", esES = "Capitán Kromcrush", esMX = "Capitán Kromcrush", frFR = "Capitaine Kromcrush", ptBR = "Capitão Kebrapaw", ruRU = "Капитан Давигром", koKR = "대장 크롬크러쉬", zhCN = "克罗卡斯", zhTW = "克羅卡斯"},
+		zones = {2557},
+	},
+	[14327] = {
+		classification = "Elite",
+		level = "57",
+		names = {enUS = "Lethtendris", ptBR = "Letendris", ruRU = "Лефтендрис", koKR = "레스텐드리스", zhCN = "蕾瑟塔蒂丝", zhTW = "蕾瑟塔蒂絲"},
+		zones = {2557},
+	},
+	[14349] = {
+		classification = "Elite",
+		level = "56",
+		names = {enUS = "Pimgib", ptBR = "Diabretão", ruRU = "Пимгиб", koKR = "핌기브", zhCN = "匹姆吉布", zhTW = "匹姆吉布"},
+		zones = {2557},
+	},
+	[14351] = {
+		classification = "Elite",
+		level = "58 - 59",
+		names = {enUS = "Gordok Bushwacker", deDE = "Einzelkämpfer der Gordok", esES = "Arbusloco Gordok", frFR = "Gordok Guet-apens", ptBR = "Batedor Gordok", ruRU = "Дубильщик из клана Гордок", koKR = "고르독일족 매복병", zhCN = "高多克·布斯瓦克", zhTW = "高多克·布斯瓦克"},
 		zones = {2557},
 	},
 	[14354] = {
 		classification = "Elite",
 		level = "57",
-		names = {enUS = "Pusillin", esES = "Pusillín", ruRU = "Пузиллин", koKR = "푸실린", zhCN = "普希林", zhTW = "普希林"},
+		names = {enUS = "Pusillin", esES = "Pusillín", esMX = "Pusillín", ruRU = "Пузиллин", koKR = "푸실린", zhCN = "普希林", zhTW = "普希林"},
 		zones = {2557},
 	},
 	[14371] = {
@@ -16668,11 +19200,48 @@ rm.npcDB = {
 		names = {enUS = "Shen'dralar Provisioner", deDE = "Versorger der Shen'dralar", esES = "Proveedor Shen'dralar", frFR = "Approvisionneur Shen'dralar", ptBR = "Fornecedor Shen'dralar", ruRU = "Шен'драларский поставщик", koKR = "셴드랄라 배급원", zhCN = "辛德拉圣职者", zhTW = "辛德拉聖職者"},
 		zones = {2557},
 	},
+	[14392] = {
+		classification = "Elite",
+		faction = "Horde",
+		level = "60",
+		names = {enUS = "Overlord Runthak", deDE = "Oberanführer Runthak", esES = "Señor Supremo Runthak", esMX = "Señor supremo Runthak", frFR = "Seigneur Runthak", ptBR = "Lorde Supremo Runthak", ruRU = "Властитель Рунтак", koKR = "대군주 룬탁", zhCN = "伦萨克", zhTW = "倫薩克"},
+		zones = {1637},
+	},
+	[14394] = {
+		classification = "Elite",
+		faction = "Alliance",
+		level = "60",
+		names = {enUS = "Major Mattingly", esES = "Mayor Mattingly", esMX = "Mayor Mattingly", ptBR = "Major Valadão", ruRU = "Майор Маттингли", koKR = "상사 매팅글리", zhCN = "玛丁雷少校", zhTW = "瑪丁雷少校"},
+		zones = {1519, 12},
+	},
+	[14398] = {
+		classification = "Elite",
+		level = "58 - 59",
+		names = {enUS = "Eldreth Darter", deDE = "Grimmlingflitzer der Eldreth", esES = "Dardo Eldreth", frFR = "Fléchetteuse Eldreth", ptBR = "Dardejador Eldretiano", ruRU = "Элдретарский хамелеон", koKR = "엘드레스 화살요정용", zhCN = "艾德雷斯精龙", zhTW = "艾德雷斯精龍"},
+		zones = {2557},
+	},
+	[14399] = {
+		classification = "Elite",
+		level = "59 - 60",
+		names = {enUS = "Arcane Torrent", deDE = "Arkaner Strom", esES = "Torrente Arcano", frFR = "Torrent arcanique", ptBR = "Torrente Arcana", ruRU = "Волшебный поток", koKR = "비전의 격류", zhCN = "奥术洪流", zhTW = "祕法洪流"},
+		zones = {2557},
+	},
+	[14400] = {
+		level = "59 - 60",
+		names = {enUS = "Arcane Feedback", deDE = "Arkane Rückkopplung", esES = "Reactivo Arcano", frFR = "Réaction arcanique", ptBR = "Fluxo Arcano", ruRU = "Волшебное искажение", koKR = "비전의 역류", zhCN = "奥术回馈者", zhTW = "祕法回饋者"},
+		zones = {2557},
+	},
 	[14401] = {
 		classification = "Elite",
 		level = "60",
 		names = {enUS = "Master Elemental Shaper Krixix", deDE = "Meisterelementarformer Krixix", esES = "Maestro de los elementos Formacio Krixix", frFR = "Maître élémentaire Krixix le Sculpteur", ptBR = "Mestre Moldador Elemental Krixix", ruRU = "Ваятель стихий Криксикс", koKR = "수석 원소구현술사 크릭시스", zhCN = "大元素师克里希克", zhTW = "大元素師克里希克"},
 		zones = {2677},
+	},
+	[14425] = {
+		classification = "Rare",
+		level = "24",
+		names = {enUS = "Gnawbone", deDE = "Knochennager", esES = "Osañicol", esMX = "Roehuesos", frFR = "Ronge-les-os", ptBR = "Roedosso", ruRU = "Костоглод", koKR = "뼈갈이", zhCN = "纳博恩", zhTW = "納博恩"},
+		zones = {11},
 	},
 	[14428] = {
 		classification = "Rare",
@@ -16686,17 +19255,64 @@ rm.npcDB = {
 		names = {enUS = "Grimmaw", deDE = "Grimmtatze", esES = "Faucenestra", esMX = "Faucenestra", ptBR = "Bocarranca", ruRU = "Зловещая Утроба", koKR = "검은아귀", zhCN = "格雷莫尔", zhTW = "格雷莫爾"},
 		zones = {141},
 	},
+	[14445] = {
+		classification = "Rare Elite",
+		level = "45",
+		names = {enUS = "Lord Captain Wyrmak", esES = "Lord Capitán Wyrmak", esMX = "Lord capitán Wyrmak", frFR = "Seigneur-capitaine Wyrmak", ptBR = "Lorde Capitão Serpeac", ruRU = "Лорд-капитан Змеюк", koKR = "대군주 웜막", zhCN = "维尔玛克将军", zhTW = "維爾瑪克將軍"},
+		zones = {8},
+	},
+	[14448] = {
+		classification = "Rare",
+		level = "42",
+		names = {enUS = "Molt Thorn", deDE = "Moosbart", esES = "Fundespino", esMX = "Fundespino", frFR = "Rougeronce", ptBR = "Brotacardos", ruRU = "Облезлый Шип", koKR = "허물가시", zhCN = "摩塔索恩", zhTW = "摩塔索恩"},
+		zones = {8},
+	},
+	[14454] = {
+		classification = "Rare Elite",
+		level = "60",
+		names = {enUS = "The Windreaver", deDE = "Der Windhäscher", esES = "El Atracavientos", frFR = "Le Déchirevent", ptBR = "O Teceventos", ruRU = "Ветробой", koKR = "칼날바람", zhCN = "烈风掠夺者", zhTW = "烈風掠奪者"},
+		zones = {1377},
+	},
 	[14457] = {
 		classification = "Rare Elite",
 		level = "60",
 		names = {enUS = "Princess Tempestria", deDE = "Prinzessin Tempestria", esES = "Princesa Tempestria", frFR = "Princesse Tempestria", ptBR = "Princesa Tempestria", ruRU = "Принцесса Бурилла", koKR = "공주 템페스트리아", zhCN = "泰比斯蒂亚公主", zhTW = "泰比斯蒂亞公主"},
 		zones = {618},
 	},
+	[14488] = {
+		classification = "Rare",
+		level = "38",
+		names = {enUS = "Roloch", ruRU = "Ролох", koKR = "로로취", zhCN = "罗洛克", zhTW = "羅洛克"},
+		zones = {33},
+	},
+	[14506] = {
+		classification = "Elite",
+		level = "62",
+		names = {enUS = "Lord Hel'nurath", frFR = "Seigneur Hel'nurath", ptBR = "Lorde Hel'nurath", ruRU = "Лорд Хел'нурат", koKR = "군주 헬누라스", zhCN = "赫尔努拉斯", zhTW = "赫爾努拉斯"},
+		zones = {2557},
+	},
+	[14516] = {
+		classification = "Elite",
+		level = "62",
+		names = {enUS = "Death Knight Darkreaver", deDE = "Todesritter Schattensichel", esES = "Caballero de la Muerte Atracoscuro", esMX = "Caballero de la Muerte Atracoscuro", frFR = "Chevalier de la mort Ravassombre", ptBR = "Cavaleiro da Morte Noctilatrus", ruRU = "Рыцарь смерти Темный Терзатель", koKR = "죽음의 기사 다크리버", zhCN = "死亡骑士达克雷尔", zhTW = "死亡騎士達克雷爾"},
+		zones = {2057},
+	},
+	[14518] = {
+		classification = "Elite",
+		level = "60",
+		names = {enUS = "Aspect of Banality", deDE = "Aspekt der Banalität", esES = "Aspecto de banalidad", frFR = "Aspect de banalité", ptBR = "Aspecto da Banalidade", ruRU = "Творение пошлости", koKR = "진부의 위상", zhCN = "陈腐之貌", zhTW = "陳腐之貌"},
+		zones = {2057},
+	},
 	[14532] = {
 		classification = "Elite",
-		level = "55 - 60",
+		level = "60",
 		names = {enUS = "Razzashi Venombrood", deDE = "Razzashigiftbrut", esES = "Venenoso Razzashi", frFR = "Fils du venin Razzashi", ptBR = "Veneracnídea Razzashi", ruRU = "Ядокус Раззаши", koKR = "래즈자쉬 독거미", zhCN = "拉扎什毒血蜘蛛", zhTW = "拉札希毒液蜘蛛"},
 		zones = {1977},
+	},
+	[14564] = {
+		level = "59 - 60",
+		names = {enUS = "Terrordale Spirit", deDE = "Schreckenstalgeist", esES = "Espíritu del Valle del Terror", frFR = "Esprit de Val-Terreur", ptBR = "Espírito da Várzea do Medo", ruRU = "Дух долины Ужаса", koKR = "테러데일 영혼", zhCN = "恐惧谷的灵魂", zhTW = "恐懼谷的靈魂"},
+		zones = {139},
 	},
 	[14567] = {
 		faction = "Horde",
@@ -16706,7 +19322,12 @@ rm.npcDB = {
 	},
 	[14637] = {
 		level = "40",
-		names = {enUS = "Zorbin Fandazzle", esES = "Zorbin Hipnoviento", ptBR = "Zorbin Cegasvista", ruRU = "Зорбин Дребезгун", koKR = "조브린 팬대즐", zhCN = "索尔宾·范达瑟", zhTW = "索爾賓·范達瑟"},
+		names = {enUS = "Zorbin Fandazzle", esES = "Zorbin Ventipnotizador", ptBR = "Zorbin Cegasvista", ruRU = "Зорбин Дребезгун", koKR = "조브린 팬대즐", zhCN = "索尔宾·范达瑟", zhTW = "索爾賓·范達瑟"},
+		zones = {357},
+	},
+	[14661] = {
+		level = "47",
+		names = {enUS = "Stinglasher", deDE = "Zornstachel", esES = "Aguijolatigador", frFR = "Fouet-cuisant", ptBR = "Cravaçoite", ruRU = "Жалохвост", koKR = "채찍쐐기", zhCN = "毒刺鞭笞者", zhTW = "毒刺鞭笞者"},
 		zones = {357},
 	},
 	[14738] = {
@@ -16734,7 +19355,7 @@ rm.npcDB = {
 	},
 	[14750] = {
 		classification = "Elite",
-		level = "60 - 61",
+		level = "61",
 		names = {enUS = "Gurubashi Bat Rider", deDE = "Blutsucherreiter", esES = "Jinete de muerciélagos Gurubashi", frFR = "Chevaucheur de sanguinaire", ptBR = "Cavalga-morcego Gurubashi", ruRU = "Летучий всадник Гурубаши", koKR = "구루바시부족 박쥐기수", zhCN = "觅血者前锋", zhTW = "古拉巴什乘蝠者"},
 		zones = {1977},
 	},
@@ -16746,18 +19367,25 @@ rm.npcDB = {
 	},
 	[14825] = {
 		classification = "Elite",
-		level = "56 - 60",
+		level = "60",
 		names = {enUS = "Withered Mistress", deDE = "Herrin des Siechens", esES = "Maestra marchita", frFR = "Maîtresse desséchée", ptBR = "Dama Seca", ruRU = "Иссохшая Наложница", koKR = "부패한 무희", zhCN = "衰老的侍女", zhTW = "衰老的侍女"},
 		zones = {1977},
 	},
 	[14828] = {
+		faction = "Horde",
 		level = "25",
 		names = {enUS = "Gelvas Grimegate", esES = "Gelvas Roñas", esMX = "Gelvas Roñoso", ptBR = "Gelvas Portassuja", ruRU = "Гелвас Углешлюз", koKR = "겔바스 그림게이트", zhCN = "吉瓦斯·格里加特", zhTW = "吉瓦斯·葛萊蓋特"},
 		zones = {12, 215},
 	},
+	[14861] = {
+		classification = "Elite",
+		level = "61",
+		names = {enUS = "Blood Steward of Kirtonos", deDE = "Blutdiener von Kirtonos", esES = "Ayudante de sangre de Kirtonos", esMX = "Administradora de sangre de Kirtonos", frFR = "Régisseuse sanglante de Kirtonos", ptBR = "Governanta Sangrenta de Kirtonos", ruRU = "Кровавая прислужница Киртоноса", koKR = "키르토노스의 혈지기", zhCN = "基尔图诺斯的卫士", zhTW = "基爾圖諾斯的衛士"},
+		zones = {2057},
+	},
 	[14880] = {
 		classification = "Elite",
-		level = "51 - 58",
+		level = "56 - 58",
 		names = {enUS = "Razzashi Skitterer", deDE = "Razzashihuscher", esES = "Arácnida Razzashi", frFR = "Glisseuse Razzashi", ptBR = "Aracnídea Razzashi", ruRU = "Паук-быстроног Раззаши", koKR = "래즈자쉬 흡혈거미", zhCN = "拉扎什诱捕者", zhTW = "拉札希誘捕者"},
 		zones = {1977},
 	},
@@ -16832,6 +19460,7 @@ rm.npcDB = {
 		zones = {1377},
 	},
 	[15179] = {
+		faction = "Horde",
 		level = "58",
 		names = {enUS = "Mishta", ruRU = "Мишта", koKR = "미쉬타", zhCN = "米什塔", zhTW = "米希塔"},
 		zones = {1377},
@@ -16841,6 +19470,28 @@ rm.npcDB = {
 		level = "60",
 		names = {enUS = "Cenarion Hold Infantry", deDE = "Soldat der Burg Cenarius", esES = "Infantería del Fuerte Cenarion", esMX = "Infantería del Fuerte Cenarion", frFR = "Infanterie du Fort cénarien", ptBR = "Infantaria do Forte Cenariano", ruRU = "Пехотинец из крепости Кенария", koKR = "세나리온 요새 보초병", zhCN = "塞纳里奥要塞步兵", zhTW = "塞納里奧城堡步兵"},
 		zones = {1377},
+	},
+	[15201] = {
+		level = "60",
+		names = {enUS = "Twilight Flamereaver", deDE = "Flammenhäscher der Twilight", esES = "Flamatracador Crepuscular", esMX = "Flamatracador Crepuscular", frFR = "Flamme ravageuse du crépuscule", ptBR = "Latroflamas do Crepúsculo", ruRU = "Пламехват из культа Сумеречного Молота", koKR = "황혼의 화염약탈자", zhCN = "暮光烈焰掠夺者", zhTW = "暮光烈焰掠奪者"},
+		zones = {1377},
+	},
+	[15209] = {
+		classification = "Elite",
+		level = "60",
+		names = {enUS = "Crimson Templar", deDE = "Purpurroter Templer", esES = "Templario Carmesí", esMX = "Templario Carmesí", frFR = "Templier cramoisi", ptBR = "Templário Carmesim", ruRU = "Багровый храмовник", koKR = "진홍 기사단", zhCN = "赤红圣殿骑士", zhTW = "赤紅聖殿騎士"},
+		zones = {1377},
+	},
+	[15213] = {
+		level = "60 - 61",
+		names = {enUS = "Twilight Overlord", deDE = "Oberanführer der Twilight", esES = "Señor Supremo Crepuscular", esMX = "Señor supremo Crepuscular", frFR = "Suzerain du crépuscule", ptBR = "Suserano do Crepúsculo", ruRU = "Властитель культа Сумеречного Молота", koKR = "황혼의 대군주", zhCN = "暮光霸主", zhTW = "暮光霸主"},
+		zones = {1377},
+	},
+	[15229] = {
+		classification = "Elite",
+		level = "61",
+		names = {enUS = "Vekniss Soldier", deDE = "Soldat der Vekniss", esES = "Soldado Vekniss", frFR = "Soldat vekniss", ptBR = "Soldado Vekniss", ruRU = "Векнисский солдат", koKR = "병정 베크니스", zhCN = "维克尼士兵", zhTW = "維克尼斯士兵"},
+		zones = {3428},
 	},
 	[15230] = {
 		classification = "Elite",
@@ -16856,19 +19507,19 @@ rm.npcDB = {
 	},
 	[15235] = {
 		classification = "Elite",
-		level = "61 - 62",
+		level = "62",
 		names = {enUS = "Vekniss Stinger", deDE = "Peitscher der Vekniss", esES = "Aguijonero Vekniss", frFR = "Flagellant vekniss", ptBR = "Aguilhante Vekniss", ruRU = "Векнисский острожал", koKR = "쐐기 베크니스", zhCN = "维克尼鞭笞者", zhTW = "維克尼斯鞭笞者"},
 		zones = {3428},
 	},
 	[15236] = {
 		classification = "Elite",
-		level = "59 - 60",
+		level = "60",
 		names = {enUS = "Vekniss Wasp", deDE = "Wespe der Vekniss", esES = "Avispa Vekniss", frFR = "Guêpe vekniss", ptBR = "Vespa Vekniss", ruRU = "Векнисская оса", koKR = "독침 베크니스", zhCN = "维克尼黄蜂", zhTW = "維克尼斯黃蜂"},
 		zones = {3428},
 	},
 	[15240] = {
 		classification = "Elite",
-		level = "61 - 62",
+		level = "62",
 		names = {enUS = "Vekniss Hive Crawler", deDE = "Schwarmkriecher der Vekniss", esES = "Reptador de la colmena Vekniss", frFR = "Rampant de la ruche vekniss", ptBR = "Rastejante de Colmeia Vekniss", ruRU = "Векнисский ядохвост", koKR = "집게발 베크니스", zhCN = "维克尼爬行者", zhTW = "維克尼斯爬行者"},
 		zones = {3428},
 	},
@@ -16902,9 +19553,15 @@ rm.npcDB = {
 		names = {enUS = "Qiraji Champion", deDE = "Champion der Qiraji", esES = "Campeón Qiraji", frFR = "Champion qiraji", ptBR = "Campeão Qiraji", ruRU = "Кирайский воитель", koKR = "퀴라지 용사", zhCN = "其拉勇士", zhTW = "其拉勇士"},
 		zones = {3428},
 	},
+	[15262] = {
+		classification = "Elite",
+		level = "60",
+		names = {enUS = "Obsidian Eradicator", deDE = "Obsidianvernichter", esES = "Erradicador Obsidiano", frFR = "Eradicateur d'obsidienne", ptBR = "Erradicador Obsidiano", ruRU = "Обсидиановый искоренитель", koKR = "흑요석 파멸자", zhCN = "黑曜石清除者", zhTW = "黑曜石根除者"},
+		zones = {3428},
+	},
 	[15264] = {
 		classification = "Elite",
-		level = "60 - 61",
+		level = "61",
 		names = {enUS = "Anubisath Sentinel", deDE = "Wächter des Anubisath", esES = "Centinela Anubisath", frFR = "Sentinelle Anubisath", ptBR = "Sentinela Anubisath", ruRU = "Анубисат-часовой", koKR = "아누비사스 파수병", zhCN = "阿努比萨斯哨兵", zhTW = "阿努比薩斯哨兵"},
 		zones = {3428},
 	},
@@ -16913,6 +19570,11 @@ rm.npcDB = {
 		level = "62",
 		names = {enUS = "Anubisath Defender", deDE = "Verteidiger des Anubisath", esES = "Defensor Anubisath", frFR = "Défenseur Anubisath", ptBR = "Defensor Anubisath", ruRU = "Анубисат-защитник", koKR = "아누비사스 문지기", zhCN = "阿努比萨斯防御者", zhTW = "阿努比薩斯防禦者"},
 		zones = {3428},
+	},
+	[15293] = {
+		level = "60",
+		names = {enUS = "Aendel Windspear", esES = "Aendel Lanzavento", esMX = "Aendel Lanzavento", ptBR = "Aendel Lancéola", ruRU = "Эндель Копье Ветра", koKR = "앤델 윈드스피어", zhCN = "安迪尔·风矛", zhTW = "安迪爾·風矛"},
+		zones = {1377},
 	},
 	[15311] = {
 		classification = "Elite",
@@ -16925,6 +19587,18 @@ rm.npcDB = {
 		level = "61",
 		names = {enUS = "Obsidian Nullifier", deDE = "Obsidianauslöscher", esES = "Nulificador Obsidiano", frFR = "Annulateur d'obsidienne", ptBR = "Nulificador Obsidiano", ruRU = "Обсидиановый губитель", koKR = "흑요석 종결자", zhCN = "黑曜石终结者", zhTW = "黑曜石淨化者"},
 		zones = {3428},
+	},
+	[15318] = {
+		classification = "Elite",
+		level = "60",
+		names = {enUS = "Hive'Zara Drone", deDE = "Drohne des Zaraschwarms", esES = "Zángano Colmen'Zara", esMX = "Zángano Colmen'Zara", frFR = "Bourdon de la Ruche'Zara", ptBR = "Zangão Colme'Zara", ruRU = "Трутень из улья Зара", koKR = "일꾼 하이브자라", zhCN = "佐拉雄蜂", zhTW = "札拉雄蜂"},
+		zones = {3429},
+	},
+	[15319] = {
+		classification = "Elite",
+		level = "60",
+		names = {enUS = "Hive'Zara Collector", deDE = "Sammler des Zaraschwarms", esES = "Coleccionista Colmen'Zara", esMX = "Coleccionista Colmen'Zara", frFR = "Collecteur de la Ruche'Zara", ptBR = "Recolhedor Colme'Zara", ruRU = "Сборщик из улья Зара", koKR = "채집꾼 하이브자라", zhCN = "佐拉采集者", zhTW = "札拉採集者"},
+		zones = {3429},
 	},
 	[15320] = {
 		classification = "Elite",
@@ -16940,13 +19614,13 @@ rm.npcDB = {
 	},
 	[15324] = {
 		classification = "Elite",
-		level = "60 - 61",
+		level = "61",
 		names = {enUS = "Qiraji Gladiator", deDE = "Gladiator der Qiraji", esES = "Gladiador qiraji", esMX = "Gladiador qiraji", frFR = "Gladiateur qiraji", ptBR = "Gladiador Qiraji", ruRU = "Киражский гладиатор", koKR = "퀴라지 투사", zhCN = "其拉角斗士", zhTW = "其拉角鬥士"},
 		zones = {3429},
 	},
 	[15325] = {
 		classification = "Elite",
-		level = "60 - 61",
+		level = "61",
 		names = {enUS = "Hive'Zara Wasp", deDE = "Wespe des Zaraschwarms", esES = "Avispa Colmen'Zara", esMX = "Avispa Colmen'Zara", frFR = "Guêpe de la Ruche'Zara", ptBR = "Vespa Colme'Zara", ruRU = "Оса из улья Зара", koKR = "독침 하이브자라", zhCN = "佐拉黄蜂", zhTW = "札拉異種蠍"},
 		zones = {3429},
 	},
@@ -16975,7 +19649,7 @@ rm.npcDB = {
 	},
 	[15343] = {
 		classification = "Elite",
-		level = "60 - 61",
+		level = "61",
 		names = {enUS = "Qiraji Swarmguard", deDE = "Schwarmwache der Qiraji", esES = "Guardaenjambre qiraji", esMX = "Guardaenjambre qiraji", frFR = "Garde-essaim qiraji", ptBR = "Zanguarda Qiraji", ruRU = "Страж роя-кираж", koKR = "퀴라지 감시병", zhCN = "其拉虫群卫士", zhTW = "其拉蟲群衛士"},
 		zones = {3429},
 	},
@@ -16983,6 +19657,12 @@ rm.npcDB = {
 		classification = "Elite",
 		level = "62",
 		names = {enUS = "Anubisath Guardian", deDE = "Beschützer des Anubisath", esES = "Guardián Anubisath", esMX = "Guardián Anubisath", frFR = "Gardien Anubisath", ptBR = "Guardião Anubisath", ruRU = "Анубисат-страж", koKR = "아누비사스 감시자", zhCN = "阿努比萨斯守卫者", zhTW = "阿努比薩斯守衛者"},
+		zones = {3429},
+	},
+	[15386] = {
+		classification = "Elite",
+		level = "63",
+		names = {enUS = "Major Yeggeth", esES = "Mayor Yeggeth", esMX = "Mayor Yeggeth", ruRU = "Майор Йеггет", koKR = "부사령관 예게스", zhCN = "耶吉斯少校", zhTW = "葉吉斯少校"},
 		zones = {3429},
 	},
 	[15388] = {
@@ -16998,6 +19678,7 @@ rm.npcDB = {
 		zones = {3429},
 	},
 	[15419] = {
+		faction = "Alliance",
 		level = "54",
 		names = {enUS = "Kania", ruRU = "Кания", koKR = "케니아", zhCN = "卡妮亚", zhTW = "卡妮亞"},
 		zones = {1377},
@@ -17005,7 +19686,7 @@ rm.npcDB = {
 	[15449] = {
 		classification = "Elite",
 		level = "60",
-		names = {enUS = "Hive'Zora Abomination", deDE = "Monstrosität des Zoraschwarms", esES = "Abominación de Colmen'Zora", frFR = "Abomination de la Ruche'Zora", ptBR = "Abominação da Colme'Zora", ruRU = "Поганище из улья Зора", koKR = "하이브조라 증오의 쐐기", zhCN = "佐拉混合兽", zhTW = "佐拉混合獸"},
+		names = {enUS = "Hive'Zora Abomination", deDE = "Monstrosität des Zoraschwarms", esES = "Abominación Colmen'Zora", frFR = "Abomination de la Ruche'Zora", ptBR = "Abominação da Colme'Zora", ruRU = "Поганище из улья Зора", koKR = "하이브조라 증오의 쐐기", zhCN = "佐拉混合兽", zhTW = "佐拉混合獸"},
 		zones = {1377},
 	},
 	[15461] = {
@@ -17023,8 +19704,14 @@ rm.npcDB = {
 	[15471] = {
 		classification = "Elite",
 		level = "61",
-		names = {enUS = "Lieutenant General Andorov", deDE = "Generallieutenant Andorov", esES = "Teniente general Andorov", esMX = "Teniente general Andorov", frFR = "Général de division Andorov", ptBR = "Tenente-general Andorov", ruRU = "Генерал-лейтенант Андоров", koKR = "사령관 안도로브", zhCN = "安多洛夫中将", zhTW = "安多洛夫中將"},
+		names = {enUS = "Lieutenant General Andorov", deDE = "Generallieutenant Andorov", esES = "Teniente General Andorov", esMX = "Teniente general Andorov", frFR = "Général de division Andorov", ptBR = "Tenente-general Andorov", ruRU = "Генерал-лейтенант Андоров", koKR = "사령관 안도로브", zhCN = "安多洛夫中将", zhTW = "安多洛夫中將"},
 		zones = {3429},
+	},
+	[15591] = {
+		classification = "Elite",
+		level = "60 - 61",
+		names = {enUS = "Minion of Weavil", deDE = "Diener von Weavil", esES = "Esbirro de Weavil", frFR = "Séide de Weavil", ptBR = "Lacaio do Ívio", ruRU = "Прислужник Жла", koKR = "위빌의 부하", zhCN = "维维尔的爪牙", zhTW = "維維爾的爪牙"},
+		zones = {15},
 	},
 	[15909] = {
 		level = "60",
@@ -17039,8 +19726,20 @@ rm.npcDB = {
 	},
 	[15975] = {
 		classification = "Elite",
-		level = "60 - 61",
+		level = "61",
 		names = {enUS = "Carrion Spinner", deDE = "Aasspinner", esES = "Engranasto carroñero", frFR = "Tisse-charogne", ptBR = "Tecelã Putrífaga", ruRU = "Ткач-падальщик", koKR = "청소부 그물거미", zhCN = "腐肉织网者", zhTW = "腐屍紡織者"},
+		zones = {3456},
+	},
+	[15976] = {
+		classification = "Elite",
+		level = "61",
+		names = {enUS = "Venom Stalker", deDE = "Giftpirscher", esES = "Acechadora venenoso", frFR = "Traque-venin", ptBR = "Espreitadora Peçonhenta", ruRU = "Ядовитый паук-скакун", koKR = "맹독 늑대거미", zhCN = "毒性捕猎者", zhTW = "毒液捕獵者"},
+		zones = {3456},
+	},
+	[15979] = {
+		classification = "Elite",
+		level = "61",
+		names = {enUS = "Tomb Horror", deDE = "Grabschrecken", esES = "Horror de las tumbas", frFR = "Horreur des tombes", ptBR = "Horror da Tumba", ruRU = "Могильный ужас", koKR = "공포의 무덤마귀", zhCN = "墓穴恐惧蛛魔", zhTW = "墓碑之恐"},
 		zones = {3456},
 	},
 	[15980] = {
@@ -17052,18 +19751,24 @@ rm.npcDB = {
 	[15981] = {
 		classification = "Elite",
 		level = "61",
-		names = {enUS = "Naxxramas Acolyte", deDE = "Akolyt von Naxxramas", esES = "Acólito de Naxxramas", frFR = "Acolyte de Naxxramas", ptBR = "Acólito de Naxxramas", ruRU = "Послушник из Наксрамаса", koKR = "낙스라마스 수행사제", zhCN = "纳克萨玛斯侍僧", zhTW = "納克薩瑪斯侍僧"},
+		names = {enUS = "Naxxramas Acolyte", deDE = "Akolyth von Naxxramas", esES = "Acólito de Naxxramas", frFR = "Acolyte de Naxxramas", ptBR = "Acólito de Naxxramas", ruRU = "Послушник из Наксрамаса", koKR = "낙스라마스 수행사제", zhCN = "纳克萨玛斯侍僧", zhTW = "納克薩瑪斯侍僧"},
 		zones = {3456},
 	},
 	[16017] = {
 		classification = "Elite",
-		level = "60 - 61",
+		level = "61",
 		names = {enUS = "Patchwork Golem", deDE = "Zusammengeflickter Golem", esES = "Gólem retacero", frFR = "Golem recousu", ptBR = "Golem de Retalhos", ruRU = "Лоскутный голем", koKR = "기워 붙인 누더기골렘", zhCN = "缝补傀儡", zhTW = "縫補傀儡"},
+		zones = {3456},
+	},
+	[16018] = {
+		classification = "Elite",
+		level = "61",
+		names = {enUS = "Bile Retcher", deDE = "Gallwürger", esES = "Arcadano bílico", frFR = "Vomisseur de bile", ptBR = "Vomita-bile", ruRU = "Желчерыг", koKR = "부패의 역병골렘", zhCN = "胆汁呕吐者", zhTW = "膽汁反胃者"},
 		zones = {3456},
 	},
 	[16020] = {
 		classification = "Elite",
-		level = "60 - 61",
+		level = "61",
 		names = {enUS = "Mad Scientist", deDE = "Verrückter Wissenschaftler", esES = "Científico loco", frFR = "Savant fou", ptBR = "Cientista Louco", ruRU = "Безумный ученый", koKR = "미치광이 과학자", zhCN = "疯狂的科学家", zhTW = "發狂的科學家"},
 		zones = {3456},
 	},
@@ -17073,6 +19778,36 @@ rm.npcDB = {
 		names = {enUS = "Surgical Assistant", deDE = "Chirurgenassistent", esES = "Auxiliar quirúrgico", frFR = "Assistant en chirurgie", ptBR = "Assistente Cirúrgico", ruRU = "Ассистент хируга", koKR = "외과 조수", zhCN = "外科助手", zhTW = "外科助手"},
 		zones = {3456},
 	},
+	[16025] = {
+		classification = "Elite",
+		level = "63",
+		names = {enUS = "Stitched Spewer", deDE = "Narbenspeier", esES = "Vomitón cosido", frFR = "Cracheur raccomodé", ruRU = "Лоскутный изрыгатель", koKR = "기워 붙인 독액괴물", zhCN = "缝合呕吐者", zhTW = "縫合噴吐者"},
+		zones = {3456},
+	},
+	[16042] = {
+		classification = "Boss",
+		level = "??",
+		names = {enUS = "Lord Valthalak", frFR = "Seigneur Valthalak", ptBR = "Lorde Valthalak", ruRU = "Лорд Вальтхалак", koKR = "군주 발타라크", zhCN = "瓦塔拉克公爵", zhTW = "瓦薩拉克"},
+		zones = {1583},
+	},
+	[16067] = {
+		classification = "Elite",
+		level = "61",
+		names = {enUS = "Skeletal Steed", deDE = "Skelettross", esES = "Corcel esquelético", frFR = "Palefroi squelettique", ruRU = "Скакун-скелет", koKR = "해골 전투마", zhCN = "骸骨战马", zhTW = "骷髏駿馬"},
+		zones = {3456},
+	},
+	[16072] = {
+		classification = "Elite",
+		level = "62",
+		names = {enUS = "Tidelord Rrurgaz", deDE = "Gezeitenlord Rrurgaz", esES = "Señor de las Mareas Rrurgaz", esMX = "Señor de las Mareas Rrurgaz", frFR = "Seigneur-marées Rrurgaz", ptBR = "Senhor das Marés Rrurgaz", ruRU = "Повелитель приливов Ррургаз", koKR = "바다군주 르룰가즈", zhCN = "海潮之王鲁尔加斯", zhTW = "潮王·魯爾加茲"},
+		zones = {15},
+	},
+	[16080] = {
+		classification = "Elite",
+		level = "60",
+		names = {enUS = "Mor Grayhoof", esES = "Mor Ruciapezuña", esMX = "Mor Pezuña Gris", ptBR = "Mor Casco Gris", ruRU = "Мор Серое Копыто", koKR = "모르 그레이후프", zhCN = "莫尔·灰蹄", zhTW = "莫爾·灰蹄"},
+		zones = {1583},
+	},
 	[16135] = {
 		classification = "Elite",
 		level = "60",
@@ -17081,8 +19816,44 @@ rm.npcDB = {
 	},
 	[16145] = {
 		classification = "Elite",
-		level = "60 - 61",
+		level = "61",
 		names = {enUS = "Deathknight Captain", deDE = "Captain der Todesritter", esES = "Capitán Caballero de la Muerte", frFR = "Capitaine des chevaliers de la mort", ruRU = "Капитан рыцарей смерти", koKR = "죽음의 기사단 대장", zhCN = "死亡骑士队长", zhTW = "死亡騎士隊長"},
+		zones = {3456},
+	},
+	[16154] = {
+		classification = "Elite",
+		level = "61",
+		names = {enUS = "Risen Deathknight", deDE = "Auferstandener Todesritter", esES = "Caballero de la Muerte resucitado", frFR = "Chevalier de la mort ressuscité", ruRU = "Восставший рыцарь смерти", koKR = "부활한 죽음의 기사", zhCN = "复活的死亡骑士", zhTW = "復生的死亡騎士"},
+		zones = {3456},
+	},
+	[16163] = {
+		classification = "Elite",
+		level = "61",
+		names = {enUS = "Deathknight Cavalier", deDE = "Chevalier der Todesritter", esES = "Hidalgo Caballero de la Muerte", frFR = "Cavalier de la mort", ruRU = "Рыцарь смерти - кавалерист", koKR = "죽음의 기사단 기병", zhCN = "死亡骑兵", zhTW = "死亡騎士騎兵"},
+		zones = {3456},
+	},
+	[16165] = {
+		classification = "Elite",
+		level = "61",
+		names = {enUS = "Necro Knight", deDE = "Nekroritter", esES = "Caballero Necro", frFR = "Nécrochevalier", ptBR = "Necro-cavaleiro", ruRU = "Некрорыцарь", koKR = "해골 기사", zhCN = "死灵骑士", zhTW = "闇騎騎士"},
+		zones = {3456},
+	},
+	[16167] = {
+		classification = "Elite",
+		level = "61",
+		names = {enUS = "Bony Construct", deDE = "Knochiges Konstrukt", esES = "Bony Constructo", frFR = "Assemblage osseux", ptBR = "Constructo Ossudo", ruRU = "Костлявое создание", koKR = "기괴한 해골 피조물", zhCN = "白骨构造体", zhTW = "骸骨組合者"},
+		zones = {3456},
+	},
+	[16168] = {
+		classification = "Elite",
+		level = "61",
+		names = {enUS = "Stoneskin Gargoyle", deDE = "Steinhautgargoyle", esES = "Gárgola Pétradermis", frFR = "Gargouille peau de pierre", ptBR = "Gárgula Litopele", ruRU = "Каменная горгулья", koKR = "돌가죽 가고일", zhCN = "岩肤石像鬼", zhTW = "石膚石像鬼"},
+		zones = {3456},
+	},
+	[16244] = {
+		classification = "Elite",
+		level = "61",
+		names = {enUS = "Infectious Ghoul", deDE = "Ansteckender Ghul", esES = "Necrófago infeccioso", frFR = "Goule infectieuse", ptBR = "Carniçal Infeccioso", ruRU = "Заразный вурдалак", koKR = "전염병 구울", zhCN = "感染的食尸鬼", zhTW = "會傳染的食屍鬼"},
 		zones = {3456},
 	},
 	[16365] = {
@@ -17093,8 +19864,8 @@ rm.npcDB = {
 	},
 	[16368] = {
 		classification = "Elite",
-		level = "61 - 62",
-		names = {enUS = "Necropolis Acolyte", deDE = "Akolyt der Nekropole", esES = "Acólito de Necrópolis", frFR = "Acolyte de la nécropole", ptBR = "Acólito da Necrópole", ruRU = "Послушник из некрополиса", koKR = "죽음의 요새 수행사제", zhCN = "浮空城侍僧", zhTW = "大墓地侍僧"},
+		level = "62",
+		names = {enUS = "Necropolis Acolyte", deDE = "Akolyth der Nekropole", esES = "Acólito de Necrópolis", frFR = "Acolyte de la nécropole", ptBR = "Acólito da Necrópole", ruRU = "Послушник из некрополиса", koKR = "죽음의 요새 수행사제", zhCN = "浮空城侍僧", zhTW = "大墓地侍僧"},
 		zones = {3456},
 	},
 	[16378] = {
@@ -17103,23 +19874,41 @@ rm.npcDB = {
 		names = {enUS = "Argent Sentry", deDE = "Argentumwachposten", esES = "Argos Argenta", esMX = "Avizor Argenta", frFR = "Factionnaire de l'Aube d'argent", ptBR = "Sentinela Argêntea", ruRU = "Караульный из ордена Серебряного Рассвета", koKR = "은빛 여명회 보초병", zhCN = "银色哨兵", zhTW = "銀色斥侯"},
 		zones = {139},
 	},
+	[16446] = {
+		classification = "Elite",
+		level = "61",
+		names = {enUS = "Plagued Gargoyle", deDE = "Verseuchter Gargoyle", esES = "Gárgola infestada", frFR = "Gargouille pestiférée", ptBR = "Gárgula Pestilenta", ruRU = "Чумная горгулья", koKR = "역병 걸린 가고일", zhCN = "疫病石像鬼", zhTW = "被感染的石像鬼"},
+		zones = {3456},
+	},
 	[16447] = {
 		classification = "Elite",
 		level = "61",
 		names = {enUS = "Plagued Ghoul", deDE = "Verseuchter Ghul", esES = "Necrófago infestado", frFR = "Goule pestiférée", ptBR = "Carniçal Pestilento", ruRU = "Зачумленный вурдалак", koKR = "역병 걸린 구울", zhCN = "疫病食尸鬼", zhTW = "被感染的食屍鬼"},
 		zones = {3456},
 	},
+	[16449] = {
+		classification = "Elite",
+		level = "61",
+		names = {enUS = "Spirit of Naxxramas", deDE = "Geist von Naxxramas", esES = "Espíritu de Naxxramas", frFR = "Esprit de Naxxramas", ptBR = "Espírito de Naxxramas", ruRU = "Дух Наксрамаса", koKR = "낙스라마스의 영혼", zhCN = "纳克萨玛斯之魂", zhTW = "納克薩瑪斯幽魂"},
+		zones = {3456},
+	},
+	[16453] = {
+		classification = "Elite",
+		level = "61",
+		names = {enUS = "Necro Stalker", deDE = "Nekropirscher", esES = "Acechamorte", frFR = "Nécrotraqueur", ptBR = "Espreitadora Necrótica", ruRU = "Некропаук-скакун", koKR = "죽음의 동굴거미", zhCN = "死灵捕猎者", zhTW = "闇術潛行者"},
+		zones = {3456},
+	},
 	[28694] = {
 		faction = "Alliance",
 		level = "28",
-		names = {enUS = "Alard Schmied", ruRU = "Алард Шмид"},
-		zones = {36},
+		names = {enUS = "Alard Schmied", ruRU = "Алард Шмид", koKR = "알라드 슈미트", zhCN = "奥拉尔德·施米尔", zhTW = "艾拉得·席彌德"},
+		zones = {36, 16544},
 	},
 	[32287] = {
 		faction = "Alliance",
 		level = "55",
-		names = {enUS = "Archmage Alvareaux", deDE = "Erzmagier Alvareaux", esES = "Archimago Alvareaux", frFR = "Archimage Alvareaux", ptBR = "Arquimago Alvareaux", ruRU = "Верховный маг Алварекс", koKR = "대마법사 알바로", zhTW = "大法師艾瓦勒斯"},
-		zones = {36},
+		names = {enUS = "Archmage Alvareaux", deDE = "Erzmagier Alvareaux", esES = "Archimago Alvareaux", esMX = "Archimago Alvareaux", frFR = "Archimage Alvareaux", ptBR = "Arquimago Alvareaux", ruRU = "Верховный маг Алварекс", koKR = "대마법사 알바로", zhCN = "大法师奥瓦利斯", zhTW = "大法師艾瓦勒斯"},
+		zones = {36, 16544},
 	},
 	[166359] = {
 		classification = "Elite",
@@ -17128,9 +19917,16 @@ rm.npcDB = {
 		zones = {1977},
 	},
 	[185333] = {
+		faction = "Alliance",
 		level = "22",
-		names = {enUS = "Avelina Lilly", ptBR = "Avelina Lily", ruRU = "Авелина Лилли", koKR = "아벨리나 릴리", zhCN = "阿薇丽娜·莉莉"},
+		names = {enUS = "Avelina Lilly", ptBR = "Avelina Lily", ruRU = "Авелина Лилли", koKR = "아벨리나 릴리", zhCN = "阿薇丽娜·莉莉", zhTW = "艾芙琳娜‧莉蕾"},
 		zones = {130},
+	},
+	[203138] = {
+		classification = "Elite",
+		level = "48 - 49",
+		names = {enUS = "Anvilrage Overseer", deDE = "Vorarbeiter der Zorneshämmer", esES = "Sobrestante Yunque Colérico", esMX = "Sobrestante Yunque Colérico", frFR = "Surveillant ragenclume", ptBR = "Feitor Furiadastra", ruRU = "Надзиратель из клана Ярости Горна", koKR = "성난모루단 감독관"},
+		zones = {51, 46},
 	},
 	[203139] = {
 		classification = "Elite",
@@ -17150,10 +19946,16 @@ rm.npcDB = {
 		names = {enUS = "Bruuz", ruRU = "Брууз", koKR = "브루즈", zhCN = "布鲁兹", zhTW = "布魯茲"},
 		zones = {17},
 	},
+	[210107] = {
+		classification = "Rare",
+		level = "15 - 16",
+		names = {enUS = "Kackle", deDE = "Kicher", esES = "Crocorrisa", frFR = "Rikane", ptBR = "Risadinha", ruRU = "Гогот", koKR = "캐클", zhCN = "凯克尔", zhTW = "卡寇"},
+		zones = {38},
+	},
 	[214519] = {
 		classification = "Elite",
 		level = "23",
-		names = {enUS = "Incinerator Gar'im", deDE = "Verbrenner Gar'im", esES = "Incinerador Gar'im", esMX = "Incinerador Gar'im", frFR = "Incinérateur Gar'im", ptBR = "Incinerador Gar'im", ruRU = "Испепелитель Гар'им", koKR = "소각자 가림", zhTW = "焚化者加林姆"},
+		names = {enUS = "Incinerator Gar'im", deDE = "Verbrenner Gar'im", esES = "Incinerador Gar'im", esMX = "Incinerador Gar'im", frFR = "Incinérateur Gar'im", ptBR = "Incinerador Gar'im", ruRU = "Испепелитель Гар'им", koKR = "소각자 가림", zhCN = "焚化者加因姆", zhTW = "焚化者加林姆"},
 		zones = {44},
 	},
 	[216672] = {
@@ -17164,12 +19966,12 @@ rm.npcDB = {
 	[216902] = {
 		faction = "Alliance",
 		level = "30",
-		names = {enUS = "Wulmort Jinglepocket"},
+		names = {enUS = "Wulmort Jinglepocket", frFR = "Karfour Tintinnabourse", ruRU = "Карден Деньгозвон"},
 		zones = {1537},
 	},
 	[217305] = {
 		level = "34 - 35",
-		names = {enUS = "Ancient Fire Elemental"},
+		names = {enUS = "Ancient Fire Elemental", deDE = "Uralter Feuerelementar", esES = "Elemental de fuego anciano", esMX = "Elemental de fuego ancestral", frFR = "Elémentaire de feu antique", ptBR = "Elemental do Fogo Ancestral", ruRU = "Древний элементаль огня", zhCN = "上古火元素"},
 		zones = {36},
 	},
 	[217689] = {
@@ -17177,34 +19979,105 @@ rm.npcDB = {
 		names = {enUS = "Ziri \"The Wrench\" Littlesprocket"},
 		zones = {721},
 	},
+	[218029] = {
+		level = "34 - 35",
+		names = {enUS = "Witherbark Champion", deDE = "Champion der Witherbark", esES = "Campeón Secacorteza", frFR = "Champion fânécorce", ptBR = "Campeão Cascasseca", ruRU = "Герой Сухокожих", koKR = "마른나무껍질 용사"},
+		zones = {45},
+	},
+	[218032] = {
+		classification = "Elite",
+		level = "35",
+		names = {enUS = "Witherbark Goliath", deDE = "Goliath der Witherbark", esMX = "Goliat Secacorteza", frFR = "Goliath fânécorce", ptBR = "Golias Cascasseca", ruRU = "Голиаф из племени Сухокожих", koKR = "마른나무껍질 거수", zhCN = "枯木巨怪"},
+		zones = {45},
+	},
+	[221651] = {
+		level = "50",
+		names = {enUS = "Ceruleos", frFR = "Céruléos", ruRU = "Церулий", koKR = "세룰레오스"},
+		zones = {16},
+	},
+	[222233] = {
+		classification = "Elite",
+		level = "43",
+		names = {enUS = "Ohk'zi", ruRU = "Ок'зи", koKR = "오크지", zhTW = "奧克茲"},
+		zones = {357},
+	},
+	[222243] = {
+		classification = "Rare Elite",
+		level = "43",
+		names = {enUS = "Zopilote", deDE = "Rabengeier", ruRU = "Черная катарта", koKR = "조필로이트", zhCN = "佐匹洛特", zhTW = "黑羽禿鷲"},
+		zones = {440},
+	},
 	[222261] = {
 		level = "36",
-		names = {enUS = "Maximillian \"The Greaser\""},
+		names = {enUS = "Maximillian \"The Greaser\"", ruRU = "Максимилиан \"Ремонтник\""},
 		zones = {400},
+	},
+	[222286] = {
+		classification = "Elite",
+		level = "43",
+		names = {enUS = "Namida Grimtotem", deDE = "Namida Grimmtotem", frFR = "Namida Totem-sinistre", ruRU = "Намида Зловещий Тотем", koKR = "나미다 그림토템"},
+		zones = {357},
+	},
+	[222525] = {
+		classification = "Elite",
+		level = "50",
+		names = {enUS = "Anvilrage Patrol", deDE = "Patrouille der Zorneshämmer", esES = "Patrullero Yunque Colérico", esMX = "Patrulla Yunque Colérico", frFR = "Patrouilleur ragenclume", ruRU = "Патрульный из клана Ярости Горна", koKR = "성난모루단 순찰대"},
+		zones = {1584},
+	},
+	[222580] = {
+		level = "50",
+		names = {enUS = "Child of Apa'ro", deDE = "Kind von Apa'ro", frFR = "Enfant d'Apa'ro", ruRU = "Дитя Апа'ро", koKR = "아파로의 자식", zhCN = "阿帕罗之嗣"},
+		zones = {16},
 	},
 	[227853] = {
 		level = "60",
-		names = {enUS = "Pix Xizzix", ruRU = "Пикс Ксиззикс", koKR = "픽스 시직스", zhTW = "皮克斯‧希吉克斯"},
+		names = {enUS = "Pix Xizzix", ruRU = "Пикс Ксиззикс", koKR = "픽스 시직스", zhCN = "皮克希·希基克斯", zhTW = "皮克斯‧希吉克斯"},
 		zones = {33},
+	},
+	[235906] = {
+		level = "55",
+		names = {enUS = "Elder Bramblesnap", deDE = "Älteste Bramblesnap", esMX = "Ancestra Muerdezarzas", frFR = "Ancienne Claqueronces", ruRU = "Старейшина Шипохруст", koKR = "장로 브램블스냅"},
+		zones = {16},
 	},
 	[236028] = {
 		level = "47 - 49",
-		names = {enUS = "Honey Wasp"},
+		names = {enUS = "Honey Wasp", deDE = "Honigwespe", esES = "Avispa de la miel", frFR = "Guêpe à miel", ruRU = "Медовая оса", koKR = "꿀 말벌", zhCN = "采蜜黄蜂"},
+		zones = {16},
+	},
+	[236867] = {
+		level = "53 - 54",
+		names = {enUS = "Legashi Soulstealer", deDE = "Seelendieb der Legashi", esES = "Robaalmas Legashi", esMX = "Robaalmas Legashi", frFR = "Voleur d'âmes legashi", ruRU = "Душекрад из племени Легаши", koKR = "레가쉬 영혼강탈자"},
+		zones = {16},
+	},
+	[236874] = {
+		level = "53 - 54",
+		names = {enUS = "Legashi Hellraiser", deDE = "Aufwiegler der Legashi", esES = "Alzainferno Legashi", esMX = "Desatainferno Legashi", frFR = "Agitateur legashi", ruRU = "Призыватель ада из племени Легаши", koKR = "레가쉬 지옥소환사"},
 		zones = {16},
 	},
 	[236876] = {
-		names = {enUS = "Legashi Blackguard"},
+		level = "53 - 54",
+		names = {enUS = "Legashi Blackguard", deDE = "Schwarzwache der Legashi", esES = "Guardanegro Legashi", esMX = "Guardanegro Legashi", frFR = "Canaille legashi", ruRU = "Черный страж из племени Легаши", koKR = "레가쉬 검은경비병"},
+		zones = {16},
+	},
+	[239939] = {
+		level = "52",
+		names = {enUS = "Lord Sarthiss", frFR = "Seigneur Sarthiss", ruRU = "Лорд Сартисс", koKR = "군주 사르시스", zhCN = "萨希斯领主"},
+		zones = {16},
+	},
+	[239971] = {
+		level = "52",
+		names = {enUS = "Razorgill", deDE = "Klingenkieme", frFR = "Tranche-branchie", ruRU = "Острожабр", koKR = "서슬아가미"},
 		zones = {16},
 	},
 	[240482] = {
 		faction = "Alliance",
 		level = "45",
-		names = {enUS = "Berdun Cliffbrew", frFR = "Berdun Brasse-Falaise", ptBR = "Berdúnio Cervanhasco", ruRU = "Бердан Скаловар", koKR = "버던 클리프브루", zhTW = "柏敦‧崖釀"},
+		names = {enUS = "Berdun Cliffbrew", esES = "Berdun Riscobrebaje", esMX = "Berdun Beberriscos", frFR = "Berdun Brasse-Falaise", ptBR = "Berdúnio Cervanhasco", ruRU = "Бердан Скаловар", koKR = "버던 클리프브루", zhCN = "伯杜恩·崖酿", zhTW = "柏敦‧崖釀"},
 		zones = {16},
 	},
 	[240604] = {
 		level = "60",
-		names = {enUS = "Carrie Hearthfire"},
+		names = {enUS = "Carrie Hearthfire", ruRU = "Кэрри Хартфайр"},
 		zones = {139},
 	},
 	[242498] = {
@@ -17212,115 +20085,144 @@ rm.npcDB = {
 		names = {enUS = "Reagent Bot", deDE = "Materialbot", esES = "Robot de componentes", esMX = "Robot de componentes", frFR = "Robot vendeur de composants", ptBR = "Robô de Reagentes", ruRU = "Реагентобот", koKR = "재료 로봇", zhCN = "试剂机器人", zhTW = "材料機器人"},
 	},
 	[243509] = {
-		level = "55 - 56",
-		names = {enUS = "Noxious Slime", deDE = "Giftiger Schleim"},
+		level = "56 - 57",
+		names = {enUS = "Noxious Slime", deDE = "Giftiger Schleim", esES = "Babosa tóxica", frFR = "Gelée nocive", ruRU = "Пагубная слизь", koKR = "맹독 진흙괴물", zhCN = "毒性软泥怪"},
 		zones = {616},
 	},
 	[244511] = {
+		faction = "Horde",
 		level = "60",
-		names = {enUS = "Zet'gan"},
+		names = {enUS = "Zet'gan", ruRU = "Зет'ган", koKR = "제트간", zhCN = "泽特干"},
 		zones = {616},
 	},
 	[244512] = {
+		faction = "Horde",
 		level = "60",
-		names = {enUS = "Ortak Lomgok", ruRU = "Ортак Ломгок"},
+		names = {enUS = "Ortak Lomgok", ruRU = "Ортак Ломгок", koKR = "오르탁 롬고크", zhCN = "奥塔克·隆戈克"},
 		zones = {616},
 	},
 	[244525] = {
 		level = "55 - 56",
-		names = {enUS = "Hyjal Bear", deDE = "Hyjalbär", zhTW = "海加爾熊"},
+		names = {enUS = "Hyjal Bear", deDE = "Hyjalbär", frFR = "Ours d'Hyjal", ruRU = "Хиджальский медведь", koKR = "하이잘 곰", zhCN = "海加尔熊", zhTW = "海加爾熊"},
+		zones = {616},
+	},
+	[244530] = {
+		level = "56 - 57",
+		names = {enUS = "Tainted Hyjal Bear", deDE = "Besudelter Hyjalbär", frFR = "Ours d'Hyjal corrompu", ruRU = "Зараженный хиджальский медведь", koKR = "오염된 하이잘 곰", zhCN = "被污染的海加尔熊"},
 		zones = {616},
 	},
 	[246017] = {
 		classification = "Elite",
-		names = {enUS = "Unstable Sentinel", deDE = "Instabile Schildwache", esES = "Centinela inestable", frFR = "Sentinelle instable", ruRU = "Нестабильный часовой", zhTW = "不穩定的哨兵"},
-		zones = {36},
+		names = {enUS = "Unstable Sentinel", deDE = "Instabile Schildwache", esES = "Centinela inestable", esMX = "Centinela inestable", frFR = "Sentinelle instable", ptBR = "Sentinela Oscilante", ruRU = "Нестабильный часовой", koKR = "불안정한 파수꾼", zhCN = "不稳定的哨兵", zhTW = "不穩定的哨兵"},
+		zones = {16544},
 	},
 	[246020] = {
 		classification = "Elite",
-		names = {enUS = "Shade of the Archmage", deDE = "Schemen des Erzmagiers", esES = "Sombra del archimago", frFR = "Ombre de l'archimage", ruRU = "Тень верховного мага", zhTW = "大法師之影"},
-		zones = {36},
+		names = {enUS = "Shade of the Archmage", deDE = "Schemen des Erzmagiers", esES = "Sombra del archimago", esMX = "Sombra del archimago", frFR = "Ombre de l'archimage", ptBR = "Vulto do Arquimago", ruRU = "Тень верховного мага", koKR = "대마법사의 망령", zhCN = "大法师之影", zhTW = "大法師之影"},
+		zones = {16544},
 	},
 	[246600] = {
 		classification = "Elite",
-		names = {enUS = "Mana Echo", deDE = "Manaecho", esES = "Eco de maná", frFR = "Echo de mana", ruRU = "Отзвук маны", koKR = "마나 메아리"},
-		zones = {36},
+		names = {enUS = "Mana Echo", deDE = "Manaecho", esES = "Eco de maná", esMX = "Eco de maná", frFR = "Echo de mana", ptBR = "Eco de Mana", ruRU = "Отзвук маны", koKR = "마나 메아리", zhCN = "法力回响", zhTW = "法力回音"},
+		zones = {16544},
 	},
 	[246602] = {
-		names = {enUS = "Mana Fiend", deDE = "Manageist", frFR = "Démon de mana", ruRU = "Исчадие маны"},
-		zones = {36},
+		names = {enUS = "Mana Fiend", deDE = "Manageist", esES = "Maligno de maná", esMX = "Maligno de maná", frFR = "Démon de mana", ptBR = "Manalévolo", ruRU = "Исчадие маны", koKR = "마나 악령", zhCN = "法力恶魔", zhTW = "法力惡魔"},
+		zones = {16544},
 	},
 	[246664] = {
 		classification = "Elite",
-		names = {enUS = "Fragmented Sentry", deDE = "Gespaltener Wachposten", frFR = "Factionnaire fragmenté", ruRU = "Фрагментированный караульный"},
-		zones = {36},
+		names = {enUS = "Fragmented Sentry", deDE = "Gespaltener Wachposten", esES = "Centinela fragmentado", esMX = "Avizor fragmentado", frFR = "Factionnaire fragmenté", ptBR = "Sentinela Fragmentada", ruRU = "Фрагментированный караульный", koKR = "파편화된 파수병", zhCN = "碎裂的哨兵", zhTW = "碎裂的哨兵"},
+		zones = {16544},
 	},
 	[246683] = {
-		names = {enUS = "Mana Phantom", deDE = "Manaphantom", frFR = "Fantôme de mana", ruRU = "Фантом маны"},
-		zones = {36},
+		names = {enUS = "Mana Phantom", deDE = "Manaphantom", esES = "Fantasma de maná", esMX = "Fantasma de maná", frFR = "Fantôme de mana", ptBR = "Fantasma de Mana", ruRU = "Фантом маны", koKR = "마나 망령", zhCN = "法力幻影", zhTW = "法力魅影"},
+		zones = {16544, 36},
 	},
 	[246795] = {
 		faction = "Alliance",
 		level = "28",
-		names = {enUS = "Linzy Blackbolt", esES = "Linzy Pernonegro", frFR = "Linzy Noirboulon", ptBR = "Linzy Raionegro", ruRU = "Линзи Черноболт", zhTW = "琳西‧黑栓"},
-		zones = {36},
+		names = {enUS = "Linzy Blackbolt", esES = "Linzy Pernonegro", esMX = "Linzy Pernonegro", frFR = "Linzy Noirboulon", ptBR = "Linzy Raionegro", ruRU = "Линзи Черноболт", koKR = "린지 블랙볼트", zhCN = "林奇·黑箭", zhTW = "琳西‧黑栓"},
+		zones = {36, 16544},
 	},
 	[246888] = {
 		classification = "Elite",
-		names = {enUS = "Arcane Elemental", deDE = "Arkanelementar", frFR = "Elémentaire des arcanes", ruRU = "Волшебный элементаль"},
-		zones = {36},
+		names = {enUS = "Arcane Elemental", deDE = "Arkanelementar", esES = "Elemental Arcano", esMX = "Elemental arcano", frFR = "Elémentaire des arcanes", ptBR = "Elemental Arcano", ruRU = "Волшебный элементаль", koKR = "비전 정령", zhCN = "奥术元素", zhTW = "秘法元素"},
+		zones = {16544},
 	},
 	[246890] = {
-		names = {enUS = "Arcane Manaling", deDE = "Arkaner Manaling", frFR = "Wyrm juvénile des arcanes", ruRU = "Чародейский манаментальчик"},
-		zones = {36},
+		names = {enUS = "Arcane Manaling", deDE = "Arkaner Manaling", esES = "Manalino Arcano", esMX = "Vermizno arcano", frFR = "Wyrm juvénile des arcanes", ptBR = "Manícolo Arcano", ruRU = "Чародейский манаментальчик", koKR = "신비한 마나의 정령", zhCN = "奥术法力怨灵", zhTW = "秘法小龍鰻"},
+		zones = {16544},
+	},
+	[246920] = {
+		level = "52 - 53",
+		names = {enUS = "Blood Elf Arcanist", deDE = "Blutelfenarkanist", frFR = "Arcaniste elfe de sang", ruRU = "Эльф крови – чародей", koKR = "블러드 엘프 비전술사", zhCN = "血精灵奥术师"},
+		zones = {16},
 	},
 	[246990] = {
 		classification = "Elite",
-		names = {enUS = "Phantasm", deDE = "Phantom", frFR = "Fantasme", ruRU = "Фантазм"},
-		zones = {36},
+		names = {enUS = "Phantasm", deDE = "Phantom", esES = "Fantasma", esMX = "Fantasma", frFR = "Fantasme", ptBR = "Fantasma", ruRU = "Фантазм", koKR = "중급 환영", zhCN = "幻影", zhTW = "魅靈"},
+		zones = {16544},
+	},
+	[246991] = {
+		level = "53",
+		names = {enUS = "Magister Hawkhelm", deDE = "Magistrix Falkhelm", esES = "Magistrix Yelmalcón", frFR = "Magistrice Falcoiffe", ruRU = "Магистр Соколиный Шлем", koKR = "대학자 호크헬름", zhCN = "玛济斯·鹰盔", zhTW = "瑪濟斯‧鷹盔"},
+		zones = {16},
 	},
 	[246992] = {
 		classification = "Elite",
-		names = {enUS = "Arcane Echo", deDE = "Arkanes Echo", frFR = "Echo arcanique", ruRU = "Чародейский отголосок"},
-		zones = {36},
+		names = {enUS = "Arcane Echo", deDE = "Arkanes Echo", esES = "Eco Arcano", esMX = "Eco arcano", frFR = "Echo arcanique", ptBR = "Eco Arcano", ruRU = "Чародейский отголосок", koKR = "비전 메아리", zhCN = "奥能回响", zhTW = "秘法回音"},
+		zones = {16544},
 	},
 	[246993] = {
 		classification = "Elite",
-		names = {enUS = "Mana Stalker", deDE = "Manapirscher", frFR = "Traqueur de mana", ruRU = "Волшебный охотник"},
-		zones = {36},
+		names = {enUS = "Mana Stalker", deDE = "Manapirscher", esES = "Acechador de maná", esMX = "Acechador de maná", frFR = "Traqueur de mana", ptBR = "Espreitador de Mana", ruRU = "Волшебный охотник", koKR = "마나 추적자", zhCN = "法力漫步者", zhTW = "法力巡者"},
+		zones = {16544},
 	},
 	[247001] = {
 		classification = "Elite",
-		names = {enUS = "Saturated Remnant", deDE = "Gesättigtes Fragment", esES = "Remanente saturado", frFR = "Vestige saturé", ruRU = "Насыщенный осколок", koKR = "포화된 잔재"},
-		zones = {36},
+		names = {enUS = "Saturated Remnant", deDE = "Gesättigtes Fragment", esES = "Remanente saturado", esMX = "Remanente saturado", frFR = "Vestige saturé", ptBR = "Resquício Saturado", ruRU = "Насыщенный осколок", koKR = "포화된 잔재", zhCN = "饱和残渣", zhTW = "浸透的殘渣"},
+		zones = {16544},
 	},
 	[247003] = {
 		classification = "Elite",
-		names = {enUS = "Seeking Remnant", deDE = "Suchendes Fragment", esES = "Remanente buscador", frFR = "Vestige en chasse", ruRU = "Ищущий осколок", koKR = "추적하는 잔재"},
-		zones = {36},
+		names = {enUS = "Seeking Remnant", deDE = "Suchendes Fragment", esES = "Remanente buscador", esMX = "Remanente de búsqueda", frFR = "Vestige en chasse", ptBR = "Resquício Caçador", ruRU = "Ищущий осколок", koKR = "추적하는 잔재", zhCN = "探求残渣", zhTW = "尋找的殘渣"},
+		zones = {16544},
+	},
+	[247013] = {
+		level = "53",
+		names = {enUS = "Ranger Lydrea", deDE = "Waldläuferin Lydrea", frFR = "Forestière Lydrea", ruRU = "Следопыт Лидрея", koKR = "순찰자 리드리아", zhCN = "游侠莉德蕾亚"},
+		zones = {16},
 	},
 	[247016] = {
 		classification = "Elite",
-		names = {enUS = "Suffused Treant", deDE = "Durchsetzter Treant", frFR = "Tréant saturé", ruRU = "Зачарованный древень"},
-		zones = {36},
+		names = {enUS = "Suffused Treant", deDE = "Durchsetzter Treant", esES = "Antárbol impregnado", esMX = "Antárbol infundido", frFR = "Tréant saturé", ptBR = "Arvoroso Impregnado", ruRU = "Зачарованный древень", koKR = "퍼진 나무정령", zhCN = "弥漫能量的树人", zhTW = "滿盈的樹人"},
+		zones = {16544},
+	},
+	[247235] = {
+		classification = "Elite",
+		names = {enUS = "Legashi Subjugator", deDE = "Unterwerfer der Legashi", frFR = "Subjugateur legashi", ptBR = "Subjugador Legashi", ruRU = "Подчинитель из племени Легаши", koKR = "레가쉬 예속자"},
+		zones = {16554},
 	},
 	[247237] = {
 		classification = "Elite",
-		names = {enUS = "Blackmaw Berserker"},
+		level = "55 - 57",
+		names = {enUS = "Blackmaw Berserker", deDE = "Berserker des Schwarzschlunds", frFR = "Berserker noiregueule", ruRU = "Берсерк из клана Черночревов", koKR = "검은아귀 광전사"},
 		zones = {16, 16554},
 	},
 	[247248] = {
 		classification = "Elite",
-		names = {enUS = "Legashi Summoner"},
+		names = {enUS = "Legashi Summoner", deDE = "Beschwörer der Legashi", esES = "Invocador Legashi", esMX = "Invocador Legashi", frFR = "Invocateur legashi", ptBR = "Evocador Legashi", ruRU = "Призыватель из племени Легаши", koKR = "레가쉬 소환사"},
 		zones = {16554},
 	},
 	[247470] = {
-		names = {enUS = "Makrinni Burrower"},
+		level = "50 - 51",
+		names = {enUS = "Makrinni Burrower", deDE = "Makrinnibuddler", frFR = "Fouisseur makrinni", ruRU = "Макринни-землекоп", koKR = "마크리니 땅굴벌레"},
 		zones = {16},
 	},
 	[248041] = {
 		level = "56 - 57",
-		names = {enUS = "Hyjal Stag", deDE = "Hyjalhirsch"},
+		names = {enUS = "Hyjal Stag", deDE = "Hyjalhirsch", frFR = "Cerf d'Hyjal", ruRU = "Хиджальский олень", koKR = "하이잘 수사슴", zhCN = "海加尔雄鹿"},
 		zones = {616},
 	},
 	[248196] = {
@@ -17364,6 +20266,12 @@ rm.npcDB = {
 		names = {enUS = "Croaky", esES = "Croador", frFR = "Coassie", ptBR = "Coaxinho", ruRU = "Квакс", koKR = "크로키", zhCN = "呱呱", zhTW = "呱奇"},
 		zones = {10, 12},
 	},
+	[248299] = {
+		classification = "Elite",
+		level = "12",
+		names = {enUS = "Elmpaw", deDE = "Ulmpfote", esES = "Zarpaolmo", esMX = "Patolmo", frFR = "Ormepatte", ptBR = "Patolmo", ruRU = "Вязолап", koKR = "엘름포", zhCN = "榆爪", zhTW = "榆掌"},
+		zones = {12, 10},
+	},
 	[248464] = {
 		classification = "Elite",
 		level = "6",
@@ -17376,69 +20284,122 @@ rm.npcDB = {
 		names = {enUS = "Geosculptor Yip", deDE = "Geoformerin Yip", esES = "Geoescultora Yip", esMX = "Geoescultor Yip", frFR = "Géosculpteur Yip", ptBR = "Geoescultor Yip", ruRU = "Геоскульптор Йип", koKR = "땅조각가 이프", zhCN = "地貌雕刻师伊普", zhTW = "地塑師伊普"},
 		zones = {12},
 	},
+	[249220] = {
+		level = "57 - 58",
+		names = {enUS = "Wormwing Harpy", deDE = "Harpyie der Wurmschwingen", frFR = "Harpie aile-de-ver", ruRU = "Гарпия из стаи Червивого Крыла", koKR = "벌레날개 하피", zhCN = "虫翅鹰身人"},
+		zones = {616},
+	},
 	[249221] = {
 		level = "57 - 59",
-		names = {enUS = "Wormwing Windwitch", deDE = "Windhexe der Wurmschwingen"},
+		names = {enUS = "Wormwing Windwitch", deDE = "Windhexe der Wurmschwingen", frFR = "Sorcière du vent aile-de-ver", ruRU = "Ведьма ветра из стаи Червивого Крыла", zhCN = "虫翅风巫"},
 		zones = {616},
 	},
 	[249222] = {
-		level = "58",
-		names = {enUS = "Wormwing Ambusher", deDE = "Wegelagerin der Wurmschwingen"},
+		level = "57 - 58",
+		names = {enUS = "Wormwing Ambusher", deDE = "Wegelagerin der Wurmschwingen", frFR = "Embusquée aile-de-ver", ruRU = "Налетчица из стаи Червивого Крыла", koKR = "벌레날개 매복병", zhCN = "虫翅伏击者"},
+		zones = {616},
+	},
+	[249223] = {
+		level = "55 - 56",
+		names = {enUS = "Wormwing Fledgling", deDE = "Nestling der Wurmschwingen", frFR = "Jeune aile-de-ver", ruRU = "Молодая гарпия из стаи Червивого Крыла", zhCN = "虫翅雏鸟"},
+		zones = {616},
+	},
+	[249224] = {
+		level = "57 - 58",
+		names = {enUS = "Child of Tortolla", deDE = "Abkömmling von Tortolla", frFR = "Enfant de Tortolla", ruRU = "Дитя Тортоллы", koKR = "토르톨라의 자식", zhCN = "托尔托拉之子"},
+		zones = {616},
+	},
+	[249225] = {
+		level = "56 - 57",
+		names = {enUS = "Ghostfang Alpha", deDE = "Geistfangalpha", frFR = "Alpha croc-fantôme", ruRU = "Духоклык-вожак", koKR = "유령송곳니 우두머리", zhCN = "幽牙头狼"},
+		zones = {616},
+	},
+	[249228] = {
+		level = "57 - 58",
+		names = {enUS = "Fleshflay Ravener", deDE = "Fleischschinderräuber", esES = "Desollacarne saqueador", esMX = "Cuervero desgarracarne", frFR = "Vorace écorcheur", ptBR = "Rapinante Esfola-carne", ruRU = "Плотоядный глодатель", koKR = "살점분리 약탈자", zhCN = "剥肉掠夺者", zhTW = "剝肉搶奪者"},
 		zones = {616},
 	},
 	[249229] = {
 		level = "58 - 59",
-		names = {enUS = "Felguard Sentinel", deDE = "Teufelswächter"},
+		names = {enUS = "Felguard Sentinel", deDE = "Teufelswächter", frFR = "Gangregarde sentinelle", ruRU = "Страж Скверны – часовой", koKR = "지옥수호병 파수꾼", zhCN = "恶魔卫士哨兵"},
 		zones = {616},
 	},
 	[249230] = {
-		level = "57 - 58",
-		names = {enUS = "Defiling Hound", deDE = "Besudelnder Bluthund"},
+		level = "58 - 59",
+		names = {enUS = "Defiling Hound", deDE = "Besudelnder Bluthund", frFR = "Molosse profanateur", ruRU = "Пес-осквернитель", koKR = "모독의 사냥개", zhCN = "亵渎猎犬"},
 		zones = {616},
 	},
 	[249235] = {
-		names = {enUS = "Kaylaena Springwhisper"},
+		level = "60",
+		names = {enUS = "Kaylaena Springwhisper", esES = "Kaylaena Susurro Primaveral", esMX = "Kayleena Encantaflores", frFR = "Kaylaena Murmeprintemps", ptBR = "Kaylaena Sussuvera", ruRU = "Кайлена Шепот Ключей", koKR = "케이레나 스프링위스퍼", zhCN = "凯莱娜·春语", zhTW = "凱蕾娜‧春語者"},
 		zones = {616},
 	},
-	[249474] = {
-		level = "56 - 57",
-		names = {enUS = "Rustleaf Fox", deDE = "Rostlaubfuchs"},
+	[249236] = {
+		classification = "Elite",
+		level = "58 - 59",
+		names = {enUS = "Doomguard", deDE = "Verdammniswache", frFR = "Garde funeste", ruRU = "Страж ужаса", koKR = "파멸수호병", zhCN = "末日守卫"},
+		zones = {616},
+	},
+	[249237] = {
+		level = "57 - 58",
+		names = {enUS = "Eternal Sentry", deDE = "Ewiger Wachposten", frFR = "Factionnaire éternel", ruRU = "Вечный часовой", zhCN = "永恒哨兵"},
+		zones = {616},
+	},
+	[249247] = {
+		level = "57 - 58",
+		names = {enUS = "Forgotten Soldier", deDE = "Vergessener Soldat", frFR = "Soldat oublié", ruRU = "Забытый солдат", koKR = "잊혀진 병사", zhCN = "被遗忘的士兵"},
+		zones = {616},
+	},
+	[249490] = {
+		level = "58 - 59",
+		names = {enUS = "Wildbreath Chimaerok", deDE = "Wildatem-Chimaerok", frFR = "Chimaerok soufflevif", ruRU = "Дикохрипый химерок", koKR = "야생숨결 키메로크", zhCN = "野息奇美洛克"},
 		zones = {616},
 	},
 	[249491] = {
-		level = "57 - 59",
-		names = {enUS = "Mountain Squallclimber", deDE = "Bergsturmsteiger"},
+		level = "58 - 59",
+		names = {enUS = "Mountain Squallclimber", deDE = "Bergsturmsteiger", frFR = "Saute-vents des montagnes", ruRU = "Горный шквалолаз", koKR = "산악 돌풍등반자", zhCN = "高山攀风者"},
 		zones = {616},
 	},
 	[249493] = {
 		level = "57 - 59",
-		names = {enUS = "Nightsaber Guardian", deDE = "Nachtsäblerwächter"},
+		names = {enUS = "Nightsaber Guardian", deDE = "Nachtsäblerwächter", frFR = "Sabre-de-nuit gardien", ruRU = "Ночной саблезуб-страж", koKR = "밤호랑이 수호자", zhCN = "夜刃豹守卫"},
+		zones = {616},
+	},
+	[249551] = {
+		level = "60",
+		names = {enUS = "Blackthorne Cultist", deDE = "Kultist der Blackthorne", frFR = "Sectateur noirépine", ruRU = "Сектант культа Черношипа", koKR = "검은가시 이교도", zhCN = "黑棘邪教徒"},
 		zones = {616},
 	},
 	[249713] = {
 		level = "1",
-		names = {enUS = "Odd Child", deDE = "Seltsames Kind", esES = "Niña extraña", esMX = "Niña extraña", frFR = "Enfant étrange", ptBR = "Criança Excêntrica", ruRU = "Странный ребенок", koKR = "특이한 아이", zhTW = "怪小孩"},
+		names = {enUS = "Odd Child", deDE = "Seltsames Kind", esES = "Niña extraña", esMX = "Niña extraña", frFR = "Enfant étrange", ptBR = "Criança Excêntrica", ruRU = "Странный ребенок", koKR = "특이한 아이", zhCN = "古怪的小孩", zhTW = "怪小孩"},
 	},
 	[249968] = {
 		faction = "Alliance",
 		level = "58",
-		names = {enUS = "Hnaz Blunderflame", frFR = "Hnaz Bourdeflame", ptBR = "Hnaz Flamasneira"},
+		names = {enUS = "Hnaz Blunderflame", frFR = "Hnaz Bourdeflame", ptBR = "Hnaz Flamasneira", ruRU = "Хназ Огнепых", koKR = "흐나즈 블런더플레임", zhCN = "赫纳兹·枪焰"},
+		zones = {616},
+	},
+	[249974] = {
+		level = "57 - 58",
+		names = {enUS = "Battlescarred Steelbeak", deDE = "Kampferprobter Stahlschnabel", frFR = "Bec-d'acier marqué par les combats", ruRU = "Сталеклюв-ветеран", koKR = "전투에 찢긴 강철부리", zhCN = "战痕钢喙枭"},
 		zones = {616},
 	},
 	[250023] = {
 		classification = "Elite",
-		level = "55",
-		names = {enUS = "Blackmaw Thrall"},
+		level = "55 - 57",
+		names = {enUS = "Blackmaw Thrall", deDE = "Knecht des Schwarzschlunds", frFR = "Esclave noiregueule", ruRU = "Раб из клана Черночревов", koKR = "검은아귀 노예"},
 		zones = {16, 16554},
 	},
 	[250027] = {
 		classification = "Elite",
-		names = {enUS = "Blackmaw Headhunter"},
+		level = "55 - 57",
+		names = {enUS = "Blackmaw Headhunter", deDE = "Kopfjäger des Schwarzschlunds", frFR = "Chasseur de têtes noiregueule", ruRU = "Охотник за головами из клана Черночревов", koKR = "검은아귀 인간사냥꾼", zhCN = "黑喉猎头者"},
 		zones = {16, 16554},
 	},
 	[250187] = {
 		classification = "Elite",
-		names = {enUS = "Bladetooth Frenzy", deDE = "Blutzahnfrenzy", frFR = "Furie lamedent"},
+		names = {enUS = "Bladetooth Frenzy", deDE = "Blutzahnfrenzy", esES = "Furia hojadientes", esMX = "Pez furia dientehoja", frFR = "Furie lamedent", ptBR = "Farnesim Lamidente", ruRU = "Бешеный кровоклык", koKR = "칼날이빨 광포어", zhTW = "刃牙狂魚"},
 		zones = {16550},
 	},
 	[250282] = {
@@ -17524,7 +20485,7 @@ rm.npcDB = {
 		zones = {16611},
 	},
 	[250652] = {
-		names = {enUS = "Spiteful Phantom", deDE = "Boshaftes Phantom", esES = "Fantasma malicioso", esMX = "Aparición maliciosa", frFR = "Fantôme malveillant", ptBR = "Fantasma Rancoroso", ruRU = "Сердитый фантом", koKR = "원한의 악령", zhCN = "怀恨的幻影"},
+		names = {enUS = "Spiteful Phantom", deDE = "Boshaftes Phantom", esES = "Fantasma malicioso", esMX = "Aparición maliciosa", frFR = "Fantôme malveillant", ptBR = "Fantasma Rancoroso", ruRU = "Сердитый фантом", koKR = "원한의 악령", zhCN = "怀恨的幻影", zhTW = "懷恨的幻影"},
 		zones = {16611},
 	},
 	[250654] = {
@@ -17551,6 +20512,12 @@ rm.npcDB = {
 		names = {enUS = "Venom Lurker", deDE = "Giftlauerer", esES = "Rondador venenoso", esMX = "Rondador venenoso", frFR = "Rôdeuse venimeuse", ptBR = "Tocaieira Peçonhenta", ruRU = "Ядовитый скрытень", koKR = "맹독 잠복꾼", zhCN = "毒液潜伏者", zhTW = "毒液潛伏者"},
 		zones = {16611},
 	},
+	[251199] = {
+		classification = "Elite",
+		level = "60",
+		names = {enUS = "Head Scratcher", deDE = "Kopfkratzer", frFR = "Gratte-tête", ruRU = "Головолом", zhCN = "挠头者"},
+		zones = {616},
+	},
 	[251245] = {
 		level = "5 - 6",
 		names = {enUS = "Prideclaw", deDE = "Rudelkralle", esES = "Garramanada", esMX = "Leozarpa", frFR = "Fièregriffe", ptBR = "Garraltiva", ruRU = "Коготь прайда", koKR = "무리발톱", zhCN = "傲爪", zhTW = "群爪"},
@@ -17558,17 +20525,17 @@ rm.npcDB = {
 	},
 	[251261] = {
 		level = "7",
-		names = {enUS = "Hippogryph Matriarch", deDE = "Hippogryphenmatriarchin", esES = "Matriarca hipogrifo", frFR = "Matriarche hippogriffe", ptBR = "Matriarca Hipogrifo", ruRU = "Гиппогриф-матриарх", koKR = "히포그리프 어미", zhCN = "角鹰兽雌兽", zhTW = "角鷹獸族母"},
+		names = {enUS = "Hippogryph Matriarch", deDE = "Hippogryphenmatriarchin", esES = "Matriarca hipogrifo", esMX = "Matriarca hipogrifo", frFR = "Matriarche hippogriffe", ptBR = "Matriarca Hipogrifo", ruRU = "Гиппогриф-матриарх", koKR = "히포그리프 어미", zhCN = "角鹰兽雌兽", zhTW = "角鷹獸族母"},
 		zones = {16593},
 	},
 	[251284] = {
 		level = "6 - 7",
-		names = {enUS = "Hippogryph Protector", deDE = "Hippogryphenbeschützer", esES = "Protector hipogrifo", frFR = "Protecteur hippogriffe", ptBR = "Protetor Hipogrifo", ruRU = "Гиппогриф-защитник", koKR = "히포그리프 수호자", zhCN = "角鹰兽保卫者", zhTW = "角鷹獸保衛者"},
+		names = {enUS = "Hippogryph Protector", deDE = "Hippogryphenbeschützer", esES = "Protector hipogrifo", esMX = "Protector hipogrifo", frFR = "Protecteur hippogriffe", ptBR = "Protetor Hipogrifo", ruRU = "Гиппогриф-защитник", koKR = "히포그리프 수호자", zhCN = "角鹰兽保卫者", zhTW = "角鷹獸保衛者"},
 		zones = {16593},
 	},
 	[251291] = {
 		level = "6",
-		names = {enUS = "Hippogryph Youth", deDE = "Junger Hippogryph", esES = "Hipogrifo joven", frFR = "Jeune hippogriffe", ptBR = "Jovem Hipogrifo", ruRU = "Молодой гиппогриф", koKR = "어린 히포그리프", zhCN = "幼年角鹰兽", zhTW = "幼角鷹獸"},
+		names = {enUS = "Hippogryph Youth", deDE = "Junger Hippogryph", esES = "Hipogrifo joven", esMX = "Hipogrifo joven", frFR = "Jeune hippogriffe", ptBR = "Jovem Hipogrifo", ruRU = "Молодой гиппогриф", koKR = "어린 히포그리프", zhCN = "幼年角鹰兽", zhTW = "幼角鷹獸"},
 		zones = {16593},
 	},
 	[251661] = {
@@ -17578,7 +20545,7 @@ rm.npcDB = {
 	},
 	[251684] = {
 		level = "10",
-		names = {enUS = "Strange Hermit", deDE = "Seltsamer Einsiedler", esES = "Ermitaño extraño", frFR = "Ermite étrange", ptBR = "Eremita Estranho", ruRU = "Странный отшельник", koKR = "수상한 은둔자", zhTW = "奇異的隱士"},
+		names = {enUS = "Strange Hermit", deDE = "Seltsamer Einsiedler", esES = "Ermitaño extraño", esMX = "Ermitaño extraño", frFR = "Ermite étrange", ptBR = "Eremita Estranho", ruRU = "Странный отшельник", koKR = "수상한 은둔자", zhTW = "奇異的隱士"},
 		zones = {16593},
 	},
 	[251905] = {
@@ -17593,32 +20560,37 @@ rm.npcDB = {
 	},
 	[251918] = {
 		level = "7",
-		names = {enUS = "Highlands Bandit", deDE = "Hochlandbandit", esES = "Bandido de las Tierras Altas", frFR = "Bandit des hautes-terres", ptBR = "Bandido do Planalto", ruRU = "Бандит нагорья", koKR = "고원 좀도둑", zhCN = "高地强盗", zhTW = "高地強盜"},
+		names = {enUS = "Highlands Bandit", deDE = "Hochlandbandit", esES = "Bandido de las Tierras Altas", esMX = "Bandido de las Tierras Altas", frFR = "Bandit des hautes-terres", ptBR = "Bandido do Planalto", ruRU = "Бандит нагорья", koKR = "고원 좀도둑", zhCN = "高地强盗", zhTW = "高地強盜"},
+		zones = {16593},
+	},
+	[251966] = {
+		level = "8",
+		names = {enUS = "Commander Cyclas", deDE = "Kommandant Cyclas", esES = "Comandante Cyclas", esMX = "Comandante Cyclas", frFR = "Commandant Cyclas", ptBR = "Comandante Ciclas", ruRU = "Полковник Циклий", koKR = "사령관 사이클라스", zhCN = "指挥官塞克拉斯", zhTW = "指揮官賽拉斯"},
 		zones = {16593},
 	},
 	[251972] = {
 		faction = "Alliance",
 		level = "28",
-		names = {enUS = "Charles Worth", esES = "Charles Valor", ruRU = "Чарльз Ворт", zhTW = "查理斯‧沃斯"},
-		zones = {36},
+		names = {enUS = "Charles Worth", esES = "Charles Valor", esMX = "Charles Valor", ruRU = "Чарльз Ворт", koKR = "찰스 워스", zhCN = "查理·沃尔斯", zhTW = "查理斯‧沃斯"},
+		zones = {36, 16544},
 	},
 	[251973] = {
 		faction = "Alliance",
 		level = "26 - 28",
-		names = {enUS = "Dominique Stefano", ruRU = "Доминик Стефано", zhTW = "多明尼克‧史特凡諾"},
-		zones = {36},
+		names = {enUS = "Dominique Stefano", ruRU = "Доминик Стефано", koKR = "도미니크 스테파노", zhCN = "多米妮克·斯特法诺", zhTW = "多明尼克‧史特凡諾"},
+		zones = {36, 16544},
 	},
 	[251977] = {
 		faction = "Alliance",
 		level = "28",
-		names = {enUS = "Angelique Butler", esES = "Angelique Mayordomo", frFR = "Angélique Bouteleur", ruRU = "Анжелика Батлер", koKR = "안젤리크 버틀러", zhTW = "安潔利奎‧巴特勒"},
-		zones = {36},
+		names = {enUS = "Angelique Butler", esES = "Angelique Mayordomo", esMX = "Angelique Mayordomo", frFR = "Angélique Bouteleur", ruRU = "Анжелика Батлер", koKR = "안젤리크 버틀러", zhCN = "安吉莉克·巴特雷", zhTW = "安潔利奎‧巴特勒"},
+		zones = {36, 16544},
 	},
 	[251978] = {
 		faction = "Alliance",
 		level = "28",
-		names = {enUS = "Vanessa Sellers", esES = "Vanessa Comercios", ruRU = "Ванесса Селлерс", koKR = "바네사 셀러스", zhTW = "凡妮莎‧塞勒斯"},
-		zones = {36},
+		names = {enUS = "Vanessa Sellers", esES = "Vanessa Comercios", esMX = "Vanessa Comercios", ruRU = "Ванесса Селлерс", koKR = "바네사 셀러스", zhCN = "瓦妮萨·塞勒斯", zhTW = "凡妮莎‧塞勒斯"},
+		zones = {36, 16544},
 	},
 	[251991] = {
 		level = "20",
@@ -17627,7 +20599,7 @@ rm.npcDB = {
 	},
 	[251992] = {
 		level = "5",
-		names = {enUS = "Fenn Fairweather", esES = "Fenn Buentiempo", frFR = "Fenn Beautemps", ptBR = "Fenn Bontempo", ruRU = "Фенн Чистое Небо", koKR = "펜 페어웨더", zhCN = "芬恩·晴风", zhTW = "芬恩‧費爾威德"},
+		names = {enUS = "Fenn Fairweather", esES = "Fenn Buentiempo", esMX = "Fenn Buentiempo", frFR = "Fenn Beautemps", ptBR = "Fenn Bontempo", ruRU = "Фенн Чистое Небо", koKR = "펜 페어웨더", zhCN = "芬恩·晴风", zhTW = "芬恩‧費爾威德"},
 		zones = {16593},
 	},
 	[251993] = {
@@ -17638,25 +20610,35 @@ rm.npcDB = {
 	[251997] = {
 		faction = "Alliance",
 		level = "26 - 28",
-		names = {enUS = "Norvin Alderman", esES = "Norvin Regidor", ptBR = "Norvin Vereador", ruRU = "Норвин Альдерман", zhTW = "諾文‧埃德曼"},
-		zones = {36},
+		names = {enUS = "Norvin Alderman", esES = "Norvin Regidor", esMX = "Norvin Regidor", ptBR = "Norvin Vereador", ruRU = "Норвин Альдерман", koKR = "노르빈 알더만", zhCN = "诺尔文·奥德曼", zhTW = "諾文‧埃德曼"},
+		zones = {36, 16544},
 	},
 	[252068] = {
 		level = "7 - 8",
-		names = {enUS = "Al'Aketh Stormcaller", deDE = "Sturmrufer der Al'Aketh", esES = "Clamatormentas Al'Aketh", frFR = "Mande-foudre al'aketh", ptBR = "Tempestário Al'Aketh", ruRU = "Ал'акетский призыватель бури", koKR = "알아케스 폭풍소환사", zhCN = "奥拉凯斯唤暴者", zhTW = "奧拉凱斯風暴召喚者"},
+		names = {enUS = "Al'Aketh Stormcaller", deDE = "Sturmrufer der Al'Aketh", esES = "Clamatormentas Al'Aketh", esMX = "Clamatormentas Al'Aketh", frFR = "Mande-foudre al'aketh", ptBR = "Tempestário Al'Aketh", ruRU = "Ал'акетский призыватель бури", koKR = "알아케스 폭풍소환사", zhCN = "奥拉凯斯唤暴者", zhTW = "奧拉凱斯風暴召喚者"},
 		zones = {16593},
 	},
 	[252083] = {
 		faction = "Alliance",
 		level = "26 - 28",
-		names = {enUS = "Derek Odds", esES = "Derek Cosillas", frFR = "Derek Chance", ptBR = "Derek Lambuja", ruRU = "Дерек Оддс", zhTW = "德瑞克‧奧茨"},
-		zones = {36},
+		names = {enUS = "Derek Odds", esES = "Derek Cosillas", esMX = "Derek Cosillas", frFR = "Derek Chance", ptBR = "Derek Lambuja", ruRU = "Дерек Оддс", koKR = "데렉 오즈", zhCN = "德里克·奥斯", zhTW = "德瑞克‧奧茨"},
+		zones = {36, 16544},
 	},
 	[252084] = {
 		faction = "Alliance",
 		level = "28",
-		names = {enUS = "Katherine Lee", ruRU = "Катерина Ли", zhTW = "凱薩琳‧李"},
-		zones = {36},
+		names = {enUS = "Katherine Lee", ruRU = "Катерина Ли", koKR = "캐서린 리", zhCN = "凯瑟琳·李", zhTW = "凱薩琳‧李"},
+		zones = {36, 16544},
+	},
+	[252096] = {
+		level = "56 - 57",
+		names = {enUS = "Deadwood Fel-Tender", deDE = "Teufelspfleger der Totenwaldfelle", frFR = "Soigne-gangrène mort-bois", ruRU = "Скверновод из племени Мертвого Леса", koKR = "마른가지일족 지옥지기", zhCN = "死木邪能看护者"},
+		zones = {616},
+	},
+	[252116] = {
+		level = "56 - 57",
+		names = {enUS = "Deadwood Totemic", deDE = "Totemiker der Totenwaldfelle", frFR = "Totémique mort-bois", ruRU = "Тотемист из племени Мертвого Леса", koKR = "마른가지일족 토템술사", zhCN = "死木图腾师"},
+		zones = {616},
 	},
 	[252376] = {
 		level = "20",
@@ -17670,23 +20652,39 @@ rm.npcDB = {
 	},
 	[252380] = {
 		level = "10",
-		names = {enUS = "Othesia Evengale", esES = "Othesia Vendaval del Atardecer", frFR = "Othesia Trombecalme", ptBR = "Othesia Plenovento", ruRU = "Отезия Вечерняя Буря", koKR = "오테시아 이븐게일", zhCN = "奥塞西亚·暮风", zhTW = "歐瑟希雅‧和風"},
+		names = {enUS = "Othesia Evengale", esES = "Othesia Vendaval del Atardecer", esMX = "Othesia Ventopar", frFR = "Othesia Trombecalme", ptBR = "Othesia Plenovento", ruRU = "Отезия Вечерняя Буря", koKR = "오테시아 이븐게일", zhCN = "奥塞西亚·暮风", zhTW = "歐瑟希雅‧和風"},
 		zones = {16593},
 	},
 	[252388] = {
 		level = "10",
-		names = {enUS = "Halavuul Cragwind", esES = "Halavuul Riscoviento", frFR = "Halavuul Combevent", ptBR = "Halavuul Rochaventosa", ruRU = "Халавуул Скалистый Ветер", koKR = "할라불 크래그윈드", zhCN = "哈拉沃尔·峭风", zhTW = "哈拉弗爾‧峭風"},
+		names = {enUS = "Halavuul Cragwind", esES = "Halavuul Riscoviento", esMX = "Halavuul Ventorrisco", frFR = "Halavuul Combevent", ptBR = "Halavuul Rochaventosa", ruRU = "Халавуул Скалистый Ветер", koKR = "할라불 크래그윈드", zhCN = "哈拉沃尔·峭风", zhTW = "哈拉弗爾‧峭風"},
 		zones = {16593},
+	},
+	[252457] = {
+		classification = "Elite",
+		level = "60",
+		names = {enUS = "Mazzogore", frFR = "Mazzotripe", ruRU = "Маззогор", koKR = "마조고어", zhCN = "玛佐戈尔"},
+		zones = {616},
 	},
 	[252479] = {
 		level = "10",
 		names = {enUS = "Daeann Steelwind", esES = "Daeann Vientoférreo", esMX = "Daeann Brisacerada", frFR = "Daeann Aile-d'acier", ptBR = "Daeann Ventaço", ruRU = "Дайеанн Стальной Ветер", koKR = "대안 스틸윈드", zhCN = "戴安·钢风", zhTW = "戴安‧鋼風"},
 		zones = {16593},
 	},
+	[252664] = {
+		level = "10 - 11",
+		names = {enUS = "Al'Aketh Stormchaser", deDE = "Sturmjäger der Al'Aketh", esES = "Rastreatormentas Al'Aketh", esMX = "Trotatormentas Al'Aketh", frFR = "Chasse-tempêtes al'aketh", ptBR = "Caça-tempestades Al'Aketh", ruRU = "Ал'акетский ловец бурь", koKR = "알아케스 폭풍추격자", zhTW = "奧拉凱斯追風者"},
+		zones = {16593},
+	},
 	[252665] = {
 		level = "10 - 11",
-		names = {enUS = "Al'Aketh Footsoldier", deDE = "Fußsoldat der Al'Aketh", esES = "Soldado de a pie Al'Aketh", frFR = "Fantassin al'aketh", ptBR = "Soldado de Infantaria Al'Aketh", ruRU = "Ал'акетский пехотинец", koKR = "알아케스 보병", zhTW = "奧拉凱斯步行兵"},
+		names = {enUS = "Al'Aketh Footsoldier", deDE = "Fußsoldat der Al'Aketh", esES = "Soldado de a pie Al'Aketh", esMX = "Soldado de a pie Al'Aketh", frFR = "Fantassin al'aketh", ptBR = "Soldado de Infantaria Al'Aketh", ruRU = "Ал'акетский пехотинец", koKR = "알아케스 보병", zhTW = "奧拉凱斯步行兵"},
 		zones = {16593},
+	},
+	[252711] = {
+		level = "42 - 43",
+		names = {enUS = "Decrepit Pylon Protector", deDE = "Verfallener Pylonenbeschützer", esES = "Protector del pilón decrépito", esMX = "Protector del pilar decrépito", frFR = "Protecteur de pylône décrépit", ptBR = "Protetor Decrépito do Pilar", ruRU = "Ветхий защитник столпа", koKR = "노쇠한 수정탑 수호자", zhCN = "衰老的水晶塔保护者", zhTW = "破舊水晶塔保衛者"},
+		zones = {16651},
 	},
 	[252802] = {
 		level = "8 - 9",
@@ -17706,27 +20704,22 @@ rm.npcDB = {
 	},
 	[253096] = {
 		level = "37",
-		names = {enUS = "Halea"},
+		names = {enUS = "Halea", frFR = "Haléa", ruRU = "Халея", koKR = "할레아", zhCN = "哈蕾亚", zhTW = "哈蕾雅"},
 		zones = {405},
 	},
 	[253139] = {
 		level = "40",
-		names = {enUS = "Gorhak"},
+		names = {enUS = "Gorhak", ruRU = "Горхак", koKR = "고르하크", zhCN = "戈尔哈克", zhTW = "葛哈克"},
 		zones = {405},
 	},
 	[253140] = {
 		level = "40",
-		names = {enUS = "Molkar"},
-		zones = {405},
-	},
-	[253163] = {
-		level = "37",
-		names = {enUS = "Grolkar"},
+		names = {enUS = "Molkar", ruRU = "Молкар", koKR = "몰카르", zhCN = "莫尔卡", zhTW = "莫卡爾"},
 		zones = {405},
 	},
 	[253166] = {
 		level = "37",
-		names = {enUS = "Talra"},
+		names = {enUS = "Talra", ruRU = "Талра", koKR = "탈라", zhCN = "塔尔拉", zhTW = "塔菈"},
 		zones = {405},
 	},
 	[253195] = {
@@ -17736,11 +20729,17 @@ rm.npcDB = {
 	},
 	[253214] = {
 		classification = "Elite",
-		names = {enUS = "Ravasaur Hunter"},
+		names = {enUS = "Ravasaur Hunter", deDE = "Ravasaurusjäger", frFR = "Ravasaure chasseur", zhCN = "狩猎暴掠龙"},
+		zones = {16667},
+	},
+	[253215] = {
+		classification = "Elite",
+		names = {enUS = "Ravasaur Matriarch", deDE = "Ravasaurus-Matriarchin", esES = "Matriarca ravasaurio", frFR = "Matriarche ravasaure", ptBR = "Matriarca Ravassauro", ruRU = "Равазавр-матриарх", koKR = "우두머리 라바사우루스", zhCN = "暴掠龙女王"},
+		zones = {16667},
 	},
 	[253272] = {
 		level = "42 - 43",
-		names = {enUS = "Magram Necromancer", deDE = "Totenbeschwörer der Magram", frFR = "Nécromancien magram", ruRU = "Некромант из племени Маграм"},
+		names = {enUS = "Magram Necromancer", deDE = "Totenbeschwörer der Magram", esES = "Nigromante Magram", esMX = "Nigromante Magram", frFR = "Nécromancien magram", ptBR = "Necromante Magram", ruRU = "Некромант из племени Маграм", koKR = "마그람일족 강령술사", zhCN = "玛格拉姆通灵师", zhTW = "瑪格拉姆死靈法師"},
 		zones = {16651, 405},
 	},
 	[253282] = {
@@ -17752,6 +20751,12 @@ rm.npcDB = {
 		level = "9",
 		names = {enUS = "Shriekling Matriarch", deDE = "Kreischlingmatriarchin", esES = "Matriarca chilladora", esMX = "Matriarca chillín", frFR = "Matriarche criailleuse", ptBR = "Matriarca Guinchote", ruRU = "Визгун-матриарх", koKR = "괴성조 어미", zhCN = "尖啸幼兽主母", zhTW = "始祖鳥族母"},
 		zones = {16593},
+	},
+	[253394] = {
+		classification = "Elite",
+		level = "45",
+		names = {enUS = "Corpsefeeder", deDE = "Leichenfresser", esES = "Comecarroña", esMX = "Comecarroña", frFR = "Nécrobi", ptBR = "Comecorpos", ruRU = "Мертвоед", koKR = "시체먹보", zhCN = "食尸者", zhTW = "食屍蟲"},
+		zones = {16651, 405, 215},
 	},
 	[253395] = {
 		faction = "Alliance",
@@ -17766,13 +20771,23 @@ rm.npcDB = {
 	},
 	[253524] = {
 		level = "42 - 43",
-		names = {enUS = "Bristleback Nomad", deDE = "Nomade der Borstennacken", frFR = "Nomade dos-hirsute", ruRU = "Кочевник из племени Дыбогривов"},
+		names = {enUS = "Bristleback Nomad", deDE = "Nomade der Borstennacken", esES = "Nómada Lomopelo", esMX = "Nómada Erizapúas", frFR = "Nomade dos-hirsute", ptBR = "Nomade Costagulha", ruRU = "Кочевник из племени Дыбогривов", koKR = "뾰족털일족 유목민", zhCN = "刺背游荡者", zhTW = "刺背流浪者"},
+		zones = {16651},
+	},
+	[253525] = {
+		level = "42 - 43",
+		names = {enUS = "Bristleback Thornweaver", deDE = "Dornenwirker der Borstennacken", esES = "Tejespina Lomopelo", esMX = "Tejespina Erizapúas", frFR = "Tisseur d'épines dos-hirsute", ptBR = "Tecespinho Costagulha", ruRU = "Терноплет из племени Дыбогривов", koKR = "뾰족털일족 가시마술사", zhCN = "刺背织棘者", zhTW = "刺背織棘者"},
 		zones = {16651},
 	},
 	[253526] = {
 		level = "42 - 43",
-		names = {enUS = "Bristleback Skullcrusher", deDE = "Schädelbrecher der Borstennacken", esES = "Rompecráneos Lomopelo", frFR = "Brise-têtes dos-hirsute", ptBR = "Quebra-crânios Costagulha", ruRU = "Череполом из племени Дыбогривов"},
+		names = {enUS = "Bristleback Skullcrusher", deDE = "Schädelbrecher der Borstennacken", esES = "Rompecráneos Lomopelo", esMX = "Trituracráneos Erizapúas", frFR = "Brise-têtes dos-hirsute", ptBR = "Quebra-crânios Costagulha", ruRU = "Череполом из племени Дыбогривов", koKR = "뾰족털일족 해골분쇄자", zhCN = "刺背碎颅者", zhTW = "刺背碎顱者"},
 		zones = {16651},
+	},
+	[253745] = {
+		classification = "Elite",
+		names = {enUS = "Steelbark Ancient"},
+		zones = {16597},
 	},
 	[254087] = {
 		level = "10",
@@ -17781,8 +20796,18 @@ rm.npcDB = {
 	},
 	[254151] = {
 		level = "10",
-		names = {enUS = "Vayn Moongaze", esES = "Vayn Miraluna", frFR = "Vayn Mirelune", ptBR = "Vayn Miralua", ruRU = "Вайн Лунный Взгляд", koKR = "베인 문게이즈", zhTW = "范恩‧莫嘉澤"},
+		names = {enUS = "Vayn Moongaze", esES = "Vayn Miraluna", esMX = "Vayn Ojolunar", frFR = "Vayn Mirelune", ptBR = "Vayn Miralua", ruRU = "Вайн Лунный Взгляд", koKR = "베인 문게이즈", zhTW = "范恩‧莫嘉澤"},
 		zones = {16593},
+	},
+	[254283] = {
+		level = "41 - 42",
+		names = {enUS = "Outcast Scout", deDE = "Ausgestoßener Späher", esES = "Explorador desterrado", frFR = "Eclaireur renégat", ptBR = "Batedor Proscrito", ruRU = "Разведчик-изгой", koKR = "추방자 정찰병", zhCN = "流放者斥候", zhTW = "流亡的斥候"},
+		zones = {16651},
+	},
+	[254284] = {
+		level = "42 - 43",
+		names = {enUS = "Outcast Marauder", deDE = "Ausgestoßener Marodeur", esES = "Maleante desterrado", frFR = "Maraudeur renégat", ptBR = "Espoliador Proscrito", ruRU = "Мародер-изгой", koKR = "추방자 약탈자", zhCN = "流放者掠夺者", zhTW = "流亡的掠奪者"},
+		zones = {16651},
 	},
 	[254345] = {
 		level = "10",
@@ -17791,7 +20816,7 @@ rm.npcDB = {
 	},
 	[254560] = {
 		level = "39 - 40",
-		names = {enUS = "Twilight Shadowmancer", deDE = "Twilight-Schattenbeschwörer", frFR = "Ténébromancien du Crépuscule", ptBR = "Sombramante do Crepúsculo", ruRU = "Сумеречный тенемант"},
+		names = {enUS = "Twilight Shadowmancer", deDE = "Twilight-Schattenbeschwörer", esES = "Sombramántico Crepuscular", esMX = "Sombramante Crepuscular", frFR = "Ténébromancien du Crépuscule", ptBR = "Sombramante do Crepúsculo", ruRU = "Сумеречный тенемант", koKR = "황혼의 망치단 흑마술사", zhCN = "暮光暗影法师", zhTW = "暮光暗影術師"},
 		zones = {16591},
 	},
 	[254596] = {
@@ -17805,109 +20830,135 @@ rm.npcDB = {
 		zones = {16593},
 	},
 	[254695] = {
-		faction = "Alliance",
 		level = "25",
-		names = {enUS = "Repair Bot", deDE = "Reparaturbot", ruRU = "Ремонтный робот"},
+		names = {enUS = "Repair Bot", deDE = "Reparaturbot", esES = "Robot de reparaciones", frFR = "Robot réparateur", ptBR = "Robô de Conserto", ruRU = "Ремонтный робот", zhCN = "修理机器人", zhTW = "維修機器人"},
 	},
 	[255065] = {
 		classification = "Elite",
-		names = {enUS = "Risen Terror", deDE = "Auferstandener Schrecken", frFR = "Terreur ressuscitée", ruRU = "Восставший ужасень"},
-		zones = {36},
+		names = {enUS = "Risen Terror", deDE = "Auferstandener Schrecken", esES = "Terror resucitado", esMX = "Terror resucitado", frFR = "Terreur ressuscitée", ptBR = "Terror Reanimado", ruRU = "Восставший ужасень", koKR = "되살아난 해골", zhCN = "复活的恐惧骷髅", zhTW = "復活的恐懼骷髏"},
+		zones = {16544},
 	},
 	[255066] = {
 		classification = "Elite",
-		names = {enUS = "Fallen Mage", deDE = "Gefallener Magier", frFR = "Mage déchu", ruRU = "Павший маг"},
-		zones = {36},
+		names = {enUS = "Fallen Mage", deDE = "Gefallener Magier", esES = "Mago caído", esMX = "Mago caído", frFR = "Mage déchu", ptBR = "Mago Caído", ruRU = "Павший маг", koKR = "타락한 마법사", zhCN = "堕落法师", zhTW = "死去的法師"},
+		zones = {16544},
 	},
 	[255068] = {
 		classification = "Elite",
-		names = {enUS = "Mindless Horror", deDE = "Hirnloser Schrecken", frFR = "Horreur décérébrée", ruRU = "Безмозглый ужас"},
-		zones = {36},
+		names = {enUS = "Mindless Horror", deDE = "Hirnloser Schrecken", esES = "Horror descerebrado", esMX = "Horror descerebrado", frFR = "Horreur décérébrée", ptBR = "Horror Insano", ruRU = "Безмозглый ужас", koKR = "넋 나간 괴물", zhCN = "无脑的恐魔", zhTW = "無腦的怪物"},
+		zones = {16544},
 	},
 	[255069] = {
 		classification = "Elite",
-		names = {enUS = "Fallen Warrior", deDE = "Gefallener Krieger", frFR = "Guerrier déchu", ruRU = "Павший воин"},
-		zones = {36},
+		names = {enUS = "Fallen Warrior", deDE = "Gefallener Krieger", esES = "Guerrero caído", esMX = "Guerrero caído", frFR = "Guerrier déchu", ptBR = "Guerreiro Caído", ruRU = "Павший воин", koKR = "죽은 전사", zhCN = "阵亡的战士", zhTW = "死去的戰士"},
+		zones = {16544},
 	},
 	[255070] = {
 		classification = "Elite",
-		names = {enUS = "Skeletal Warder", deDE = "Skelettwärter", frFR = "Gardien squelette", ruRU = "Скелет-хранитель"},
-		zones = {36},
+		names = {enUS = "Skeletal Warder", deDE = "Skelettwärter", esES = "Guarda esquelético", esMX = "Depositario esquelético", frFR = "Gardien squelette", ptBR = "Guardador Descarnado", ruRU = "Скелет-хранитель", koKR = "해골 문지기", zhCN = "骷髅看守", zhTW = "骷髏守衛"},
+		zones = {16544},
 	},
 	[255071] = {
-		names = {enUS = "Sewer Fiend", deDE = "Kanalisationsscheusal", frFR = "Fiel des égouts", ruRU = "Сточное исчадие"},
-		zones = {36},
+		names = {enUS = "Sewer Fiend", deDE = "Kanalisationsscheusal", esES = "Maligno de cloaca", esMX = "Maligno de las cloacas", frFR = "Fiel des égouts", ptBR = "Malévolo do Esgoto", ruRU = "Сточное исчадие", koKR = "하수구 마귀", zhCN = "下水道恶鬼", zhTW = "下水道惡魔"},
+		zones = {16544},
 	},
 	[255072] = {
 		classification = "Elite",
-		names = {enUS = "Dark Caster", deDE = "Dunkler Zauberwirker", frFR = "Magicien noir", ruRU = "Темный заклинатель"},
-		zones = {36},
+		names = {enUS = "Dark Caster", deDE = "Dunkler Zauberwirker", esES = "Taumaturgo oscuro", esMX = "Taumaturgo oscuro", frFR = "Magicien noir", ptBR = "Conjurador Sombrio", ruRU = "Темный заклинатель", koKR = "암흑의 마술사", zhCN = "黑暗法师", zhTW = "黑暗法師"},
+		zones = {16544},
 	},
 	[255109] = {
 		classification = "Elite",
 		names = {enUS = "Flesh Golem", deDE = "Fleischgolem", esES = "Gólem de carne", esMX = "Gólem de carne", frFR = "Golem de chair", ptBR = "Golem de Carne", ruRU = "Мясной голем", koKR = "살덩어리 골렘", zhCN = "血肉傀儡", zhTW = "血肉傀儡"},
 		zones = {16611},
 	},
+	[255183] = {
+		classification = "Rare Elite",
+		level = "61",
+		names = {enUS = "Jezerelle the Swaying", deDE = "Jezerelle die Verführerische", esES = "Jezerelle la Oscilante", esMX = "Jezerelle, la Oscilante", frFR = "Jezerelle l'Endiablée", ptBR = "Jezerelle, a Persuadora", ruRU = "Джезерелла Непостоянная", koKR = "흔들리는 제저렐", zhCN = "摇摆的杰泽瑞尔", zhTW = "『動搖者』傑茲瑞雷"},
+		zones = {616},
+	},
+	[255207] = {
+		level = "41 - 43",
+		names = {enUS = "Prowler", deDE = "Streuner", esES = "Merodeador", frFR = "Rôdeur", ptBR = "Predador", ruRU = "Лесной хищник", koKR = "굶주린 늑대", zhCN = "潜伏者"},
+		zones = {16651},
+	},
+	[255238] = {
+		level = "40 - 41",
+		names = {enUS = "Magram Outrunner", deDE = "Kundschafter der Magram", esES = "Avanzado Magram", esMX = "Avanzado Magram", frFR = "Estafette magram", ptBR = "Vanguardeiro Magram", ruRU = "Гонец из племени Маграм", koKR = "마그람일족 정찰꾼", zhCN = "玛格拉姆前锋", zhTW = "瑪格拉姆前鋒"},
+		zones = {16651},
+	},
 	[255247] = {
-		level = "55",
-		names = {enUS = "Swarming Imp"},
+		level = "55 - 56",
+		names = {enUS = "Swarming Imp", deDE = "Schwärmender Wichtel", frFR = "Diablotin grouillant", ruRU = "Стайный бес", koKR = "몰려드는 임프"},
 		zones = {16, 16554},
 	},
 	[255262] = {
 		classification = "Elite",
-		names = {enUS = "Alcaz Chaplain"},
+		names = {enUS = "Alcaz Chaplain", deDE = "Kaplan von Alcaz", esMX = "Capellán de Alcaz", frFR = "Chapelain d'Alcaz", ptBR = "Capelão de Alcaz", ruRU = "Капеллан из Алькаца", koKR = "알카즈 전도사", zhCN = "奥卡兹牧师", zhTW = "奧卡茲院牧"},
 		zones = {16620},
 	},
 	[255267] = {
 		classification = "Elite",
-		names = {enUS = "Slavering Hound"},
+		names = {enUS = "Slavering Hound", deDE = "Sabbernder Hund", esMX = "Can esclavizador", frFR = "Chien écumant", ptBR = "Cão Salivante", ruRU = "Оскалившаяся гончая", koKR = "걸신들린 사냥개", zhCN = "垂涎的猎犬", zhTW = "流涎的獵犬"},
 		zones = {16620},
 	},
 	[255271] = {
 		classification = "Elite",
-		names = {enUS = "Defias Truthfinder"},
+		names = {enUS = "Defias Truthfinder", deDE = "Wahrheitsfinder der Defias", esMX = "Buscaverdad Defias", frFR = "Cherche-vérité défias", ptBR = "Acha-fato Défias", ruRU = "Искатель истины из Братства Справедливости", koKR = "데피아즈단 진실탐색자", zhCN = "迪菲亚寻真者", zhTW = "迪菲亞尋真者"},
 		zones = {16620},
 	},
 	[255276] = {
 		classification = "Elite",
-		names = {enUS = "Defias Mercenary"},
+		names = {enUS = "Defias Mercenary", deDE = "Söldner der Defias", esMX = "Mercenario Defias", frFR = "Mercenaire défias", ptBR = "Mercenário Défias", ruRU = "Наемник из Братства Справедливости", koKR = "데피아즈단 용병", zhCN = "迪菲亚雇佣兵", zhTW = "迪菲亞傭兵"},
 		zones = {16620},
 	},
 	[255309] = {
 		classification = "Elite",
-		names = {enUS = "Defias Bounty Hunter"},
+		names = {enUS = "Defias Bounty Hunter", deDE = "Kopfgeldjäger der Defias", esMX = "Cazarrecompensas Defias", frFR = "Chasseur de primes défias", ptBR = "Caçador de Recompensas Défias", ruRU = "Охотник за головами из Братства Справедливости", koKR = "데피아즈단 현상금 사냥꾼", zhCN = "迪菲亚赏金猎人", zhTW = "迪菲亞賞金獵人"},
 		zones = {16620},
 	},
 	[255347] = {
 		classification = "Elite",
-		names = {enUS = "Legashi Slayer"},
+		level = "55 - 57",
+		names = {enUS = "Legashi Slayer", deDE = "Schlächter der Legashi", frFR = "Tueur legashi", ruRU = "Убийца из племени Легаши", koKR = "레가쉬 학살자"},
 		zones = {16, 16554},
 	},
 	[255364] = {
 		classification = "Elite",
-		names = {enUS = "Renegade Conjurer"},
+		names = {enUS = "Renegade Conjurer", deDE = "Abtrünniger Beschwörer", esMX = "Conjurador renegado", frFR = "Adjurateur renégat", ptBR = "Conjurador Renegado", ruRU = "Чародей-отступник", koKR = "변절자 창조술사", zhCN = "叛节咒术师", zhTW = "變節者咒術師"},
 		zones = {16620},
 	},
 	[255373] = {
 		classification = "Elite",
-		names = {enUS = "Strashaz Enchantress"},
+		names = {enUS = "Strashaz Enchantress", deDE = "Verzauberin der Strashaz", esES = "Encantadora Strashaz", esMX = "Encantadora Strashaz", frFR = "Enchanteresse strashaz", ptBR = "Encantadora Strashaz", ruRU = "Зачаровывательница из клана Страшаз", koKR = "스트라샤즈 요술사", zhCN = "斯塔莎兹女巫", zhTW = "斯塔莎茲女巫師"},
 		zones = {16620},
 	},
 	[255377] = {
 		classification = "Elite",
-		names = {enUS = "Alcaz Jailer"},
+		names = {enUS = "Alcaz Jailer", deDE = "Kerkermeister von Alcaz", esMX = "Carcelero de Alcaz", frFR = "Geôlier d'Alcaz", ptBR = "Carcereiro de Alcaz", ruRU = "Тюремщик из Алькаца", koKR = "알카즈 간수", zhCN = "奥卡兹狱卒", zhTW = "奧卡茲獄卒"},
 		zones = {16620},
 	},
 	[255394] = {
 		classification = "Elite",
-		level = "55",
-		names = {enUS = "Blackmaw Champion"},
+		level = "57",
+		names = {enUS = "Blackmaw Champion", deDE = "Champion des Schwarzschlunds", frFR = "Champion noiregueule", ruRU = "Воитель из клана Черночревов", koKR = "검은아귀 용사"},
 		zones = {16, 16554},
 	},
 	[255534] = {
 		level = "7",
-		names = {enUS = "\"Badwind\" Bennic", deDE = "\"Übelwind\" Bennic", esES = "\"Malabrisa\" Bennic", frFR = "Bennic « Mauvais vent »", ptBR = "Bennic \"Malevento\"", ruRU = "Бенник-Баламут", koKR = "\"사악한 바람\" 베닉", zhCN = "“恶风”本尼克", zhTW = "『惡風』班尼克"},
+		names = {enUS = "\"Badwind\" Bennic", deDE = "\"Übelwind\" Bennic", esES = "\"Malabrisa\" Bennic", esMX = "Bennic \"Malvento\"", frFR = "Bennic « Mauvais vent »", ptBR = "Bennic \"Malevento\"", ruRU = "Бенник-Баламут", koKR = "\"사악한 바람\" 베닉", zhCN = "“恶风”本尼克", zhTW = "『惡風』班尼克"},
 		zones = {16593},
+	},
+	[255560] = {
+		level = "39 - 41",
+		names = {enUS = "Magram Guardian", deDE = "Wächter der Magram", esES = "Guardián Magram", esMX = "Guardián Magram", frFR = "Gardien magram", ptBR = "Guardião Magram", ruRU = "Страж из племени Маграм", koKR = "마그람 수호자", zhCN = "玛格拉姆守护者", zhTW = "瑪格拉姆守護者"},
+		zones = {405, 16651},
+	},
+	[255561] = {
+		level = "39 - 41",
+		names = {enUS = "Gelkis Guardian", deDE = "Wächter der Gelkis", esES = "Guardián Gelkis", frFR = "Gardien gelkis", ptBR = "Guardião Gelkis", ruRU = "Страж из племени Гелкис", koKR = "겔키스일족 수호자", zhCN = "吉尔吉斯守护者", zhTW = "吉爾吉斯守護者"},
+		zones = {405},
 	},
 	[255699] = {
 		classification = "Rare Elite",
@@ -17916,79 +20967,84 @@ rm.npcDB = {
 	},
 	[255721] = {
 		level = "60",
-		names = {enUS = "Jarael"},
+		names = {enUS = "Jarael", ruRU = "Джараэл", koKR = "자라엘", zhCN = "贾拉尔"},
 		zones = {16651},
 	},
 	[255724] = {
 		level = "60",
-		names = {enUS = "Melanori"},
+		names = {enUS = "Melanori", frFR = "Mélanori", ruRU = "Меланори", koKR = "멜라노리", zhCN = "梅拉诺里"},
 		zones = {16651},
 	},
 	[255769] = {
 		level = "37 - 38",
-		names = {enUS = "Redridge Brute", deDE = "Schläger der Rotkammgnolle", frFR = "Brute des Carmines", ruRU = "Громила из стаи Красногорья"},
+		names = {enUS = "Redridge Brute", deDE = "Schläger der Rotkammgnolle", esES = "Tosco de Crestagrana", esMX = "Tosco de Crestagrana", frFR = "Brute des Carmines", ptBR = "Brutamontes de Cristarrubra", ruRU = "Громила из стаи Красногорья", koKR = "붉은마루일족 투사", zhCN = "赤脊山蛮兵", zhTW = "赤脊山蠻卒"},
 		zones = {16591, 44},
 	},
 	[255770] = {
 		level = "36 - 37",
-		names = {enUS = "Redridge Mystic", deDE = "Mystiker der Rotkammgnolle", frFR = "Mystique des Carmines", ruRU = "Мистик из стаи Красногорья", zhCN = "赤脊山秘法师"},
-		zones = {16591, 44},
+		names = {enUS = "Redridge Mystic", deDE = "Mystiker der Rotkammgnolle", esES = "Místico de Crestagrana", esMX = "Místico de Crestagrana", frFR = "Mystique des Carmines", ptBR = "Místico de Cristarrubra", ruRU = "Мистик из стаи Красногорья", koKR = "붉은마루일족 비술사", zhCN = "赤脊山秘法师", zhTW = "赤脊山秘法師"},
+		zones = {16591},
 	},
 	[255772] = {
 		level = "36 - 37",
-		names = {enUS = "Redridge Trapper", deDE = "Fallensteller der Rotkammgnolle", frFR = "Trappeur des Carmines", ruRU = "Зверолов из стаи Красногорья", zhCN = "赤脊山捕兽者"},
+		names = {enUS = "Redridge Trapper", deDE = "Fallensteller der Rotkammgnolle", esES = "Trampero de Crestagrana", esMX = "Trampero de Crestagrana", frFR = "Trappeur des Carmines", ptBR = "Coureador de Cristarrubra", ruRU = "Зверолов из стаи Красногорья", koKR = "붉은마루일족 덫사냥꾼", zhCN = "赤脊山捕兽者", zhTW = "赤脊山陷捕者"},
 		zones = {16591, 44},
+	},
+	[255774] = {
+		level = "35 - 36",
+		names = {enUS = "Redridge Scout", deDE = "Späher der Rotkammgnolle", esES = "Explorador de Crestagrana", esMX = "Explorador de Crestagrana", frFR = "Eclaireur des Carmines", ptBR = "Batedor de Cristarrubra", ruRU = "Разведчик из стаи Красногорья", koKR = "붉은마루일족 정찰병", zhCN = "赤脊山斥候", zhTW = "赤脊山斥候"},
+		zones = {16591},
 	},
 	[255849] = {
 		level = "40 - 41",
-		names = {enUS = "Bolder'ok Magus", deDE = "Magus von Bolder'ok", esES = "Magus Bolder'ok", frFR = "Magus de Bolder'ok"},
+		names = {enUS = "Bolder'ok Magus", deDE = "Magus von Bolder'ok", esES = "Magus Bolder'ok", frFR = "Magus de Bolder'ok", ptBR = "Mago Bolder'ok", ruRU = "Болдер'окский маг", koKR = "볼데로크 학자", zhCN = "博尔德罗克法师", zhTW = "博德羅克魔導師"},
 		zones = {16591},
 	},
 	[255850] = {
 		level = "42 - 44",
-		names = {enUS = "Bolder'ok Brute", frFR = "Brute de Bolder'ok"},
+		names = {enUS = "Bolder'ok Brute", deDE = "Schläger von Bolder'ok", esES = "Tosco Bolder'ok", esMX = "Tosco Pedreg'ok", frFR = "Brute de Bolder'ok", ptBR = "Brutamontes Bolder'ok", ruRU = "Болдер'окский громила", koKR = "볼데로크 투사", zhCN = "博尔德罗克蛮兵", zhTW = "博德羅克蠻卒"},
 		zones = {16591},
 	},
 	[255851] = {
 		level = "38 - 39",
-		names = {enUS = "Mature Paletusk", deDE = "Ausgewachsener Bleichhauer", frFR = "Brochepâle adulte", ptBR = "Palitusco Adulto", ruRU = "Взрослый бледноклык"},
+		names = {enUS = "Mature Paletusk", deDE = "Ausgewachsener Bleichhauer", esES = "Colmipálido adulto", esMX = "Palidente maduro", frFR = "Brochepâle adulte", ptBR = "Palitusco Adulto", ruRU = "Взрослый бледноклык", koKR = "성숙한 창백엄니", zhCN = "成年苍牙野猪", zhTW = "成熟的白牙豬"},
 		zones = {16591},
 	},
 	[255877] = {
 		faction = "Alliance",
 		level = "31",
-		names = {enUS = "Hunter Moore", deDE = "Jäger Moore", frFR = "Chasseur Moore", ruRU = "Охотник Мур"},
+		names = {enUS = "Hunter Moore", deDE = "Jäger Moore", esES = "Cazador Moore", esMX = "Cazador Moore", frFR = "Chasseur Moore", ptBR = "Caçador Moore", ruRU = "Охотник Мур", koKR = "사냥꾼 무어", zhCN = "猎人摩尔", zhTW = "獵人摩爾"},
 		zones = {267},
 	},
 	[255891] = {
 		level = "43",
-		names = {enUS = "Grungle", ptBR = "Grungo", ruRU = "Грынгл"},
+		names = {enUS = "Grungle", esMX = "Anodín", ptBR = "Grungo", ruRU = "Грынгл", koKR = "먼지야금이", zhCN = "格伦格尔", zhTW = "格朗格"},
 		zones = {16591},
 	},
 	[255894] = {
 		level = "40",
-		names = {enUS = "Innkeeper Zizplink", deDE = "Gastwirtin Zizplink", frFR = "Aubergiste Zizplink", ptBR = "Estalajadeira Zizplink"},
+		names = {enUS = "Innkeeper Zizplink", deDE = "Gastwirtin Zizplink", esES = "Tabernera Zizplink", esMX = "Tabernera Zizplink", frFR = "Aubergiste Zizplink", ptBR = "Estalajadeira Zizplink", ruRU = "Хозяйка таверны Звебряц", koKR = "여관주인 지즈플링크", zhCN = "旅店老板吉兹普林克", zhTW = "旅店老闆吉普琳克"},
 		zones = {16591},
 	},
 	[255895] = {
 		level = "42",
-		names = {enUS = "Grizzek", koKR = "그리젝"},
+		names = {enUS = "Grizzek", ruRU = "Гриззек", koKR = "그리젝", zhCN = "格里泽克", zhTW = "葛瑞傑"},
 		zones = {16591},
 	},
 	[255898] = {
 		level = "38 - 39",
-		names = {enUS = "Murloc Oracle", deDE = "Murlocorakel", frFR = "Oracle murloc", ruRU = "Мурлок-оракул"},
+		names = {enUS = "Murloc Oracle", deDE = "Murlocorakel", esES = "Oráculo múrloc", esMX = "Oráculo múrloc", frFR = "Oracle murloc", ptBR = "Oráculo Murloc", ruRU = "Мурлок-оракул", koKR = "멀록 점쟁이", zhCN = "鱼人智者", zhTW = "魚人神諭者"},
 		zones = {16591},
 	},
 	[255901] = {
 		level = "36 - 37",
-		names = {enUS = "Sand Crawler", deDE = "Sandkriecher", frFR = "Clampant des sables", ruRU = "Песчаный краб"},
+		names = {enUS = "Sand Crawler", deDE = "Sandkriecher", esES = "Reptador de la arena", esMX = "Reptador de arena", frFR = "Clampant des sables", ptBR = "Aretisco", ruRU = "Песчаный краб", koKR = "모래게", zhCN = "沙行蟹", zhTW = "沙行蟹"},
 		zones = {16591},
 	},
 	[255906] = {
 		classification = "Elite",
 		level = "40",
-		names = {enUS = "Snargl", ruRU = "Снаргл"},
+		names = {enUS = "Snargl", ruRU = "Снаргл", koKR = "스나글", zhCN = "斯纳格尔", zhTW = "史納戈"},
 		zones = {44, 16591},
 	},
 	[255964] = {
@@ -17998,7 +21054,7 @@ rm.npcDB = {
 	},
 	[255995] = {
 		classification = "Elite",
-		names = {enUS = "Strashaz Soldier"},
+		names = {enUS = "Strashaz Soldier", deDE = "Soldat der Strashaz", esES = "Soldado Strashaz", esMX = "Soldado Strashaz", frFR = "Soldat strashaz", ptBR = "Soldado Strashaz", ruRU = "Солдат из клана Страшаз", koKR = "스트라샤즈 병사", zhCN = "斯塔莎兹士兵", zhTW = "斯塔莎茲士兵"},
 		zones = {16620},
 	},
 	[256040] = {
@@ -18008,12 +21064,12 @@ rm.npcDB = {
 	},
 	[256092] = {
 		level = "10 - 11",
-		names = {enUS = "Shadowgale Shriekling", deDE = "Schattenwindkreischling", esES = "Chilladora ventosombra", frFR = "Criailleuse trombenoire", ptBR = "Guinchote Ventosombra", ruRU = "Теневейный визгун", koKR = "그늘돌풍 괴성조", zhTW = "影風始祖鳥"},
+		names = {enUS = "Shadowgale Shriekling", deDE = "Schattenwindkreischling", esES = "Chilladora ventosombra", esMX = "Chillín Ventarrosombra", frFR = "Criailleuse trombenoire", ptBR = "Guinchote Ventosombra", ruRU = "Теневейный визгун", koKR = "그늘돌풍 괴성조", zhTW = "影風始祖鳥"},
 		zones = {16593},
 	},
 	[256383] = {
 		level = "35 - 36",
-		names = {enUS = "Meadowsbrook Farmhand", deDE = "Landarbeiter von Wiesenbach", frFR = "Journalier de Ruissepré", ruRU = "Батрак из Ручьевины"},
+		names = {enUS = "Meadowsbrook Farmhand", deDE = "Landarbeiter von Wiesenbach", esES = "Mozo de labranza de Campoarroyo", esMX = "Mozo de labranza de Arroyo del Prado", frFR = "Journalier de Ruissepré", ptBR = "Lavrador de Arroio dos Prados", ruRU = "Батрак из Ручьевины", koKR = "풀잎개울 농장 일꾼", zhCN = "草甸溪农场雇农", zhTW = "草原溪地雇農"},
 		zones = {16591},
 	},
 	[256410] = {
@@ -18022,109 +21078,153 @@ rm.npcDB = {
 		names = {enUS = "Reginald Holmsby", ptBR = "Reginaldo Holmsby", ruRU = "Реджинальд Холмсби", koKR = "레지널드 홈스비", zhCN = "雷吉纳德·霍尔姆斯比", zhTW = "雷吉納德‧荷斯比"},
 		zones = {16591},
 	},
-	[256434] = {
-		level = "37 - 38",
-		names = {enUS = "Turner's Mill Lumberjack", deDE = "Holzfäller von Turners Mühle", frFR = "Bûcheron du moulin de Turner"},
+	[256433] = {
+		level = "32 - 33",
+		names = {enUS = "Woodworker", deDE = "Holzarbeiter", esES = "Ebanista", esMX = "Ebanista", frFR = "Menuisier", ptBR = "Marceneiro", ruRU = "Плотник", koKR = "목공", zhCN = "木匠", zhTW = "木匠"},
 		zones = {16591},
 	},
+	[256434] = {
+		level = "37 - 38",
+		names = {enUS = "Turner's Mill Lumberjack", deDE = "Holzfäller von Turners Mühle", esES = "Leñador del Molino de Turner", esMX = "Leñador del aserradero de Turner", frFR = "Bûcheron du moulin de Turner", ptBR = "Lenhador da Serraria dos Turner", ruRU = "Дровосек с лесопилки Тернера", koKR = "터너의 제재소 벌목꾼", zhCN = "特纳磨坊伐木工", zhTW = "透納的伐木場伐木工"},
+		zones = {16591},
+	},
+	[256477] = {
+		classification = "Elite",
+		names = {enUS = "Druid of the Talon"},
+		zones = {16597},
+	},
+	[256478] = {
+		classification = "Elite",
+		names = {enUS = "Druid of the Claw"},
+		zones = {16597},
+	},
+	[256481] = {
+		names = {enUS = "Blackthorne Sentinel"},
+		zones = {16597},
+	},
+	[256490] = {
+		names = {enUS = "Blackthorne Huntress"},
+		zones = {16597},
+	},
+	[256500] = {
+		classification = "Elite",
+		names = {enUS = "Elder Shardtooth"},
+		zones = {16597},
+	},
+	[256502] = {
+		classification = "Elite",
+		names = {enUS = "Frostsaber"},
+		zones = {16597},
+	},
+	[256506] = {
+		classification = "Elite",
+		names = {enUS = "Blackthorne Ranger"},
+		zones = {16597},
+	},
 	[256629] = {
-		names = {enUS = "Dala Fairmaw", ruRU = "Дала Яснозуб"},
+		level = "61",
+		names = {enUS = "Dala Fairmaw", esES = "Dala Faucejusta", frFR = "Dala Clairegueule", ptBR = "Dala Bucabela", ruRU = "Дала Яснозуб", koKR = "달라 페어모", zhCN = "达拉·白颚"},
 		zones = {616},
 	},
 	[256655] = {
 		faction = "Horde",
 		level = "38",
-		names = {enUS = "Gorg", ruRU = "Горг", zhCN = "戈尔格"},
+		names = {enUS = "Gorg", ruRU = "Горг", koKR = "그로그", zhCN = "戈尔格"},
 		zones = {16591},
 	},
 	[256658] = {
 		faction = "Horde",
 		level = "25",
-		names = {enUS = "Gur'dok", ruRU = "Гур'док", zhCN = "古尔多克"},
+		names = {enUS = "Gur'dok", ruRU = "Гур'док", koKR = "구르도크", zhCN = "古尔多克", zhTW = "葛多克"},
 		zones = {16591},
 	},
 	[256728] = {
 		faction = "Horde",
 		level = "40",
-		names = {enUS = "Na'zok"},
+		names = {enUS = "Na'zok", ruRU = "На'зо", koKR = "나조크", zhCN = "纳佐克", zhTW = "納佐克"},
 		zones = {16591},
 	},
 	[256729] = {
 		level = "60",
-		names = {enUS = "Nina Surefire", esES = "Nina Fuegocierto", esMX = "Nina Fuegocertero", frFR = "Nina Feucertain", ptBR = "Nina Tirocerteiro", ruRU = "Нина Стопро", koKR = "니나 슈어파이어", zhTW = "妮娜‧定火"},
+		names = {enUS = "Nina Surefire", esES = "Nina Fuegocierto", esMX = "Nina Fuegocertero", frFR = "Nina Feucertain", ptBR = "Nina Tirocerteiro", ruRU = "Нина Стопро", koKR = "니나 슈어파이어", zhCN = "妮娜·神准", zhTW = "妮娜‧定火"},
 		zones = {44},
 	},
 	[256730] = {
 		level = "60",
-		names = {enUS = "Stondry Darkhammer", esES = "Stondry Martilloscuro", esMX = "Stondry Martilloscuro", frFR = "Stondry Sombremartel", ptBR = "Stondry Trevamalho", ruRU = "Стондри Молотобоец", koKR = "스톤드리 다크해머", zhTW = "史東崔‧暗錘"},
+		names = {enUS = "Stondry Darkhammer", esES = "Stondry Martilloscuro", esMX = "Stondry Martilloscuro", frFR = "Stondry Sombremartel", ptBR = "Stondry Trevamalho", ruRU = "Стондри Молотобоец", koKR = "스톤드리 다크해머", zhCN = "斯通德里·暗锤", zhTW = "史東崔‧暗錘"},
 		zones = {44},
 	},
 	[256731] = {
 		level = "60",
-		names = {enUS = "Kalsey Sanden", ruRU = "Келси Санден", koKR = "칼시 샌든", zhTW = "卡莎‧桑丹"},
+		names = {enUS = "Kalsey Sanden", ruRU = "Келси Санден", koKR = "칼시 샌든", zhCN = "凯尔茜·桑登", zhTW = "卡莎‧桑丹"},
 		zones = {44},
 	},
 	[256732] = {
 		level = "60",
-		names = {enUS = "Alynsia", ruRU = "Алинсия", koKR = "알린시아", zhTW = "阿琳希雅"},
+		names = {enUS = "Alynsia", ruRU = "Алинсия", koKR = "알린시아", zhCN = "阿林希亚", zhTW = "阿琳希雅"},
 		zones = {44},
 	},
 	[256733] = {
 		level = "60",
-		names = {enUS = "Fritz Fizzle", frFR = "Fritz Féplouf", ptBR = "Brigite Borbulhante", ruRU = "Фритц Финти", koKR = "프리츠 피즐", zhTW = "弗里茲‧菲索"},
+		names = {enUS = "Fritz Fizzle", frFR = "Fritz Féplouf", ptBR = "Brigite Borbulhante", ruRU = "Фритц Финти", koKR = "프리츠 피즐", zhCN = "弗里茨·菲兹尔", zhTW = "弗里茲‧菲索"},
 		zones = {44},
 	},
 	[256734] = {
 		level = "60",
-		names = {enUS = "Daniel Stitchsong", esES = "Daniel Cantopuntada", esMX = "Daniel Hilvanante", frFR = "Daniel Chantepoint", ptBR = "Daniel Melotrama", ruRU = "Даниэл Песнешов", koKR = "대니얼 스티치송", zhTW = "丹尼爾‧縫歌"},
+		names = {enUS = "Daniel Stitchsong", esES = "Daniel Cantopuntada", esMX = "Daniel Hilvanante", frFR = "Daniel Chantepoint", ptBR = "Daniel Melotrama", ruRU = "Даниэл Песнешов", koKR = "대니얼 스티치송", zhCN = "丹尼尔·缝歌", zhTW = "丹尼爾‧縫歌"},
 		zones = {44},
 	},
 	[256735] = {
 		level = "60",
-		names = {enUS = "Mivin Shadowweave", esES = "Mivin Tejesombra", esMX = "Mivin Tejesombra", frFR = "Mivin Tissombre", ptBR = "Mivin Umbratrama", ruRU = "Мивин Темное Руно", koKR = "미빈 섀도위브", zhTW = "米文‧影織"},
+		names = {enUS = "Mivin Shadowweave", esES = "Mivin Tejesombra", esMX = "Mivin Tejesombra", frFR = "Mivin Tissombre", ptBR = "Mivin Umbratrama", ruRU = "Мивин Темное Руно", koKR = "미빈 섀도위브", zhCN = "米文·影纹", zhTW = "米文‧影織"},
 		zones = {44},
 	},
 	[256749] = {
 		faction = "Horde",
 		level = "38 - 39",
-		names = {enUS = "Rog'mar Trainee", deDE = "Lehrling von Rog'mar", frFR = "Recrue de Rog'mar"},
+		names = {enUS = "Rog'mar Trainee", deDE = "Lehrling von Rog'mar", esES = "Aprendiz de Rog'mar", esMX = "Aprendiz de Rog'mar", frFR = "Recrue de Rog'mar", ptBR = "Aprendiz de Rog'mar", ruRU = "Рог'марский новобранец", koKR = "로그마 훈련생", zhCN = "洛格玛受训者", zhTW = "羅格瑪受訓者"},
 		zones = {16591},
 	},
 	[256795] = {
 		level = "42 - 43",
-		names = {enUS = "Twilight Fanatic", deDE = "Twilight-Fanatiker", frFR = "Fanatique du Crépuscule", ptBR = "Fanático do Crepúsculo"},
+		names = {enUS = "Twilight Fanatic", deDE = "Twilight-Fanatiker", esES = "Fanático Crepuscular", esMX = "Fanático Crepuscular", frFR = "Fanatique du Crépuscule", ptBR = "Fanático do Crepúsculo", ruRU = "Сумеречный фанатик", koKR = "황혼의 광신자", zhCN = "暮光狂热者", zhTW = "暮光狂熱者"},
 		zones = {16591},
 	},
 	[256797] = {
 		level = "42 - 43",
-		names = {enUS = "Twilight Corrupter", deDE = "Zwielichtverderber", esES = "Corruptor Crepuscular", frFR = "Corrupteur du Crépuscule", ptBR = "Corruptor do Crepúsculo", ruRU = "Сумеречный осквернитель", koKR = "황혼의 타락자", zhCN = "暮光腐蚀者"},
+		names = {enUS = "Twilight Corrupter", deDE = "Zwielichtverderber", esES = "Corruptor Crepuscular", esMX = "Corruptor Crepuscular", frFR = "Corrupteur du Crépuscule", ptBR = "Corruptor do Crepúsculo", ruRU = "Сумеречный осквернитель", koKR = "황혼의 타락자", zhCN = "暮光腐蚀者", zhTW = "暮光腐蝕者"},
 		zones = {16591},
 	},
 	[256798] = {
 		level = "37 - 38",
-		names = {enUS = "Twilight Neophyte", deDE = "Twilight-Neophyt", frFR = "Néophyte du Crépuscule", ptBR = "Neófito do Crepúsculo", ruRU = "Сумеречный неофит", zhCN = "暮光新教徒"},
+		names = {enUS = "Twilight Neophyte", deDE = "Twilight-Neophyt", esES = "Neófito Crepuscular", esMX = "Neófito Crepuscular", frFR = "Néophyte du Crépuscule", ptBR = "Neófito do Crepúsculo", ruRU = "Сумеречный неофит", koKR = "황혼의 수련사", zhCN = "暮光新教徒", zhTW = "暮光低階教徒"},
 		zones = {16591},
 	},
 	[256799] = {
 		level = "43 - 44",
-		names = {enUS = "Twilight Champion", deDE = "Twilight-Champion", frFR = "Champion du Crépuscule", ptBR = "Campeão do Crepúsculo", ruRU = "Сумеречный воитель"},
+		names = {enUS = "Twilight Champion", deDE = "Twilight-Champion", esES = "Campeón Crepuscular", esMX = "Campeón Crepuscular", frFR = "Champion du Crépuscule", ptBR = "Campeão do Crepúsculo", ruRU = "Сумеречный воитель", koKR = "황혼의 용사", zhCN = "暮光勇士", zhTW = "暮光勇士"},
 		zones = {16591},
 	},
 	[256800] = {
 		classification = "Elite",
 		level = "45",
-		names = {enUS = "Twilight Enforcer", deDE = "Twilight-Vollstrecker", frFR = "Massacreur du Crépuscule"},
+		names = {enUS = "Twilight Enforcer", deDE = "Twilight-Vollstrecker", esES = "Déspota Crepuscular", esMX = "Agente Crepuscular", frFR = "Massacreur du Crépuscule", ptBR = "Segurança do Crepúsculo", ruRU = "Сумеречный головорез", koKR = "황혼의 집행자", zhCN = "暮光执行者", zhTW = "暮光執行者"},
 		zones = {16591},
 	},
 	[256801] = {
-		level = "39 - 41",
-		names = {enUS = "Murloc Warrior", deDE = "Murlockrieger", frFR = "Guerrier murloc"},
+		level = "40 - 41",
+		names = {enUS = "Murloc Warrior", deDE = "Murlockrieger", esES = "Guerrero múrloc", esMX = "Guerrero múrloc", frFR = "Guerrier murloc", ptBR = "Murloc Guerreiro", ruRU = "Мурлок-воин", koKR = "멀록 전사", zhCN = "鱼人战士", zhTW = "魚人戰士"},
 		zones = {16591},
 	},
 	[256807] = {
 		level = "39 - 40",
-		names = {enUS = "Shore Crawler", deDE = "Küstenkriecher", frFR = "Clampant du rivage", ptBR = "Orlatisco"},
+		names = {enUS = "Shore Crawler", deDE = "Küstenkriecher", esES = "Reptador de costa", esMX = "Reptador de costas", frFR = "Clampant du rivage", ptBR = "Orlatisco", ruRU = "Береговой краб", koKR = "큰집게발 바닷게", zhCN = "滩行蟹", zhTW = "灘行蟹"},
 		zones = {16591},
+	},
+	[256809] = {
+		level = "57 - 58",
+		names = {enUS = "Predatory Hyjal Stag", deDE = "Räuberischer Hyjalhirsch", esES = "Venado de Hyjal depredador", frFR = "Cerf d'Hyjal prédateur", ptBR = "Cervo de Hyjal Predatório", ruRU = "Агрессивный хиджальский олень", koKR = "포악한 하이잘 수사슴", zhCN = "掠食性海加尔雄鹿", zhTW = "掠奪的海加爾雄鹿"},
+		zones = {616},
 	},
 	[256892] = {
 		classification = "Rare",
@@ -18132,15 +21232,21 @@ rm.npcDB = {
 		names = {enUS = "Kargra the Blind", deDE = "Karga die Blinde", esES = "Kargra la Ciega", esMX = "Kargra, la Ciega", frFR = "Kargra l'Aveugle", ptBR = "Kargra, a Cega", ruRU = "Каргра Слепая", koKR = "눈먼 카르그라", zhCN = "盲眼卡格拉", zhTW = "盲眼卡葛菈"},
 		zones = {16591},
 	},
+	[256899] = {
+		classification = "Elite",
+		level = "41",
+		names = {enUS = "Chogg'Zac", ruRU = "Чогг'зак", koKR = "초그자크", zhCN = "乔格扎克", zhTW = "喬札克"},
+		zones = {16591},
+	},
 	[256952] = {
 		level = "39 - 40",
-		names = {enUS = "Twilight Raider", deDE = "Twilight-Räuber", frFR = "Ecumeur du Crépuscule", ptBR = "Saqueador do Crepúsculo", ruRU = "Сумеречный грабитель", zhCN = "暮光袭击者"},
+		names = {enUS = "Twilight Raider", deDE = "Twilight-Räuber", esES = "Asaltante Crepuscular", esMX = "Asaltante Crepuscular", frFR = "Ecumeur du Crépuscule", ptBR = "Saqueador do Crepúsculo", ruRU = "Сумеречный грабитель", koKR = "황혼의 약탈병", zhCN = "暮光袭击者", zhTW = "暮光劫掠者"},
 		zones = {16591},
 	},
 	[257001] = {
 		classification = "Elite",
 		level = "42",
-		names = {enUS = "Old Rot-Chum"},
+		names = {enUS = "Old Rot-Chum", esES = "Viejo Podrecarnada", esMX = "Viejo Putrecebo", frFR = "Vieil Appât-Pourri", ptBR = "Podreira Velha", ruRU = "Старый Гниложев", koKR = "늙은 부식떡밥", zhTW = "老爛餌"},
 		zones = {16591},
 	},
 	[257003] = {
@@ -18175,7 +21281,7 @@ rm.npcDB = {
 	},
 	[257017] = {
 		level = "37 - 38",
-		names = {enUS = "Twilight Worg", deDE = "Twilight-Worg", frFR = "Worg du Crépuscule", ptBR = "Worg do Crepúsculo", ruRU = "Сумеречный ворг"},
+		names = {enUS = "Twilight Worg", deDE = "Twilight-Worg", esES = "Lupo Crepuscular", esMX = "Huargo Crepuscular", frFR = "Worg du Crépuscule", ptBR = "Worg do Crepúsculo", ruRU = "Сумеречный ворг", koKR = "황혼의 검은늑대", zhCN = "暮光座狼", zhTW = "暮光座狼"},
 		zones = {16591},
 	},
 	[257018] = {
@@ -18214,6 +21320,11 @@ rm.npcDB = {
 		names = {enUS = "Mad Marrius", deDE = "Irrer Marrius", esES = "Marrius el Loco", esMX = "Marrius, el Demente", frFR = "Marrius le Maboul", ptBR = "Marrius Louco", ruRU = "Маньяк Маррий", koKR = "미치광이 마리우스", zhCN = "疯狂的马里乌斯", zhTW = "瘋狂的瑪里厄斯"},
 		zones = {16591},
 	},
+	[257196] = {
+		level = "10",
+		names = {enUS = "Zaal Stormshield", esES = "Zaal Escudo de Tormenta", esMX = "Zaal Tormentión", frFR = "Zaal Pare-tempête", ruRU = "Заал Щит Бури", koKR = "자알 스톰실드", zhTW = "札爾‧風暴盾"},
+		zones = {16593},
+	},
 	[257521] = {
 		faction = "Alliance",
 		level = "5 - 6",
@@ -18228,38 +21339,41 @@ rm.npcDB = {
 	},
 	[257885] = {
 		classification = "Elite",
-		names = {enUS = "Krol'dok Centurion"},
+		names = {enUS = "Krol'dok Centurion", deDE = "Zenturio von Krol'dok", esES = "Centurión Krol'Dok", frFR = "Centurion krol'dok", ruRU = "Крол'докский центурион", koKR = "크롤도크 백인대장", zhCN = "克罗多克百夫长", zhTW = "克羅多克百夫長"},
+		zones = {16842},
 	},
 	[257888] = {
 		classification = "Elite",
-		names = {enUS = "Krol'dok Shaman"},
+		names = {enUS = "Krol'dok Shaman", deDE = "Schamane von Krol'dok", esES = "Chamán Krol'Dok", frFR = "Chaman Krol'dok", ruRU = "Крол'докский шаман", koKR = "크롤도크 주술사", zhCN = "克罗多克萨满祭司", zhTW = "克羅多克薩滿"},
+		zones = {16842},
 	},
 	[257900] = {
-		names = {enUS = "Redridge Prisoner"},
+		names = {enUS = "Redridge Prisoner", deDE = "Gefangener der Rotkammgnolle", esES = "Prisionero de Crestagrana", frFR = "Prisonnier des Carmines", ruRU = "Пленник из стаи Красногорья", koKR = "붉은마루일족 포로", zhCN = "赤脊山囚犯", zhTW = "赤脊山囚犯"},
+		zones = {16842},
 	},
 	[257901] = {
 		level = "41 - 42",
-		names = {enUS = "Eastsea Buccaneer", frFR = "Boucanier des mers de l'Est"},
+		names = {enUS = "Eastsea Buccaneer", deDE = "Bukanier der östlichen See", esES = "Bucanero de Estemar", esMX = "Bucanero de los Mares del Este", frFR = "Boucanier des mers de l'Est", ptBR = "Bucaneiro dos Mares do Leste", ruRU = "Буканьер из братства Восточных Морей", koKR = "동쪽바다 해적단원", zhCN = "东海冒险家", zhTW = "東海海盜"},
 		zones = {16591},
 	},
 	[257910] = {
 		level = "42 - 43",
-		names = {enUS = "Eastsea Musketeer", frFR = "Mousquetaire des mers de l'Est"},
+		names = {enUS = "Eastsea Musketeer", deDE = "Musketier der östlichen See", esES = "Mosquetero de Estemar", esMX = "Mosquetero de los Mares del Este", frFR = "Mousquetaire des mers de l'Est", ptBR = "Mosqueteiro dos Mares do Leste", ruRU = "Мушкетер из братства Восточных Морей", koKR = "동쪽바다 총병", zhCN = "东海火枪手", zhTW = "東海火槍手"},
 		zones = {16591},
 	},
 	[257915] = {
 		level = "44 - 45",
-		names = {enUS = "Eastsea Raider", frFR = "Ecumeur des mers de l'Est"},
+		names = {enUS = "Eastsea Raider", deDE = "Räuber der östlichen See", esES = "Asaltante de Estemar", esMX = "Asaltante de los Mares del Este", frFR = "Ecumeur des mers de l'Est", ptBR = "Saqueador dos Mares do Leste", ruRU = "Налетчик из братства Восточных Морей", koKR = "동쪽바다 약탈병", zhCN = "东海袭击者", zhTW = "東海劫掠者"},
 		zones = {16591},
 	},
 	[257916] = {
 		level = "43 - 44",
-		names = {enUS = "Eastsea Bombardier", frFR = "Bombardier des mers de l'Est"},
+		names = {enUS = "Eastsea Bombardier", deDE = "Bombenschütze der östlichen See", esES = "Bombardero de Estemar", esMX = "Bombardero de los Mares del Este", frFR = "Bombardier des mers de l'Est", ptBR = "Bombardeiro dos Mares do Leste", ruRU = "Бомбардир из братства Восточных Морей", koKR = "동쪽바다 폭격수", zhCN = "东海投弹手", zhTW = "東海投彈手"},
 		zones = {16591},
 	},
 	[257926] = {
 		level = "38 - 39",
-		names = {enUS = "Farholde Scout", deDE = "Späherlehrling von Farholde", frFR = "Jeune éclaireur de Fort-Lointain", ruRU = "Фархолдский разведчик-новобранец"},
+		names = {enUS = "Farholde Scout", deDE = "Farholde-Späher", esES = "Explorador de Farholde", esMX = "Explorador de Farholde", frFR = "Eclaireur de Fort-Lointain", ptBR = "Batedor de Ermoforte", ruRU = "Фархолдский разведчик", koKR = "파홀드 정찰병", zhCN = "法霍德斥候", zhTW = "遠境堡斥候"},
 		zones = {16591},
 	},
 	[258032] = {
@@ -18270,33 +21384,42 @@ rm.npcDB = {
 	},
 	[258038] = {
 		classification = "Elite",
-		names = {enUS = "Shadowhide Bully"},
+		names = {enUS = "Shadowhide Bully", deDE = "Raufbold der Schattenfelle", esES = "Abusón Pielsombra", frFR = "Malmeneur sombrepoil", ruRU = "Хулиган из стаи Темношкуров", koKR = "잿빛가죽일족 불량배", zhCN = "暗皮恶霸", zhTW = "暗皮惡霸"},
+		zones = {16842},
 	},
 	[258040] = {
 		classification = "Elite",
-		names = {enUS = "Shadowhide Curseweaver"},
+		names = {enUS = "Shadowhide Curseweaver", deDE = "Fluchwirker der Schattenfelle", esES = "Tejemaldiciones Pielsombra", frFR = "Tisse-malheur sombrepoil", ruRU = "Насылатель проклятий из стаи Темношкуров", koKR = "잿빛가죽일족 저주술사", zhCN = "暗皮织咒者", zhTW = "暗皮織咒者"},
+		zones = {16842},
 	},
 	[258042] = {
 		classification = "Elite",
-		names = {enUS = "Twilight Grunt"},
+		names = {enUS = "Twilight Grunt", deDE = "Twilight-Grunzer", esES = "Bruto Crepuscular", frFR = "Grunt du Crépuscule", ruRU = "Сумеречный рубака", koKR = "황혼의 보병", zhCN = "暮光步兵", zhTW = "暮光蠻兵"},
 		zones = {16842},
 	},
 	[258100] = {
 		classification = "Elite",
-		names = {enUS = "Twilight Warlock"},
+		names = {enUS = "Twilight Warlock", deDE = "Twilight-Hexenmeister", esES = "Brujo Crepuscular", frFR = "Démoniste du Crépuscule", ruRU = "Сумеречный чернокнижник", koKR = "황혼의 흑마법사", zhCN = "暮光术士", zhTW = "暮光術士"},
+		zones = {16842},
 	},
 	[258102] = {
 		classification = "Elite",
-		names = {enUS = "Twilight Outrider"},
+		names = {enUS = "Twilight Outrider", deDE = "Twilight-Vorreiter", esES = "Escolta Crepuscular", frFR = "Voltigeur du Crépuscule", ruRU = "Сумеречный загонщик", koKR = "황혼의 척후병", zhCN = "暮光前锋", zhTW = "暮光先遣騎"},
+		zones = {16842},
 	},
 	[258104] = {
 		classification = "Elite",
-		names = {enUS = "Twilight Lieutenant"},
+		names = {enUS = "Twilight Lieutenant", deDE = "Twilight-Leutnant", esES = "Teniente Crepuscular", frFR = "Lieutenant du Crépuscule", ruRU = "Сумеречный лейтенант", koKR = "황혼의 부관", zhCN = "暮光中尉", zhTW = "暮光中尉"},
 		zones = {16842},
+	},
+	[258152] = {
+		classification = "Elite",
+		names = {enUS = "Blackmaw Spearfisher", deDE = "Speerfischer des Schwarzschlunds", frFR = "Harponneur noiregueule", ruRU = "Гарпунщик из клана Черночревов", koKR = "검은아귀 작살잡이"},
+		zones = {16554},
 	},
 	[258264] = {
 		classification = "Elite",
-		names = {enUS = "Depraved Owlbeast"},
+		names = {enUS = "Depraved Owlbeast", deDE = "Entartete Eulenbestie", frFR = "Chouettard dépravé", ruRU = "Порочный совух", koKR = "타락한 올빼미야수"},
 		zones = {16554},
 	},
 	[258306] = {
@@ -18305,9 +21428,14 @@ rm.npcDB = {
 		names = {enUS = "Granny Finespindle", deDE = "Oma Finespindle", esES = "Abuelita Bueneje", esMX = "Abuela Bueneje", frFR = "Mamie Finfuseau", ptBR = "Vovó Fusofino", ruRU = "Бабуля Остроигл", koKR = "할머니 파인스핀들", zhCN = "钢轴奶奶", zhTW = "葛蘭妮‧鋼軸"},
 		zones = {1537},
 	},
+	[258329] = {
+		classification = "Elite",
+		names = {enUS = "Bloated Grizzly", deDE = "Aufgeblähter Grizzly", frFR = "Grizzly boursouflé", ruRU = "Раздувшийся гризли", koKR = "불어오른 불곰", zhCN = "臃肿的灰熊"},
+		zones = {16554},
+	},
 	[258331] = {
 		level = "36 - 37",
-		names = {enUS = "Young Paletusk", deDE = "Junger Bleichhauer", frFR = "Jeune brochepâle", ptBR = "Palitusco Jovem", ruRU = "Молодой бледноклык", zhCN = "幼年苍牙野猪"},
+		names = {enUS = "Young Paletusk", deDE = "Junger Bleichhauer", esES = "Colmipálido joven", esMX = "Palidente joven", frFR = "Jeune brochepâle", ptBR = "Palitusco Jovem", ruRU = "Молодой бледноклык", koKR = "어린 창백엄니", zhCN = "幼年苍牙野猪", zhTW = "小白牙豬"},
 		zones = {16591},
 	},
 	[258415] = {
@@ -18328,14 +21456,19 @@ rm.npcDB = {
 		names = {enUS = "Boramu", ruRU = "Бораму", koKR = "보라무", zhCN = "博拉姆", zhTW = "波拉姆"},
 		zones = {1638},
 	},
+	[258508] = {
+		classification = "Elite",
+		names = {enUS = "Blackmaw Shaman", deDE = "Schamane des Schwarzschlunds", frFR = "Chaman noiregueule", ruRU = "Шаман из клана Черночревов", koKR = "검은아귀 주술사"},
+		zones = {16554},
+	},
 	[258516] = {
 		classification = "Elite",
-		names = {enUS = "Blackmaw Druid"},
+		names = {enUS = "Blackmaw Druid", deDE = "Druide des Schwarzschlunds", esES = "Druida Faucenegra", esMX = "Druida Faucenegra", frFR = "Druide noiregueule", ptBR = "Druida Bocanera", ruRU = "Друид из клана Черночревов", koKR = "검은아귀 드루이드"},
 		zones = {16554},
 	},
 	[258522] = {
 		level = "38",
-		names = {enUS = "Sootfur", deDE = "Rußpelz", frFR = "Fourre-Suie"},
+		names = {enUS = "Sootfur", deDE = "Rußpelz", esES = "Pelajehollín", frFR = "Fourre-Suie", ptBR = "Peligem", ruRU = "Сажемех", koKR = "검댕모피", zhCN = "煤皮", zhTW = "煤皮"},
 		zones = {16591},
 	},
 	[258548] = {
@@ -18358,98 +21491,143 @@ rm.npcDB = {
 	},
 	[258573] = {
 		level = "36 - 37",
-		names = {enUS = "Mudfin Oracle", deDE = "Orakel der Schlickflossen", frFR = "Oracle aileron-fangeux", ruRU = "Илистый оракул"},
+		names = {enUS = "Mudfin Oracle", deDE = "Orakel der Schlickflossen", esES = "Oráculo Aletalodo", esMX = "Oráculo Aletalodo", frFR = "Oracle aileron-fangeux", ptBR = "Oráculo Nadalama", ruRU = "Илистый оракул", koKR = "진흙아가미 예언자", zhCN = "泥鳍智者", zhTW = "泥鰭神諭者"},
 		zones = {16591},
 	},
 	[258574] = {
 		level = "37 - 38",
-		names = {enUS = "Mudfin Warrior", deDE = "Krieger der Schlickflossen", frFR = "Guerrier aileron-fangeux", ruRU = "Илистый воин"},
+		names = {enUS = "Mudfin Warrior", deDE = "Krieger der Schlickflossen", esES = "Guerrero Aletalodo", esMX = "Guerrero Aletalodo", frFR = "Guerrier aileron-fangeux", ptBR = "Guerreiro Nadalama", ruRU = "Илистый воин", koKR = "진흙아가미 전사", zhCN = "泥鳍战士", zhTW = "泥鰭戰士"},
 		zones = {16591},
 	},
 	[258588] = {
 		level = "38 - 40",
-		names = {enUS = "Jumbo Crawfish", deDE = "Riesiger Flusskrebs", frFR = "Ecrevisse géante", ptBR = "Lagostim Gigante", ruRU = "Громадный рак", zhCN = "巨型小龙虾"},
+		names = {enUS = "Jumbo Crawfish", deDE = "Riesiger Flusskrebs", esES = "Centollo gigante", esMX = "Centollo gigante", frFR = "Ecrevisse géante", ptBR = "Lagostim Gigante", ruRU = "Громадный рак", koKR = "거대한 가재", zhCN = "巨型小龙虾", zhTW = "特大螯蝦"},
 		zones = {16591},
+	},
+	[258668] = {
+		classification = "Elite",
+		names = {enUS = "Legashi Ritualist", deDE = "Ritualist der Legashi", frFR = "Ritualiste legashi", ruRU = "Ритуалист из племени Легаши", koKR = "레가쉬 의식술사"},
+		zones = {16554},
 	},
 	[258687] = {
 		classification = "Elite",
-		names = {enUS = "Krol'dok Brute"},
+		names = {enUS = "Krol'dok Brute", deDE = "Schläger von Krol'dok", esES = "Bruto Krol'Dok", frFR = "Brute krol'dok", ruRU = "Крол'докский громила", koKR = "크롤도크 투사", zhCN = "克罗多克蛮兵", zhTW = "克羅多克蠻卒"},
 		zones = {16842},
 	},
 	[258792] = {
 		classification = "Elite",
-		names = {enUS = "Risen Sentry", deDE = "Auferstandener Wachposten", frFR = "Factionnaire ressuscité"},
+		names = {enUS = "Risen Sentry", deDE = "Auferstandener Wachposten", esES = "Centinela resucitado", esMX = "Avizor resucitado", frFR = "Factionnaire ressuscité", ptBR = "Sentinela Reerguida", ruRU = "Восставший часовой", koKR = "되살아난 파수꾼", zhTW = "復活的哨兵"},
 		zones = {16550},
 	},
 	[258797] = {
 		classification = "Elite",
-		names = {enUS = "Champion of the Deep", deDE = "Champion der Tiefe", frFR = "Champion des profondeurs"},
+		names = {enUS = "Champion of the Deep", deDE = "Champion der Tiefe", esES = "Campeón de las profundidades", esMX = "Campeón de las profundidades", frFR = "Champion des profondeurs", ptBR = "Campeão das Profundezas", ruRU = "Герой глубин", koKR = "심연의 용사", zhTW = "深淵勇士"},
 		zones = {16550},
 	},
 	[258799] = {
 		classification = "Elite",
-		names = {enUS = "Brinescale Explorer", deDE = "Forscher der Laugenschuppen", frFR = "Explorateur écaille-de-mer"},
+		names = {enUS = "Brinescale Explorer", deDE = "Forscher der Laugenschuppen", esES = "Explorador Escamasalada", esMX = "Expedicionario escamasalada", frFR = "Explorateur écaille-de-mer", ptBR = "Explorador Escamoura", ruRU = "Исследователь из клана Соленой Чешуи", koKR = "소금비늘 탐험가", zhTW = "海鱗探險者"},
 		zones = {16550},
 	},
 	[258804] = {
 		classification = "Elite",
-		names = {enUS = "Brinescale Sorceress", deDE = "Zauberin der Laugenschuppen", frFR = "Ensorceleuse écaille-de-mer"},
+		names = {enUS = "Brinescale Sorceress", deDE = "Zauberin der Laugenschuppen", esES = "Hechicera Escamasalada", esMX = "Hechicera escamasalada", frFR = "Ensorceleuse écaille-de-mer", ptBR = "Feiticeira Escamoura", ruRU = "Колдунья из клана Соленой Чешуи", koKR = "소금비늘 여마술사", zhTW = "海鱗巫女"},
 		zones = {16550},
 	},
 	[258818] = {
 		classification = "Elite",
-		names = {enUS = "Chasm Crawler", deDE = "Abgrundkrabbler", frFR = "Clampant du gouffre"},
+		names = {enUS = "Chasm Crawler", deDE = "Abgrundkrabbler", esES = "Reptador de sima", esMX = "Reptador de abismos", frFR = "Clampant du gouffre", ptBR = "Rastejante do Abismo", ruRU = "Пучинный ползун", koKR = "협곡 포복자", zhCN = "深渊爬行者", zhTW = "裂谷爬行者"},
 		zones = {16550},
 	},
 	[258897] = {
 		classification = "Elite",
-		names = {enUS = "Makrura Snapper", deDE = "Makruraschnapper", frFR = "Pinceur makrura"},
+		names = {enUS = "Makrura Snapper", deDE = "Makruraschnapper", esES = "Chascador Makrura", esMX = "Mordedor makrura", frFR = "Pinceur makrura", ptBR = "Makrura Estalante", ruRU = "Макрура-щелкун", koKR = "마크루라 덥썩이", zhTW = "龍蝦人鉗擊者"},
 		zones = {16550},
+	},
+	[258963] = {
+		level = "36",
+		names = {enUS = "Hurley", ptBR = "Donoso", ruRU = "Швыряш", koKR = "헐리", zhCN = "赫利", zhTW = "荷利"},
+		zones = {16591},
 	},
 	[258966] = {
 		classification = "Elite",
-		names = {enUS = "Slavecrusher Grox", deDE = "Sklavenbrecher Grox", esES = "Machacaesclavos Grox", esMX = "Muelesclavos Grox", frFR = "Brise-esclave Grox", ptBR = "Grox Esmaga-escravos", ruRU = "Рабомучитель Грокс", koKR = "노예파괴자 그록스", zhTW = "碎奴者古羅斯"},
+		names = {enUS = "Slavecrusher Grox", deDE = "Sklavenbrecher Grox", esES = "Machacaesclavos Grox", esMX = "Muelesclavos Grox", frFR = "Brise-esclave Grox", ptBR = "Grox Esmaga-escravos", ruRU = "Рабомучитель Грокс", koKR = "노예파괴자 그록스", zhCN = "碎奴者格罗克斯", zhTW = "碎奴者古羅斯"},
+		zones = {16842},
 	},
 	[259046] = {
 		level = "38 - 39",
-		names = {enUS = "Freshwater Crocolisk", deDE = "Süßwasserkrokilisk", frFR = "Crocilisque d'eau douce", ptBR = "Crocolisco de Água Doce", ruRU = "Пресноводный кроколиск", zhCN = "淡水鳄"},
+		names = {enUS = "Freshwater Crocolisk", deDE = "Süßwasserkrokilisk", esES = "Crocolisco de agua dulce", esMX = "Crocolisco de agua dulce", frFR = "Crocilisque d'eau douce", ptBR = "Crocolisco de Água Doce", ruRU = "Пресноводный кроколиск", koKR = "민물악어", zhCN = "淡水鳄", zhTW = "淡水鱷魚"},
 		zones = {16591},
 	},
 	[259052] = {
 		faction = "Horde",
 		level = "38 - 39",
-		names = {enUS = "Rog'mar Poacher", deDE = "Wilderer von Rog'mar", frFR = "Braconnier de Rog'mar", ptBR = "Caçador de Rog'mar", zhCN = "洛格玛偷猎者"},
+		names = {enUS = "Rog'mar Poacher", deDE = "Wilderer von Rog'mar", esES = "Furtivo de Rog'mar", esMX = "Cazador furtivo de Rog'mar", frFR = "Braconnier de Rog'mar", ptBR = "Caçador de Rog'mar", ruRU = "Рог'марский браконьер", koKR = "로그마 밀렵꾼", zhCN = "洛格玛偷猎者", zhTW = "羅格瑪盜獵者"},
 		zones = {16591},
 	},
 	[259054] = {
 		level = "38 - 39",
-		names = {enUS = "Wildplains Patriarch", deDE = "Wildebenenpatriarch", frFR = "Patriarche des plaines sauvages", ptBR = "Patriarca Campobravo", zhCN = "狂野平原族长"},
+		names = {enUS = "Wildplains Patriarch", deDE = "Wildebenenpatriarch", esES = "Patriarca de las llanuras salvajes", esMX = "Patriarca llanagreste", frFR = "Patriarche des plaines sauvages", ptBR = "Patriarca Campobravo", ruRU = "Патриарх диких равнин", koKR = "야생평원 우두머리", zhCN = "狂野平原族长", zhTW = "荒原族王"},
 		zones = {16591},
 	},
 	[259055] = {
 		level = "38 - 39",
-		names = {enUS = "Wildplains Huntress", deDE = "Wildebenenjägerin", frFR = "Chasseresse des plaines sauvages", ptBR = "Caçadora Campobravo", zhCN = "狂野平原女猎手"},
+		names = {enUS = "Wildplains Huntress", deDE = "Wildebenenjägerin", esES = "Cazadora de las llanuras salvajes", esMX = "Cazadora llanagreste", frFR = "Chasseresse des plaines sauvages", ptBR = "Caçadora Campobravo", ruRU = "Охотница диких равнин", koKR = "야생평원 사냥꾼", zhCN = "狂野平原女猎手", zhTW = "荒原女獵手"},
+		zones = {16591},
+	},
+	[259056] = {
+		classification = "Elite",
+		level = "45",
+		names = {enUS = "Komuk", ruRU = "Комук", koKR = "코무크", zhCN = "科穆克", zhTW = "柯穆"},
 		zones = {16591},
 	},
 	[259250] = {
 		level = "25",
-		names = {enUS = "Alphonse Dumas", ruRU = "Альфонсо Дюма"},
+		names = {enUS = "Alphonse Dumas", ruRU = "Альфонсо Дюма", koKR = "알퐁스 뒤마", zhCN = "阿尔方斯·杜马斯", zhTW = "阿爾馮斯‧仲馬"},
+		zones = {16591},
+	},
+	[259258] = {
+		level = "41",
+		names = {enUS = "Converted Farmer", deDE = "Konvertierte Bäuerin", esES = "Granjera transformada", esMX = "Granjera transformada", frFR = "Fermière convertie", ptBR = "Energia Convertida", ruRU = "Новообращенный фермер", koKR = "전향한 농부", zhCN = "被转化的农夫", zhTW = "轉化的農夫"},
+		zones = {16591},
+	},
+	[259263] = {
+		level = "36 - 37",
+		names = {enUS = "Coyote Prowler", deDE = "Kojotenstreuner", esES = "Coyote merodeador", esMX = "Merodeador coyote", frFR = "Rôdeur coyote", ptBR = "Predador Coiote", ruRU = "Рыщущий койот", koKR = "코요테 배회자", zhCN = "山狗潜伏者", zhTW = "山狗徘徊者"},
 		zones = {16591},
 	},
 	[259267] = {
 		level = "36 - 37",
-		names = {enUS = "Plains Coyote", deDE = "Ebenenkojote", frFR = "Coyote des plaines", ruRU = "Равнинный койот", zhTW = "平原山狗"},
+		names = {enUS = "Plains Coyote", deDE = "Ebenenkojote", esES = "Coyote de las llanuras", esMX = "Coyote de las llanuras", frFR = "Coyote des plaines", ptBR = "Coiote das Planícies", ruRU = "Равнинный койот", koKR = "평원 코요테", zhCN = "平原山狗", zhTW = "平原山狗"},
 		zones = {16591},
 	},
 	[259269] = {
 		level = "38 - 39",
-		names = {enUS = "High Plains Buzzard", deDE = "Hochebenenbussard", esES = "Águila ratonera de las mesetas", frFR = "Busard des hautes plaines", ptBR = "Urubu das Altas Planícies", ruRU = "Высотный равнинный канюк"},
+		names = {enUS = "High Plains Buzzard", deDE = "Hochebenenbussard", esES = "Águila ratonera de las mesetas", esMX = "Águila ratonera de las altas llanuras", frFR = "Busard des hautes plaines", ptBR = "Urubu das Altas Planícies", ruRU = "Высотный равнинный канюк", koKR = "고원 대머리수리", zhCN = "高平原秃鹰", zhTW = "高原禿鷲"},
 		zones = {16591},
 	},
 	[259287] = {
 		level = "41",
-		names = {enUS = "Melanie Sable", ruRU = "Мелани Сейбл"},
+		names = {enUS = "Melanie Sable", frFR = "Mélanie Sable", ptBR = "Melissa Zibelina", ruRU = "Мелани Сейбл", koKR = "멜라니 세이블", zhCN = "梅兰妮·萨布尔", zhTW = "梅蘭妮‧沙伯"},
 		zones = {16591},
+	},
+	[259385] = {
+		classification = "Rare",
+		level = "13",
+		names = {enUS = "Tel'daeor the Stormspeaker", deDE = "Tel'daeor der Sturmsprecher", esES = "Tel'daeor el Hablatormentas", esMX = "Tel'daeor, el Hablatormentas", frFR = "Tel'daeor le Parlorage", ptBR = "Tel'daeor, a Voz da Tempestade", ruRU = "Тел'даэор Буревестник", koKR = "폭풍예언자 텔데오르", zhCN = "风暴语者泰尔迪奥", zhTW = "『颶語者』特戴歐爾"},
+		zones = {16593},
+	},
+	[259394] = {
+		classification = "Rare Elite",
+		level = "9",
+		names = {enUS = "Snapbeak the Quick", deDE = "Schnappschnabel der Schnelle", esES = "Partepico el Veloz", esMX = "Picoañicos, el Veloz", frFR = "Claquerostre le Rapide", ptBR = "Tascabico, o Ligeiro", ruRU = "Щелкоклюв Стремительный", koKR = "재빠른 덥썩부리", zhCN = "迅捷的斯纳普比克", zhTW = "『飛毛腿』嚙喙"},
+		zones = {16593},
+	},
+	[259398] = {
+		classification = "Rare",
+		level = "11",
+		names = {enUS = "Galemender Delanea", deDE = "Sturmheilerin Delanea", esES = "Ensalmadora de vendavales Delanea", esMX = "Reponevientos Delanea", frFR = "Soignetrombe Delanea", ptBR = "Remenda-tormentas Delanea", ruRU = "Целительница бурь Деланея", koKR = "돌풍치유사 델라니아", zhCN = "愈风者德拉妮娅", zhTW = "癒風者黛蘭妮"},
+		zones = {16593},
 	},
 	[259433] = {
 		level = "8 - 11",
@@ -18463,33 +21641,58 @@ rm.npcDB = {
 	},
 	[259585] = {
 		level = "60",
-		names = {enUS = "Master Mycologist Shurome", deDE = "Meistermykologe Shurome", esES = "Maestro micólogo Shurome", frFR = "Maître mycologue Shurome"},
+		names = {enUS = "Master Mycologist Shurome", deDE = "Meistermykologe Shurome", esES = "Maestro micólogo Shurome", frFR = "Maître mycologue Shurome", ruRU = "Мастер-грибовед Шуром", koKR = "버섯학의 대가 슈롬", zhCN = "菌类学大师舒罗姆", zhTW = "大師級真菌學家蘇羅姆"},
 		zones = {361},
 	},
 	[259860] = {
 		level = "35",
-		names = {enUS = "Martha Wellsworth", frFR = "Martha Vaulecoup", ruRU = "Марта Веллсворт"},
+		names = {enUS = "Martha Wellsworth", frFR = "Martha Vaulecoup", ptBR = "Martha Virapoços", ruRU = "Марта Веллсворт", koKR = "마사 웰스워스", zhCN = "玛莎·威尔斯沃斯", zhTW = "瑪莎‧威爾沃斯"},
 		zones = {16591},
+	},
+	[259874] = {
+		level = "58",
+		names = {enUS = "Deadwood Warden", deDE = "Wächter der Totenwaldfelle", frFR = "Gardien mort-bois", ruRU = "Заступник из племени Мертвого Леса", koKR = "마른가지일족 감시관", zhCN = "死木守望者"},
+		zones = {616},
+	},
+	[259875] = {
+		level = "58",
+		names = {enUS = "Chieftain Deeproar", deDE = "Häuptling Deeproar", frFR = "Chef Cri-Puissant", ruRU = "Вождь Грознорык", koKR = "족장 깊은포효", zhCN = "深咆酋长"},
+		zones = {616},
 	},
 	[259962] = {
 		level = "40",
-		names = {enUS = "Fimbo Greasemitz", esES = "Fimbo Grasas", esMX = "Fimbo Grasapuños", frFR = "Fimbo Lubrimitz", ptBR = "Fimbo Graxamix", ruRU = "Фимбо Смазляп"},
+		names = {enUS = "Fimbo Greasemitz", esES = "Fimbo Grasas", esMX = "Fimbo Grasapuños", frFR = "Fimbo Lubrimitz", ptBR = "Fimbo Graxamix", ruRU = "Фимбо Смазляп", koKR = "핌보 그리스미츠", zhCN = "芬博·格里斯米兹", zhTW = "芬博‧油蜜"},
 		zones = {16591},
 	},
 	[259979] = {
 		classification = "Elite",
-		names = {enUS = "Saltseer Murderer", deDE = "Mörder der Salzseher", frFR = "Meurtrier sel-augure"},
+		names = {enUS = "Saltseer Murderer", deDE = "Mörder der Salzseher", esES = "Asesino Videntesal", esMX = "Asesino salvidente", frFR = "Meurtrier sel-augure", ptBR = "Assassino Divinassais", ruRU = "Убийца из шайки Солевидцев", koKR = "소금선견자 학살자", zhCN = "盐水先知谋杀者", zhTW = "鹽占屠殺者"},
 		zones = {16550},
 	},
 	[259981] = {
 		classification = "Elite",
-		names = {enUS = "Saltseer Cultist", deDE = "Kultist der Salzseher", frFR = "Sectateur sel-augure"},
+		names = {enUS = "Saltseer Cultist", deDE = "Kultist der Salzseher", esES = "Cultor Videntesal", esMX = "Cultor salvidente", frFR = "Sectateur sel-augure", ptBR = "Sectário Divinassais", ruRU = "Сектант из шайки Солевидцев", koKR = "소금선견자 이교도", zhCN = "盐水先知邪教徒", zhTW = "鹽占教徒"},
 		zones = {16550},
 	},
 	[259987] = {
 		classification = "Elite",
-		names = {enUS = "Saltseer Manhunter", deDE = "Menschenjäger der Salzseher", frFR = "Chasseur d'homme sel-augure"},
+		names = {enUS = "Saltseer Manhunter", deDE = "Menschenjäger der Salzseher", esES = "Cazador de hombres Videntesal", esMX = "Cazahombres salvidente", frFR = "Chasseur d'homme sel-augure", ptBR = "Caçador de Homens Divinassais", ruRU = "Изверг из шайки Солевидцев", koKR = "소금선견자 인간사냥꾼", zhTW = "鹽占獵人者"},
 		zones = {16550},
+	},
+	[260151] = {
+		classification = "Elite",
+		names = {enUS = "Hoarfrost Revenant"},
+		zones = {16871},
+	},
+	[260152] = {
+		classification = "Elite",
+		names = {enUS = "Frost Elemental"},
+		zones = {16871},
+	},
+	[260154] = {
+		classification = "Elite",
+		names = {enUS = "Frost Giant"},
+		zones = {16871},
 	},
 	[260157] = {
 		level = "9 - 10",
@@ -18497,222 +21700,487 @@ rm.npcDB = {
 		zones = {1},
 	},
 	[260225] = {
+		faction = "Alliance",
 		level = "38",
-		names = {enUS = "Bloodsnout", frFR = "Flaire-Sang"},
+		names = {enUS = "Bloodsnout", deDE = "Blutschnauze", esES = "Sangrocico", esMX = "Sanguinapia", frFR = "Flaire-Sang", ptBR = "Rinossangue", ruRU = "Кровоморд", koKR = "핏빛코", zhCN = "血吻", zhTW = "血鼻"},
+		zones = {16591},
+	},
+	[260235] = {
+		level = "42",
+		names = {enUS = "Trapclaw", deDE = "Fallenklaue", esES = "Garratrampa", esMX = "Pinzatrampa", frFR = "Traquepince", ptBR = "Garradilha", ruRU = "Тискач", koKR = "덫발톱", zhCN = "钳爪", zhTW = "陷爪"},
+		zones = {16591},
+	},
+	[260244] = {
+		level = "42",
+		names = {enUS = "Monstrous Threshadon", deDE = "Monströser Dreschadon", esES = "Trillanodonte monstruoso", esMX = "Trillanodonte monstruoso", frFR = "Battrodon monstrueux", ptBR = "Manguadonte Monstruoso", ruRU = "Чудовищный жесткозуб", koKR = "거대한 트레샤돈", zhCN = "巨型深海蛇颈龙", zhTW = "巨型蛇頸龍"},
 		zones = {16591},
 	},
 	[260325] = {
 		classification = "Elite",
-		names = {enUS = "Shadetooth", deDE = "Schemenzahn", esES = "Sombradiente", frFR = "Dent-Sombre", ptBR = "Caninumbra", ruRU = "Тенезуб", koKR = "그늘이빨", zhCN = "暗齿", zhTW = "蔭牙"},
+		names = {enUS = "Shadetooth", deDE = "Schemenzahn", esES = "Sombradiente", esMX = "Dentumbra", frFR = "Dent-Sombre", ptBR = "Caninumbra", ruRU = "Тенезуб", koKR = "그늘이빨", zhCN = "暗齿", zhTW = "蔭牙"},
 		zones = {16732},
 	},
 	[260326] = {
 		classification = "Elite",
-		names = {enUS = "Relic Guardian", deDE = "Reliktwächter", esES = "Guardián de reliquias", frFR = "Gardien des reliques", ruRU = "Страж реликвий", koKR = "유물 수호자", zhCN = "遗迹守卫者", zhTW = "聖物守護者"},
+		names = {enUS = "Relic Guardian", deDE = "Reliktwächter", esES = "Guardián de reliquias", esMX = "Guardián de reliquias", frFR = "Gardien des reliques", ptBR = "Guardião da Relíquia", ruRU = "Страж реликвий", koKR = "유물 수호자", zhCN = "遗迹守卫者", zhTW = "聖物守護者"},
 		zones = {16732},
 	},
 	[260353] = {
 		classification = "Elite",
-		names = {enUS = "Saltseer Coroner", deDE = "Leichensammler der Salzseher", esES = "Coronel Videntesal", frFR = "Légiste sel-augure", ptBR = "Legista Divinassais", ruRU = "Коронер из шайки Солевидцев"},
+		names = {enUS = "Saltseer Coroner", deDE = "Leichensammler der Salzseher", esES = "Coronel Videntesal", esMX = "Forense salvidente", frFR = "Légiste sel-augure", ptBR = "Legista Divinassais", ruRU = "Коронер из шайки Солевидцев", koKR = "소금선견자 검시관", zhCN = "盐水先知验尸官", zhTW = "鹽占驗屍官"},
 		zones = {16550},
+	},
+	[260419] = {
+		level = "38",
+		names = {enUS = "Slugjaw", deDE = "Dreschkiefer", esES = "Babaquijada", esMX = "Rompequijadas", frFR = "Mâchecogne", ptBR = "Queixada", ruRU = "Слизнечрев", koKR = "민달턱", zhCN = "蛞蝓之颚", zhTW = "蛞蝓之顎"},
+		zones = {440},
 	},
 	[260422] = {
 		level = "56 - 57",
-		names = {enUS = "Ashen Acolyte", deDE = "Aschenakolyth"},
+		names = {enUS = "Ashen Acolyte", deDE = "Aschenakolyth", frFR = "Acolyte des cendres", ruRU = "Пепельный послушник", koKR = "잿빛 수행사제", zhCN = "灰烬侍僧"},
 		zones = {616},
 	},
 	[260428] = {
 		level = "9 - 12",
-		names = {enUS = "Shadowvale Lurcher", deDE = "Schattentalschlinger", esES = "Rondador sombravalle", esMX = "Merodeador vallesombra", frFR = "Titubeur d'Ombreval", ptBR = "Saltador do Vale das Sombras", ruRU = "Тенедольный шпион", zhCN = "影谷潜伏者", zhTW = "暗影谷蹣跚者"},
+		names = {enUS = "Shadowvale Lurcher", deDE = "Schattentalschlinger", esES = "Rondador sombravalle", esMX = "Merodeador vallesombra", frFR = "Titubeur d'Ombreval", ptBR = "Saltador do Vale das Sombras", ruRU = "Тенедольный шпион", koKR = "휘청거리는 어둠골짜기 괴물", zhCN = "影谷潜伏者", zhTW = "暗影谷蹣跚者"},
 		zones = {85},
+	},
+	[260429] = {
+		level = "39",
+		names = {enUS = "Venture Co. Agent", deDE = "Agent der Venture Co.", esES = "Agente de Ventura y Cía.", esMX = "Agente de Ventura y Cía.", frFR = "Agent de la KapitalRisk", ptBR = "Agente da Empreendimentos S.A.", ruRU = "Агент Торговой Компании", koKR = "투자개발회사 요원", zhCN = "风险投资公司密探", zhTW = "風險投資公司密探"},
+		zones = {33},
 	},
 	[260430] = {
 		level = "9 - 12",
-		names = {enUS = "Shadowvale Mystic", deDE = "Schattentalmystiker", esES = "Místico sombravalle", esMX = "Místico vallesombra", frFR = "Mystique d'Ombreval", ptBR = "Místico do Vale das Sombras", ruRU = "Тенедольный мистик", zhCN = "影谷秘法师", zhTW = "暗影谷秘法師"},
+		names = {enUS = "Shadowvale Mystic", deDE = "Schattentalmystiker", esES = "Místico sombravalle", esMX = "Místico vallesombra", frFR = "Mystique d'Ombreval", ptBR = "Místico do Vale das Sombras", ruRU = "Тенедольный мистик", koKR = "어둠골짜기 비술사", zhCN = "影谷秘法师", zhTW = "暗影谷秘法師"},
 		zones = {85},
 	},
 	[260431] = {
 		level = "8 - 12",
-		names = {enUS = "Shadowvale Lurcher", deDE = "Schattentalschlinger", esES = "Rondador sombravalle", esMX = "Merodeador vallesombra", frFR = "Titubeur d'Ombreval", ptBR = "Saltador do Vale das Sombras", ruRU = "Тенедольный шпион", zhCN = "影谷潜伏者", zhTW = "暗影谷蹣跚者"},
+		names = {enUS = "Shadowvale Lurcher", deDE = "Schattentalschlinger", esES = "Rondador sombravalle", esMX = "Merodeador vallesombra", frFR = "Titubeur d'Ombreval", ptBR = "Saltador do Vale das Sombras", ruRU = "Тенедольный шпион", koKR = "휘청거리는 어둠골짜기 괴물", zhCN = "影谷潜伏者", zhTW = "暗影谷蹣跚者"},
 		zones = {85},
 	},
 	[260432] = {
 		level = "8 - 12",
-		names = {enUS = "Shadowvale Mystic", deDE = "Schattentalmystiker", esES = "Místico sombravalle", esMX = "Místico vallesombra", frFR = "Mystique d'Ombreval", ptBR = "Místico do Vale das Sombras", ruRU = "Тенедольный мистик", zhCN = "影谷秘法师", zhTW = "暗影谷秘法師"},
+		names = {enUS = "Shadowvale Mystic", deDE = "Schattentalmystiker", esES = "Místico sombravalle", esMX = "Místico vallesombra", frFR = "Mystique d'Ombreval", ptBR = "Místico do Vale das Sombras", ruRU = "Тенедольный мистик", koKR = "어둠골짜기 비술사", zhCN = "影谷秘法师", zhTW = "暗影谷秘法師"},
 		zones = {85},
+	},
+	[260433] = {
+		classification = "Elite",
+		names = {enUS = "Fungal Abomination"},
+		zones = {16871},
+	},
+	[260443] = {
+		level = "58",
+		names = {enUS = "Dazka Shadowsleep", frFR = "Dazka Noirsommeil", ruRU = "Дазка Сон Теней", koKR = "다즈카 섀도슬립", zhCN = "达兹卡·影眠"},
+		zones = {616},
+	},
+	[260451] = {
+		classification = "Elite",
+		names = {enUS = "Forlorn Sentinel"},
+		zones = {16871},
+	},
+	[260452] = {
+		classification = "Elite",
+		names = {enUS = "Phantom Druid"},
+		zones = {16871},
+	},
+	[260455] = {
+		classification = "Elite",
+		names = {enUS = "Doomed Naturalist"},
+		zones = {16871},
 	},
 	[260487] = {
 		level = "44",
-		names = {enUS = "Gritta Chumwater", esES = "Gritta Carnadaguada", frFR = "Gritta Aimelo", ruRU = "Гритта Подкормита", zhCN = "格丽塔·密水"},
+		names = {enUS = "Gritta Chumwater", esES = "Gritta Carnadaguada", esMX = "Gritta Aguacebo", frFR = "Gritta Aimelo", ptBR = "Gritta Maçaroca", ruRU = "Гритта Подкормита", koKR = "그리타 첨워터", zhCN = "格丽塔·密水", zhTW = "葛莉塔‧餌水"},
 		zones = {16591},
 	},
 	[260558] = {
 		level = "43",
-		names = {enUS = "Krix"},
+		names = {enUS = "Krix", ruRU = "Крикс", koKR = "크릭스", zhCN = "克里克斯", zhTW = "克里斯"},
 		zones = {16591},
 	},
 	[260562] = {
 		level = "50",
-		names = {enUS = "Melbin Powderfuse", frFR = "Melbin Poudremèche", ptBR = "Melbino Detonapavio"},
+		names = {enUS = "Melbin Powderfuse", esES = "Melbin Polvofusil", esMX = "Melbin Polvomecha", frFR = "Melbin Poudremèche", ptBR = "Melbino Detonapavio", ruRU = "Пороховой Мелбин", koKR = "멜빈 파우더퓨즈", zhCN = "梅尔宾·爆引", zhTW = "梅爾賓‧火線"},
 		zones = {16591},
 	},
 	[260565] = {
 		level = "41",
-		names = {enUS = "Kor'gar"},
+		names = {enUS = "Kor'gar", ruRU = "Кор'гар", koKR = "코가르", zhCN = "科尔加", zhTW = "寇爾加"},
 		zones = {16591},
 	},
 	[260566] = {
 		level = "41",
-		names = {enUS = "Fizzix Boomshot", frFR = "Fizzix Boumcalibre", ptBR = "Fizzix Tirostrondo"},
+		names = {enUS = "Fizzix Boomshot", esES = "Fizzix Bumdisparo", esMX = "Fizzix Bombatiro", frFR = "Fizzix Boumcalibre", ptBR = "Fizzix Tirostrondo", ruRU = "Физзикс Взрывострел", koKR = "피직스 붐샷", zhCN = "菲兹克斯·轰爆", zhTW = "菲茲克斯‧爆射"},
 		zones = {16591},
 	},
 	[260570] = {
 		level = "41",
-		names = {enUS = "Stitch Pinwizzle", frFR = "Koutur Filenaiguille", ptBR = "Stitch Alfineteiro", koKR = "스티치 핀위즐"},
+		names = {enUS = "Stitch Pinwizzle", esES = "Remendo Silbaguja", esMX = "Hilario Zumbaguja", frFR = "Koutur Filenaiguille", ptBR = "Stitch Alfineteiro", ruRU = "Штоп Иглофьють", koKR = "스티치 핀위즐", zhCN = "斯蒂奇·针线", zhTW = "縫補師皮威佐"},
 		zones = {16591},
+	},
+	[260574] = {
+		names = {enUS = "Deathvenom Spiderling"},
+		zones = {16871},
+	},
+	[260575] = {
+		classification = "Elite",
+		names = {enUS = "Deathvenom Spider"},
+		zones = {16871},
+	},
+	[260779] = {
+		names = {enUS = "Ancient Protector"},
+		zones = {16597},
 	},
 	[260796] = {
 		level = "26",
-		names = {enUS = "Marsh Crocolisk", deDE = "Marschenkrokilisk", esES = "Crocolisco de marisma", frFR = "Crocilisque des marais", ruRU = "Водолюбивый кроколиск", koKR = "습지악어", zhCN = "沼泽鳄鱼"},
-		zones = {16732},
+		names = {enUS = "Marsh Crocolisk", deDE = "Marschenkrokilisk", esES = "Crocolisco de marisma", esMX = "Crocolisco de marisma", frFR = "Crocilisque des marais", ptBR = "Crocolisco do Pântano", ruRU = "Водолюбивый кроколиск", koKR = "습지악어", zhCN = "沼泽鳄鱼", zhTW = "沼澤鱷魚"},
+		zones = {16732, 11},
 	},
 	[260797] = {
 		classification = "Elite",
 		level = "27",
-		names = {enUS = "Elder Crocolisk", deDE = "Alter Krokilisk", esES = "Crocolisco anciano", frFR = "Ancien crocilisque", ruRU = "Старый кроколиск", koKR = "늙은 악어", zhCN = "老年鳄鱼"},
-		zones = {16732},
+		names = {enUS = "Elder Crocolisk", deDE = "Alter Krokilisk", esES = "Crocolisco anciano", esMX = "Crocolisco mayor", frFR = "Ancien crocilisque", ptBR = "Crocolisco Ancião", ruRU = "Старый кроколиск", koKR = "늙은 악어", zhCN = "老年鳄鱼", zhTW = "老鱷魚"},
+		zones = {16732, 11},
 	},
 	[260798] = {
-		names = {enUS = "Young Crocolisk", deDE = "Junger Krokilisk", frFR = "Jeune crocilisque", ruRU = "Молодой кроколиск", koKR = "새끼 악어"},
+		names = {enUS = "Young Crocolisk", deDE = "Junger Krokilisk", esES = "Crocolisco joven", esMX = "Crocolisco joven", frFR = "Jeune crocilisque", ptBR = "Crocolisco Jovem", ruRU = "Молодой кроколиск", koKR = "새끼 악어", zhCN = "幼年鳄鱼", zhTW = "小鱷魚"},
 		zones = {16732},
 	},
 	[260799] = {
-		names = {enUS = "Young Riptooth", deDE = "Junger Reißzahn", frFR = "Jeune arracheur", ruRU = "Молодой зубокус", koKR = "어린 톱날이빨"},
+		names = {enUS = "Young Riptooth", deDE = "Junger Reißzahn", esES = "Rasdente joven", esMX = "Rasdente joven", frFR = "Jeune arracheur", ptBR = "Rasgadente Jovem", ruRU = "Молодой зубокус", koKR = "어린 톱날이빨", zhCN = "幼年锯齿鳄", zhTW = "小鋸齒龍"},
 		zones = {16732},
 	},
 	[260800] = {
 		classification = "Elite",
-		names = {enUS = "Thicket Lurker", deDE = "Dickichtlauerer", frFR = "Rôdeur des fourrés", ruRU = "Ловчий из чащи", koKR = "수풀 잠복꾼"},
+		names = {enUS = "Thicket Lurker", deDE = "Dickichtlauerer", esES = "Merodeador de los matorrales", esMX = "Acechador de matorral", frFR = "Rôdeur des fourrés", ptBR = "Tocaieiro do Matagal", ruRU = "Ловчий из чащи", koKR = "수풀 잠복꾼", zhCN = "灌丛潜伏者", zhTW = "灌木林潛伏者"},
 		zones = {16732},
 	},
 	[260801] = {
 		classification = "Elite",
-		names = {enUS = "Thicket Hunter", deDE = "Dickichtjäger", esES = "Cazador de los matorrales", frFR = "Chasseur des fourrés", ptBR = "Caçador da Mata", ruRU = "Хищник из чащи", koKR = "수풀 사냥꾼", zhCN = "灌木林猎人"},
+		names = {enUS = "Thicket Hunter", deDE = "Dickichtjäger", esES = "Cazador de los matorrales", esMX = "Cazador de matorral", frFR = "Chasseur des fourrés", ptBR = "Caçador da Mata", ruRU = "Хищник из чащи", koKR = "수풀 사냥꾼", zhCN = "灌木林猎人", zhTW = "灌木林捕獵者"},
 		zones = {16732},
 	},
 	[260802] = {
 		classification = "Elite",
-		names = {enUS = "Thicket Matriarch", deDE = "Dickichtmatriarchin", frFR = "Matriarche des fourrés", ruRU = "Матриарх из чащи", koKR = "덤불 어미"},
+		names = {enUS = "Thicket Matriarch", deDE = "Dickichtmatriarchin", esES = "Matriarca de los matorrales", esMX = "Matriarca de matorral", frFR = "Matriarche des fourrés", ptBR = "Matriarca do Matagal", ruRU = "Матриарх из чащи", koKR = "덤불 어미", zhCN = "灌木林雌兽", zhTW = "灌木林族母"},
 		zones = {16732},
 	},
 	[260803] = {
 		level = "27 - 28",
-		names = {enUS = "Highland Spider", deDE = "Hochlandspinne", esES = "Araña de las Tierras Altas", frFR = "Araignée des hautes-terres", ptBR = "Aranha do Planalto", ruRU = "Паук нагорья", koKR = "고원 거미", zhCN = "高地蜘蛛"},
+		names = {enUS = "Highland Spider", deDE = "Hochlandspinne", esES = "Araña de las Tierras Altas", esMX = "Araña de las Tierras Altas", frFR = "Araignée des hautes-terres", ptBR = "Aranha do Planalto", ruRU = "Паук нагорья", koKR = "고원 거미", zhCN = "高地蜘蛛", zhTW = "高地蜘蛛"},
 		zones = {11, 16732},
 	},
 	[260804] = {
 		classification = "Elite",
 		level = "28 - 29",
-		names = {enUS = "Highland Lurker", deDE = "Hochlandlauerer", esES = "Rondador de las Tierras Altas", esMX = "Rondador de las Tierras Altas", frFR = "Rôdeuse des hautes-terres", ruRU = "Скрытень нагорья", koKR = "고원 잠복꾼", zhCN = "高地潜伏者", zhTW = "高地潛伏者"},
-		zones = {11, 16732},
+		names = {enUS = "Highland Lurker", deDE = "Hochlandlauerer", esES = "Rondador de las Tierras Altas", esMX = "Rondador de las Tierras Altas", frFR = "Rôdeuse des hautes-terres", ptBR = "Tocaieiro do Planalto", ruRU = "Скрытень нагорья", koKR = "고원 잠복꾼", zhCN = "高地潜伏者", zhTW = "高地潛伏者"},
+		zones = {16732, 11},
 	},
 	[260808] = {
 		classification = "Elite",
 		level = "28",
-		names = {enUS = "Highland Horror", deDE = "Hochlandschrecken", esES = "Horror de las Tierras Altas", frFR = "Horreur des hautes-terres", ptBR = "Horror do Planalto", ruRU = "Ужас нагорья", koKR = "고원 공포", zhCN = "高地恐魔", zhTW = "高地之懼"},
+		names = {enUS = "Highland Horror", deDE = "Hochlandschrecken", esES = "Horror de las Tierras Altas", esMX = "Horror de las Tierras Altas", frFR = "Horreur des hautes-terres", ptBR = "Horror do Planalto", ruRU = "Ужас нагорья", koKR = "고원 공포", zhCN = "高地恐魔", zhTW = "高地之懼"},
 		zones = {11, 16732},
 	},
 	[260809] = {
 		level = "26",
-		names = {enUS = "Highland Tortoise", deDE = "Hochlandschildkröte", esES = "Tortuga de las Tierras Altas", frFR = "Tortue des hautes-terres", ruRU = "Черепаха нагорья", koKR = "고원 거북"},
-		zones = {11, 16732},
+		names = {enUS = "Highland Tortoise", deDE = "Hochlandschildkröte", esES = "Tortuga de las Tierras Altas", esMX = "Tortuga de las Tierras Altas", frFR = "Tortue des hautes-terres", ptBR = "Tartaruga do Planalto", ruRU = "Черепаха нагорья", koKR = "고원 거북", zhCN = "高地海龟", zhTW = "高地龜"},
+		zones = {11},
 	},
 	[260810] = {
 		classification = "Elite",
-		names = {enUS = "Highland Snapper", deDE = "Hochlandschnapper", frFR = "Mordeuse des hautes-terres", ruRU = "Щелкун нагорья", koKR = "고원 덥썩이"},
+		names = {enUS = "Highland Snapper", deDE = "Hochlandschnapper", esES = "Sacudidor de las Tierras Altas", esMX = "Mordedor de las Tierras Altas", frFR = "Mordeuse des hautes-terres", ptBR = "Tartalisca do Planalto", ruRU = "Щелкун нагорья", koKR = "고원 덥썩이", zhCN = "高地钳嘴龟", zhTW = "高地鉗嘴龜"},
 		zones = {16732},
+	},
+	[260826] = {
+		level = "59",
+		names = {enUS = "Zarrat Wormwing", deDE = "Zarrat Wurmschwinge", frFR = "Zarrat Aile-de-ver", ruRU = "Заррат Червивое Крыло", koKR = "벌래날개 자라트", zhCN = "扎拉特·虫翅"},
+		zones = {616},
+	},
+	[260931] = {
+		level = "35",
+		names = {enUS = "Clubtoe", esES = "Garrotepié", esMX = "Porradedo", frFR = "Frappe-orteils", ptBR = "Porreto", ruRU = "Пальцешмяк", koKR = "몽둥이발", zhCN = "棍趾", zhTW = "棒趾"},
+		zones = {16591},
 	},
 	[260968] = {
 		level = "41 - 42",
-		names = {enUS = "Twilight Mauler", frFR = "Marteleur du Crépuscule"},
+		names = {enUS = "Twilight Mauler", deDE = "Twilight-Zermalmer", esES = "Aplastador Crepuscular", esMX = "Magullador Crepuscular", frFR = "Marteleur du Crépuscule", ptBR = "Espancador do Crepúsculo", ruRU = "Сумеречный терзатель", koKR = "황혼의 싸움꾼", zhCN = "暮光虐待者", zhTW = "暮光虐待者"},
 		zones = {16591},
 	},
 	[260969] = {
 		level = "39 - 40",
-		names = {enUS = "Twilight Instigator"},
+		names = {enUS = "Twilight Instigator", deDE = "Twilight-Anstifter", esES = "Instigador Crepuscular", esMX = "Instigador Crepuscular", frFR = "Instigateur du Crépuscule", ptBR = "Instigador do Crepúsculo", ruRU = "Сумеречный подстрекатель", koKR = "황혼의 선동자", zhCN = "暮光鼓动者", zhTW = "暮光教唆者"},
+		zones = {16591},
+	},
+	[260973] = {
+		level = "42",
+		names = {enUS = "Klunk", frFR = "Clank", ptBR = "Clanque", ruRU = "Клунк", koKR = "클렁크", zhCN = "克朗克", zhTW = "克魯克"},
 		zones = {16591},
 	},
 	[260995] = {
 		level = "42 - 43",
-		names = {enUS = "Ogre Miner", frFR = "Mineur ogre", ptBR = "Minerador Ogro", ruRU = "Огр-шахтер"},
+		names = {enUS = "Ogre Miner", deDE = "Ogerminenarbeiter", esES = "Minero ogro", esMX = "Minero ogro", frFR = "Mineur ogre", ptBR = "Minerador Ogro", ruRU = "Огр-шахтер", koKR = "오우거 광부", zhCN = "食人魔矿工", zhTW = "巨魔礦工"},
 		zones = {16591},
 	},
 	[260996] = {
 		level = "41 - 42",
-		names = {enUS = "Twilight Subjugator", frFR = "Subjugateur du Crépuscule", ruRU = "Сумеречный поработитель"},
+		names = {enUS = "Twilight Subjugator", deDE = "Twilight-Unterwerfer", esES = "Subyugador Crepuscular", esMX = "Subyugador Crepuscular", frFR = "Subjugateur du Crépuscule", ptBR = "Subjugante do Crepúsculo", ruRU = "Сумеречный поработитель", koKR = "황혼의 통제자", zhCN = "暮光制服者", zhTW = "暮光征服者"},
 		zones = {16591},
 	},
 	[261313] = {
 		faction = "Horde",
 		level = "36",
-		names = {enUS = "Naluk", zhCN = "纳鲁克"},
+		names = {enUS = "Naluk", ruRU = "Налук", koKR = "날루크", zhCN = "纳鲁克", zhTW = "納魯克"},
 		zones = {16591},
 	},
 	[261368] = {
+		faction = "Alliance",
 		level = "16 - 18",
 		names = {enUS = "Kul Tiras Marine", deDE = "Marinesoldat von Kul Tiras", esES = "Marinero de Kul Tiras", esMX = "Marinero Kul Tiras", frFR = "Soldat de marine de Kul Tiras", ptBR = "Fuzileiro de Kul Tiraz", ruRU = "Кул-тирасский морпех", koKR = "쿨 티라스 해병", zhCN = "库尔提拉斯水兵", zhTW = "庫爾提拉斯水兵"},
 		zones = {17},
 	},
 	[261497] = {
 		level = "40 - 41",
-		names = {enUS = "Twilight Firecaller", frFR = "Mandefeu du Crépuscule"},
+		names = {enUS = "Twilight Firecaller", deDE = "Twilight-Feuerrufer", esES = "Clamafuegos Crepuscular", esMX = "Clamafuegos Crepuscular", frFR = "Mandefeu du Crépuscule", ptBR = "Arauto das Chamas do Crepúsculo", ruRU = "Сумеречный призыватель огня", koKR = "황혼의 불꽃소환사", zhCN = "暮光唤火者", zhTW = "暮光召火者"},
 		zones = {16591},
 	},
 	[261710] = {
 		level = "39 - 40",
-		names = {enUS = "Twilight Brute", deDE = "Twilight-Schläger", frFR = "Brute du Crépuscule", ptBR = "Brutamontes do Crepúsculo"},
+		names = {enUS = "Twilight Brute", deDE = "Twilight-Schläger", esES = "Tosco Crepuscular", esMX = "Tosco Crepuscular", frFR = "Brute du Crépuscule", ptBR = "Brutamontes do Crepúsculo", ruRU = "Сумеречный громила", koKR = "황혼의 투사", zhCN = "暮光蛮兵", zhTW = "暮光蠻卒"},
 		zones = {16591},
 	},
 	[261711] = {
 		level = "38 - 39",
-		names = {enUS = "Empowered Brute", deDE = "Machterfüllter Grobian", frFR = "Brute surpuissante", ruRU = "Усиленный громила"},
+		names = {enUS = "Empowered Brute", deDE = "Machterfüllter Grobian", esES = "Bruto potenciado", esMX = "Tosco potenciado", frFR = "Brute surpuissante", ptBR = "Brutamontes Potencializado", ruRU = "Усиленный громила", koKR = "강화된 투사", zhCN = "强化蛮兵", zhTW = "強化蠻卒"},
 		zones = {16591},
 	},
+	[261749] = {
+		classification = "Elite",
+		names = {enUS = "Devilsaur", deDE = "Teufelssaurier", frFR = "Diablosaure", ruRU = "Дьявозавр"},
+		zones = {16667},
+	},
+	[261750] = {
+		classification = "Elite",
+		names = {enUS = "Tyranosaur", deDE = "Tyrannosaurus", frFR = "Tyrannosaure"},
+		zones = {16667},
+	},
+	[261752] = {
+		classification = "Elite",
+		names = {enUS = "Devilsaur", deDE = "Teufelssaurier", frFR = "Diablosaure", ruRU = "Дьявозавр"},
+		zones = {16667},
+	},
+	[261770] = {
+		classification = "Elite",
+		names = {enUS = "Azurepetal Trapper", deDE = "Azurblütenfalle", frFR = "Trappeur pétale-azur"},
+		zones = {16667},
+	},
+	[261771] = {
+		classification = "Elite",
+		names = {enUS = "Diemetradon", deDE = "Dimetrodon", frFR = "Dimeurtrodon", ruRU = "Деметродон"},
+		zones = {16667},
+	},
+	[261773] = {
+		classification = "Elite",
+		names = {enUS = "Tar Lurker", deDE = "Teerlauerer", frFR = "Rôdeur du goudron"},
+		zones = {16667},
+	},
+	[261774] = {
+		classification = "Elite",
+		names = {enUS = "Azurepetal Flayer", deDE = "Azurblütenschinder", frFR = "Ecorcheur pétale-azur"},
+		zones = {16667},
+	},
+	[261779] = {
+		classification = "Elite",
+		names = {enUS = "Tar Walker", deDE = "Teerwandler", frFR = "Marcheur du goudron"},
+		zones = {16667},
+	},
+	[261780] = {
+		classification = "Elite",
+		names = {enUS = "Quickpetal Lasher", deDE = "Schnellblütenpeitscher", frFR = "Flagellant prestepétale"},
+		zones = {16667},
+	},
+	[261782] = {
+		classification = "Elite",
+		names = {enUS = "Tar Hunter", deDE = "Teerjäger", frFR = "Chasseur du goudron"},
+		zones = {16667},
+	},
+	[261783] = {
+		classification = "Elite",
+		names = {enUS = "Thunderstomp Stegodon", deDE = "Donnerstampferstegodon", frFR = "Stégodon grondeterre", ruRU = "Громовой стегодон"},
+		zones = {16667},
+	},
+	[261784] = {
+		classification = "Elite",
+		names = {enUS = "Spiked Stegodon", deDE = "Stachelstegodon", frFR = "Stégodon à pointes", ruRU = "Шипастый стегодон"},
+		zones = {16667},
+	},
+	[261785] = {
+		classification = "Elite",
+		names = {enUS = "Plated Stegodon", deDE = "Plattenpanzerstegodon", frFR = "Stégodon cuirassé", ruRU = "Панцирный стегодон"},
+		zones = {16667},
+	},
+	[261786] = {
+		classification = "Elite",
+		names = {enUS = "Ironhide Ravasaur", deDE = "Eisenhautravasaurus", esES = "Ravasaurio Pielférrea", frFR = "Ravasaure cuiracier", ptBR = "Ravassauro Couroférreo", ruRU = "Сталешкурый равазавр", koKR = "무쇠가죽 라바사우루스", zhCN = "铁皮暴掠龙"},
+		zones = {16667},
+	},
+	[261809] = {
+		classification = "Elite",
+		names = {enUS = "Nanaya", ruRU = "Нанайя", koKR = "나나야", zhCN = "娜娜亚", zhTW = "娜娜雅"},
+		zones = {16667},
+	},
 	[261898] = {
-		names = {enUS = "Ravasaur Juvenile"},
+		names = {enUS = "Ravasaur Juvenile", deDE = "Junger Ravasaurus", frFR = "Ravasaure juvénile", zhCN = "暴掠龙幼崽"},
+		zones = {16667},
+	},
+	[261934] = {
+		classification = "Elite",
+		names = {enUS = "Ravasaur Stalker", deDE = "Ravasauruspirscher", frFR = "Ravasaure traqueur", zhCN = "暴掠龙捕猎者"},
+		zones = {16667},
+	},
+	[261968] = {
+		classification = "Elite",
+		names = {enUS = "Azurepetal Sporecaller", deDE = "Azurblütensporenrufer", frFR = "Mande-spores pétale-azur"},
+		zones = {16667},
 	},
 	[262037] = {
 		level = "37 - 38",
-		names = {enUS = "Roosting Duskbat", deDE = "Nistender Nachtsauger", frFR = "Chauve-souris de la pénombre nichée", ruRU = "Отдыхающая сумеречница"},
+		names = {enUS = "Roosting Duskbat", deDE = "Nistender Nachtsauger", esES = "Murciumbrío cacareador", frFR = "Chauve-souris de la pénombre nichée", ptBR = "Quiropúsculo Empoleirado", ruRU = "Отдыхающая сумеречница", koKR = "둥지 짓는 그늘박쥐", zhCN = "栖息的夜行蝙蝠", zhTW = "棲息的夜行蝙蝠"},
 		zones = {16591},
 	},
 	[262065] = {
 		classification = "Elite",
-		names = {enUS = "Riding Wolf"},
+		names = {enUS = "Riding Wolf", deDE = "Reitwolf", esES = "Lobo de montar", frFR = "Loup de monte", ruRU = "Ездовой волк", koKR = "길들인 늑대", zhCN = "骑乘用狼", zhTW = "騎乘用狼"},
+		zones = {16842},
+	},
+	[262114] = {
+		classification = "Elite",
+		names = {enUS = "Ravasaur Trapper", deDE = "Ravasaurusfänger", zhCN = "暴掠龙捕兽者"},
+		zones = {16667},
+	},
+	[262117] = {
+		classification = "Elite",
+		names = {enUS = "Stegodon Young", deDE = "Stegodonjunges", frFR = "Jeune stégodon"},
+		zones = {16667},
 	},
 	[262119] = {
 		level = "17 - 18",
 		names = {enUS = "Corporal Adamore", esES = "Cabo Adamore", esMX = "Cabo Adamore", frFR = "Caporal Adamore", ptBR = "Cabo Adamauro", ruRU = "Капрал Адамор", koKR = "하사관 애더모어", zhCN = "阿达摩尔下士", zhTW = "艾達摩爾下士"},
 		zones = {17},
 	},
+	[262164] = {
+		classification = "Elite",
+		names = {enUS = "Emerald Flayer", deDE = "Smaragdschinder", frFR = "Ecorcheur émeraude"},
+		zones = {16667},
+	},
+	[262166] = {
+		classification = "Elite",
+		names = {enUS = "Emerald Overgrowth", deDE = "Smaragdüberwucherung", frFR = "Lacis émeraude"},
+		zones = {16667},
+	},
+	[262167] = {
+		names = {enUS = "Emerald Seedling", deDE = "Smaragdsetzling", frFR = "Bouture émeraude"},
+		zones = {16667},
+	},
+	[262168] = {
+		classification = "Elite",
+		names = {enUS = "Emerald Harvester", deDE = "Smaragdernter", frFR = "Moissonneur émeraude"},
+		zones = {16667},
+	},
 	[262169] = {
 		level = "39 - 41",
-		names = {enUS = "Twilight Ritualist", deDE = "Twilight-Ritualist", frFR = "Ritualiste du Crépuscule", ruRU = "Сумеречный ритуалист"},
+		names = {enUS = "Twilight Ritualist", deDE = "Twilight-Ritualist", esES = "Ritualista Crepuscular", esMX = "Ritualista Crepuscular", frFR = "Ritualiste du Crépuscule", ptBR = "Ritualista do Crepúsculo", ruRU = "Сумеречный ритуалист", koKR = "황혼의 의식술사", zhCN = "暮光仪式师", zhTW = "暮光祭儀師"},
 		zones = {16591},
+	},
+	[262188] = {
+		classification = "Elite",
+		names = {enUS = "Emberleaf Flayer", deDE = "Glutblattschinder", frFR = "Ecorcheur braisefeuille"},
+		zones = {16667},
+	},
+	[262190] = {
+		classification = "Elite",
+		names = {enUS = "Emberleaf Germinator", deDE = "Glutblattkeimer", frFR = "Germinateur braisefeuille"},
+		zones = {16667},
+	},
+	[262191] = {
+		classification = "Elite",
+		names = {enUS = "Emberleaf Scorcher", deDE = "Glutblattversenger", frFR = "Brûleur braisefeuille"},
+		zones = {16667},
+	},
+	[262197] = {
+		classification = "Elite",
+		names = {enUS = "Quickpetal Flayer", deDE = "Schnellblütenschinder", frFR = "Ecorcheur prestepétale"},
+		zones = {16667},
+	},
+	[262299] = {
+		classification = "Elite",
+		names = {enUS = "Eastgrotto Gorilla", deDE = "Gorilla der Ostgrotte", frFR = "Gorille de la grotte de l'Est", zhCN = "东窟大猩猩"},
+		zones = {16667},
 	},
 	[262300] = {
 		classification = "Elite",
-		names = {enUS = "Eastgrotto Dweller"},
+		names = {enUS = "Eastgrotto Dweller", deDE = "Bewohner der Ostgrotte", frFR = "Troglodyte de la grotte de l'Est", zhCN = "东窟居住者"},
+		zones = {16667},
+	},
+	[262301] = {
+		classification = "Elite",
+		names = {enUS = "Eastgrotto Silverback", deDE = "Silberrücken der Ostgrotte", frFR = "Dos-argenté de la grotte de l'Est", zhCN = "东窟银背猩猩"},
+		zones = {16667},
 	},
 	[262397] = {
 		level = "36 - 38",
-		names = {enUS = "Brinescale Skirmisher", deDE = "Scharmützler der Laugenschuppen", esES = "Hostigador Escamasalada", frFR = "Tirailleur écaille-de-mer", ptBR = "Escaramuçador Escamoura", ruRU = "Застрельщик из клана Соленой Чешуи", koKR = "소금비늘 척후병", zhCN = "盐鳞游击者", zhTW = "海鱗爭鬥者"},
+		names = {enUS = "Brinescale Skirmisher", deDE = "Scharmützler der Laugenschuppen", esES = "Hostigador Escamasalada", esMX = "Hostigador escamasalada", frFR = "Tirailleur écaille-de-mer", ptBR = "Escaramuçador Escamoura", ruRU = "Застрельщик из клана Соленой Чешуи", koKR = "소금비늘 척후병", zhCN = "盐鳞游击者", zhTW = "海鱗爭鬥者"},
 		zones = {33},
+	},
+	[262473] = {
+		level = "39 - 40",
+		names = {enUS = "Cinderscale Whelp", deDE = "Welpe der Glutschuppen", esES = "Cría Escamagris", esMX = "Cría ceniescama", frFR = "Dragonnet cendrécaille", ptBR = "Filhote Borrascama", ruRU = "Пеплочешуйный дракончик", koKR = "잿불비늘 새끼용", zhCN = "烬鳞雏龙", zhTW = "燼鱗幼龍"},
+		zones = {16591},
 	},
 	[262477] = {
 		level = "41 - 42",
-		names = {enUS = "Cinderscale Warrior", deDE = "Krieger der Glutschuppen", frFR = "Guerrier cendrécaille"},
-		zones = {16591},
+		names = {enUS = "Cinderscale Warrior", deDE = "Krieger der Glutschuppen", esES = "Guerrero Escamagris", esMX = "Guerrero ceniescama", frFR = "Guerrier cendrécaille", ptBR = "Guerreiro Borrascama", ruRU = "Пеплочешуйный воин", koKR = "잿불비늘 전사", zhCN = "烬鳞战士", zhTW = "燼鱗戰士"},
+		zones = {16591, 44},
+	},
+	[262682] = {
+		classification = "Elite",
+		names = {enUS = "Creeping Sludge", deDE = "Kriechender Schlamm", frFR = "Vase rampante"},
+		zones = {16667},
+	},
+	[262684] = {
+		classification = "Elite",
+		names = {enUS = "Seeping Slime", deDE = "Sickernder Schleim", frFR = "Gelée suintante"},
+		zones = {16667},
+	},
+	[262685] = {
+		classification = "Elite",
+		names = {enUS = "Ravasaur Trapper", deDE = "Ravasaurusfänger", frFR = "Ravasaure trappeur", zhCN = "暴掠龙捕兽者"},
+		zones = {16667},
+	},
+	[262687] = {
+		classification = "Elite",
+		names = {enUS = "Ravasaur Assassin", deDE = "Ravasaurusassassine", frFR = "Ravasaure assassin", zhCN = "暴掠龙刺客"},
+		zones = {16667},
+	},
+	[262689] = {
+		names = {enUS = "Ravasaur Juvenile", deDE = "Junger Ravasaurus", frFR = "Ravasaure juvénile", zhCN = "暴掠龙幼崽"},
+		zones = {16667},
+	},
+	[262696] = {
+		names = {enUS = "Ravasaur Juvenile", deDE = "Junger Ravasaurus", frFR = "Ravasaure juvénile", zhCN = "暴掠龙幼崽"},
+		zones = {16667},
+	},
+	[262697] = {
+		classification = "Elite",
+		names = {enUS = "Ravasaur Trapper", deDE = "Ravasaurusfänger", frFR = "Ravasaure trappeur", zhCN = "暴掠龙捕兽者"},
+		zones = {16667},
+	},
+	[262838] = {
+		level = "41 - 43",
+		names = {enUS = "Magram Marauder", deDE = "Marodeur der Magram", esES = "Maleante Magram", esMX = "Maleante Magram", frFR = "Maraudeur magram", ptBR = "Espoliador Magram", ruRU = "Мародер из племени Маграм", koKR = "마그람일족 약탈자", zhCN = "玛格拉姆掠夺者", zhTW = "瑪格拉姆掠奪者"},
+		zones = {16651},
 	},
 	[263141] = {
 		classification = "Rare Elite",
@@ -18722,22 +22190,42 @@ rm.npcDB = {
 	},
 	[263196] = {
 		classification = "Elite",
-		names = {enUS = "Profane Necromancer", deDE = "Ruchloser Totenbeschwörer", frFR = "Nécromancien profane"},
+		names = {enUS = "Profane Necromancer", deDE = "Ruchloser Totenbeschwörer", esES = "Nigromante profano", esMX = "Nigromante profano", frFR = "Nécromancien profane", ptBR = "Necromante Profano", ruRU = "Нечестивый некромант", koKR = "불경한 강령술사", zhTW = "褻瀆死靈法師"},
 		zones = {16550},
+	},
+	[263294] = {
+		names = {enUS = "Priestess of the Moon"},
+		zones = {16597},
+	},
+	[263298] = {
+		classification = "Elite",
+		names = {enUS = "Dryad"},
+		zones = {16597},
 	},
 	[263307] = {
 		level = "37 - 38",
-		names = {enUS = "Glade Viper", deDE = "Lichtungsviper"},
+		names = {enUS = "Glade Viper", deDE = "Lichtungsviper", esES = "Víbora del claro", esMX = "Víbora del claro", frFR = "Vipère de la clairière", ptBR = "Víbora da Clareira", ruRU = "Луговая гадюка", koKR = "공터 살무사", zhCN = "林地毒蛇", zhTW = "林地響尾蛇"},
 		zones = {16591},
+	},
+	[263338] = {
+		classification = "Elite",
+		names = {enUS = "Rotting Keeper"},
+		zones = {16597},
 	},
 	[263343] = {
 		level = "37 - 38",
-		names = {enUS = "Low Plains Buzzard", deDE = "Tiefebenenbussard", esES = "Águila ratonera de las llanuras bajas", esMX = "Águila ratonera de las bajas llanuras", frFR = "Busard des basses plaines", ptBR = "Urubu das Baixas Planícies", ruRU = "Низинный канюк", zhCN = "低地秃鹰"},
+		names = {enUS = "Low Plains Buzzard", deDE = "Tiefebenenbussard", esES = "Águila ratonera de las llanuras bajas", esMX = "Águila ratonera de las bajas llanuras", frFR = "Busard des basses plaines", ptBR = "Urubu das Baixas Planícies", ruRU = "Низинный канюк", koKR = "저지대 평원 대머리수리", zhCN = "低地秃鹰", zhTW = "低地禿鷲"},
 		zones = {16591},
 	},
 	[263348] = {
 		level = "37 - 38",
-		names = {enUS = "Roving Tallstrider", deDE = "Umherstreifender Weitschreiter", frFR = "Haut-trotteur en maraude", ptBR = "Moa Errante", zhCN = "游荡的陆行鸟"},
+		names = {enUS = "Roving Tallstrider", deDE = "Umherstreifender Weitschreiter", esES = "Zancaalta itinerante", esMX = "Zancaalta errante", frFR = "Haut-trotteur en maraude", ptBR = "Moa Errante", ruRU = "Бродячий долгоног", koKR = "떠도는 타조", zhCN = "游荡的陆行鸟", zhTW = "漫遊陸行鳥"},
+		zones = {16591},
+	},
+	[263380] = {
+		classification = "Elite",
+		level = "42",
+		names = {enUS = "Ghostmaw", deDE = "Geisterrachen", esES = "Faucespectral", esMX = "Faucespíritu", frFR = "Gueule-Fantôme", ptBR = "Gorjalma", ruRU = "Призрачная Пасть", koKR = "유령아귀", zhCN = "幽魂之颚", zhTW = "魂喉"},
 		zones = {16591},
 	},
 	[263389] = {
@@ -18773,7 +22261,7 @@ rm.npcDB = {
 	},
 	[263440] = {
 		level = "42",
-		names = {enUS = "Hamur"},
+		names = {enUS = "Hamur", ptBR = "Ham'ur", ruRU = "Хамур", koKR = "하무르", zhCN = "哈姆乌尔", zhTW = "哈穆爾"},
 		zones = {16591},
 	},
 	[263466] = {
@@ -18785,35 +22273,105 @@ rm.npcDB = {
 		names = {enUS = "Bloodhound Runt", deDE = "Kleiner Bluthund", esES = "Cachorro de can de sangre", esMX = "Cachorro de cánido", frFR = "Chien limier chétif", ptBR = "Canissangue Miúdo", ruRU = "Гончий пес-заморыш", koKR = "새끼 핏빛사냥개", zhCN = "血犬幼崽", zhTW = "小血犬"},
 		zones = {16919},
 	},
+	[263615] = {
+		classification = "Elite",
+		level = "42",
+		names = {enUS = "Krek the Noxious", deDE = "Krek der Toxische", esES = "Krek el Nocivo", esMX = "Krek, el Nocivo", frFR = "Krek le Nuisible", ptBR = "Krek, o Nocivo", ruRU = "Крек Тлетворный", koKR = "유독성 크렉", zhCN = "剧毒的克雷克", zhTW = "『劇毒者』柯瑞克"},
+		zones = {16591},
+	},
 	[263664] = {
 		level = "12",
 		names = {enUS = "Raan Wildwind", esES = "Raan Vientosalvaje", esMX = "Raan Bravovento", frFR = "Raan Aile-sauvage", ptBR = "Raan Ventoferoz", ruRU = "Раан Дикий Ветер", koKR = "란 와일드윈드", zhCN = "拉安·狂风", zhTW = "拉恩‧荒風"},
 		zones = {16593},
 	},
+	[263681] = {
+		level = "41 - 42",
+		names = {enUS = "Bear", deDE = "Bär", esES = "Oso", esMX = "Oso", frFR = "Ours", ptBR = "Urso", ruRU = "Медведь", koKR = "곰", zhCN = "熊", zhTW = "熊"},
+		zones = {16651},
+	},
+	[263742] = {
+		classification = "Elite",
+		names = {enUS = "Zin'aka", ruRU = "Зин'ака", koKR = "진아카", zhTW = "金納卡"},
+		zones = {16550},
+	},
+	[263749] = {
+		level = "44",
+		names = {enUS = "Gronok the Butcher", deDE = "Gronok der Metzger", esES = "Gronok el Carnicero", frFR = "Gronok le Boucher", ptBR = "Gronok, o Carniceiro", ruRU = "Гронок Мясник", koKR = "도살자 그로노크", zhCN = "屠夫格罗诺克", zhTW = "『屠夫』格羅諾克"},
+		zones = {16591},
+	},
 	[263899] = {
 		classification = "Elite",
-		names = {enUS = "Undying Offering", deDE = "Unvergängliche Opfergabe", frFR = "Offrande éternelle"},
+		names = {enUS = "Undying Offering", deDE = "Unvergängliche Opfergabe", esES = "Ofrenda imperecedera", esMX = "Ofrenda eterna", frFR = "Offrande éternelle", ptBR = "Oferenda Imortal", ruRU = "Неумирающее подношение", koKR = "죽지 않는 공물", zhTW = "不死祭品"},
 		zones = {16550},
 	},
 	[264078] = {
 		level = "30",
-		names = {enUS = "Sutara Plainstalker", esES = "Sutara Acechaprados", frFR = "Sutara Marche-plaines", ptBR = "Sutara Espreitaprados", ruRU = "Сутара Вольная Ловчая", koKR = "수타라 평원추적자", zhCN = "苏塔拉·平原行者", zhTW = "蘇塔菈‧平原行者"},
+		names = {enUS = "Sutara Plainstalker", esES = "Sutara Acechaprados", esMX = "Sutara Acechallanos", frFR = "Sutara Marche-plaines", ptBR = "Sutara Espreitaprados", ruRU = "Сутара Вольная Ловчая", koKR = "수타라 평원추적자", zhCN = "苏塔拉·平原行者", zhTW = "蘇塔菈‧平原行者"},
 		zones = {215},
 	},
 	[264081] = {
 		level = "28",
-		names = {enUS = "Gloomrise Spinner", deDE = "Spinner der Düsteranhöhe", esMX = "Tejedora del Alto Penumbroso", frFR = "Tisseuse de la cime du Chagrin", ruRU = "Ткач с Мрачной вершины"},
+		names = {enUS = "Gloomrise Spinner", deDE = "Spinner der Düsteranhöhe", esES = "Tejedora altopenumbra", esMX = "Tejedora del Alto Penumbroso", frFR = "Tisseuse de la cime du Chagrin", ptBR = "Tecelão Penumbrascente", ruRU = "Ткач с Мрачной вершины", koKR = "그늘돋이 타래꾼", zhCN = "暮升织网者", zhTW = "鬱湧紡織者"},
+		zones = {215, 406},
+	},
+	[264082] = {
+		classification = "Elite",
+		level = "30",
+		names = {enUS = "Broodmother Valraxx", deDE = "Brutmutter Valraxx", esES = "Madre de linaje Valraxx", esMX = "Madre de linaje Valraxx", frFR = "Mère des couvées Valraxx", ptBR = "Prolemadre Valraxx", ruRU = "Мать выводка Вальракс", koKR = "무리어미 발락스", zhCN = "蛛母瓦尔拉克斯", zhTW = "育母維拉絲"},
 		zones = {215, 406},
 	},
 	[264083] = {
 		level = "28 - 29",
-		names = {enUS = "Gloomrise Soldier", deDE = "Soldat der Düsteranhöhe", esMX = "Soldado del Alto Penumbroso", frFR = "Soldate de la cime du Chagrin", ruRU = "Солдат с Мрачной вершины"},
-		zones = {215, 406},
+		names = {enUS = "Gloomrise Soldier", deDE = "Soldat der Düsteranhöhe", esES = "Soldado altopenumbra", esMX = "Soldado del Alto Penumbroso", frFR = "Soldate de la cime du Chagrin", ptBR = "Soldado Penumbrascente", ruRU = "Солдат с Мрачной вершины", koKR = "그늘돋이 병사", zhCN = "暮升兵蛛", zhTW = "鬱湧士兵"},
+		zones = {215, 406, 405},
+	},
+	[264508] = {
+		classification = "Elite",
+		level = "60",
+		names = {enUS = "Blackthorne Courier", deDE = "Kurierin der Blackthorne", frFR = "Messagère noirépine", ruRU = "Курьер Черношипа", koKR = "검은가시 급사"},
+		zones = {616},
+	},
+	[264570] = {
+		level = "60",
+		names = {enUS = "Blackthorne Adept", deDE = "Adept der Blackthorne", frFR = "Adepte noirépine", ruRU = "Адепт Черношипа", koKR = "검은가시 숙련병", zhCN = "黑棘专家"},
+		zones = {616},
 	},
 	[264797] = {
 		classification = "Elite",
 		level = "63",
-		names = {enUS = "Aisarra Nightmeadow", frFR = "Aisarra Noctepré", ruRU = "Айсарра Ночной Луг"},
+		names = {enUS = "Aisarra Nightmeadow", frFR = "Aisarra Noctepré", ruRU = "Айсарра Ночной Луг", koKR = "아이사라 나이트메도우", zhCN = "艾萨拉·夜甸"},
+		zones = {616},
+	},
+	[264867] = {
+		classification = "Elite",
+		level = "61",
+		names = {enUS = "Ghansurok"},
+		zones = {616},
+	},
+	[265016] = {
+		classification = "Elite",
+		names = {enUS = "Seeping Wretch"},
+		zones = {16597},
+	},
+	[265272] = {
+		classification = "Elite",
+		names = {enUS = "Blackthorne Ranger"},
+		zones = {16597},
+	},
+	[265694] = {
+		classification = "Elite",
+		names = {enUS = "Deathvenom Crawler"},
+		zones = {16871},
+	},
+	[265713] = {
+		classification = "Elite",
+		names = {enUS = "Fungal Brute"},
+		zones = {16871},
+	},
+	[265788] = {
+		faction = "Horde",
+		level = "60",
+		names = {enUS = "Kal'tinzan", ruRU = "Кал'тинзан", koKR = "칼틴잔", zhCN = "卡尔汀赞"},
 		zones = {616},
 	},
 	[265809] = {
@@ -18846,6 +22404,12 @@ rm.npcDB = {
 		names = {enUS = "Eric Brighthammer", esES = "Eric Martillo Radiante", esMX = "Eric Martillo Radiante", frFR = "Eric Brillemartel", ptBR = "Ériic Lumartelo", ruRU = "Эрик Светлый Молот", koKR = "에릭 브라이트해머", zhCN = "埃里克·明锤", zhTW = "艾里克‧光錘"},
 		zones = {1},
 	},
+	[265866] = {
+		faction = "Alliance",
+		level = "56 - 60",
+		names = {enUS = "Trigg Ironhand", frFR = "Trigg Main-de-fer", ruRU = "Тригг Железнорук", koKR = "트리그 아이언핸드", zhCN = "特里格·铁手"},
+		zones = {616},
+	},
 	[265944] = {
 		faction = "Horde",
 		level = "9",
@@ -18856,6 +22420,50 @@ rm.npcDB = {
 		level = "24",
 		names = {enUS = "Lord Tomas", frFR = "Seigneur Tomas", ruRU = "Лорд Томас", koKR = "군주 토마스", zhCN = "托马斯领主", zhTW = "湯瑪斯領主"},
 		zones = {267},
+	},
+	[266357] = {
+		level = "36",
+		names = {enUS = "Barton", ptBR = "Bartolo", ruRU = "Бартон", koKR = "바턴", zhCN = "巴顿", zhTW = "巴爾頓"},
+		zones = {36},
+	},
+	[266586] = {
+		classification = "Elite",
+		names = {enUS = "Deepfrost Weaver"},
+		zones = {16871},
+	},
+	[266590] = {
+		classification = "Elite",
+		names = {enUS = "Deepscar Yeti"},
+		zones = {16871},
+	},
+	[266592] = {
+		classification = "Elite",
+		names = {enUS = "Deepscar Wendigo"},
+		zones = {16871},
+	},
+	[266595] = {
+		classification = "Elite",
+		names = {enUS = "Deepscar Seer"},
+		zones = {16871},
+	},
+	[266598] = {
+		classification = "Elite",
+		names = {enUS = "Deepscar Brute"},
+		zones = {16871},
+	},
+	[266605] = {
+		classification = "Elite",
+		names = {enUS = "Deepfrost Matriarch"},
+		zones = {16871},
+	},
+	[266607] = {
+		names = {enUS = "Deepfrost Spiderling"},
+		zones = {16871},
+	},
+	[266749] = {
+		classification = "Elite",
+		names = {enUS = "Ice Elemental"},
+		zones = {16871},
 	},
 	[266849] = {
 		level = "5 - 6",
@@ -18881,7 +22489,7 @@ rm.npcDB = {
 	},
 	[266862] = {
 		level = "33 - 34",
-		names = {enUS = "Juvenile Paletusk", frFR = "Brochepâle juvénile"},
+		names = {enUS = "Juvenile Paletusk", deDE = "Junger Bleichhauer", esES = "Colmipálido juvenil", frFR = "Brochepâle juvénile", ptBR = "Palitusco Jovem", ruRU = "Молодой бледноклык", koKR = "어린 창백엄니", zhCN = "青壮苍牙野猪", zhTW = "年幼的白牙豬"},
 		zones = {16591},
 	},
 	[266881] = {
@@ -18899,8 +22507,8 @@ rm.npcDB = {
 	[267000] = {
 		faction = "Alliance",
 		level = "28",
-		names = {enUS = "Paige", ruRU = "Пейдж"},
-		zones = {36},
+		names = {enUS = "Paige", ruRU = "Пейдж", koKR = "페이지", zhCN = "佩吉", zhTW = "派格"},
+		zones = {36, 16544},
 	},
 	[267006] = {
 		level = "11 - 12",
@@ -18908,9 +22516,15 @@ rm.npcDB = {
 		zones = {85},
 	},
 	[267065] = {
-		level = "33 - 35",
-		names = {enUS = "Syndicate Smuggler", deDE = "Schmuggler des Syndikats", esES = "Contrabandista de la Hermandad", frFR = "Contrebandier du Syndicat", ruRU = "Контрабандист Синдиката", zhTW = "辛迪加走私者"},
+		level = "35",
+		names = {enUS = "Syndicate Smuggler", deDE = "Schmuggler des Syndikats", esES = "Contrabandista de la Hermandad", esMX = "Contrabandista de la Hermandad", frFR = "Contrebandier du Syndicat", ptBR = "Contrabandista da Camarilha", ruRU = "Контрабандист Синдиката", koKR = "비밀결사대 밀수업자", zhCN = "辛迪加走私者", zhTW = "辛迪加走私者"},
 		zones = {45},
+	},
+	[267182] = {
+		classification = "Elite",
+		level = "60",
+		names = {enUS = "Ve'han Talongrasp", deDE = "Ve'han Krallengriff", frFR = "Ve'han Poigneserre", koKR = "갈퀴손아귀 베한"},
+		zones = {616},
 	},
 	[267307] = {
 		classification = "Elite",
@@ -18930,19 +22544,75 @@ rm.npcDB = {
 		names = {enUS = "Razormane Berserker", deDE = "Berserker der Grimmhauer", esES = "Rabioso Crines de Acero", esMX = "Rabioso Crines de Acero", frFR = "Berserker tranchecrin", ptBR = "Berserker Crinavalha", ruRU = "Берсерк из племени Иглогривых", koKR = "서슬갈기일족 광전사", zhCN = "钢鬃狂战士", zhTW = "鋼鬃狂戰士"},
 		zones = {17},
 	},
+	[267527] = {
+		classification = "Elite",
+		names = {enUS = "Blackmaw Totemic"},
+		zones = {16871},
+	},
+	[267528] = {
+		classification = "Elite",
+		names = {enUS = "Blackmaw Avenger"},
+		zones = {16871},
+	},
+	[267530] = {
+		classification = "Elite",
+		names = {enUS = "Blackmaw Augur"},
+		zones = {16871},
+	},
+	[267531] = {
+		classification = "Elite",
+		names = {enUS = "Blackmaw Defender"},
+		zones = {16871},
+	},
+	[267532] = {
+		classification = "Elite",
+		names = {enUS = "Blackmaw Shaman"},
+		zones = {16871},
+	},
+	[267533] = {
+		classification = "Elite",
+		names = {enUS = "Blackmaw Warrior"},
+		zones = {16871},
+	},
+	[267535] = {
+		classification = "Elite",
+		names = {enUS = "Blackmaw Ursa"},
+		zones = {16871},
+	},
+	[267799] = {
+		classification = "Elite",
+		names = {enUS = "Blackmaw Hunter"},
+		zones = {16871},
+	},
+	[267834] = {
+		classification = "Elite",
+		names = {enUS = "Crystal Revenant"},
+		zones = {16871},
+	},
 	[268321] = {
 		classification = "Elite",
-		names = {enUS = "Bound Elemental", deDE = "Gebundener Elementar", frFR = "Elémentaire lié"},
+		names = {enUS = "Bound Elemental", deDE = "Gebundener Elementar", esES = "Elemental vinculado", esMX = "Elemental atado", frFR = "Elémentaire lié", ptBR = "Elemental Vinculado", ruRU = "Укрощенный элементаль", koKR = "구속된 정령", zhTW = "禁錮元素"},
 		zones = {16550},
 	},
 	[268423] = {
 		classification = "Elite",
-		names = {enUS = "Zalfan Moonshadow", esES = "Zalfan Umbraluna", frFR = "Zalfan Lunombre", ptBR = "Zalfan Umbraluna", ruRU = "Залфан Тень Луны"},
+		names = {enUS = "Zalfan Moonshadow", esES = "Zalfan Umbraluna", frFR = "Zalfan Lunombre", ptBR = "Zalfan Umbraluna", ruRU = "Залфан Тень Луны", koKR = "잘판 문섀도", zhCN = "扎尔凡·月影", zhTW = "薩爾凡‧月影"},
+		zones = {16842},
 	},
 	[268462] = {
 		classification = "Elite",
-		names = {enUS = "Mana-Rich Frenzy", deDE = "Manareicher Frenzy", frFR = "Furie richemana"},
+		names = {enUS = "Mana-Rich Frenzy", deDE = "Manareicher Frenzy", esES = "Frenesí de maná", esMX = "Frenesí de maná", frFR = "Furie richemana", ptBR = "Frenesi de Mana Abundante", ruRU = "Насыщенная маной бешенка", koKR = "마나 농축 광포어", zhTW = "充滿法力的狂魚"},
 		zones = {16550},
+	},
+	[268530] = {
+		level = "9",
+		names = {enUS = "Bloodtalon Matriarch", deDE = "Blutklauenmatriarchin", esES = "Matriarca Garrasangre", esMX = "Matriarca Garrasangre", frFR = "Matriarche griffesang", ptBR = "Matriarca Garrassangre", ruRU = "Матриарх кровопалых", koKR = "붉은발톱랩터 어미", zhCN = "血爪族母", zhTW = "血爪族母"},
+		zones = {14},
+	},
+	[268558] = {
+		level = "5 - 6",
+		names = {enUS = "Chakuyak", ruRU = "Чакуак", koKR = "차쿠야크", zhCN = "查库亚克", zhTW = "查庫亞"},
+		zones = {215},
 	},
 	[268622] = {
 		faction = "Alliance",
@@ -18964,28 +22634,54 @@ rm.npcDB = {
 	},
 	[268831] = {
 		level = "39 - 40",
-		names = {enUS = "Plains Prowler", deDE = "Ebenenstreuner", frFR = "Rôdeur des vallées", zhTW = "平原灰狼"},
+		names = {enUS = "Plains Prowler", deDE = "Ebenenstreuner", esES = "Merodeador de las llanuras", esMX = "Merodeador de las llanuras", frFR = "Rôdeur des vallées", ptBR = "Predador da Planície", ruRU = "Равнинный хищник", koKR = "배회하는 초원사자", zhCN = "原野徘徊狮", zhTW = "平原灰狼"},
 		zones = {16591},
+	},
+	[268834] = {
+		classification = "Elite",
+		names = {enUS = "Bloodstarved Frenzy", deDE = "Blutverhungerter Frenzy", frFR = "Furie affamée de sang", ruRU = "Бешеный кровосос", koKR = "피에 굶주린 광포어"},
+		zones = {16554},
+	},
+	[268864] = {
+		classification = "Elite",
+		names = {enUS = "Legashi Plaguebringer", deDE = "Seuchenbringer der Legashi", frFR = "Porte-peste legashi", ruRU = "Разносчик чумы из племени Легаши", koKR = "레가쉬 역병인도자"},
+		zones = {16554},
 	},
 	[269075] = {
 		level = "6",
-		names = {enUS = "Snow Leopard Prowler", deDE = "Schneeleopardenpirscher", esES = "Leopardo de la nieve merodeador", frFR = "Léopard des neiges rôdeur", ptBR = "Leopardo da Neve Predador", ruRU = "Снежный леопард – охотник", koKR = "눈표범 배회자", zhTW = "雪豹徘徊者"},
+		names = {enUS = "Snow Leopard Prowler", deDE = "Schneeleopardenpirscher", esES = "Leopardo de la nieve merodeador", frFR = "Léopard des neiges rôdeur", ptBR = "Leopardo da Neve Predador", ruRU = "Снежный леопард – охотник", koKR = "눈표범 배회자", zhCN = "雪豹潜伏者", zhTW = "雪豹徘徊者"},
 		zones = {1},
 	},
 	[269134] = {
 		classification = "Elite",
-		names = {enUS = "Kirin Tor Necromancer", deDE = "Totenbeschwörer der Kirin Tor", frFR = "Nécromancien du Kirin Tor", ruRU = "Некромант из Кирин-Тора"},
-		zones = {36},
+		names = {enUS = "Kirin Tor Necromancer", deDE = "Totenbeschwörer der Kirin Tor", esES = "Nigromante del Kirin Tor", esMX = "Nigromante del Kirin Tor", frFR = "Nécromancien du Kirin Tor", ptBR = "Necromante do Kirin Tor", ruRU = "Некромант из Кирин-Тора", koKR = "키린 토 강령술사", zhCN = "肯瑞托亡灵巫师", zhTW = "祈倫托死靈法師"},
+		zones = {16544},
 	},
 	[269175] = {
 		level = "36 - 38",
 		names = {enUS = "Carnivorous Weed", deDE = "Fleischfressendes Unkraut", esES = "Hierba carnívora", esMX = "Hierba carnívora", frFR = "Herbe carnivore", ptBR = "Erva Carnívora", ruRU = "Хищный сорняк", koKR = "식충 잡초", zhCN = "食肉杂草", zhTW = "肉食雜草"},
 		zones = {33},
 	},
+	[269213] = {
+		classification = "Elite",
+		level = "60",
+		names = {enUS = "Hailspite", deDE = "Hagelschuft", frFR = "Vexegrêle", ruRU = "Злобоград", koKR = "우박원한"},
+		zones = {618},
+	},
+	[269254] = {
+		level = "45 - 47",
+		names = {enUS = "Famished Blackworg", deDE = "Ausgehungerter Schwarzworg", esES = "Huargo negro famélico", esMX = "Huargónix famélico", frFR = "Noirworg affamé", ptBR = "Worg Negro Faminto", ruRU = "Оголодавший черный ворг", koKR = "굶주린 검은 늑대", zhCN = "饥肠辘辘的黑座狼", zhTW = "飢餓的黑色座狼"},
+		zones = {51, 46},
+	},
+	[269276] = {
+		level = "59",
+		names = {enUS = "Kamuro", ruRU = "Камуро", zhCN = "卡穆罗"},
+		zones = {618},
+	},
 	[270094] = {
 		classification = "Elite",
 		level = "30",
-		names = {enUS = "Stormheart", deDE = "Sturmherz", esMX = "Cuoretormenta", frFR = "Coeur-d'orage", ruRU = "Громосерд", zhCN = "风暴之心"},
+		names = {enUS = "Stormheart", deDE = "Sturmherz", esES = "Corazón Atronador", esMX = "Cuoretormenta", frFR = "Coeur-d'orage", ptBR = "Coração da Tempestade", ruRU = "Громосерд", koKR = "폭풍심장", zhCN = "风暴之心", zhTW = "風暴之心"},
 		zones = {400},
 	},
 	[270196] = {
@@ -18993,30 +22689,43 @@ rm.npcDB = {
 		names = {enUS = "Jai'vhanel", ruRU = "Джай'ванель", koKR = "자이바넬", zhCN = "贾伊瓦内尔", zhTW = "賈瓦奈爾"},
 		zones = {148},
 	},
+	[270451] = {
+		classification = "Elite",
+		level = "62",
+		names = {enUS = "Executor Asharell"},
+		zones = {46},
+	},
+	[270589] = {
+		classification = "Elite",
+		level = "31 - 32",
+		names = {enUS = "Nightveiled Rotheap", deDE = "Nachtumhüllter Fäulnishaufen", esES = "Masaputre nochevelada", esMX = "Putremontón Velonocturno", frFR = "Taspourri noctevoilé", ptBR = "Pilha Pútrida Noitevelada", ruRU = "Сокрытый Гнилоком", koKR = "밤장막 부패무더기", zhCN = "夜幕腐堆", zhTW = "夜幕腐堆"},
+		zones = {11},
+	},
 	[270664] = {
 		level = "37 - 38",
-		names = {enUS = "Venomweb Spitter", deDE = "Giftweberspeier"},
+		names = {enUS = "Venomweb Spitter", deDE = "Giftweberspeier", esES = "Escupetelaraña venenosa", esMX = "Escupidor venerácnido", frFR = "Crache-toile venimeux", ptBR = "Cospe-teias Peçonhento", ruRU = "Паутинный ядожвал", koKR = "맹독 거미줄 살포자", zhCN = "毒网喷吐者", zhTW = "毒蛛噴吐者"},
 		zones = {16591},
 	},
 	[270667] = {
 		level = "38 - 39",
-		names = {enUS = "Farholde Priest", deDE = "Priesterinitiand von Farholde", frFR = "Prêtre initié de Fort-Lointain"},
+		names = {enUS = "Farholde Priest", deDE = "Farholde-Priester", esES = "Sacerdote de Farholde", esMX = "Sacerdote de Farholde", frFR = "Prêtre de Fort-Lointain", ptBR = "Sacerdote de Ermoforte", ruRU = "Фархолдский жрец", koKR = "파홀드 사제", zhCN = "法霍德牧师", zhTW = "遠境堡牧師"},
 		zones = {16591},
 	},
 	[270693] = {
 		level = "15",
-		names = {enUS = "Daggerfang", deDE = "Dolchzahn", esES = "Dagacolmillo", frFR = "Daguecroc", ptBR = "Presadaga", ruRU = "Ножезуб", koKR = "단도엄니", zhTW = "匕牙"},
+		names = {enUS = "Daggerfang", deDE = "Dolchzahn", esES = "Dagacolmillo", esMX = "Dagacolmillo", frFR = "Daguecroc", ptBR = "Presadaga", ruRU = "Ножезуб", koKR = "단도엄니", zhCN = "刀齿鳄", zhTW = "匕牙"},
 		zones = {38},
 	},
 	[270780] = {
+		faction = "Horde",
 		level = "48",
-		names = {enUS = "Qujo"},
+		names = {enUS = "Qujo", ruRU = "Куджо", zhCN = "库乔", zhTW = "庫久"},
 		zones = {47},
 	},
 	[270892] = {
 		classification = "Elite",
 		level = "32",
-		names = {enUS = "Goaz Warder", deDE = "Goazwärter", esES = "Guardián de Goaz", frFR = "Gardien de Goaz", ruRU = "Хранитель Гоаз", koKR = "고아즈 수호병"},
+		names = {enUS = "Goaz Warder", deDE = "Goazwärter", esES = "Guardián de Goaz", esMX = "Depositario de Goaz", frFR = "Gardien de Goaz", ptBR = "Guardião de Goaz", ruRU = "Хранитель Гоаз", koKR = "고아즈 수호병", zhTW = "戈奧茲守衛"},
 		zones = {11},
 	},
 	[271080] = {
@@ -19033,37 +22742,77 @@ rm.npcDB = {
 	[271336] = {
 		classification = "Elite",
 		level = "30",
-		names = {enUS = "Carnage", deDE = "Massaker", ruRU = "Резун"},
+		names = {enUS = "Carnage", deDE = "Massaker", esES = "Carnicería", ptBR = "Chacina", ruRU = "Резун", koKR = "살육자", zhCN = "诛灭", zhTW = "卡納基"},
 		zones = {11},
 	},
 	[271338] = {
 		classification = "Elite",
 		level = "32",
-		names = {enUS = "Ados", frFR = "Adoss", ruRU = "Адос", koKR = "아도스"},
+		names = {enUS = "Ados", frFR = "Adoss", ruRU = "Адос", koKR = "아도스", zhCN = "阿度斯"},
 		zones = {11},
 	},
 	[271346] = {
 		classification = "Elite",
 		level = "29 - 30",
-		names = {enUS = "Dragonmaw Infiltrator", deDE = "Infiltrator der Dragonmaw", esES = "Infiltrado Faucedraco", frFR = "Infitrateur gueule-de-dragon", ptBR = "Infiltrador Presa do Dragão", ruRU = "Лазутчик из клана Драконьей Пасти", koKR = "용아귀부족 침투요원", zhTW = "龍喉滲透者"},
+		names = {enUS = "Dragonmaw Infiltrator", deDE = "Infiltrator der Dragonmaw", esES = "Infiltrado Faucedraco", esMX = "Infiltrado Faucedraco", frFR = "Infitrateur gueule-de-dragon", ptBR = "Infiltrador Presa do Dragão", ruRU = "Лазутчик из клана Драконьей Пасти", koKR = "용아귀부족 침투요원", zhCN = "龙喉间谍", zhTW = "龍喉滲透者"},
 		zones = {11},
 	},
 	[271348] = {
 		classification = "Elite",
 		level = "29 - 30",
-		names = {enUS = "Dragonmaw Soulbinder", deDE = "Seelenbinder der Dragonmaw", esES = "Vinculador de almas Faucedraco", frFR = "Lieur d'âme gueule-de-dragon", ptBR = "Atalmas Presa do Dragão", ruRU = "Душеплет из клана Драконьей Пасти", koKR = "용아귀부족 영혼술사", zhTW = "龍喉縛魂者"},
+		names = {enUS = "Dragonmaw Soulbinder", deDE = "Seelenbinder der Dragonmaw", esES = "Vinculador de almas Faucedraco", esMX = "Vinculador de almas Faucedraco", frFR = "Lieur d'âme gueule-de-dragon", ptBR = "Atalmas Presa do Dragão", ruRU = "Душеплет из клана Драконьей Пасти", koKR = "용아귀부족 영혼술사", zhCN = "龙喉缚魂者", zhTW = "龍喉縛魂者"},
 		zones = {11},
 	},
 	[271351] = {
 		classification = "Elite",
 		level = "29 - 30",
-		names = {enUS = "Dragonmaw Reclaimer", deDE = "Pionier der Dragonmaw", esES = "Reivindicador Faucedraco", frFR = "Récupérateur gueule-de-dragon", ptBR = "Recuperador Presa do Dragão", ruRU = "Завоеватель из клана Драконьей Пасти", koKR = "용아귀부족 재생자", zhCN = "龙喉收复者", zhTW = "龍喉回收者"},
+		names = {enUS = "Dragonmaw Reclaimer", deDE = "Pionier der Dragonmaw", esES = "Reivindicador Faucedraco", esMX = "Reivindicador Faucedraco", frFR = "Récupérateur gueule-de-dragon", ptBR = "Recuperador Presa do Dragão", ruRU = "Завоеватель из клана Драконьей Пасти", koKR = "용아귀부족 재생자", zhCN = "龙喉收复者", zhTW = "龍喉回收者"},
 		zones = {11},
+	},
+	[271356] = {
+		classification = "Elite",
+		names = {enUS = "Stone Giant"},
+		zones = {16871},
+	},
+	[271373] = {
+		classification = "Elite",
+		level = "34",
+		names = {enUS = "Subdued Dragonspawn", deDE = "Unterjochte Drachenbrut", esES = "Dragauro subyugado", esMX = "Dragauro sometido", frFR = "Draconide maîtrisé", ptBR = "Dragomorfo Subjugado", ruRU = "Подчиненный драконоид", koKR = "제압된 용혈족", zhCN = "被制服的龙兽"},
+		zones = {11},
+	},
+	[271381] = {
+		classification = "Elite",
+		names = {enUS = "Rime Elemental"},
+		zones = {16871},
+	},
+	[271405] = {
+		classification = "Elite",
+		names = {enUS = "Legashi Spiritcaller"},
+		zones = {16871},
+	},
+	[271411] = {
+		classification = "Elite",
+		names = {enUS = "Legashi Warlock"},
+		zones = {16871},
+	},
+	[271412] = {
+		classification = "Elite",
+		names = {enUS = "Legashi Slayer"},
+		zones = {16871},
+	},
+	[271413] = {
+		names = {enUS = "Enslaved Felhunter"},
+		zones = {16871},
+	},
+	[271418] = {
+		classification = "Elite",
+		names = {enUS = "Fel Imp"},
+		zones = {16871},
 	},
 	[271458] = {
 		classification = "Elite",
 		level = "32",
-		names = {enUS = "Neru", ruRU = "Неру", koKR = "네루"},
+		names = {enUS = "Neru", ruRU = "Неру", koKR = "네루", zhTW = "奈爾魯"},
 		zones = {11},
 	},
 	[271460] = {
@@ -19080,17 +22829,17 @@ rm.npcDB = {
 	},
 	[271486] = {
 		level = "6 - 8",
-		names = {enUS = "Wendigo Shaman", deDE = "Wendigoschamane", esES = "Wendigo chamán", frFR = "Wendigo chaman", ptBR = "Xamã Wendigo", ruRU = "Вендиго-шаман", koKR = "웬디고 주술사", zhTW = "雪怪薩滿"},
+		names = {enUS = "Wendigo Shaman", deDE = "Wendigoschamane", esES = "Wendigo chamán", esMX = "Chamán wendigo", frFR = "Wendigo chaman", ptBR = "Xamã Wendigo", ruRU = "Вендиго-шаман", koKR = "웬디고 주술사", zhTW = "雪怪薩滿"},
 		zones = {1},
 	},
 	[271530] = {
 		level = "7 - 8",
-		names = {enUS = "Elder Wendigo", deDE = "Wendigoältester", esES = "Wendigo anciano", esMX = "Wendigo anciano", frFR = "Sage wendigo", ptBR = "Wendigo Ancião", ruRU = "Вендиго-старейшина", koKR = "장로 웬디고", zhTW = "年長雪怪"},
+		names = {enUS = "Elder Wendigo", deDE = "Wendigoältester", esES = "Wendigo anciano", esMX = "Wendigo anciano", frFR = "Sage wendigo", ptBR = "Wendigo Ancião", ruRU = "Вендиго-старейшина", koKR = "장로 웬디고", zhCN = "雪怪长者", zhTW = "年長雪怪"},
 		zones = {1},
 	},
 	[271587] = {
 		level = "9",
-		names = {enUS = "Frosthowl", deDE = "Eisheuler", esES = "Aúllaescarcha", frFR = "Hurlegivre", ptBR = "Uivo de Gelo", ruRU = "Ледяной Вой", koKR = "서리울음"},
+		names = {enUS = "Frosthowl", deDE = "Eisheuler", esES = "Aúllaescarcha", esMX = "Aúllaescarcha", frFR = "Hurlegivre", ptBR = "Uivo de Gelo", ruRU = "Ледяной Вой", koKR = "서리울음", zhCN = "霜嚎"},
 		zones = {1},
 	},
 	[271710] = {
@@ -19105,22 +22854,27 @@ rm.npcDB = {
 	},
 	[271732] = {
 		classification = "Elite",
-		names = {enUS = "Thicket Stalker", deDE = "Dickichtpirscher", frFR = "Traqueur des fourrés", ruRU = "Хищник из чащи", koKR = "수풀 추적자"},
+		names = {enUS = "Thicket Stalker", deDE = "Dickichtpirscher", esES = "Acechador de los matorrales", esMX = "Acechador de matorral", frFR = "Traqueur des fourrés", ptBR = "Espreitador do Matagal", ruRU = "Хищник из чащи", koKR = "수풀 추적자", zhCN = "灌木林潜猎者", zhTW = "灌木林潛獵者"},
 		zones = {16732},
 	},
 	[271750] = {
 		classification = "Elite",
-		names = {enUS = "Tar Ooze", deDE = "Teerschlamm", frFR = "Limon de goudron", ruRU = "Битумный слизнюк", koKR = "타르 점액"},
+		names = {enUS = "Tar Ooze", deDE = "Teerschlamm", esES = "Moco de alquitrán", esMX = "Moco de alquitrán", frFR = "Limon de goudron", ptBR = "Gosma de Piche", ruRU = "Битумный слизнюк", koKR = "타르 점액", zhCN = "焦油软泥怪", zhTW = "焦油軟泥"},
 		zones = {16732},
+	},
+	[271780] = {
+		classification = "Elite",
+		names = {enUS = "Defias Mercenary", deDE = "Söldner der Defias", esMX = "Mercenario Defias", frFR = "Mercenaire défias", ptBR = "Mercenário Défias", ruRU = "Наемник из Братства Справедливости", koKR = "데피아즈단 용병", zhCN = "迪菲亚雇佣兵", zhTW = "迪菲亞傭兵"},
+		zones = {16620},
 	},
 	[271784] = {
 		classification = "Elite",
-		names = {enUS = "Alcaz Jailer"},
+		names = {enUS = "Alcaz Jailer", deDE = "Kerkermeister von Alcaz", esMX = "Carcelero de Alcaz", frFR = "Geôlier d'Alcaz", ptBR = "Carcereiro de Alcaz", ruRU = "Тюремщик из Алькаца", koKR = "알카즈 간수", zhCN = "奥卡兹狱卒", zhTW = "奧卡茲獄卒"},
 		zones = {16620},
 	},
 	[271898] = {
 		level = "18 - 19",
-		names = {enUS = "Greater Tarantula", deDE = "Große Tarantel", esES = "Tarántula superior", frFR = "Grande tarentule", ptBR = "Grande Tarântula", ruRU = "Крупный тарантул", koKR = "거대한 타란툴라", zhTW = "巨型狼蛛"},
+		names = {enUS = "Greater Tarantula", deDE = "Große Tarantel", esES = "Tarántula superior", esMX = "Tarántula superior", frFR = "Grande tarentule", ptBR = "Grande Tarântula", ruRU = "Крупный тарантул", koKR = "거대한 타란툴라", zhCN = "巨型狼蛛", zhTW = "巨型狼蛛"},
 		zones = {44},
 	},
 	[271903] = {
@@ -19157,59 +22911,141 @@ rm.npcDB = {
 	},
 	[272228] = {
 		level = "36 - 37",
-		names = {enUS = "Harvest Sentry", deDE = "Erntewächter", frFR = "Factionnaire de la moisson"},
+		names = {enUS = "Harvest Sentry", deDE = "Erntewächter", esES = "Centinela de cosecha", esMX = "Avisor de cosecha", frFR = "Factionnaire de la moisson", ptBR = "Sentinela da Colheita", ruRU = "Часовой жатвы", koKR = "수확 파수기", zhCN = "丰收卫兵", zhTW = "收割哨衛"},
+		zones = {16591},
+	},
+	[272260] = {
+		level = "24",
+		names = {enUS = "Lost Stalker", deDE = "Verirrte Pirscherin", esES = "Acechadora perdida", esMX = "Acechadora perdida", frFR = "Traqueuse perdue", ptBR = "Espreitadora Perdida", ruRU = "Потерянный охотник", koKR = "방황하는 추적자", zhCN = "迷失的追猎者", zhTW = "迷失的潛獵者"},
+		zones = {10},
+	},
+	[272273] = {
+		level = "24",
+		names = {enUS = "Lost Watcher", deDE = "Verlorener Wächter", esES = "Vigía perdido", esMX = "Vigía perdido", frFR = "Gardien perdu", ptBR = "Vigilante Perdido", ruRU = "Потерянный дозорный", koKR = "방황하는 감시자", zhCN = "迷失的守夜人", zhTW = "迷失的守夜人"},
+		zones = {10},
+	},
+	[272284] = {
+		level = "24",
+		names = {enUS = "Lost Defender", deDE = "Verirrte Verteidigerin", esES = "Defensora perdida", frFR = "Défenseuse perdue", ptBR = "Defensora Perdida", ruRU = "Потерянный защитник", koKR = "방황하는 수호자", zhCN = "迷失的卫士", zhTW = "迷失的防禦者"},
+		zones = {10},
+	},
+	[272291] = {
+		level = "25",
+		names = {enUS = "Lost Knight", deDE = "Verlorener Ritter", esES = "Caballero perdido", esMX = "Caballero perdido", frFR = "Chevalier perdu", ptBR = "Cavaleiro Perdido", ruRU = "Потерянный рыцарь", koKR = "방황하는 기사", zhCN = "迷失的骑士", zhTW = "迷失的騎士"},
+		zones = {10},
+	},
+	[272307] = {
+		classification = "Elite",
+		level = "55",
+		names = {enUS = "Legashi Satyr", deDE = "Satyr der Legashi", frFR = "Satyre legashi", ruRU = "Сатир из племени Легаши", koKR = "레가쉬 사티로스"},
+		zones = {16},
+	},
+	[272313] = {
+		level = "39 - 40",
+		names = {enUS = "Brineshell Clacker", deDE = "Salzpanzerklacker", esES = "Pinzador Conchasalada", esMX = "Pinzador caparasal", frFR = "Claqueur saumécaille", ptBR = "Estalador Salconcha", ruRU = "Океанский щелкун", koKR = "바닷물비늘 딸깍이", zhCN = "盐壳钳虾人", zhTW = "鹽水響鉗龍蝦人"},
 		zones = {16591},
 	},
 	[272315] = {
 		level = "42 - 43",
-		names = {enUS = "Brineshell Snapper", deDE = "Salzpanzerschnapper", frFR = "Pinceur saumécaille", ptBR = "Tartalisca Salconcha"},
+		names = {enUS = "Brineshell Snapper", deDE = "Salzpanzerschnapper", esES = "Sacudidor Conchasalada", esMX = "Sacudidor caparasal", frFR = "Pinceur saumécaille", ptBR = "Tartalisca Salconcha", ruRU = "Океанический крепкохват", koKR = "바닷물비늘 무쇠턱거북", zhCN = "盐壳钳嘴龟", zhTW = "鹽水殼鉗龍蝦人"},
 		zones = {16591},
+	},
+	[272317] = {
+		classification = "Elite",
+		names = {enUS = "Stone Guardian", deDE = "Steinwächter", frFR = "Garde de pierre"},
+		zones = {16667},
+	},
+	[272318] = {
+		classification = "Elite",
+		names = {enUS = "Living Blaze", deDE = "Lebendiges Feuer", frFR = "Brasier vivant"},
+		zones = {16667},
 	},
 	[272319] = {
 		classification = "Elite",
-		names = {enUS = "Scorching Elemental"},
+		names = {enUS = "Scorching Elemental", deDE = "Versengender Elementar", frFR = "Elémentaire de brûlure"},
+		zones = {16667},
+	},
+	[272342] = {
+		level = "60",
+		names = {enUS = "Gargantuan Plaguebat", deDE = "Gigantische Seuchenfledermaus", frFR = "Chauve-souris pestiférée gargantuesque", ruRU = "Гигантский пагубный нетопырь", koKR = "가공할 역병박쥐", zhCN = "巨大的瘟疫蝙蝠"},
+		zones = {139},
+	},
+	[272386] = {
+		level = "60",
+		names = {enUS = "Snickerfang Matriarch", deDE = "Kicherfangmatriarchin", esES = "Matriarca hiena risitas", frFR = "Matriarche raillecroc", ptBR = "Matriarca Rasgarrindo", ruRU = "Матриарх хохочущих гиен", zhCN = "弯牙土狼族母", zhTW = "彎牙族母"},
+		zones = {4},
 	},
 	[272389] = {
-		level = "34 - 36",
+		level = "34 - 60",
 		names = {enUS = "Marsh Owl", deDE = "Sumpfeule", esES = "Búho de marisma", esMX = "Búho de marisma", frFR = "Chouette des marais", ptBR = "Coruja do Pântano", ruRU = "Болотная сова", koKR = "습지 올빼미", zhCN = "沼泽猫头鹰", zhTW = "沼澤貓頭鷹"},
-		zones = {36},
+		zones = {36, 1497},
 	},
 	[272646] = {
 		level = "36",
-		names = {enUS = "Miranda Turner", ruRU = "Миранда Тернер"},
+		names = {enUS = "Miranda Turner", ruRU = "Миранда Тернер", koKR = "미란다 터너", zhCN = "米兰达·特纳", zhTW = "米蘭達‧透納"},
 		zones = {16591},
+	},
+	[274257] = {
+		classification = "Elite",
+		level = "62",
+		names = {enUS = "Ice Elemental", frFR = "Elémentaire de glace", ruRU = "Ледяной элементаль"},
+		zones = {618},
+	},
+	[274258] = {
+		classification = "Elite",
+		level = "62",
+		names = {enUS = "Deepscar Brute", deDE = "Tiefnarbenschläger", frFR = "Brute balafre-profonde", ruRU = "Громила Глубокого Шрама"},
+		zones = {618},
+	},
+	[274259] = {
+		classification = "Elite",
+		level = "62",
+		names = {enUS = "Deepscar Yeti", deDE = "Tiefnarbenyeti", frFR = "Yéti balafre-profonde", ruRU = "Йети Глубокого Шрама", koKR = "깊은상처 설인"},
+		zones = {618},
+	},
+	[274300] = {
+		classification = "Rare",
+		level = "12",
+		names = {enUS = "Coldrasp", deDE = "Kaltkrächzer", esES = "Sarpullefrío", esMX = "Garrascarcha", frFR = "Râlefroid", ptBR = "Rosnafrio", ruRU = "Хладохрип", koKR = "서리울음", zhCN = "寒啸", zhTW = "冰銼"},
+		zones = {85},
 	},
 	[274715] = {
 		classification = "Elite",
-		names = {enUS = "Marsh Skulker", deDE = "Marschenschleicher", esES = "Vagador de marisma", esMX = "Vagador de marisma", frFR = "Furtif des marais", ruRU = "Болотный омутник", koKR = "잠복자 습지악어", zhCN = "沼泽潜行者"},
+		names = {enUS = "Marsh Skulker", deDE = "Marschenschleicher", esES = "Vagador de marisma", esMX = "Vagador de marisma", frFR = "Furtif des marais", ptBR = "Sorrateiro do Pântano", ruRU = "Болотный омутник", koKR = "잠복자 습지악어", zhCN = "沼泽潜行者", zhTW = "沼澤潛藏者"},
 		zones = {16732},
 	},
 	[275044] = {
 		classification = "Elite",
-		names = {enUS = "Dragonmaw Warder", deDE = "Wärter der Dragonmaw", esES = "Guardián Faucedraco", frFR = "Gardien gueule-de-dragon", ruRU = "Надзиратель из клана Драконьей Пасти", koKR = "용아귀부족 감시자", zhCN = "龙喉看守"},
+		names = {enUS = "Dragonmaw Warder", deDE = "Wärter der Dragonmaw", esES = "Guardián Faucedraco", esMX = "Depositario Faucedraco", frFR = "Gardien gueule-de-dragon", ptBR = "Guardião Presa do Dragão", ruRU = "Надзиратель из клана Драконьей Пасти", koKR = "용아귀부족 감시자", zhCN = "龙喉看守", zhTW = "龍喉守衛"},
 		zones = {16732},
 	},
 	[275045] = {
 		classification = "Elite",
-		names = {enUS = "Dragonmaw Saboteur", deDE = "Saboteur der Dragonmaw", frFR = "Saboteur gueule-de-dragon", ruRU = "Диверсант из клана Драконьей Пасти", koKR = "용아귀부족 파괴공작원"},
+		names = {enUS = "Dragonmaw Saboteur", deDE = "Saboteur der Dragonmaw", esES = "Saboteador Faucedraco", esMX = "Saboteador Faucedraco", frFR = "Saboteur gueule-de-dragon", ptBR = "Sabotador Presa do Dragão", ruRU = "Диверсант из клана Драконьей Пасти", koKR = "용아귀부족 파괴공작원", zhCN = "龙喉破坏者", zhTW = "龍喉破壞者"},
 		zones = {16732},
 	},
 	[275046] = {
 		classification = "Elite",
-		names = {enUS = "Dragonmaw Thaumaturgist", deDE = "Thaumaturgist der Dragonmaw", esES = "Taumatúrgico Faucedraco", frFR = "Thaumaturge gueule-de-dragon", ruRU = "Чудотворец из клана Драконьей Пасти", koKR = "용아귀부족 재연마사", zhCN = "龙喉奇术师"},
+		names = {enUS = "Dragonmaw Thaumaturgist", deDE = "Thaumaturgist der Dragonmaw", esES = "Taumatúrgico Faucedraco", esMX = "Taumatúrgico Faucedraco", frFR = "Thaumaturge gueule-de-dragon", ptBR = "Taumaturgo Presa do Dragão", ruRU = "Чудотворец из клана Драконьей Пасти", koKR = "용아귀부족 재연마사", zhCN = "龙喉奇术师", zhTW = "龍喉奇術師"},
 		zones = {16732},
+	},
+	[275174] = {
+		classification = "Elite",
+		level = "60",
+		names = {enUS = "Blackthorne Priest", deDE = "Priester der Blackthorne", frFR = "Prêtre noirépine", ruRU = "Жрец Черношипа", koKR = "검은가시 사제"},
+		zones = {616},
 	},
 	[275321] = {
 		faction = "Alliance",
 		level = "28",
-		names = {enUS = "Edward Egan", ruRU = "Эдвард Эган", zhTW = "愛德華‧伊根"},
-		zones = {36},
+		names = {enUS = "Edward Egan", ruRU = "Эдвард Эган", koKR = "에드워드 에간", zhCN = "爱德华·埃根", zhTW = "愛德華‧伊根"},
+		zones = {36, 16544},
 	},
 	[275322] = {
 		faction = "Alliance",
 		level = "28",
-		names = {enUS = "Patricia Egan", frFR = "Patrica Egan", ruRU = "Патрисия Еган", zhTW = "派翠西亞‧伊根"},
-		zones = {36},
+		names = {enUS = "Patricia Egan", frFR = "Patrica Egan", ruRU = "Патрисия Еган", koKR = "패트리샤 에간", zhCN = "帕蒂卡·埃根", zhTW = "派翠西亞‧伊根"},
+		zones = {36, 16544},
 	},
 	[275437] = {
 		level = "10 - 12",
@@ -19218,12 +23054,12 @@ rm.npcDB = {
 	},
 	[275662] = {
 		level = "9 - 10",
-		names = {enUS = "Spitelash Scout", deDE = "Späher der Grollflossen", esES = "Explorador Látigo de Ira", esMX = "Explorador Látigo de Ira", frFR = "Eclaireur fouette-bile", ptBR = "Batedor Iralisca", ruRU = "Разведчик из клана Бича Злобы", koKR = "원한의꼬리일족 정찰병", zhTW = "惡鞭斥候"},
+		names = {enUS = "Spitelash Scout", deDE = "Späher der Grollflossen", esES = "Explorador Látigo de Ira", esMX = "Explorador Látigo de Ira", frFR = "Eclaireur fouette-bile", ptBR = "Batedor Iralisca", ruRU = "Разведчик из клана Бича Злобы", koKR = "원한의꼬리일족 정찰병", zhCN = "恶鞭斥候", zhTW = "惡鞭斥候"},
 		zones = {14},
 	},
 	[275663] = {
 		level = "10 - 11",
-		names = {enUS = "Spitelash Attendant", deDE = "Bedienstete der Grollflossen", esES = "Ayudante Látigo de Ira", esMX = "Asistente Látigo de Ira", frFR = "Domestique fouette-bile", ptBR = "Serviçal Iralisca", ruRU = "Прислужник из клана Бича Злобы", koKR = "원한의꼬리일족 수행원", zhTW = "惡鞭侍者"},
+		names = {enUS = "Spitelash Attendant", deDE = "Bedienstete der Grollflossen", esES = "Ayudante Látigo de Ira", esMX = "Asistente Látigo de Ira", frFR = "Domestique fouette-bile", ptBR = "Serviçal Iralisca", ruRU = "Прислужник из клана Бича Злобы", koKR = "원한의꼬리일족 수행원", zhCN = "恶鞭侍从", zhTW = "惡鞭侍者"},
 		zones = {14},
 	},
 	[275703] = {
@@ -19248,7 +23084,7 @@ rm.npcDB = {
 	},
 	[276009] = {
 		level = "8",
-		names = {enUS = "Avala", ruRU = "Лавин", koKR = "아발라", zhTW = "阿瓦拉"},
+		names = {enUS = "Avala", ruRU = "Лавин", koKR = "아발라", zhCN = "阿瓦拉", zhTW = "阿瓦拉"},
 		zones = {1},
 	},
 	[276020] = {
@@ -19275,11 +23111,47 @@ rm.npcDB = {
 		names = {enUS = "The Condemned One", deDE = "Der Verurteilte", esES = "El Condenado", esMX = "El condenado", frFR = "Le condamné", ptBR = "O Condenado", ruRU = "Обреченный", koKR = "규탄받은 자", zhCN = "受谴者", zhTW = "遭譴者"},
 		zones = {85},
 	},
+	[276101] = {
+		classification = "Rare",
+		level = "10",
+		names = {enUS = "Nightscreech", deDE = "Nachtschrei", esES = "Noctigrito", esMX = "Chillanoches", frFR = "Noctecri", ptBR = "Guinchanoite", ruRU = "Ночесвист", koKR = "밤울음", zhCN = "夜啸", zhTW = "夜嘯"},
+		zones = {141},
+	},
+	[276105] = {
+		classification = "Rare",
+		level = "12",
+		names = {enUS = "Stormherald Ukta", deDE = "Botin des Sturms Ukta", esES = "Heraldo de la tormenta Ukta", esMX = "Ukta heraldo de la tormenta", frFR = "Héraut de la tempête Ukta", ptBR = "Arauta da Tormenta Ukta", ruRU = "Штормовестница Укта", koKR = "폭풍전령 욱타", zhCN = "风暴使者乌克塔", zhTW = "風暴信使兀克塔"},
+		zones = {215},
+	},
+	[276111] = {
+		classification = "Rare",
+		level = "10",
+		names = {enUS = "Ghostfang", deDE = "Geistfang", esES = "Colmiespectro", esMX = "Colmillo fantasmal", frFR = "Croc-Fantôme", ptBR = "Presa Fantasma", ruRU = "Призрачный Клык", koKR = "유령송곳니", zhCN = "幽魂之牙", zhTW = "鬼牙"},
+		zones = {1},
+	},
+	[276180] = {
+		classification = "Rare",
+		level = "11",
+		names = {enUS = "Elder Finseer", deDE = "Ältester Finblick", esES = "Anciano Adivinaleta", esMX = "Aletavidente anciano", frFR = "Ancien Aileronaugure", ptBR = "Anciã Aquividente", ruRU = "Старейшина Вещий Плавник", koKR = "장로 핀시어", zhCN = "鲜知长老", zhTW = "鰭知長老"},
+		zones = {12},
+	},
+	[276189] = {
+		classification = "Rare",
+		level = "10",
+		names = {enUS = "Matriarch Bristlefur", deDE = "Borstenpelzmatriarchin", esES = "Matriarca Pelerizo", esMX = "Matriarca pelofirme", frFR = "Matriarche rebrousse-poil", ptBR = "Matriarca Peliçado", ruRU = "Матриарх Щетинная Шкура", koKR = "어미 뾰족털", zhCN = "蓟鬃母熊", zhTW = "鬃毛族母"},
+		zones = {12},
+	},
 	[276198] = {
 		classification = "Rare",
 		level = "9",
 		names = {enUS = "Shal'ma", ruRU = "Шал'ма", koKR = "샬마", zhCN = "沙玛", zhTW = "紹爾瑪"},
 		zones = {14},
+	},
+	[276401] = {
+		classification = "Elite",
+		level = "43",
+		names = {enUS = "Nascent Pylon Protector", deDE = "Entstehender Pylonenbeschützer", esES = "Protector del pilón naciente", frFR = "Protecteur de pylône naissant", ruRU = "Формирующийся защитник столпа", koKR = "갓 탄생한 수정탑 수호자", zhCN = "初生水晶塔保护者"},
+		zones = {16651},
 	},
 	[276415] = {
 		faction = "Horde",
@@ -19294,7 +23166,7 @@ rm.npcDB = {
 		zones = {16593},
 	},
 	[277474] = {
-		names = {enUS = "Blackmaw Devotee"},
+		names = {enUS = "Blackmaw Devotee", deDE = "Verehrer des Schwarzschlunds", frFR = "Fidèle noiregueule", ruRU = "Приверженец из клана Черночревов", koKR = "검은아귀 헌신자"},
 		zones = {16554},
 	},
 	[277730] = {
@@ -19304,7 +23176,53 @@ rm.npcDB = {
 	},
 	[278644] = {
 		classification = "Elite",
-		names = {enUS = "Warbringer Construct"},
+		names = {enUS = "Warbringer Construct", deDE = "Kriegstreiberkonstrukt", esES = "Ensamblaje de Belisario", frFR = "Assemblage porteguerre", ruRU = "Голем вестника войны", koKR = "전쟁인도자 피조물"},
 		zones = {1584},
+	},
+	[279811] = {
+		names = {enUS = "Young Diemetradon", deDE = "Junger Dimetrodon", ruRU = "Молодой деметродон"},
+		zones = {16667},
+	},
+	[280422] = {
+		classification = "Elite",
+		level = "57",
+		names = {enUS = "Blackmaw Champion"},
+		zones = {16},
+	},
+	[280423] = {
+		classification = "Elite",
+		level = "55 - 57",
+		names = {enUS = "Blackmaw Thrall"},
+		zones = {16},
+	},
+	[280424] = {
+		classification = "Elite",
+		level = "55 - 57",
+		names = {enUS = "Blackmaw Headhunter"},
+		zones = {16},
+	},
+	[280425] = {
+		classification = "Elite",
+		level = "55 - 57",
+		names = {enUS = "Blackmaw Berserker"},
+		zones = {16},
+	},
+	[280426] = {
+		classification = "Elite",
+		level = "55 - 57",
+		names = {enUS = "Legashi Slayer"},
+		zones = {16},
+	},
+	[280427] = {
+		classification = "Elite",
+		level = "55",
+		names = {enUS = "Legashi Satyr"},
+		zones = {16},
+	},
+	[280918] = {
+		classification = "Elite",
+		level = "61",
+		names = {enUS = "Forlorn Sentinel"},
+		zones = {616},
 	},
 }
