@@ -128,14 +128,27 @@ local function getSortablePrice(cost)
     return tonumber(cost:match("%d+"))
 end
 
+-- A vendor that takes more than one price, any of which buys the recipe, stores them as a list, e.g. {"8men", "1soa"}.
+-- They're shown separated by "/" and sorted by the first
+local function getFormattedPrice(cost)
+    if type(cost) ~= "table" then
+        return getFormattedCost(cost)
+    end
+    local formattedCosts = {}
+    for _, alternativeCost in ipairs(cost) do
+        table.insert(formattedCosts, strtrim(getFormattedCost(alternativeCost)))
+    end
+    return table.concat(formattedCosts, "  / ")
+end
+
 -- sortValues: Values the sources table is sorted by, for fields whose text can't be compared (see SourcesDisplay)
 local function storeVendorSupply(sourceData, vendorInfo)
     local cost = sourceData["cost"]
     local stock = sourceData["stock"]
     vendorInfo.sortValues = {}
     if cost then
-        vendorInfo.price = getFormattedCost(cost)
-        vendorInfo.sortValues.price = getSortablePrice(cost)
+        vendorInfo.price = getFormattedPrice(cost)
+        vendorInfo.sortValues.price = getSortablePrice(type(cost) == "table" and cost[1] or cost)
     else
         vendorInfo.price = L.unknown
     end

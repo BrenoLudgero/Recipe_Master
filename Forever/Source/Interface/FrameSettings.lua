@@ -393,6 +393,7 @@ F.textures.mainBackground = "Interface/FrameGeneral/UI-Background-Marble"
 F.textures.malleableEssenceOfNature = "Interface/Icons/Ability_Druid_Cyclone"
 F.textures.merchantsFavor = "Interface/Icons/Racial_Dwarf_FindTreasure"
 F.textures.questieButton = "Interface/AddOns/Questie/Icons/questie.png" -- Questie's logo
+F.textures.sealOfArmorcrafting = "Interface/Icons/INV_Scroll_16"
 F.textures.silverCoin = "Interface/MoneyFrame/UI-SilverIcon"
 F.textures.sourcesBackButton = "Interface/Buttons/UI-SpellbookIcon-PrevPage-Up"
 F.textures.sourcesBackButtonHighlight = "Interface/Buttons/UI-Common-MouseHilight"
