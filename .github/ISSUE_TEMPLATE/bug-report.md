@@ -11,7 +11,7 @@ assignees: BrenoLudgero
 A clear and concise description of what the bug is.
 
 **Game version**
-The game version in which the bug occurred (Vanilla or Cataclysm).
+The game version in which the bug occurred (Vanilla, TBC or Forever).
 
 **Game server (Applicable to Vanilla)**
 The server in which the bug occurred (SoD, Anniversary, or Classic Era).
