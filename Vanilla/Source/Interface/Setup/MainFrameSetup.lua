@@ -23,6 +23,7 @@ end
 
 function rm.restoreMainFrameOnClick(restoreButton)
     restoreButton:SetScript("OnClick", function(self)
+        PlaySound(SOUNDKIT.IG_CHARACTER_INFO_TAB)
         rm.setPreference("maximizeMainFrame", true)
         self:Hide()
         rm.mainFrame:Show()

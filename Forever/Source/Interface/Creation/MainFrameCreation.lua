@@ -54,7 +54,6 @@ function rm.createCenteredText(parent)
     return text
 end
 
--- Looks like the profession tabs on ProfessionsFrame's right side, which set its size, tooltip and click sound
 function rm.createRestoreButton()
     local button = CreateFrame("Button", nil, nil, "LargeSideTabButtonTemplate")
     button.tooltipText = "Recipe Master"

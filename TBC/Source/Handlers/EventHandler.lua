@@ -11,12 +11,13 @@ rm.frame:RegisterEvent("CRAFT_SHOW")
 rm.frame:RegisterEvent("CRAFT_CLOSE")
 
 -- Scales the interface elements based on the UI Scale setting + scale preference
+-- The restoreButton ignores the scale preference to match the profession window it's attached to
 -- This fires when the setting is updated and after every login / reload
 function rm.handleScaleChange(event)
     if event == "UI_SCALE_CHANGED" then
         local interfaceScale = UIParent:GetEffectiveScale() + rm.getPreference("interfaceScale")
         rm.mainFrame:SetScale(interfaceScale)
-        rm.restoreButton:SetScale(interfaceScale)
+        rm.restoreButton:SetScale(UIParent:GetEffectiveScale())
     end
 end
 

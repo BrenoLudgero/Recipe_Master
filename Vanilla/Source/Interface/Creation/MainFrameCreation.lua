@@ -129,8 +129,13 @@ function rm.createRestoreButton()
     button:SetSize(F.sizes.restoreButton, F.sizes.restoreButton)
     rm.showTooltipTextOnMouseover(button, "Recipe Master", "ANCHOR_RIGHT")
     rm.restoreMainFrameOnClick(button)
+    button.tab = button:CreateTexture(nil, "BACKGROUND")
+    button.tab:SetTexture(F.textures.restoreButtonTab)
+    button.tab:SetSize(F.sizes.restoreButtonTab, F.sizes.restoreButtonTab)
+    button.tab:SetPoint("TOPLEFT", F.offsets.restoreButtonTabX, F.offsets.restoreButtonTabY)
     button.texture = button:CreateTexture()
     button.texture:SetTexture(rm.getPreference("restoreButtonIconTexture"))
     button.texture:SetAllPoints(button)
+    button:SetHighlightTexture(F.textures.restoreButtonHighlight, "ADD")
     return button
 end

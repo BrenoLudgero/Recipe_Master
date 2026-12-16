@@ -55,51 +55,43 @@ end
 local function getDefaultFramesOffsets()
     local mainFrameTopOffsets = {-2, -4}
     local mainFrameBottomOffsets = {0, -6}
-    local restoreButtonOffsets = {-2, -4}
+    local restoreButtonOffsets = {7, 53}
     if isAlaTradeSkillEnabled() then
         mainFrameBottomOffsets = {0, -9}
         if alaTradeSkillSV.set.blz_style then -- "Blizzard style" option is enabled
             mainFrameTopOffsets = {7, -2}
-            restoreButtonOffsets = {9, -2}
+            restoreButtonOffsets = {14, 53}
         else
             mainFrameTopOffsets = {12, 4}
-            restoreButtonOffsets = {14, 4}
+            restoreButtonOffsets = {13, 53}
         end
     elseif isCloudyTradeSkillEnabled() then
         mainFrameTopOffsets = {30, -4}
-        restoreButtonOffsets = {8, -2}
+        restoreButtonOffsets = {7, 2} -- Below CloudyTradeSkill's own side tabs
     end
     return mainFrameTopOffsets, mainFrameBottomOffsets, restoreButtonOffsets
-end
-
-local function setDefaultFramesRestoreButtonAnchor(closeButton, exitButton, restoreButtonOffsets)
-    if isCloudyTradeSkillEnabled() then
-        rm.restoreButton:SetPoint("BOTTOMLEFT", exitButton, "BOTTOMRIGHT", unpack(restoreButtonOffsets))
-    else
-        rm.restoreButton:SetPoint("TOPLEFT", closeButton, "TOPRIGHT", unpack(restoreButtonOffsets))
-    end
 end
 
 local function setFramePointsRelativeToParent(professionFrame)
     rm.mainFrame:ClearAllPoints()
     rm.restoreButton:ClearAllPoints()
     if professionFrame == DragonflightUIProfessionFrame then
-        rm.restoreButton:SetPoint("TOPLEFT", professionFrame, "TOPRIGHT", 2, -1)
+        rm.restoreButton:SetPoint("TOPLEFT", professionFrame, "TOPRIGHT", 3, -12)
         rm.mainFrame:SetPoint("TOPLEFT", professionFrame, "TOPRIGHT", 2, -1)
         rm.mainFrame:SetPoint("BOTTOM", professionFrame)
     elseif professionFrame == SkilletFrame then
-        rm.restoreButton:SetPoint("TOPLEFT", professionFrame, "TOPRIGHT", 0, -1)
+        rm.restoreButton:SetPoint("TOPLEFT", professionFrame, "TOPRIGHT", 3, -12)
         rm.mainFrame:SetPoint("TOPLEFT", professionFrame, "TOPRIGHT", 0, -1)
         rm.mainFrame:SetPoint("BOTTOM", professionFrame)
     elseif professionFrame == TradeSkillFrame or professionFrame == CraftFrame then
         local closeButton = (professionFrame == TradeSkillFrame) and TradeSkillFrameCloseButton or CraftFrameCloseButton
         local exitButton = (professionFrame == TradeSkillFrame) and TradeSkillCancelButton or CraftCancelButton
         local mainFrameTopOffsets, mainFrameBottomOffsets, restoreButtonOffsets = getDefaultFramesOffsets()
-        setDefaultFramesRestoreButtonAnchor(closeButton, exitButton, restoreButtonOffsets)
+        rm.restoreButton:SetPoint("BOTTOMLEFT", exitButton, "BOTTOMRIGHT", unpack(restoreButtonOffsets))
         rm.mainFrame:SetPoint("TOPLEFT", closeButton, "TOPRIGHT", unpack(mainFrameTopOffsets))
         rm.mainFrame:SetPoint("BOTTOMLEFT", exitButton, "BOTTOMRIGHT", unpack(mainFrameBottomOffsets))
     else
-        rm.restoreButton:SetPoint("TOPLEFT", professionFrame, "TOPRIGHT", 2, -1)
+        rm.restoreButton:SetPoint("TOPLEFT", professionFrame, "TOPRIGHT", 3, -12)
         rm.mainFrame:SetPoint("TOPLEFT", professionFrame, "TOPRIGHT", 2, -1)
         rm.mainFrame:SetPoint("BOTTOM", professionFrame, 0, -1)
     end

@@ -49,6 +49,8 @@ F.offsets.headerCloseButtonY = 5
 F.offsets.headerLeftEdgeX = -1
 F.offsets.headerRightEndX = -1
 F.offsets.headerTextY = -5
+F.offsets.restoreButtonTabX = -3 -- Positions the tab's art around the icon
+F.offsets.restoreButtonTabY = 11
 
 ------------------------- Bottom tabs -------------------------
 F.offsets.bottomTabTextX = 2
@@ -166,7 +168,8 @@ end
 F.sizes.borderShadowWidth = 5 -- Outer columns of the border's left side
 F.sizes.dividerHeight = 45
 F.sizes.mainBackgroundTile = 300
-F.sizes.restoreButton = 30 -- Width and height
+F.sizes.restoreButton = 32 -- Width and height
+F.sizes.restoreButtonTab = 64 -- Width and height
 
 ------------------------- Bottom tabs -------------------------
 F.sizes.bottomTabWidth = 90
@@ -393,6 +396,8 @@ F.textures.headerLeft = "Interface/ClassTrainerFrame/UI-ClassTrainer-TopLeft" --
 F.textures.headerRight = "Interface/ClassTrainerFrame/UI-ClassTrainer-TopRight"
 F.textures.mainBackground = "Interface/FrameGeneral/UI-Background-Marble"
 F.textures.questieButton = "Interface/AddOns/Questie/Icons/questie.png" -- Questie's logo
+F.textures.restoreButtonHighlight = "Interface/Buttons/ButtonHilight-Square"
+F.textures.restoreButtonTab = "Interface/SPELLBOOK/SpellBook-SkillLineTab"
 F.textures.silverCoin = "Interface/MoneyFrame/UI-SilverIcon"
 F.textures.sourcesBackButton = "Interface/Buttons/UI-SpellbookIcon-PrevPage-Up"
 F.textures.sourcesBackButtonHighlight = "Interface/Buttons/UI-Common-MouseHilight"
