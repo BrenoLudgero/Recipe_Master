@@ -10,6 +10,9 @@ rm.frame:RegisterEvent("TRADE_SKILL_SHOW")
 rm.frame:RegisterEvent("TRADE_SKILL_LIST_UPDATE")
 rm.frame:RegisterEvent("TRADE_SKILL_CLOSE")
 
+rm.cacherFrame:RegisterEvent("SPELL_DATA_LOAD_RESULT")
+rm.cacherFrame:RegisterEvent("ITEM_DATA_LOAD_RESULT")
+
 -- Scales the interface elements based on the UI Scale setting + scale preference
 -- The restoreButton ignores the scale preference to match the profession tabs
 -- This fires when the setting is updated and after every login / reload
@@ -92,26 +95,33 @@ local function handleProfessionFrameClosed(getDisplayedProfessionFunction)
     handleProfessionFrameOpened(getDisplayedProfessionFunction)
 end
 
--- The default profession frame's first tab is the professions book, which hides the profession without closing it
-local isProfessionsBookHooked = false
-local function hookProfessionsBook()
-    if isProfessionsBookHooked or not (ProfessionsFrame and ProfessionsFrame.BookPage) then
+-- The default profession frame's first tab is the professions book, which hides the profession without closing it.
+-- Its show/hide are followed through EventRegistry rather than HookScript on ProfessionsFrame.BookPage:
+-- hooking that frame taints its own updates, which are then blocked in combat (spell buttons' SetShown / cooldowns)
+local wasProfessionsBookPageVisible = false
+
+local function isProfessionsBookPageVisible()
+    return ProfessionsFrame and ProfessionsFrame.BookPage and ProfessionsFrame.BookPage:IsVisible() or false
+end
+
+-- The standalone professions book (ProfessionsBookFrame) fires the same events, so only changes of the page count
+local function handleProfessionsBookToggled()
+    local isVisible = isProfessionsBookPageVisible()
+    if isVisible == wasProfessionsBookPageVisible then
         return
     end
-    ProfessionsFrame.BookPage:HookScript("OnShow", function()
-        RunNextFrame(function()
+    wasProfessionsBookPageVisible = isVisible
+    RunNextFrame(function()
+        if isVisible then
             handleProfessionFrameClosed(getDisplayedProfession)
-        end)
+        elseif rm.getProfessionFrame() then
+            handleProfessionFrameOpened(getDisplayedProfession)
+        end
     end)
-    ProfessionsFrame.BookPage:HookScript("OnHide", function()
-        RunNextFrame(function()
-            if rm.getProfessionFrame() then
-                handleProfessionFrameOpened(getDisplayedProfession)
-            end
-        end)
-    end)
-    isProfessionsBookHooked = true
 end
+
+EventRegistry:RegisterCallback("ProfessionsBookFrame.Show", handleProfessionsBookToggled, rm)
+EventRegistry:RegisterCallback("ProfessionsBookFrame.Hide", handleProfessionsBookToggled, rm)
 
 -- The profession's recipes can finish loading after it's shown
 -- The list is only refreshed when new recipes are found, as it's also updated after every craft
@@ -125,8 +135,7 @@ function rm.handleProfessionFrame(event)
     local delayInSeconds = 0.05
     -- Delayed for a bit to ensure that RM will be displayed / closed reliably and ASAP
     if event == "TRADE_SKILL_SHOW" then
-        C_Timer.After(delayInSeconds, function() 
-            hookProfessionsBook()
+        C_Timer.After(delayInSeconds, function()
             handleProfessionFrameOpened(getDisplayedProfession)
         end)
     elseif event == "TRADE_SKILL_LIST_UPDATE" then
@@ -135,5 +144,21 @@ function rm.handleProfessionFrame(event)
         RunNextFrame(function() 
             handleProfessionFrameClosed(getDisplayedProfession)
         end)
+    end
+end
+
+-- Runs the callbacks waiting for the spell / item that finished loading (Cacher.lua)
+function rm.handleDataLoadResult(event, id, success)
+    local pending = rm.pendingLoads[event]
+    local callbacks = pending and pending[id]
+    if not callbacks then
+        return
+    end
+    pending[id] = nil
+    -- Same as Blizzard's listeners: item callbacks run even on failure, spell callbacks only on success
+    if success or event == "ITEM_DATA_LOAD_RESULT" then
+        for _, callback in ipairs(callbacks) do
+            xpcall(callback, geterrorhandler())
+        end
     end
 end
