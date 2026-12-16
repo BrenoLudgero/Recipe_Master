@@ -18,6 +18,7 @@ function rm.handleScaleChange(event)
         local interfaceScale = UIParent:GetEffectiveScale() + rm.getPreference("interfaceScale")
         rm.mainFrame:SetScale(interfaceScale)
         rm.restoreButton:SetScale(UIParent:GetEffectiveScale())
+        rm.setParentDependentFramesPosition()
     end
 end
 

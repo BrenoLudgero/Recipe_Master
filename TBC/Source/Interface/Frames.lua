@@ -13,6 +13,7 @@ function rm.createAllFrameElements()
     rm.header = rm.createMainHeader(rm.mainFrameBorder)
     rm.createMainHeaderText(rm.header)
     rm.createInnerBorder(rm.mainFrame)
+    rm.resizeHandle = rm.createResizeHandle(rm.mainFrame)
     rm.restoreButton = rm.createRestoreButton() -- Displayed after clicking the "X" button to restore the mainFrame
     rm.centeredText = rm.createCenteredText(rm.mainFrame)
 
@@ -66,6 +67,7 @@ function rm.createAllFrameElements()
         progressColor = rm.createProgressColorDropdown(),
         restoreButton = rm.createRestoreIconDropdown(),
         ---------- Checkboxes ----------
+        anchorMainFrame = rm.createAnchorMainFrameCheckButton(),
         showDifficultyTooltipInfo = rm.createDifficultyTooltipInfoCheckButton(),
         showSourcesTooltipInfo = rm.createSourcesTooltipInfoCheckButton(),
         showAltsTooltipInfo = rm.createAltsTooltipInfoCheckButton(),

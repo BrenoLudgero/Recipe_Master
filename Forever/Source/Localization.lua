@@ -269,6 +269,7 @@ L.uniqueSourceInstructions = {
 }
 
 if rm.locale == "enUS" then
+    L.anchorMainFrame = "Anchor to Profession Window"
     L.backgroundOpacity = "Background Opacity"
     L.blue = "Blue"
     L.bright = "Bright"
@@ -307,6 +308,7 @@ if rm.locale == "enUS" then
     L.clickToDismiss = "Click to dismiss"
 
 elseif rm.locale == "esMX" or rm.locale == "esES" then
+    L.anchorMainFrame = "Anclar a la Ventana de Profesión"
     L.backgroundOpacity = "Opacidad del Fondo"
     L.blue = "Azul"
     L.bright = "Brillante"
@@ -347,6 +349,7 @@ elseif rm.locale == "esMX" or rm.locale == "esES" then
     L.clickToDismiss = "Haz clic para descartar"
 
 elseif rm.locale == "ptBR" then
+    L.anchorMainFrame = "Ancorar à Janela de Profissão"
     L.backgroundOpacity = "Opacidade do Fundo"
     L.blue = "Azul"
     L.bright = "Clara"
@@ -385,6 +388,7 @@ elseif rm.locale == "ptBR" then
     L.clickToDismiss = "Clique para descartar"
 
 elseif rm.locale == "deDE" then
+    L.anchorMainFrame = "Am Berufsfenster Verankern"
     L.backgroundOpacity = "Hintergrundopazität"
     L.blue = "Blau"
     L.bright = "Hell"
@@ -424,6 +428,7 @@ elseif rm.locale == "deDE" then
     L.clickToDismiss = "Klicken zum Entfernen"
 
 elseif rm.locale == "frFR" then
+    L.anchorMainFrame = "Ancrer à la Fenêtre de Métier"
     L.backgroundOpacity = "Opacité de l'Arrière-plan"
     L.blue = "Bleu"
     L.bright = "Clair"
@@ -464,6 +469,7 @@ elseif rm.locale == "frFR" then
     L.clickToDismiss = "Cliquez pour retirer"
 
 elseif rm.locale == "ruRU" then
+    L.anchorMainFrame = "Закрепить у Окна Профессии"
     L.backgroundOpacity = "Прозрачность фона"
     L.blue = "Синий"
     L.bright = "Яркий"
@@ -504,6 +510,7 @@ elseif rm.locale == "ruRU" then
     L.clickToDismiss = "Щелкните, чтобы убрать"
 
 elseif rm.locale == "koKR" then
+    L.anchorMainFrame = "전문 기술 창에 고정"
     L.backgroundOpacity = "배경 불투명도"
     L.blue = "파랑"
     L.bright = "밝은"
@@ -542,6 +549,7 @@ elseif rm.locale == "koKR" then
     L.clickToDismiss = "클릭하여 제거"
 
 elseif rm.locale == "zhTW" then
+    L.anchorMainFrame = "固定於專業視窗"
     L.backgroundOpacity = "背景不透明度"
     L.blue = "藍色"
     L.bright = "明亮"
@@ -580,6 +588,7 @@ elseif rm.locale == "zhTW" then
     L.clickToDismiss = "點擊以移除"
 
 elseif rm.locale == "zhCN" then
+    L.anchorMainFrame = "固定于专业窗口"
     L.backgroundOpacity = "背景不透明度"
     L.blue = "蓝色"
     L.bright = "明亮"

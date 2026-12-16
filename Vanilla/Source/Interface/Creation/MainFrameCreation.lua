@@ -13,6 +13,7 @@ function rm.createMainFrame()
     mainFrame:EnableMouse(true)
     mainFrame:SetWidth(F.sizes.recipesFrameWidth)
     mainFrame:Hide()
+    rm.moveOrResizeMainFrameOnDrag(mainFrame)
     return mainFrame
 end
 
@@ -122,6 +123,18 @@ function rm.createCenteredText(parent)
     text:SetPoint("CENTER")
     text:Hide()
     return text
+end
+
+-- Covers the bottom edge of the main frame, below the progress bar
+function rm.createResizeHandle(parent)
+    local handle = CreateFrame("Frame", nil, parent)
+    handle:SetPoint("BOTTOMLEFT", 0, F.offsets.resizeHandleY)
+    handle:SetPoint("BOTTOMRIGHT", 0, F.offsets.resizeHandleY)
+    handle:SetHeight(F.sizes.resizeHandleHeight)
+    handle:SetFrameLevel(rm.mainFrameBorder:GetFrameLevel() + 1)
+    handle:EnableMouse(true)
+    rm.resizeMainFrameOnMouseDown(handle)
+    return handle
 end
 
 function rm.createRestoreButton()

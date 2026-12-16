@@ -274,6 +274,7 @@ if rm.locale == "enUS" then
         [2842] = L.poisons
     }
     L.recipePrefixes = {"Recipe: ", "Plans: ", "Formula: ", "Schematic: ", "Pattern: ", "Manual: "}
+    L.anchorMainFrame = "Anchor to Profession Window"
     L.backgroundOpacity = "Background Opacity"
     L.blue = "Blue"
     L.bright = "Bright"
@@ -330,6 +331,7 @@ elseif rm.locale == "esMX" or rm.locale == "esES" then
         L.professions[165] = "Marroquinería"
     end
     L.recipePrefixes = {"Receta: ", "Diseño: ", "Fórmula: ", "Esquema: ", "Patrón: ", "Manual: "}
+    L.anchorMainFrame = "Anclar a la Ventana de Profesión"
     L.backgroundOpacity = "Opacidad del Fondo"
     L.blue = "Azul"
     L.bright = "Brillante"
@@ -384,6 +386,7 @@ elseif rm.locale == "ptBR" then
         [2842] = L.poisons
     }
     L.recipePrefixes = {"Receita: ", "Instruções: ", "Fórmula: ", "Diagrama: ", "Molde: ", "Manual: "}
+    L.anchorMainFrame = "Ancorar à Janela de Profissão"
     L.backgroundOpacity = "Opacidade do Fundo"
     L.blue = "Azul"
     L.bright = "Clara"
@@ -436,6 +439,7 @@ elseif rm.locale == "deDE" then
         [2842] = L.poisons
     }
     L.recipePrefixes = {"Rezept: ", "Pläne: ", "Formel: ", "Bauplan: ", "Muster: ", "Handbuch: "}
+    L.anchorMainFrame = "Am Berufsfenster Verankern"
     L.backgroundOpacity = "Hintergrundopazität"
     L.blue = "Blau"
     L.bright = "Hell"
@@ -489,6 +493,7 @@ elseif rm.locale == "frFR" then
         [2842] = L.poisons
     }
     L.recipePrefixes = {"Recette : ", "Plan : ", "Plans : ", "Formule : ", "Schéma : ", "Patron : ", "Manuel : "}
+    L.anchorMainFrame = "Ancrer à la Fenêtre de Métier"
     L.backgroundOpacity = "Opacité de l'Arrière-plan"
     L.blue = "Bleu"
     L.bright = "Clair"
@@ -543,6 +548,7 @@ elseif rm.locale == "ruRU" then
         [2842] = L.poisons
     }
     L.recipePrefixes = {"Рецепт: ", "Чертеж: ", "Формула ", "Формула: ", "Схема: ", "Выкройка: ", "Учебник: "}
+    L.anchorMainFrame = "Закрепить у Окна Профессии"
     L.backgroundOpacity = "Прозрачность фона"
     L.blue = "Синий"
     L.bright = "Яркий"
@@ -597,6 +603,7 @@ elseif rm.locale == "koKR" then
         [2842] = L.poisons
     }
     L.recipePrefixes = {"조리법: ", "도면: ", "주문식: ", "설계도: ", "도안: ", "처방전: "}
+    L.anchorMainFrame = "전문 기술 창에 고정"
     L.backgroundOpacity = "배경 불투명도"
     L.blue = "파랑"
     L.bright = "밝은"
@@ -649,6 +656,7 @@ elseif rm.locale == "zhTW" then
         [2842] = L.poisons
     }
     L.recipePrefixes = {"食譜：", "設計圖：", "公式：", "結構圖：", "結構圖 : ", "圖樣：", "圖樣 : ", "說明書：", "手冊：", "配方："}
+    L.anchorMainFrame = "固定於專業視窗"
     L.backgroundOpacity = "背景不透明度"
     L.blue = "藍色"
     L.bright = "明亮"
@@ -701,6 +709,7 @@ elseif rm.locale == "zhCN" then
         [2842] = L.poisons
     }
     L.recipePrefixes = {"食谱：", "配方：", "设计图：", "公式：", "结构图：", "图样：", "手册："}
+    L.anchorMainFrame = "固定于专业窗口"
     L.backgroundOpacity = "背景不透明度"
     L.blue = "蓝色"
     L.bright = "明亮"

@@ -28,6 +28,8 @@
 * Left-Click a source's map button to mark its location on the world map and minimap
 * Click a marker on the map to dismiss it
 * Type /RM to quickly open the add-on's options interface
+* Disable "Anchor to Profession Window" in the options to move the main window with Left-Click
+* Resize an unanchored window vertically by dragging its bottom edge, or anywhere in it with Right-Click
 * (TomTom only) Right-Click a source's map button to set a waypoint to it
 * (Questie only) Click a quest's Questie button to show its details
 

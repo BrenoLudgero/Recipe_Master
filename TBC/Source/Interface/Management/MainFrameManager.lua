@@ -97,10 +97,58 @@ local function setFramePointsRelativeToParent(professionFrame)
     end
 end
 
+function rm.isMainFrameFloating()
+    return not rm.getPreference("anchorMainFrame")
+end
+
+local function getMainFrameScaleRelativeToScreen()
+    return rm.mainFrame:GetEffectiveScale() / UIParent:GetEffectiveScale()
+end
+
+-- Distance from the top left corner of the screen, in its scale so that changing the main frame's scale doesn't move it
+local function getMainFrameOffsets()
+    local scale = getMainFrameScaleRelativeToScreen()
+    return {rm.mainFrame:GetLeft() * scale - UIParent:GetLeft(), rm.mainFrame:GetTop() * scale - UIParent:GetTop()}
+end
+
+function rm.saveMainFramePlacement()
+    rm.setPreference("mainFrameOffsets", getMainFrameOffsets())
+    rm.setPreference("mainFrameHeight", rm.mainFrame:GetHeight())
+end
+
+function rm.resetMainFramePlacement()
+    rm.setPreference("mainFrameOffsets", {})
+end
+
+-- Called with the main frame already anchored, which is where it stays until it's first moved
+local function setFloatingMainFramePoint()
+    local offsets = rm.getPreference("mainFrameOffsets")
+    local height = rm.getPreference("mainFrameHeight")
+    if #offsets == 0 then
+        offsets = getMainFrameOffsets()
+        height = rm.mainFrame:GetHeight()
+    end
+    local scale = getMainFrameScaleRelativeToScreen()
+    local xOffset, yOffset = unpack(offsets)
+    rm.mainFrame:ClearAllPoints()
+    rm.mainFrame:SetPoint("TOPLEFT", UIParent, "TOPLEFT", xOffset / scale, yOffset / scale)
+    rm.mainFrame:SetHeight(height)
+end
+
+local function updateFloatingMainFrame()
+    local isFloating = rm.isMainFrameFloating()
+    if isFloating then
+        setFloatingMainFramePoint()
+    end
+    rm.resizeHandle:SetShown(isFloating)
+    rm.mainFrame:SetClampRectInsets(0, 0, 0, isFloating and -F.sizes.bottomTabHeight or 0) -- Keeps the bottom tabs on the screen
+end
+
 function rm.setParentDependentFramesPosition()
     local professionFrame = rm.getProfessionFrame()
     if professionFrame then
         setFramePointsRelativeToParent(professionFrame)
+        updateFloatingMainFrame()
         rm.mainFrame:SetFrameStrata(professionFrame:GetFrameStrata())
         rm.restoreButton:SetFrameStrata(professionFrame:GetFrameStrata())
     end

@@ -46,6 +46,7 @@ end
 ------------------------- Main frame -------------------------
 F.offsets.headerTextX = -15 -- Equivalent to the minimize button's width ("X")
 F.offsets.headerTextY = -4
+F.offsets.resizeHandleY = -3
 
 ------------------------- Bottom tabs -------------------------
 F.offsets.bottomTabTextX = 2
@@ -103,7 +104,7 @@ F.offsets.sourcesListTabTextX = 1
 F.offsets.firstColumnX = 28
 F.offsets.secondColumnX = F.offsets.firstColumnX + 210
 F.offsets.thirdColumnX = F.offsets.secondColumnX + 205
-F.offsets.firstRowY = -128
+F.offsets.firstRowY = -170
 F.offsets.secondRowY = F.offsets.firstRowY - 105
 F.offsets.thirdRowY = F.offsets.firstRowY - 217
 F.offsets.fourthRowY = F.offsets.firstRowY - 317
@@ -114,9 +115,9 @@ F.offsets.resetDefaultsY = -25
 F.offsets.checkButtonTextX = 5
 F.offsets.generalTextY = -85
 F.offsets.dropdownLabelY = 12
-F.offsets.progressBarTextY = -300
-F.offsets.recipeTooltipTextY = -410
-F.offsets.recipesWindowTextY = -190
+F.offsets.progressBarTextY = -342
+F.offsets.recipeTooltipTextY = -452
+F.offsets.recipesWindowTextY = -232
 F.offsets.sliderDescriptionY = 12
 F.offsets.sliderMinMaxTextX = 18
 F.offsets.sliderValueY = -2
@@ -135,6 +136,8 @@ F.offsets.iconDropdownX = F.offsets.thirdColumnX
 F.offsets.iconDropdownY = F.offsets.firstRowY
 F.offsets.progressColorDropdownX = F.offsets.secondColumnX
 --------------- Checkboxes ---------------
+F.offsets.anchorMainFrameCheckX = F.offsets.firstColumnX - 4
+F.offsets.anchorMainFrameCheckY = -113
 F.offsets.showDifficultyTooltipCheckX = F.offsets.firstColumnX - 4
 F.offsets.showDifficultyTooltipCheckY = F.offsets.fourthRowY
 F.offsets.showSourceTooltipCheckX = F.offsets.secondColumnX - 4
@@ -162,6 +165,8 @@ end
 F.sizes.dividerHeight = 45
 F.sizes.headerHeight = 21 -- The title bar in the border's top side
 F.sizes.mainBackgroundTile = 300
+F.sizes.mainFrameMinHeight = 296
+F.sizes.resizeHandleHeight = 8
 
 ------------------------- Bottom tabs -------------------------
 F.sizes.bottomTabWidth = 120

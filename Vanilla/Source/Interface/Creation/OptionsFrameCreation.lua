@@ -115,6 +115,17 @@ local function createCheckButton(xOffset, yOffset, savedVariable, labelText)
     return button
 end
 
+function rm.createAnchorMainFrameCheckButton()
+    local button = createCheckButton(
+        F.offsets.anchorMainFrameCheckX,
+        F.offsets.anchorMainFrameCheckY,
+        "anchorMainFrame",
+        L.anchorMainFrame
+    )
+    rm.updateMainFrameAnchorOnClick(button)
+    return button
+end
+
 function rm.createDifficultyTooltipInfoCheckButton()
     return createCheckButton(
         F.offsets.showDifficultyTooltipCheckX,

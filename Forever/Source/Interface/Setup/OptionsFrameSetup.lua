@@ -19,6 +19,7 @@ function rm.updateInterfaceScale(scaleSlider)
         local valueToHundreds = (valueToTwoDecimals + 1) * 100
         self.valueDisplay:SetText(valueToHundreds.."%")
         rm.mainFrame:SetScale(UIParent:GetEffectiveScale() + rm.getPreference("interfaceScale"))
+        rm.setParentDependentFramesPosition()
     end)
 end
 
@@ -65,6 +66,11 @@ function rm.toggleCheckButtonPreferenceOnClick(button, preference)
     end)
 end
 
+-- Hooked to run after the preference is toggled
+function rm.updateMainFrameAnchorOnClick(button)
+    button:HookScript("OnClick", rm.setParentDependentFramesPosition)
+end
+
 local function updateSlider(slider, value, displayValue)
     slider:SetValue(value)
     slider.valueDisplay:SetText(displayValue)
@@ -81,12 +87,14 @@ end
 function rm.resetSavedOptionsOnClick(resetDefaultsButton)
     resetDefaultsButton:SetScript("OnClick", function(self)
         rm.resetOptionsFramePreferences()
+        rm.resetMainFramePlacement()
         local options = rm.optionsFrameElements
         local opacity = rm.getPreference("backgroundOpacity")
         local scale = rm.getPreference("interfaceScale")
         local spacing = rm.getPreference("iconSpacing")
         local progressColorPref = rm.getPreference("progressColor")
         local restoreButtonIconTexture = rm.getPreference("restoreButtonIconTexture")
+        local anchorMainFrame = rm.getPreference("anchorMainFrame")
         local showDifficultyTooltipInfo = rm.getPreference("showDifficultyTooltipInfo")
         local showSourcesTooltipInfo = rm.getPreference("showSourcesTooltipInfo")
         local showAltsTooltipInfo = rm.getPreference("showAltsTooltipInfo")
@@ -104,6 +112,7 @@ function rm.resetSavedOptionsOnClick(resetDefaultsButton)
         rm.progressBar:SetStatusBarColor(unpack(progressColorPref))
         rm.restoreButton.texture:SetTexture(restoreButtonIconTexture)
         -- Checkboxes --
+        updateCheckbox(options.anchorMainFrame, anchorMainFrame)
         updateCheckbox(options.showDifficultyTooltipInfo, showDifficultyTooltipInfo)
         updateCheckbox(options.showSourcesTooltipInfo, showSourcesTooltipInfo)
         updateCheckbox(options.showAltsTooltipInfo, showAltsTooltipInfo)
@@ -111,5 +120,6 @@ function rm.resetSavedOptionsOnClick(resetDefaultsButton)
         -- Frame scaling --
         local effectiveScale = UIParent:GetEffectiveScale()
         rm.mainFrame:SetScale(effectiveScale + scale)
+        rm.setParentDependentFramesPosition()
     end)
 end

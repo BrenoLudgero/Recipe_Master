@@ -42,9 +42,13 @@ local defaultMainFramePreferences = {
     showLearnedRecipes = false,
     showRecipesInfo = true,
     maximizeMainFrame = true,
+    -- ▼ Used when the main frame isn't anchored to the profession window
+    mainFrameHeight = 413,
+    mainFrameOffsets = {}, -- Empty until the frame is moved
 }
 
 local defaultOptionsFramePreferences = {
+    anchorMainFrame = true,
     backgroundOpacity = 1,
     iconSpacing = 5,
     interfaceScale = 0.1,
