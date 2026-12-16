@@ -10,6 +10,9 @@ rm.frame:RegisterEvent("TRADE_SKILL_SHOW")
 rm.frame:RegisterEvent("TRADE_SKILL_LIST_UPDATE")
 rm.frame:RegisterEvent("TRADE_SKILL_CLOSE")
 
+rm.cacherFrame:RegisterEvent("SPELL_DATA_LOAD_RESULT")
+rm.cacherFrame:RegisterEvent("ITEM_DATA_LOAD_RESULT")
+
 -- Scales the interface elements based on the UI Scale setting + scale preference
 -- The restoreButton ignores the scale preference to match the profession tabs
 -- This fires when the setting is updated and after every login / reload
@@ -141,5 +144,21 @@ function rm.handleProfessionFrame(event)
         RunNextFrame(function() 
             handleProfessionFrameClosed(getDisplayedProfession)
         end)
+    end
+end
+
+-- Runs the callbacks waiting for the spell / item that finished loading (Cacher.lua)
+function rm.handleDataLoadResult(event, id, success)
+    local pending = rm.pendingLoads[event]
+    local callbacks = pending and pending[id]
+    if not callbacks then
+        return
+    end
+    pending[id] = nil
+    -- Same as Blizzard's listeners: item callbacks run even on failure, spell callbacks only on success
+    if success or event == "ITEM_DATA_LOAD_RESULT" then
+        for _, callback in ipairs(callbacks) do
+            xpcall(callback, geterrorhandler())
+        end
     end
 end

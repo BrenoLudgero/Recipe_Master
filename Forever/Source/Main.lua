@@ -10,3 +10,7 @@ rm.frame:SetScript("OnEvent", function(_, event, ...)
     rm.handleProfessionFrame(event)
     rm.handleMouseDown(event)
 end)
+
+rm.cacherFrame:SetScript("OnEvent", function(_, event, ...)
+    rm.handleDataLoadResult(event, ...)
+end)

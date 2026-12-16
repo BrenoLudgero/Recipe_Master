@@ -5,6 +5,7 @@ rm.L = {} -- Localized text
 rm.L.title = C_AddOns.GetAddOnMetadata(addonName, "Title")
 rm.frame = CreateFrame("Frame")
 rm.frame.name = rm.L.title
+rm.cacherFrame = CreateFrame("Frame")
 rm.version = C_AddOns.GetAddOnMetadata(addonName, "Version")
 rm.author = C_AddOns.GetAddOnMetadata(addonName, "Author")
 rm.currentCharacter = UnitName("player")

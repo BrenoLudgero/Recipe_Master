@@ -6,6 +6,37 @@ rm.cachedItemNames = {}
 rm.craftedItems = {} -- [itemID] = {recipe, professionID}
 rm.recipesBySource = {} -- [professionID] = {[sourceType] = {[recipeID] = true}}
 
+-- Private replacement for Spell:ContinueOnSpellLoad / Item:ContinueOnItemLoad.
+-- Those write into Blizzard's shared SpellEventListener / ItemEventListener tables, which taints them.
+-- Blizzard UI that later loads the same IDs (e.g. the professions book loading its spell buttons)
+-- then runs tainted: its protected SetShown calls get blocked and CooldownFrame_Set errors on secret values.
+rm.pendingLoads = {
+    SPELL_DATA_LOAD_RESULT = {},
+    ITEM_DATA_LOAD_RESULT = {},
+}
+
+local function continueOnLoad(event, id, isCached, requestLoad, callback)
+    if isCached(id) then
+        callback()
+        return
+    end
+    local pending = rm.pendingLoads[event]
+    if pending[id] then
+        table.insert(pending[id], callback)
+        return
+    end
+    pending[id] = {callback} -- Set before requesting, as the result may fire synchronously
+    requestLoad(id)
+end
+
+local function continueOnSpellLoad(spellID, callback)
+    continueOnLoad("SPELL_DATA_LOAD_RESULT", spellID, C_Spell.IsSpellDataCached, C_Spell.RequestLoadSpellData, callback)
+end
+
+local function continueOnItemLoad(itemID, callback)
+    continueOnLoad("ITEM_DATA_LOAD_RESULT", itemID, C_Item.IsItemDataCachedByID, C_Item.RequestLoadItemDataByID, callback)
+end
+
 -- Stores the recipe under what it crafts, preferring the recipe of the current faction
 local function storeCraftedItem(craftedItems, key, recipe, professionID)
     local storedItem = craftedItems[key]
@@ -21,55 +52,6 @@ local function storeCachedCraftedItem(recipeID, professionID)
         return
     end
     storeCraftedItem(rm.craftedItems, recipe.craftedItem, recipe, professionID)
-end
-
--- Private replacement for Spell:ContinueOnSpellLoad / Item:ContinueOnItemLoad.
--- Those write into Blizzard's shared SpellEventListener / ItemEventListener tables, which taints them.
--- Blizzard UI that later loads the same IDs (e.g. the professions book loading its spell buttons)
--- then runs tainted: its protected SetShown calls get blocked and CooldownFrame_Set errors on secret values.
-local pendingLoads = {
-    SPELL_DATA_LOAD_RESULT = {},
-    ITEM_DATA_LOAD_RESULT = {},
-}
-
-local loaderFrame = CreateFrame("Frame")
-loaderFrame:RegisterEvent("SPELL_DATA_LOAD_RESULT")
-loaderFrame:RegisterEvent("ITEM_DATA_LOAD_RESULT")
-loaderFrame:SetScript("OnEvent", function(_, event, id, success)
-    local pending = pendingLoads[event]
-    local callbacks = pending and pending[id]
-    if not callbacks then
-        return
-    end
-    pending[id] = nil
-    -- Same as Blizzard's listeners: item callbacks run even on failure, spell callbacks only on success
-    if success or event == "ITEM_DATA_LOAD_RESULT" then
-        for _, callback in ipairs(callbacks) do
-            xpcall(callback, geterrorhandler())
-        end
-    end
-end)
-
-local function continueOnLoad(event, id, isCached, requestLoad, callback)
-    if isCached(id) then
-        callback()
-        return
-    end
-    local pending = pendingLoads[event]
-    if pending[id] then
-        table.insert(pending[id], callback)
-        return
-    end
-    pending[id] = {callback} -- Set before requesting, as the result may fire synchronously
-    requestLoad(id)
-end
-
-local function continueOnSpellLoad(spellID, callback)
-    continueOnLoad("SPELL_DATA_LOAD_RESULT", spellID, C_Spell.IsSpellDataCached, C_Spell.RequestLoadSpellData, callback)
-end
-
-local function continueOnItemLoad(itemID, callback)
-    continueOnLoad("ITEM_DATA_LOAD_RESULT", itemID, C_Item.IsItemDataCachedByID, C_Item.RequestLoadItemDataByID, callback)
 end
 
 -- Spells have no quality, so they take the one of the item they craft
