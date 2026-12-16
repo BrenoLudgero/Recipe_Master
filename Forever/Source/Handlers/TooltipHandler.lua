@@ -145,12 +145,20 @@ local function isItemARecipe(itemID)
     return classID == Enum.ItemClass.Recipe
 end
 
+-- Secret IDs (e.g. spells in the combat meter) can't be used as table keys
+local function isUsableID(id)
+    return not issecretvalue(id) and id ~= nil
+end
+
 local function showMessageInRecipesOrCraftedItemsTooltip(tooltip)
     local _, _, itemID = TooltipUtil.GetDisplayedItem(tooltip)
-    if itemID and isItemARecipe(itemID) then
+    if not isUsableID(itemID) then
+        return
+    end
+    if isItemARecipe(itemID) then
         local recipe, professionID = getRecipeInfo(itemID)
         showMessageInTooltip(tooltip, recipe, professionID, false)
-    elseif itemID then
+    else
         local recipe, professionID = getCraftedItemInfo(itemID)
         if recipe then
             showMessageInTooltip(tooltip, recipe, professionID, true)
@@ -175,7 +183,7 @@ TooltipDataProcessor.AddTooltipPostCall(Enum.TooltipDataType.Spell, function(too
     end
     if rm.getPreference("showAltsTooltipInfo") or rm.getPreference("showSourcesTooltipInfo") then
         local _, spellID = TooltipUtil.GetDisplayedSpell(tooltip)
-        if spellID then
+        if isUsableID(spellID) then
             local spell, professionID = getSpellInfo(spellID)
             showMessageInTooltip(tooltip, spell, professionID, false)
         end
