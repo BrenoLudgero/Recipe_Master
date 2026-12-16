@@ -49,7 +49,7 @@ local defaultOptionsFramePreferences = {
 }
 
 function rm.resetOptionsFramePreferences()
-    RecipeMasterOptionsFramePreferences = defaultOptionsFramePreferences
+    RecipeMasterOptionsFramePreferences = CopyTable(defaultOptionsFramePreferences) -- Keeps the defaults from being changed with the options
 end
 
 -- Creates new tables to store the characters' learned skills and user preferences in SavedVariables

@@ -62,7 +62,7 @@ local function oldPreferencesFound()
 end
 
 function rm.resetOptionsFramePreferences()
-    RecipeMasterOptionsFramePreferences = defaultOptionsFramePreferences
+    RecipeMasterOptionsFramePreferences = CopyTable(defaultOptionsFramePreferences) -- Keeps the defaults from being changed with the options
 end
 
 -- Detects and deletes the old preferences table "RecipeMasterPreferences" (1.0.3 -> 1.1.0)
